@@ -1,7 +1,515 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-11-28T13:00:19Z",
+ "updated_at": "2026-11-28T21:45:35Z",
  "entries": [
+  {
+   "id": "yt:0HUn-EwbC-o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0HUn-EwbC-o",
+   "video_id": "0HUn-EwbC-o",
+   "author": "ZoneX",
+   "published_at": "2026-11-28T19:00:28Z",
+   "title_original": "Raul Left His Classic Car Behind In GTA 6 (And You Can Keep It)",
+   "popularity": 2245,
+   "thumbnail": "https://i.ytimg.com/vi/0HUn-EwbC-o/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Coquette Classic de Raul en Ocean Beach",
+   "resumen": "El auto '64 Invetero Coquette que Raul personalizó está en un marina de Ocean Beach y se puede quedar registrándolo por 8.750 dólares en un Pay and Spray.",
+   "zona": "Ocean Beach, marina",
+   "como_conseguirlo": "Ir al marina de Ocean Beach, llevar el auto a un Pay and Spray y registrarlo por 8.750 dólares.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El '64 Invetero Coquette que Raul personalizó está en un marina de Ocean Beach. Se puede quedar registrándolo por 8.750 dólares en un Pay and Spray.\n\nAl registrarlo, el auto deja de ser de Raul y pasa a llevar el nombre del personaje que lo registra.",
+   "pasos": [
+    "Ir al marina de Ocean Beach.",
+    "Llevar el auto a un Pay and Spray.",
+    "Registrarlo por 8.750 dólares."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Coquette Classic da Raul em Ocean Beach",
+    "resumen": "O '64 Invetero Coquette que a Raul personalizou está numa marina em Ocean Beach, e dá para ficar com ele registrando-o por 8.750 dólares num Pay and Spray.",
+    "detalle": "O '64 Invetero Coquette que a Raul personalizou está numa marina em Ocean Beach. Dá para ficar com ele registrando-o por 8.750 dólares num Pay and Spray.\n\nAo ser registrado, o carro deixa de ser da Raul e passa a ter o nome do personagem que o registrou.",
+    "pasos": [
+     "Ir até a marina de Ocean Beach.",
+     "Levar o carro até um Pay and Spray.",
+     "Registrá-lo por 8.750 dólares."
+    ],
+    "src": "5232aea842"
+   },
+   "en": {
+    "titulo": "Raul's Coquette Classic in Ocean Beach",
+    "resumen": "The '64 Invetero Coquette that Raul customized is at an Ocean Beach marina, and it can be kept by registering it for $8,750 at a Pay and Spray.",
+    "detalle": "The '64 Invetero Coquette that Raul customized is at an Ocean Beach marina. You can keep it by registering it for $8,750 at a Pay and Spray.\n\nOnce registered, the car stops belonging to Raul and takes on the name of the character who registers it.",
+    "pasos": [
+     "Go to the Ocean Beach marina.",
+     "Take the car to a Pay and Spray.",
+     "Register it for $8,750."
+    ],
+    "src": "5232aea842"
+   },
+   "slug": "coquette-classic-de-raul-en-ocean-beach-aa09b"
+  },
+  {
+   "id": "yt:Q3q919UlbIg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Q3q919UlbIg",
+   "video_id": "Q3q919UlbIg",
+   "author": "Robbin Rams",
+   "published_at": "2026-11-28T18:49:53Z",
+   "title_original": "DEAD BUNGEE JUMPER EASTER EGG IN GTA 6",
+   "popularity": 2130,
+   "thumbnail": "https://i.ytimg.com/vi/Q3q919UlbIg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Bungee jumper muerto en el puente verde de Capri",
+   "resumen": "Un easter egg en Capri: en el puente verde hay un saltador de bungee muerto, una escena macabra escondida. El video muestra dónde encontrarla.",
+   "zona": "Capri, puente verde",
+   "como_conseguirlo": "Manejar por Capri hasta el puente verde y revisar la zona donde se encuentra el saltador de bungee.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el puente verde de Capri hay un saltador de bungee muerto, una escena macabra escondida en el juego. El video muestra dónde encontrarla con detalle.",
+   "pasos": [
+    "Manejar por Capri hasta el puente verde.",
+    "Revisar la zona donde se encuentra el saltador de bungee."
+   ],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Motoqueiro... bungee jumper morto na ponte verde de Capri",
+    "resumen": "Um easter egg em Capri: na ponte verde há um bungee jumper morto, uma cena macabra escondida. O vídeo mostra onde encontrá-la.",
+    "detalle": "Na ponte verde de Capri há um bungee jumper morto, uma cena macabra escondida no jogo. O vídeo mostra onde encontrá-la em detalhes.",
+    "pasos": [
+     "Dirigir por Capri até a ponte verde.",
+     "Verificar a área onde está o bungee jumper."
+    ],
+    "src": "a2a0c3de7b"
+   },
+   "en": {
+    "titulo": "Dead Bungee Jumper on the Green Bridge in Capri",
+    "resumen": "An easter egg in Capri: on the green bridge there is a dead bungee jumper, a hidden macabre scene. The video shows where to find it.",
+    "detalle": "On the green bridge in Capri there is a dead bungee jumper, a macabre scene hidden in the game. The video shows where to find it in detail.",
+    "pasos": [
+     "Drive through Capri to the green bridge.",
+     "Check the area where the bungee jumper is located."
+    ],
+    "src": "a2a0c3de7b"
+   },
+   "slug": "bungee-jumper-muerto-en-el-puente-verde-de-capri-c0167"
+  },
+  {
+   "id": "yt:zUNFnjET4kg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zUNFnjET4kg",
+   "video_id": "zUNFnjET4kg",
+   "author": "Byerall",
+   "published_at": "2026-11-28T18:29:04Z",
+   "title_original": "The Creepiest GTA 6 Easter Egg",
+   "popularity": 3512,
+   "thumbnail": "https://i.ytimg.com/vi/zUNFnjET4kg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Código QR en un baño con búnker oculto",
+   "resumen": "Un código QR en un baño lleva al doctor Merle, una conspiración de clonación y un búnker escondido en las islas Frampton.",
+   "zona": "Islas Frampton",
+   "como_conseguirlo": "Encontrar el código QR dentro de un baño y seguirlo.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un código QR escondido en un baño lleva al doctor Merle, a una conspiración de clonación y a un búnker oculto en las islas Frampton. El video lo presenta como uno de los huevos de pascua más inquietantes del juego.",
+   "pasos": [
+    "Encontrar el código QR dentro de un baño.",
+    "Seguir el código QR."
+   ],
+   "region": "Islas Frampton",
+   "pt": {
+    "titulo": "Código QR em um banheiro com bunker oculto",
+    "resumen": "Um código QR num banheiro leva ao doutor Merle, a uma conspiração de clonagem e a um bunker escondido nas ilhas Frampton.",
+    "detalle": "Um código QR escondido num banheiro leva ao doutor Merle, a uma conspiração de clonagem e a um bunker oculto nas ilhas Frampton. O vídeo apresenta isso como um dos easter eggs mais perturbadores do jogo.",
+    "pasos": [
+     "Encontrar o código QR dentro de um banheiro.",
+     "Seguir o código QR."
+    ],
+    "src": "78935e9e91"
+   },
+   "en": {
+    "titulo": "QR code in a bathroom leads to a hidden bunker",
+    "resumen": "A QR code in a bathroom leads to Doctor Merle, a cloning conspiracy, and a hidden bunker in the Frampton Isles.",
+    "detalle": "A QR code hidden in a bathroom leads to Doctor Merle, a cloning conspiracy and a hidden bunker in the Frampton Isles. The video presents it as one of the game's most unsettling easter eggs.",
+    "pasos": [
+     "Find the QR code inside a bathroom.",
+     "Follow the QR code."
+    ],
+    "src": "78935e9e91"
+   },
+   "slug": "codigo-qr-en-un-bano-con-bunker-oculto-8ae01"
+  },
+  {
+   "id": "yt:xwI_ga7SfFA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xwI_ga7SfFA",
+   "video_id": "xwI_ga7SfFA",
+   "author": "Vault City",
+   "published_at": "2026-11-28T16:52:36Z",
+   "title_original": "Glitch SECRETO da Lucia no GTA 6",
+   "popularity": 5802,
+   "thumbnail": "https://i.ytimg.com/vi/xwI_ga7SfFA/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Glitch de ropa de Lucia",
+   "resumen": "Un glitch de vestimenta de Lucia que funciona desde el capítulo 2: se compra una chaqueta de jean y se guarda en el ropero, luego se compra un chaleco en Ammu-Nation y se siguen pasos del video. Es un glitch cosmético y la publicación advierte que podría corregirse con un parche.",
+   "zona": "Port Gellhorn (Bargain World), Ammu-Nation",
+   "como_conseguirlo": "Desde el capítulo 2, comprá la chaqueta de jean en Bargain World de Port Gellhorn, guardá la ropa en el ropero, comprá el chaleco en Ammu-Nation y seguí los pasos del video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un glitch cosmético de vestimenta de Lucia que funciona desde el capítulo 2. La publicación advierte que Rockstar podría corregirlo con un parche.\n\nLa secuencia empieza en Port Gellhorn, con la compra de ropa en Bargain World, y sigue en Ammu-Nation con la compra de un chaleco.",
+   "pasos": [
+    "Desde el capítulo 2, comprá la chaqueta de jean en Bargain World de Port Gellhorn.",
+    "Guardá la ropa en el ropero.",
+    "Comprá el chaleco en Ammu-Nation.",
+    "Seguí los pasos del video."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Glitch de roupa da Lucia",
+    "resumen": "Um glitch de roupa da Lucia que funciona desde o capítulo 2: compra-se uma jaqueta jeans e guarda-se no guarda-roupa, depois compra-se um colete na Ammu-Nation e seguem-se os passos do vídeo. É um glitch cosmético, e a publicação alerta que pode ser corrigido com um patch.",
+    "detalle": "É um glitch cosmético de roupa da Lucia que funciona desde o capítulo 2. A publicação alerta que a Rockstar pode corrigi-lo com um patch.\n\nA sequência começa em Port Gellhorn, com a compra de roupas na Bargain World, e continua na Ammu-Nation com a compra de um colete.",
+    "pasos": [
+     "Desde o capítulo 2, compre a jaqueta jeans na Bargain World de Port Gellhorn.",
+     "Guarde a roupa no guarda-roupa.",
+     "Compre o colete na Ammu-Nation.",
+     "Siga os passos do vídeo."
+    ],
+    "src": "f8a67c47a3"
+   },
+   "en": {
+    "titulo": "Lucia clothing glitch",
+    "resumen": "A Lucia outfit glitch that works from Chapter 2: buy a denim jacket and store it in the wardrobe, then buy a vest at Ammu-Nation and follow the steps in the video. It is a cosmetic glitch, and the post warns it could be fixed with a patch.",
+    "detalle": "It is a cosmetic clothing glitch for Lucia that works from Chapter 2. The post warns that Rockstar could fix it with a patch.\n\nThe sequence starts in Port Gellhorn, buying clothes at Bargain World, and continues at Ammu-Nation with the purchase of a vest.",
+    "pasos": [
+     "From Chapter 2, buy the denim jacket at Bargain World in Port Gellhorn.",
+     "Store the clothes in the wardrobe.",
+     "Buy the vest at Ammu-Nation.",
+     "Follow the steps in the video."
+    ],
+    "src": "f8a67c47a3"
+   },
+   "slug": "glitch-de-ropa-de-lucia-a2592"
+  },
+  {
+   "id": "yt:spgE1XHEyg4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=spgE1XHEyg4",
+   "video_id": "spgE1XHEyg4",
+   "author": "Arekkz Gaming",
+   "published_at": "2026-11-28T16:00:21Z",
+   "title_original": "GTA 6 - Secret Radio Stations & Hidden Playlists You NEED to Unlock! (All Locations)",
+   "popularity": 11455,
+   "thumbnail": "https://i.ytimg.com/vi/spgE1XHEyg4/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Emisoras secretas y playlists ocultas en Vice City",
+   "resumen": "Se pueden desbloquear la emisora The Vault Radio y la playlist de Kodak Black, con 4 ubicaciones de pósters ocultos. Las playlists son necesarias para el 100% del juego.",
+   "zona": "Leonida (Vice City)",
+   "como_conseguirlo": "Encontrar los 4 pósters escondidos por la ciudad para desbloquear las emisoras y playlists ocultas; el video marca cada ubicación.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Se pueden desbloquear la emisora The Vault Radio y la playlist The Sniper of La Perle de Kodak Black en Vice City. Para desbloquearlas hay que encontrar pósters escondidos por la ciudad; el video marca cada ubicación.\n\nLas playlists son necesarias para llegar al 100% del juego. Ojo: la descripción del video menciona 5 ubicaciones de pósters, pero el resumen y los capítulos indican 4.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Emissoras secretas e playlists ocultas em Vice City",
+    "resumen": "Dá para desbloquear a rádio The Vault Radio e a playlist de Kodak Black, com 4 localizações de pôsteres escondidos. As playlists são necessárias para 100% do jogo.",
+    "detalle": "Dá para desbloquear a rádio The Vault Radio e a playlist The Sniper of La Perle de Kodak Black em Vice City. Para liberá-las, é preciso encontrar pôsteres escondidos pela cidade; o vídeo marca cada localização.\n\nAs playlists são necessárias para chegar a 100% do jogo. Atenção: a descrição do vídeo menciona 5 localizações de pôsteres, mas o resumo e os capítulos indicam 4.",
+    "pasos": [],
+    "src": "40ef2bcae1"
+   },
+   "en": {
+    "titulo": "Secret radio stations and hidden playlists in Vice City",
+    "resumen": "You can unlock The Vault Radio station and the Kodak Black playlist, with 4 hidden poster locations. The playlists are required for 100% completion of the game.",
+    "detalle": "You can unlock The Vault Radio station and the Kodak Black playlist The Sniper of La Perle in Vice City. To unlock them, you need to find hidden posters around the city; the video marks each location.\n\nThe playlists are required to reach 100% completion of the game. Note: the video description mentions 5 poster locations, but the summary and chapters indicate 4.",
+    "pasos": [],
+    "src": "40ef2bcae1"
+   },
+   "slug": "emisoras-secretas-y-playlists-ocultas-en-vice-city-99771"
+  },
+  {
+   "id": "yt:vBu939Js1FY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vBu939Js1FY",
+   "video_id": "vBu939Js1FY",
+   "author": "Tristan",
+   "published_at": "2026-11-28T16:00:12Z",
+   "title_original": "How to Get Dom’s Fast & Furious challenger in GTA 6",
+   "popularity": 5773,
+   "thumbnail": "https://i.ytimg.com/vi/vBu939Js1FY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Charger de Dom en Grayson",
+   "resumen": "El Charger de Fast & Furious está en una casa de Grayson, atrás bajo un cobertizo, sin seguridad ni rastreador. Se puede registrar por 23.750 dólares.",
+   "zona": "Grayson, South West Lummox County",
+   "como_conseguirlo": "Ir a la casa de Grayson, buscar atrás debajo del cobertizo, entrar, sacar el auto y registrarlo por 23.750 dólares.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El Charger de Fast & Furious de Dom está en una casa de Grayson, atrás, bajo un cobertizo. El auto no tiene seguridad ni rastreador.\n\nPara quedártelo hay que entrar, sacarlo y registrarlo por 23.750 dólares.",
+   "pasos": [
+    "Ir a la casa de Grayson.",
+    "Buscar en la parte de atrás, debajo del cobertizo.",
+    "Entrar y sacar el auto.",
+    "Registrarlo por 23.750 dólares."
+   ],
+   "region": "Grayson",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Charger do Dom em Grayson",
+    "resumen": "O Charger de Fast & Furious está numa casa em Grayson, nos fundos, embaixo de um galpão, sem segurança nem rastreador. Dá para registrá-lo por 23.750 dólares.",
+    "detalle": "O Charger de Fast & Furious do Dom está numa casa em Grayson, nos fundos, embaixo de um galpão. O carro não tem segurança nem rastreador.\n\nPara ficar com ele, é preciso entrar, tirar o carro e registrá-lo por 23.750 dólares.",
+    "pasos": [
+     "Ir até a casa em Grayson.",
+     "Procurar nos fundos, embaixo do galpão.",
+     "Entrar e tirar o carro.",
+     "Registrá-lo por 23.750 dólares."
+    ],
+    "src": "a9c3a86456"
+   },
+   "en": {
+    "titulo": "Dom's Charger in Grayson",
+    "resumen": "The Fast & Furious Charger is at a Grayson house, out back under a shed, with no security or tracker. It can be registered for $23,750.",
+    "detalle": "Dom's Fast & Furious Charger is at a house in Grayson, out back, under a shed. The car has no security or tracker.\n\nTo keep it, you have to go in, take the car out and register it for $23,750.",
+    "pasos": [
+     "Go to the Grayson house.",
+     "Look around the back, under the shed.",
+     "Enter and take the car out.",
+     "Register it for $23,750."
+    ],
+    "src": "a9c3a86456"
+   },
+   "slug": "charger-de-dom-en-grayson-a9111"
+  },
+  {
+   "id": "yt:fbhsmbs8Y38",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=fbhsmbs8Y38",
+   "video_id": "fbhsmbs8Y38",
+   "author": "NIXNE",
+   "published_at": "2026-11-28T14:53:01Z",
+   "title_original": "GTA 6 - Get This Rare Muscle Car ASAP!",
+   "popularity": 2466,
+   "thumbnail": "https://i.ytimg.com/vi/fbhsmbs8Y38/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Imponte Bloodbath Phoenix",
+   "resumen": "Guía que explica cómo obtener el muscle car raro Imponte Bloodbath Phoenix. El texto no describe los pasos concretos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Imponte Bloodbath Phoenix",
+    "resumen": "Guia que explica como obter o muscle car raro Imponte Bloodbath Phoenix. O texto não descreve os passos específicos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "670f66c659"
+   },
+   "en": {
+    "titulo": "How to Get the Imponte Bloodbath Phoenix",
+    "resumen": "A guide explaining how to obtain the rare Imponte Bloodbath Phoenix muscle car. The text does not describe the specific steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "670f66c659"
+   },
+   "slug": "como-conseguir-el-imponte-bloodbath-phoenix-b4343"
+  },
+  {
+   "id": "yt:A-E6x6IGOFs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=A-E6x6IGOFs",
+   "video_id": "A-E6x6IGOFs",
+   "author": "ShadowGaming",
+   "published_at": "2026-11-28T12:30:01Z",
+   "title_original": "Paul Walker's Secret Car Location in GTA 6! 💚🏎️ #gta6",
+   "popularity": 2552,
+   "thumbnail": "https://i.ytimg.com/vi/A-E6x6IGOFs/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos secretos en Leonida: muscle car, Eclipse y hot-rod",
+   "resumen": "Tres autos escondidos: un muscle car personalizado en Mariana County, un Mitsubishi Eclipse en un garaje de Vespuchi Island de noche y un hot-rod eléctrico en Penn March Isle.",
+   "zona": "Mariana County (Surfside Drive); Vespuchi Island (de noche); Penn March Isle",
+   "como_conseguirlo": "Mariana County: ir a la casa costera de Surfside Drive. Vespuchi Island: de noche, pasar la SUV Baller violeta y levantar la puerta del garaje. Penn March Isle: correr por el jardín de la mansión y abrir el garaje.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra tres autos escondidos en Leonida: un muscle car personalizado en Mariana County, un Mitsubishi Eclipse en un garaje de Vespuchi Island de noche y un hot-rod eléctrico en Penn March Isle.\n\nCada uno se consigue en un lugar distinto del mapa, por lo que conviene seguir los pasos de cada zona.",
+   "pasos": [
+    "En Mariana County, ir a la casa costera de Surfside Drive para encontrar el muscle car.",
+    "En Vespuchi Island, de noche, pasar la SUV Baller violeta y levantar la puerta del garaje para encontrar el Mitsubishi Eclipse.",
+    "En Penn March Isle, correr por el jardín de la mansión y abrir el garaje para encontrar el hot-rod eléctrico."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carros secretos em Leonida: muscle car, Eclipse e hot-rod",
+    "resumen": "Três carros escondidos: um muscle car personalizado no Mariana County, um Mitsubishi Eclipse em uma garagem da Vespuchi Island à noite e um hot-rod elétrico na Penn March Isle.",
+    "detalle": "O vídeo mostra três carros escondidos em Leonida: um muscle car personalizado no Mariana County, um Mitsubishi Eclipse em uma garagem da Vespuchi Island à noite e um hot-rod elétrico na Penn March Isle.\n\nCada um é obtido em um lugar diferente do mapa, então vale seguir os passos de cada região.",
+    "pasos": [
+     "No Mariana County, ir até a casa costeira da Surfside Drive para encontrar o muscle car.",
+     "Na Vespuchi Island, à noite, passar pelo SUV Baller roxo e levantar a porta da garagem para encontrar o Mitsubishi Eclipse.",
+     "Na Penn March Isle, correr pelo jardim da mansão e abrir a garagem para encontrar o hot-rod elétrico."
+    ],
+    "src": "e1aa63882e"
+   },
+   "en": {
+    "titulo": "Secret Cars in Leonida: Muscle Car, Eclipse and Hot-Rod",
+    "resumen": "Three hidden cars: a custom muscle car in Mariana County, a Mitsubishi Eclipse in a Vespuchi Island garage at night, and an electric hot-rod in Penn March Isle.",
+    "detalle": "The video shows three hidden cars in Leonida: a custom muscle car in Mariana County, a Mitsubishi Eclipse in a Vespuchi Island garage at night, and an electric hot-rod in Penn March Isle.\n\nEach one is obtained in a different place on the map, so it's worth following the steps for each area.",
+    "pasos": [
+     "In Mariana County, go to the coastal house on Surfside Drive to find the muscle car.",
+     "On Vespuchi Island, at night, drive past the purple Baller SUV and lift the garage door to find the Mitsubishi Eclipse.",
+     "In Penn March Isle, run through the mansion's garden and open the garage to find the electric hot-rod."
+    ],
+    "src": "e1aa63882e"
+   },
+   "slug": "autos-secretos-en-leonida-muscle-car-eclipse-y-hot-rod-ea73e"
+  },
+  {
+   "id": "yt:p123weUMosQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=p123weUMosQ",
+   "video_id": "p123weUMosQ",
+   "author": "GTA 6 Secretos",
+   "published_at": "2026-11-28T11:00:36Z",
+   "title_original": "5 TRUCOS de GTA 6 que nadie te cuenta 🤫 (úsalos YA)",
+   "popularity": 3879,
+   "thumbnail": "https://i.ytimg.com/vi/p123weUMosQ/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Trucos útiles para ahorrar tiempo",
+   "resumen": "Lista de mecánicas: el modo Foco permite ver enemigos a través de paredes y muestra el dinero en verde, cambiar de personaje funciona como viaje rápido barato, escanear un coche antes de robarlo y esconder dinero bajo el piso del cuarto de Jason. También advierte no robar bancos al principio.",
+   "zona": "Cuarto de Jason",
+   "como_conseguirlo": "Esconder dinero: usá el piso del cuarto de Jason. Viaje rápido: cambiá de personaje. Escaneo: escaneá el coche antes de robarlo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Recopilación de trucos y mecánicas útiles para ahorrar tiempo en GTA 6. Entre ellos están el modo Foco, que permite ver enemigos a través de paredes y muestra el dinero en verde, y cambiar de personaje, que funciona como un viaje rápido barato.\n\nTambién se menciona que podés escanear un coche antes de robarlo y esconder dinero bajo el piso del cuarto de Jason. El video advierte que no conviene robar bancos al principio del juego.",
+   "pasos": [
+    "Para esconder dinero, usá el piso del cuarto de Jason.",
+    "Para hacer un viaje rápido barato, cambiá de personaje.",
+    "Para escanear un coche, escaneálo antes de robarlo."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Dicas úteis para economizar tempo",
+    "resumen": "Lista de mecânicas: o modo Foco permite ver inimigos através das paredes e mostra o dinheiro em verde, trocar de personagem funciona como uma viagem rápida barata, escanear um carro antes de roubá-lo e esconder dinheiro embaixo do piso do quarto do Jason. Também alerta para não roubar bancos no começo.",
+    "detalle": "Compilação de dicas e mecânicas úteis para economizar tempo no GTA 6. Entre elas estão o modo Foco, que permite ver inimigos através das paredes e mostra o dinheiro em verde, e trocar de personagem, que funciona como uma viagem rápida barata.\n\nTambém é mencionado que você pode escanear um carro antes de roubá-lo e esconder dinheiro embaixo do piso do quarto do Jason. O vídeo alerta que não convém roubar bancos no início do jogo.",
+    "pasos": [
+     "Para esconder dinheiro, use o piso do quarto do Jason.",
+     "Para fazer uma viagem rápida barata, troque de personagem.",
+     "Para escanear um carro, escaneie-o antes de roubá-lo."
+    ],
+    "src": "12b2f605b6"
+   },
+   "en": {
+    "titulo": "Useful tricks to save time",
+    "resumen": "A list of mechanics: Focus mode lets you see enemies through walls and shows money in green, switching characters works as a cheap fast travel, scanning a car before stealing it, and hiding money under the floor of Jason's room. It also warns against robbing banks at the start.",
+    "detalle": "A collection of useful tricks and mechanics for saving time in GTA 6. These include Focus mode, which lets you see enemies through walls and shows money in green, and switching characters, which works as a cheap fast travel.\n\nIt also mentions that you can scan a car before stealing it and hide money under the floor of Jason's room. The video warns that it's best not to rob banks at the start of the game.",
+    "pasos": [
+     "To hide money, use the floor of Jason's room.",
+     "For cheap fast travel, switch characters.",
+     "To scan a car, scan it before stealing it."
+    ],
+    "src": "12b2f605b6"
+   },
+   "slug": "trucos-utiles-para-ahorrar-tiempo-312b9"
+  },
+  {
+   "id": "yt:s2hwnuvqofw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=s2hwnuvqofw",
+   "video_id": "s2hwnuvqofw",
+   "author": "dkdynamite",
+   "published_at": "2026-11-28T09:02:36Z",
+   "title_original": "ALL CONTAINER CARS in GTA 6 and How To Find Them... (BEST LOCATIONS)",
+   "popularity": 9203,
+   "thumbnail": "https://i.ytimg.com/vi/s2hwnuvqofw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Todos los autos contenedor y dónde encontrarlos",
+   "resumen": "Guía de ubicaciones de los autos de contenedor en GTA 6. El texto de la publicación no incluye los detalles de cada ubicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Todos os carros em contêineres e onde encontrá-los",
+    "resumen": "Guia com as localizações dos carros em contêineres no GTA 6. O texto da publicação não inclui os detalhes de cada localização.",
+    "detalle": "",
+    "pasos": [],
+    "src": "38a5ac83d9"
+   },
+   "en": {
+    "titulo": "All container cars and where to find them",
+    "resumen": "Guide to the locations of container cars in GTA 6. The text of the post does not include details for each location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "38a5ac83d9"
+   },
+   "slug": "todos-los-autos-contenedor-y-donde-encontrarlos-8eb86"
+  },
+  {
+   "id": "yt:aUXo2Ik29xM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=aUXo2Ik29xM",
+   "video_id": "aUXo2Ik29xM",
+   "author": "Vice City Culture",
+   "published_at": "2026-11-28T08:30:00Z",
+   "title_original": "The GTA 6 Ultimate Edition Has 5 Secret Classic Cars 😳🔧 #gta #gta6 #gtavi #gta6cars #gtasecrets",
+   "popularity": 2611,
+   "thumbnail": "https://i.ytimg.com/vi/aUXo2Ik29xM/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Colección de autos clásicos de Wyman",
+   "resumen": "Wyman, en el capítulo 2, tiene una colección de autos clásicos: escaneando 15 autos oxidados con la app WAiNK se desbloquean 4 clásicos restaurados y un '72 Deviant gratis. Solo se menciona para la Ultimate Edition.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Encontrar a Wyman en el capítulo 2, escanear 15 autos oxidados con la app WAiNK y desbloquear los 4 clásicos restaurados y el '72 Deviant.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el capítulo 2, Wyman tiene una colección de autos clásicos. Según el video, solo se menciona para la Ultimate Edition del juego.\n\nAl escanear 15 autos oxidados con la app WAiNK se desbloquean 4 clásicos restaurados y un '72 Deviant gratis.",
+   "pasos": [
+    "Encontrar a Wyman en el capítulo 2.",
+    "Escanear 15 autos oxidados con la app WAiNK.",
+    "Desbloquear los 4 clásicos restaurados y el '72 Deviant."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Coleção de carros clássicos do Wyman",
+    "resumen": "O Wyman, no capítulo 2, tem uma coleção de carros clássicos: escaneando 15 carros enferrujados com o app WAiNK, você desbloqueia 4 clássicos restaurados e um '72 Deviant grátis. Isso só é mencionado na Ultimate Edition.",
+    "detalle": "No capítulo 2, o Wyman tem uma coleção de carros clássicos. De acordo com o vídeo, isso só é mencionado na Ultimate Edition do jogo.\n\nAo escanear 15 carros enferrujados com o app WAiNK, você desbloqueia 4 clássicos restaurados e um '72 Deviant grátis.",
+    "pasos": [
+     "Encontrar o Wyman no capítulo 2.",
+     "Escanear 15 carros enferrujados com o app WAiNK.",
+     "Desbloquear os 4 clássicos restaurados e o '72 Deviant."
+    ],
+    "src": "691ca52fce"
+   },
+   "en": {
+    "titulo": "Wyman's Classic Car Collection",
+    "resumen": "In Chapter 2, Wyman has a collection of classic cars: scanning 15 rusted cars with the WAiNK app unlocks 4 restored classics and a free '72 Deviant. It is only mentioned for the Ultimate Edition.",
+    "detalle": "In Chapter 2, Wyman has a collection of classic cars. According to the video, it is only mentioned for the Ultimate Edition of the game.\n\nScanning 15 rusted cars with the WAiNK app unlocks 4 restored classics and a free '72 Deviant.",
+    "pasos": [
+     "Find Wyman in Chapter 2.",
+     "Scan 15 rusted cars with the WAiNK app.",
+     "Unlock the 4 restored classics and the '72 Deviant."
+    ],
+    "src": "691ca52fce"
+   },
+   "slug": "coleccion-de-autos-clasicos-de-wyman-2700c"
+  },
   {
    "id": "yt:snX_EBsofQU",
    "source": "youtube",
@@ -166,6 +674,99 @@
    "slug": "desbloqueos-y-trucos-tempranos-1db45"
   },
   {
+   "id": "yt:f2Tb4vGF1Gk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=f2Tb4vGF1Gk",
+   "video_id": "f2Tb4vGF1Gk",
+   "author": "DEX ON GTA",
+   "published_at": "2026-11-28T03:00:27Z",
+   "title_original": "GTA 6 Cops Can KIDNAP You (Secret Mission) #gta6  #gta  #gtavi",
+   "popularity": 8452,
+   "thumbnail": "https://i.ytimg.com/vi/f2Tb4vGF1Gk/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Policías secuestran al jugador en Capri",
+   "resumen": "En Capri, si te buscan con una o dos estrellas y te entregas, la policía te encierra en una jaula fuera de la ciudad. Desde ahí podés robar las llaves de un policía, liberar a los demás presos y tomar tu equipo y una escopeta CPD Moreland 850 del baúl de la patrulla.",
+   "zona": "Capri",
+   "como_conseguirlo": "Conseguí una o dos estrellas de búsqueda en Capri y entregate. Te llevan a una jaula fuera de la ciudad; robá las llaves de un policía, liberá a los presos y recuperá tu equipo y la escopeta del baúl de la patrulla.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Capri, la ciudad rica al oeste de Vice City, la policía no te arresta sino que te secuestra. Si te buscan con una o dos estrellas y te entregás, no aparece la pantalla de arresto.\n\nDesde la jaula fuera de la ciudad podés robar las llaves de un policía, liberar a los demás presos y recuperar tu equipo, además de tomar una escopeta CPD Moreland 850 del baúl de la patrulla.",
+   "pasos": [
+    "Conseguí una o dos estrellas de búsqueda en Capri y entregate.",
+    "Te encierran en una jaula fuera de la ciudad con otras personas detenidas.",
+    "Robá las llaves de un policía.",
+    "Liberá a los presos.",
+    "Recuperá tu equipo y tomá la escopeta CPD Moreland 850 del baúl de la patrulla."
+   ],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Policiais sequestram o jogador em Capri",
+    "resumen": "Em Capri, se a polícia te procurar com uma ou duas estrelas e você se entregar, ela te tranca numa jaula fora da cidade. Dali você pode roubar as chaves de um policial, libertar os outros presos e pegar seu equipamento e uma espingarda CPD Moreland 850 do porta-malas da viatura.",
+    "detalle": "Em Capri, a cidade rica a oeste de Vice City, a polícia não te prende, mas sim te sequestra. Se te procurarem com uma ou duas estrelas e você se entregar, não aparece a tela de prisão.\n\nDa jaula fora da cidade você pode roubar as chaves de um policial, libertar os outros presos e recuperar seu equipamento, além de pegar uma espingarda CPD Moreland 850 do porta-malas da viatura.",
+    "pasos": [
+     "Consiga uma ou duas estrelas de busca em Capri e se entregue.",
+     "Você será trancado numa jaula fora da cidade junto com outras pessoas detidas.",
+     "Roube as chaves de um policial.",
+     "Libertе os presos.",
+     "Recupere seu equipamento e pegue a espingarda CPD Moreland 850 do porta-malas da viatura."
+    ],
+    "src": "5e61e17508"
+   },
+   "en": {
+    "titulo": "Cops kidnap the player in Capri",
+    "resumen": "In Capri, if you are wanted with one or two stars and surrender, the police lock you in a cage outside the city. From there you can steal a cop's keys, free the other prisoners, and take your gear and a CPD Moreland 850 shotgun from the patrol car's trunk.",
+    "detalle": "In Capri, the wealthy city west of Vice City, the police don't arrest you but kidnap you. If you are wanted with one or two stars and surrender, the arrest screen doesn't appear.\n\nFrom the cage outside the city you can steal a cop's keys, free the other prisoners and recover your gear, and also take a CPD Moreland 850 shotgun from the patrol car's trunk.",
+    "pasos": [
+     "Get one or two wanted stars in Capri and surrender.",
+     "You are locked in a cage outside the city with other detainees.",
+     "Steal a cop's keys.",
+     "Free the prisoners.",
+     "Recover your gear and take the CPD Moreland 850 shotgun from the patrol car's trunk."
+    ],
+    "src": "5e61e17508"
+   },
+   "slug": "policias-secuestran-al-jugador-en-capri-35215"
+  },
+  {
+   "id": "yt:d3g5wl1AIls",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=d3g5wl1AIls",
+   "video_id": "d3g5wl1AIls",
+   "author": "CovertMF",
+   "published_at": "2026-11-28T02:28:30Z",
+   "title_original": "GTA 6 - 13 SECRET Custom Vehicle Locations! (Hermes, Slamvan, Street Cars & Superbikes)",
+   "popularity": 2219,
+   "thumbnail": "https://i.ytimg.com/vi/d3g5wl1AIls/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "13 ubicaciones secretas de vehículos personalizados",
+   "resumen": "Guía de autos y superbikes personalizados escondidos en el mapa, como el Hermes custom y el Pixel Elegy. Algunos vehículos tienen rastreadores y hay que tener cuidado.",
+   "zona": "Mapa de Leonida",
+   "como_conseguirlo": "Buscar en el mapa los garajes ocultos y los contenedores de Scoop donde están los vehículos; el video muestra cada ubicación.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Hay una guía de autos y superbikes personalizados escondidos en el mapa de Leonida, como el Hermes custom, el Pixel Elegy y el Black Widow Emerus. Se mencionan garajes ocultos y contenedores de Scoop donde están los vehículos.\n\nAlgunos vehículos tienen rastreadores, así que hay que tener cuidado al llevarlos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "13 localizações secretas de veículos personalizados",
+    "resumen": "Guia de carros e superbikes personalizados escondidos no mapa, como o Hermes custom e o Pixel Elegy. Alguns veículos têm rastreadores, então é preciso tomar cuidado.",
+    "detalle": "Há um guia de carros e superbikes personalizados escondidos no mapa de Leonida, como o Hermes custom, o Pixel Elegy e o Black Widow Emerus. São mencionadas garagens ocultas e contêineres da Scoop onde os veículos estão.\n\nAlguns veículos têm rastreadores, então é preciso tomar cuidado ao levá-los.",
+    "pasos": [],
+    "src": "106f635c20"
+   },
+   "en": {
+    "titulo": "13 secret custom vehicle locations",
+    "resumen": "Guide to custom cars and superbikes hidden on the map, such as the custom Hermes and the Pixel Elegy. Some vehicles have trackers, so be careful.",
+    "detalle": "This is a guide to custom cars and superbikes hidden on the Leonida map, such as the custom Hermes, the Pixel Elegy and the Black Widow Emerus. It mentions hidden garages and Scoop containers where the vehicles are located.\n\nSome vehicles have trackers, so be careful when driving them.",
+    "pasos": [],
+    "src": "106f635c20"
+   },
+   "slug": "13-ubicaciones-secretas-de-vehiculos-personalizados-47989"
+  },
+  {
    "id": "yt:KkBCsYKIU5s",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=KkBCsYKIU5s",
@@ -290,6 +891,52 @@
     "src": "16c555101d"
    },
    "slug": "como-conseguir-el-huracan-secreto-925c0"
+  },
+  {
+   "id": "yt:J6whHG64ozs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=J6whHG64ozs",
+   "video_id": "J6whHG64ozs",
+   "author": "Arekkz Gaming",
+   "published_at": "2026-11-27T23:00:21Z",
+   "title_original": "GTA 6 - Don't Miss This SECRET Gold Pistol!",
+   "popularity": 9234,
+   "thumbnail": "https://i.ytimg.com/vi/J6whHG64ozs/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Pistola dorada secreta de Monty",
+   "resumen": "La Pistola 1992 de Monty es un arma dorada única que se obtiene durante la misión The Missing Link en el capítulo 3. Es permanentemente perdible, así que hay que tomarla antes de salir del edificio.",
+   "zona": "",
+   "como_conseguirlo": "Durante la misión The Missing Link (capítulo 3), recogé la pistola de Monty antes de salir del edificio; si salís sin tomarla, no se puede recuperar.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "La Pistola 1992 de Monty es un arma dorada única que se consigue durante la misión The Missing Link en el capítulo 3. Es permanentemente perdible: si salís del edificio sin tomarla, no se puede recuperar.",
+   "pasos": [
+    "Durante la misión The Missing Link (capítulo 3), recogé la pistola de Monty.",
+    "Hacelo antes de salir del edificio."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Pistola dourada secreta do Monty",
+    "resumen": "A Pistola 1992 do Monty é uma arma dourada única que se obtém durante a missão The Missing Link no capítulo 3. Ela é permanentemente perdível, então é preciso pegá-la antes de sair do prédio.",
+    "detalle": "A Pistola 1992 do Monty é uma arma dourada única que se consegue durante a missão The Missing Link no capítulo 3. Ela é permanentemente perdível: se você sair do prédio sem pegá-la, não há como recuperá-la.",
+    "pasos": [
+     "Durante a missão The Missing Link (capítulo 3), pegue a pistola do Monty.",
+     "Faça isso antes de sair do prédio."
+    ],
+    "src": "b5bab2ad3e"
+   },
+   "en": {
+    "titulo": "Monty's secret golden gun",
+    "resumen": "Monty's 1992 Pistol is a unique golden weapon obtained during the mission The Missing Link in Chapter 3. It can be permanently missed, so grab it before leaving the building.",
+    "detalle": "Monty's 1992 Pistol is a unique golden weapon obtained during the mission The Missing Link in Chapter 3. It can be permanently missed: if you leave the building without taking it, it cannot be recovered.",
+    "pasos": [
+     "During the mission The Missing Link (Chapter 3), pick up Monty's pistol.",
+     "Do this before leaving the building."
+    ],
+    "src": "b5bab2ad3e"
+   },
+   "slug": "pistola-dorada-secreta-de-monty-61f45"
   },
   {
    "id": "yt:oq6FAD2KCVE",
@@ -5618,6 +6265,14 @@
      "author": "LunarGaming",
      "popularity": 10207,
      "published_at": "2026-11-24T02:00:19Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=47Mdfl4ziow",
+     "video_id": "47Mdfl4ziow",
+     "author": "Pixel Intel",
+     "popularity": 3977,
+     "published_at": "2026-11-28T12:00:53Z"
     }
    ],
    "enriched": true,
@@ -12772,6 +13427,14 @@
      "author": "Jackknife Finnegan",
      "popularity": 4012,
      "published_at": "2026-11-25T17:06:06Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=s0NasHAj_hc",
+     "video_id": "s0NasHAj_hc",
+     "author": "GBZ",
+     "popularity": 3262,
+     "published_at": "2026-11-28T12:25:17Z"
     }
    ],
    "slug": "abduccion-alienigena-y-mision-secreta-alien-dream-b2ed3",
