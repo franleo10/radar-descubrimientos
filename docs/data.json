@@ -1,7 +1,516 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-11-28T02:41:59Z",
+ "updated_at": "2026-11-28T13:00:19Z",
  "entries": [
+  {
+   "id": "yt:snX_EBsofQU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=snX_EBsofQU",
+   "video_id": "snX_EBsofQU",
+   "author": "Robbin Rams",
+   "published_at": "2026-11-28T07:13:56Z",
+   "title_original": "How to Get The Secret Meteorite in GTA 6 (Easter Egg)",
+   "popularity": 8029,
+   "thumbnail": "https://i.ytimg.com/vi/snX_EBsofQU/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Meteorito secreto en Sands of Time",
+   "resumen": "Un meteorito coleccionable que se obtiene de una mujer en la playa cercana al geriátrico Sands of Time; según el video, la mujer es una anciana rejuvenecida por el meteorito.",
+   "zona": "Sands of Time (geriátrico) y playa cercana",
+   "como_conseguirlo": "Ir a la playa cercana al geriátrico Sands of Time, encontrar a la mujer con el meteorito y obtenerlo.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un meteorito coleccionable que, según el video, rejuvenece a quien lo tiene. Se consigue con una mujer que está en la playa cercana al geriátrico Sands of Time. Según la descripción, la mujer es una anciana del geriátrico que fue rejuvenecida por el meteorito.",
+   "pasos": [
+    "Ir al geriátrico Sands of Time.",
+    "Bajar a la playa cercana.",
+    "Encontrar a la mujer que tiene el meteorito.",
+    "Obtener el meteorito."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Meteorito secreto em Sands of Time",
+    "resumen": "Um meteorito colecionável que é obtido com uma mulher na praia próxima ao asilo Sands of Time; segundo o vídeo, a mulher é uma idosa rejuvenescida pelo meteorito.",
+    "detalle": "Um meteorito colecionável que, segundo o vídeo, rejuvenesce quem o possui. Ele é obtido com uma mulher que está na praia próxima ao asilo Sands of Time. Segundo a descrição, a mulher é uma idosa do asilo que foi rejuvenescida pelo meteorito.",
+    "pasos": [
+     "Ir ao asilo Sands of Time.",
+     "Descer até a praia próxima.",
+     "Encontrar a mulher que tem o meteorito.",
+     "Obter o meteorito."
+    ],
+    "src": "ad40bf8e07"
+   },
+   "en": {
+    "titulo": "Secret meteorite at Sands of Time",
+    "resumen": "A collectible meteorite obtained from a woman on the beach near the Sands of Time retirement home; according to the video, the woman is an elderly woman rejuvenated by the meteorite.",
+    "detalle": "A collectible meteorite that, according to the video, rejuvenates whoever holds it. It is obtained from a woman on the beach near the Sands of Time retirement home. According to the description, the woman is an elderly resident of the home who was rejuvenated by the meteorite.",
+    "pasos": [
+     "Go to the Sands of Time retirement home.",
+     "Head down to the nearby beach.",
+     "Find the woman who has the meteorite.",
+     "Obtain the meteorite."
+    ],
+    "src": "ad40bf8e07"
+   },
+   "slug": "meteorito-secreto-en-sands-of-time-9fd3c"
+  },
+  {
+   "id": "yt:ZZfK_nCL1-s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ZZfK_nCL1-s",
+   "video_id": "ZZfK_nCL1-s",
+   "author": "TheRealGhost",
+   "published_at": "2026-11-28T05:36:27Z",
+   "title_original": "2 Super Rare Cars In GTA 6 You Need To Own 💨 #GTAVI",
+   "popularity": 2488,
+   "thumbnail": "https://i.ytimg.com/vi/ZZfK_nCL1-s/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dos autos súper raros: BMW M2 y Nissan Skyline",
+   "resumen": "El video muestra cómo conseguir un BMW M2 y un Nissan Skyline en el juego. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cómo conseguir un BMW M2 y un Nissan Skyline, dos autos considerados muy raros. La descripción no detalla los pasos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Dois carros super raros: BMW M2 e Nissan Skyline",
+    "resumen": "O vídeo mostra como conseguir um BMW M2 e um Nissan Skyline no jogo. A descrição não detalha os passos.",
+    "detalle": "O vídeo mostra como conseguir um BMW M2 e um Nissan Skyline, dois carros considerados muito raros. A descrição não detalha os passos.",
+    "pasos": [],
+    "src": "07bc41b5cd"
+   },
+   "en": {
+    "titulo": "Two super rare cars: BMW M2 and Nissan Skyline",
+    "resumen": "The video shows how to get a BMW M2 and a Nissan Skyline in the game. The description does not detail the steps.",
+    "detalle": "The video shows how to get a BMW M2 and a Nissan Skyline, two cars considered very rare. The description does not detail the steps.",
+    "pasos": [],
+    "src": "07bc41b5cd"
+   },
+   "slug": "dos-autos-super-raros-bmw-m2-y-nissan-skyline-1203a"
+  },
+  {
+   "id": "yt:3PS3965kF9o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3PS3965kF9o",
+   "video_id": "3PS3965kF9o",
+   "author": "Zac Cas",
+   "published_at": "2026-11-28T03:55:31Z",
+   "title_original": "Where To Find This CRAZY Custom Drift Car In GTA 6 !",
+   "popularity": 3045,
+   "thumbnail": "https://i.ytimg.com/vi/3PS3965kF9o/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Skyline personalizado para drift en Leonida",
+   "resumen": "Un Skyline completamente personalizado, con librea única y llantas propias, ideal para hacer drift en Leonida. El video no explica dónde encontrarlo en la descripción.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Skyline completamente personalizado, con librea única y llantas propias, pensado para hacer drift. El video está ubicado en Leonida, pero la descripción no explica cómo encontrarlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Skyline personalizado para drift em Leonida",
+    "resumen": "Um Skyline totalmente personalizado, com pintura exclusiva e rodas próprias, ideal para fazer drift em Leonida. O vídeo não explica onde encontrá-lo na descrição.",
+    "detalle": "Um Skyline totalmente personalizado, com pintura exclusiva e rodas próprias, pensado para fazer drift. O vídeo está localizado em Leonida, mas a descrição não explica como encontrá-lo.",
+    "pasos": [],
+    "src": "4823f0bc9f"
+   },
+   "en": {
+    "titulo": "Custom drift Skyline in Leonida",
+    "resumen": "A fully customized Skyline, with a unique livery and its own rims, ideal for drifting in Leonida. The video does not explain where to find it in the description.",
+    "detalle": "A fully customized Skyline, with a unique livery and its own rims, made for drifting. The video is set in Leonida, but the description does not explain how to find it.",
+    "pasos": [],
+    "src": "4823f0bc9f"
+   },
+   "slug": "skyline-personalizado-para-drift-en-leonida-8b6a7"
+  },
+  {
+   "id": "yt:HewVa-KveT4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HewVa-KveT4",
+   "video_id": "HewVa-KveT4",
+   "author": "JorRaptor",
+   "published_at": "2026-11-28T03:36:35Z",
+   "title_original": "These Secret Unlocks Are A Game Changer In GTA 6... (Grand Theft Auto 6 Tips And Tricks)",
+   "popularity": 77859,
+   "thumbnail": "https://i.ytimg.com/vi/HewVa-KveT4/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Desbloqueos y trucos tempranos",
+   "resumen": "Guía con varios desbloqueos tempranos: cuchillo legendario, 70.000 dólares con rejas, aumento de precios por desbloqueo, selección de autos rápidos, viajes rápidos con autos robados y garajes perdibles. Los detalles están en los timestamps del video.",
+   "zona": "",
+   "como_conseguirlo": "Ver los capítulos del video: ubicación secreta, cuchillo legendario, 70.000 dólares y rejas, mejoras de mod y garajes perdibles.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Desbloqueios e truques iniciais",
+    "resumen": "Guia com vários desbloqueios iniciais: faca lendária, 70.000 dólares com grades, aumento de preços por desbloqueio, seleção de carros rápidos, viagens rápidas com carros roubados e garagens perdíveis. Os detalhes estão nos timestamps do vídeo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5bd5b673bc"
+   },
+   "en": {
+    "titulo": "Early unlocks and tricks",
+    "resumen": "A guide to several early unlocks: a legendary knife, $70,000 with bars, price increases per unlock, fast car selection, fast travel with stolen cars and losable garages. The details are in the video's timestamps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5bd5b673bc"
+   },
+   "slug": "desbloqueos-y-trucos-tempranos-1db45"
+  },
+  {
+   "id": "yt:KkBCsYKIU5s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KkBCsYKIU5s",
+   "video_id": "KkBCsYKIU5s",
+   "author": "THE Patman Studios",
+   "published_at": "2026-11-28T02:25:45Z",
+   "title_original": "This SECRET Gold Muscle Car Is FREE in GTA 6!",
+   "popularity": 2402,
+   "thumbnail": "https://i.ytimg.com/vi/KkBCsYKIU5s/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Trans Am dorado escondido en Soaring Phoenix",
+   "resumen": "El video muestra un Trans Am dorado oculto en la ubicación Soaring Phoenix, sin rastreador, con una tarjeta de $1.200 dentro del baúl. La publicación no explica el procedimiento completo para llegar.",
+   "zona": "Soaring Phoenix",
+   "como_conseguirlo": "Ir a la ubicación Soaring Phoenix donde está el auto escondido y revisar el baúl para tomar la tarjeta de $1.200.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Trans Am dorado está escondido en la ubicación Soaring Phoenix. Según el video, no tiene rastreador y dentro del baúl hay una tarjeta con $1.200.",
+   "pasos": [
+    "Ir a la ubicación Soaring Phoenix donde está el auto escondido.",
+    "Revisar el baúl del Trans Am para tomar la tarjeta de $1.200."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Trans Am dourado escondido em Soaring Phoenix",
+    "resumen": "O vídeo mostra um Trans Am dourado escondido no local Soaring Phoenix, sem rastreador, com um cartão de $1.200 dentro do porta-malas. A publicação não explica o procedimento completo para chegar lá.",
+    "detalle": "Um Trans Am dourado está escondido no local Soaring Phoenix. Segundo o vídeo, ele não tem rastreador e, dentro do porta-malas, há um cartão com $1.200.",
+    "pasos": [
+     "Ir ao local Soaring Phoenix onde o carro está escondido.",
+     "Revistar o porta-malas do Trans Am para pegar o cartão de $1.200."
+    ],
+    "src": "7c8ed06fe2"
+   },
+   "en": {
+    "titulo": "Golden Trans Am hidden in Soaring Phoenix",
+    "resumen": "The video shows a golden Trans Am hidden at the Soaring Phoenix location, with no tracker, and a card with $1,200 inside the trunk. The post does not explain the full procedure to get there.",
+    "detalle": "A golden Trans Am is hidden at the Soaring Phoenix location. According to the video, it has no tracker and there is a card with $1,200 inside the trunk.",
+    "pasos": [
+     "Go to the Soaring Phoenix location where the hidden car is.",
+     "Check the Trans Am's trunk to take the $1,200 card."
+    ],
+    "src": "7c8ed06fe2"
+   },
+   "slug": "trans-am-dorado-escondido-en-soaring-phoenix-44343"
+  },
+  {
+   "id": "yt:COXJURK2RZk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=COXJURK2RZk",
+   "video_id": "COXJURK2RZk",
+   "author": "Dynasty",
+   "published_at": "2026-11-28T01:33:08Z",
+   "title_original": "GTA 6 Easter Eggs – The Mysterious \"Terminator NPC\" Explained! (Secret Encounter)",
+   "popularity": 3969,
+   "thumbnail": "https://i.ytimg.com/vi/COXJURK2RZk/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "NPC 'Terminator' en Leonida",
+   "resumen": "Un NPC que reacciona al apuntar con francotirador a peatones, corre a gran velocidad y puede lanzar al jugador fuera de límites bajo el toldo de un Ammu-Nation.",
+   "zona": "Leonida (Ammu-Nation)",
+   "como_conseguirlo": "Apuntar con un francotirador a peatones aleatorios en Leonida hasta que aparezca el NPC.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un NPC apodado \"Terminator\" reacciona cuando le apuntás con un francotirador a peatones. Corre a una velocidad absurda, se acerca al jugador y puede hacer que quede atrapado bajo el toldo de un Ammu-Nation, en una zona normalmente inaccesible. Según el video, el encuentro se grabó después del último parche.",
+   "pasos": [
+    "Apuntar con un francotirador a peatones aleatorios en Leonida hasta que aparezca el NPC."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "NPC 'Terminator' em Leonida",
+    "resumen": "Um NPC que reage quando você mira com um rifle de precisão em pedestres, corre em altíssima velocidade e pode lançar o jogador para fora dos limites sob a cobertura de uma Ammu-Nation.",
+    "detalle": "Um NPC apelidado de \"Terminator\" reage quando você mira com um rifle de precisão em pedestres. Ele corre a uma velocidade absurda, se aproxima do jogador e pode fazer com que ele fique preso sob a cobertura de uma Ammu-Nation, em uma área normalmente inacessível. Segundo o vídeo, o encontro foi gravado após o último patch.",
+    "pasos": [
+     "Mirar com um rifle de precisão em pedestres aleatórios em Leonida até o NPC aparecer."
+    ],
+    "src": "4b6339049c"
+   },
+   "en": {
+    "titulo": "\"Terminator\" NPC in Leonida",
+    "resumen": "An NPC that reacts when you aim a sniper rifle at pedestrians, runs at high speed and can launch the player out of bounds under the awning of an Ammu-Nation.",
+    "detalle": "An NPC nicknamed \"Terminator\" reacts when you aim a sniper rifle at pedestrians. He runs at an absurd speed, approaches the player and can cause them to get trapped under the awning of an Ammu-Nation, in an area that is normally inaccessible. According to the video, the encounter was recorded after the latest patch.",
+    "pasos": [
+     "Aim a sniper rifle at random pedestrians in Leonida until the NPC appears."
+    ],
+    "src": "4b6339049c"
+   },
+   "slug": "npc-terminator-en-leonida-a1795"
+  },
+  {
+   "id": "yt:AMMwT7ERSLs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=AMMwT7ERSLs",
+   "video_id": "AMMwT7ERSLs",
+   "author": "ODISEA RPG",
+   "published_at": "2026-11-28T00:22:15Z",
+   "title_original": "How to get the SECRET Huracán in GTA 6 #gta6 #gtavi #gta",
+   "popularity": 2363,
+   "thumbnail": "https://i.ytimg.com/vi/AMMwT7ERSLs/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Huracán secreto",
+   "resumen": "El video muestra cómo obtener un Lamborghini Huracán secreto. La descripción remite al video completo sin dar pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cómo obtener un Lamborghini Huracán secreto. La descripción remite a un video completo sin dar pasos concretos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Huracán secreto",
+    "resumen": "O vídeo mostra como obter um Lamborghini Huracán secreto. A descrição remete ao vídeo completo sem dar passos.",
+    "detalle": "O vídeo mostra como obter um Lamborghini Huracán secreto. A descrição remete a um vídeo completo sem dar passos concretos.",
+    "pasos": [],
+    "src": "16c555101d"
+   },
+   "en": {
+    "titulo": "How to get the secret Huracán",
+    "resumen": "The video shows how to get a secret Lamborghini Huracán. The description points to the full video without giving steps.",
+    "detalle": "The video shows how to get a secret Lamborghini Huracán. The description points to a full video without giving specific steps.",
+    "pasos": [],
+    "src": "16c555101d"
+   },
+   "slug": "como-conseguir-el-huracan-secreto-925c0"
+  },
+  {
+   "id": "yt:oq6FAD2KCVE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=oq6FAD2KCVE",
+   "video_id": "oq6FAD2KCVE",
+   "author": "Tristan",
+   "published_at": "2026-11-27T23:00:04Z",
+   "title_original": "HIDDEN Gold Lamborghini Urus Is FREE in GTA 6",
+   "popularity": 5865,
+   "thumbnail": "https://i.ytimg.com/vi/oq6FAD2KCVE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Lamborghini Urus dorado gratis desde el inicio",
+   "resumen": "Un Lamborghini Urus dorado (Pegassi Charred Toros) que se puede robar desde el principio, cerca de Vice City. Al registrarlo en un Pay 'n' Spray queda como propio, sin rastreador.",
+   "zona": "Casas encima de Vice City",
+   "como_conseguirlo": "1) Ir a las casas sobre Vice City. 2) El Lambo dorado está estacionado con dos guardias. 3) Saltar la primera reja roja y trepar la segunda detrás de los guardias. 4) Agacharse, acercarse, entrar y manejar lejos antes de que disparen. 5) Llevarlo a un Pay 'n' Spray y registrarlo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Hay un Lamborghini Urus dorado (Pegassi Charred Toros) que se puede conseguir desde el inicio del juego, estacionado en las casas que están encima de Vice City. Según la descripción, es uno de los autos más rápidos.\n\nSi lo registrás en un Pay 'n' Spray, queda como propio y sin rastreador.",
+   "pasos": [
+    "Ir a las casas sobre Vice City.",
+    "El Lambo dorado está estacionado con dos guardias.",
+    "Saltar la primera reja roja y trepar la segunda, detrás de los guardias.",
+    "Agacharse, acercarse, entrar y manejar lejos antes de que disparen.",
+    "Llevarlo a un Pay 'n' Spray y registrarlo."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Lamborghini Urus dourado grátis desde o início",
+    "resumen": "Um Lamborghini Urus dourado (Pegassi Charred Toros) que pode ser roubado desde o início, perto de Vice City. Ao registrá-lo em um Pay 'n' Spray, ele fica como seu, sem rastreador.",
+    "detalle": "Há um Lamborghini Urus dourado (Pegassi Charred Toros) que pode ser conseguido desde o início do jogo, estacionado nas casas acima de Vice City. Segundo a descrição, é um dos carros mais rápidos.\n\nSe você registrá-lo em um Pay 'n' Spray, ele fica como seu e sem rastreador.",
+    "pasos": [
+     "Ir até as casas acima de Vice City.",
+     "O Lambo dourado está estacionado com dois guardas.",
+     "Pular a primeira grade vermelha e subir a segunda, atrás dos guardas.",
+     "Agachar, se aproximar, entrar e dirigir para longe antes que atirem.",
+     "Levá-lo a um Pay 'n' Spray e registrá-lo."
+    ],
+    "src": "9659a348cb"
+   },
+   "en": {
+    "titulo": "Free gold Lamborghini Urus from the start",
+    "resumen": "A gold Lamborghini Urus (Pegassi Charred Toros) that you can steal from the beginning, near Vice City. Registering it at a Pay 'n' Spray makes it yours, with no tracker.",
+    "detalle": "There is a gold Lamborghini Urus (Pegassi Charred Toros) that you can get from the start of the game, parked at the houses above Vice City. According to the description, it is one of the fastest cars.\n\nIf you register it at a Pay 'n' Spray, it becomes yours and has no tracker.",
+    "pasos": [
+     "Go to the houses above Vice City.",
+     "The gold Lambo is parked with two guards.",
+     "Jump the first red fence and climb the second one, behind the guards.",
+     "Crouch, approach, get in and drive away before they shoot.",
+     "Take it to a Pay 'n' Spray and register it."
+    ],
+    "src": "9659a348cb"
+   },
+   "slug": "lamborghini-urus-dorado-gratis-desde-el-inicio-22105"
+  },
+  {
+   "id": "yt:r9vJbcJsdTY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r9vJbcJsdTY",
+   "video_id": "r9vJbcJsdTY",
+   "author": "Retro Diversion ",
+   "published_at": "2026-11-27T22:51:47Z",
+   "title_original": "Finding The Hidden Jurrasic Park Vehicle In GTA 6",
+   "popularity": 4926,
+   "thumbnail": "https://i.ytimg.com/vi/r9vJbcJsdTY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencia a Jurassic Park con Ford Explorer",
+   "resumen": "Referencia oculta a Jurassic Park: un Ford Explorer del campamento Jurassic. El texto anuncia cómo encontrarlo pero no incluye los pasos en la descripción.",
+   "zona": "Camp Jurassic",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una referencia oculta a Jurassic Park: un Ford Explorer del campamento Jurassic. Los datos indican que el video explica cómo encontrarlo, pero la descripción no incluye los pasos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referência a Jurassic Park com Ford Explorer",
+    "resumen": "Referência oculta a Jurassic Park: um Ford Explorer do acampamento Jurassic. O texto anuncia como encontrá-lo, mas não inclui os passos na descrição.",
+    "detalle": "É uma referência oculta a Jurassic Park: um Ford Explorer do acampamento Jurassic. Os dados indicam que o vídeo explica como encontrá-lo, mas a descrição não inclui os passos.",
+    "pasos": [],
+    "src": "43ac981872"
+   },
+   "en": {
+    "titulo": "Jurassic Park reference with Ford Explorer",
+    "resumen": "Hidden Jurassic Park reference: a Ford Explorer from the Jurassic camp. The text announces how to find it but does not include the steps in the description.",
+    "detalle": "It is a hidden Jurassic Park reference: a Ford Explorer from the Jurassic camp. The data indicates the video explains how to find it, but the description does not include the steps.",
+    "pasos": [],
+    "src": "43ac981872"
+   },
+   "slug": "referencia-a-jurassic-park-con-ford-explorer-d6934"
+  },
+  {
+   "id": "yt:jV02vGr-BII",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=jV02vGr-BII",
+   "video_id": "jV02vGr-BII",
+   "author": "KultZ",
+   "published_at": "2026-11-27T22:45:56Z",
+   "title_original": "GTA 6: Don't Finish Chapter 3 YET! (20 Tips, Missables & Exotic Cars)",
+   "popularity": 108260,
+   "thumbnail": "https://i.ytimg.com/vi/jV02vGr-BII/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "20 tips antes del capítulo 4",
+   "resumen": "Guía con 20 consejos sobre el capítulo 3: garaje gratis con auto, armas exclusivas, autos exóticos como los Emerus y pagos extra en misiones de Randy. Incluye spoilers de diálogo marcados.",
+   "zona": "Capítulo 3, Halifax, Vespucci, WAiNK",
+   "como_conseguirlo": "Revisar los puntos de la lista indicados en la descripción: garaje gratuito, compras de armas exclusivas, Black Widow y Royal Ruby Emerus, mansión de Vespucci y pagos de las misiones de Randy.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía de 20 consejos para hacer antes de terminar el Capítulo 3, con spoilers de diálogo marcados.\n\nIncluye un garaje gratis con auto, armas exclusivas, autos exóticos como los Emerus Black Widow y Royal Ruby, la mansión de Vespucci y pagos extra de algunas misiones de Randy.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "20 dicas antes do capítulo 4",
+    "resumen": "Guia com 20 dicas sobre o capítulo 3: garagem grátis com carro, armas exclusivas, carros exóticos como os Emerus e pagamentos extras em missões do Randy. Inclui spoilers de diálogo marcados.",
+    "detalle": "Guia de 20 dicas para fazer antes de terminar o Capítulo 3, com spoilers de diálogo marcados.\n\nInclui uma garagem grátis com carro, armas exclusivas, carros exóticos como os Emerus Black Widow e Royal Ruby, a mansão de Vespucci e pagamentos extras de algumas missões do Randy.",
+    "pasos": [],
+    "src": "28d11ef4a4"
+   },
+   "en": {
+    "titulo": "20 tips before Chapter 4",
+    "resumen": "Guide with 20 tips about Chapter 3: free garage with a car, exclusive weapons, exotic cars like the Emerus and extra payouts from Randy's missions. Includes marked dialogue spoilers.",
+    "detalle": "A guide with 20 tips to do before finishing Chapter 3, with dialogue spoilers marked.\n\nIncludes a free garage with a car, exclusive weapons, exotic cars like the Emerus Black Widow and Royal Ruby, the Vespucci mansion and extra payouts from some of Randy's missions.",
+    "pasos": [],
+    "src": "28d11ef4a4"
+   },
+   "slug": "20-tips-antes-del-capitulo-4-f4fc1"
+  },
+  {
+   "id": "yt:x50PXgMk-9M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=x50PXgMk-9M",
+   "video_id": "x50PXgMk-9M",
+   "author": "Kloud GTA",
+   "published_at": "2026-11-27T22:37:35Z",
+   "title_original": "GTA 6 : 25 NOUVEAUX secrets et easter eggs (Localisations)",
+   "popularity": 23065,
+   "thumbnail": "https://i.ytimg.com/vi/x50PXgMk-9M/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "25 nuevos secretos y easter eggs con ubicaciones",
+   "resumen": "Video en francés que recopila 25 secretos y easter eggs con ubicaciones en Leonida, incluyendo referencias a películas, series y otros juegos de Rockstar. El texto no detalla cada uno.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video en francés que recopila 25 secretos y easter eggs de GTA 6 con ubicaciones en Leonida. Incluye referencias a películas, series, otros juegos de Rockstar y algunos misterios. El texto de los datos no detalla cada uno de los secretos, así que no se pueden describir individualmente.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "25 novos segredos e easter eggs com localizações",
+    "resumen": "Vídeo em francês que reúne 25 segredos e easter eggs com localizações em Leonida, incluindo referências a filmes, séries e outros jogos da Rockstar. O texto não detalha cada um.",
+    "detalle": "Vídeo em francês que reúne 25 segredos e easter eggs de GTA 6 com localizações em Leonida. Inclui referências a filmes, séries, outros jogos da Rockstar e alguns mistérios. O texto dos dados não detalha cada um dos segredos, então não é possível descrevê-los individualmente.",
+    "pasos": [],
+    "src": "4bcd326bf7"
+   },
+   "en": {
+    "titulo": "25 new secrets and easter eggs with locations",
+    "resumen": "French-language video that collects 25 secrets and easter eggs with locations in Leonida, including references to movies, shows and other Rockstar games. The text does not detail each one.",
+    "detalle": "French-language video that collects 25 GTA 6 secrets and easter eggs with locations in Leonida. Includes references to movies, shows, other Rockstar games and some mysteries. The data does not detail each secret, so they cannot be described individually.",
+    "pasos": [],
+    "src": "4bcd326bf7"
+   },
+   "slug": "25-nuevos-secretos-y-easter-eggs-con-ubicaciones-1fb94"
+  },
+  {
+   "id": "yt:t9ACf_qfhsU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=t9ACf_qfhsU",
+   "video_id": "t9ACf_qfhsU",
+   "author": "Incitable",
+   "published_at": "2026-11-27T21:33:19Z",
+   "title_original": "HIDDEN Nissan GT-R R33 Location in GTA 6! 🔥📍",
+   "popularity": 8976,
+   "thumbnail": "https://i.ytimg.com/vi/t9ACf_qfhsU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Nissan GT-R R33 escondido en Capri",
+   "resumen": "Un Nissan GT-R R33 oculto que se obtiene gratis desde un contenedor al sur de Capri, despejando los obstáculos del lugar. Según el video, viene sin rastreadores y con mucho espacio en el baúl.",
+   "zona": "Capri, al sur",
+   "como_conseguirlo": "Ir al contenedor ubicado al sur de Capri, despejar los obstáculos y tomar el auto. Registrarlo cuesta 4.000 dólares según el video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Nissan GT-R R33 escondido que se puede conseguir gratis en un contenedor al sur de Capri. Hay que despejar los obstáculos del lugar para tomar el auto. Según el video, viene sin rastreadores, con todo desbloqueado y con mucho espacio en el baúl. Registrarlo cuesta 4.000 dólares.",
+   "pasos": [
+    "Ir al contenedor ubicado al sur de Capri.",
+    "Despejar los obstáculos del lugar.",
+    "Tomar el Nissan GT-R R33.",
+    "Registrar el auto por 4.000 dólares."
+   ],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Nissan GT-R R33 escondido em Capri",
+    "resumen": "Um Nissan GT-R R33 oculto que pode ser obtido de graça em um contêiner ao sul de Capri, após remover os obstáculos do local. Segundo o vídeo, vem sem rastreadores e com bastante espaço no porta-malas.",
+    "detalle": "Um Nissan GT-R R33 escondido que pode ser conseguido de graça em um contêiner ao sul de Capri. É preciso remover os obstáculos do local para pegar o carro. Segundo o vídeo, vem sem rastreadores, com tudo desbloqueado e com bastante espaço no porta-malas. Registrá-lo custa 4.000 dólares.",
+    "pasos": [
+     "Ir ao contêiner localizado ao sul de Capri.",
+     "Remover os obstáculos do local.",
+     "Pegar o Nissan GT-R R33.",
+     "Registrar o carro por 4.000 dólares."
+    ],
+    "src": "89d383178c"
+   },
+   "en": {
+    "titulo": "Hidden Nissan GT-R R33 in Capri",
+    "resumen": "A hidden Nissan GT-R R33 that you can get for free from a container south of Capri, clearing the obstacles at the spot. According to the video, it comes without trackers and with lots of trunk space.",
+    "detalle": "A hidden Nissan GT-R R33 that you can get for free from a container south of Capri. You need to clear the obstacles at the spot to take the car. According to the video, it comes without trackers, fully unlocked and with lots of trunk space. Registering it costs $4,000.",
+    "pasos": [
+     "Go to the container located south of Capri.",
+     "Clear the obstacles at the spot.",
+     "Take the Nissan GT-R R33.",
+     "Register the car for $4,000."
+    ],
+    "src": "89d383178c"
+   },
+   "slug": "nissan-gt-r-r33-escondido-en-capri-c7516"
+  },
   {
    "id": "yt:et53D7pG-D8",
    "source": "youtube",
@@ -38,6 +547,59 @@
     "src": "3e89a1a48f"
    },
    "slug": "como-subir-fuerza-musculo-y-cardio-rapido-73c2e"
+  },
+  {
+   "id": "yt:-xVtEyyoWzc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-xVtEyyoWzc",
+   "video_id": "-xVtEyyoWzc",
+   "author": "Chocobo",
+   "published_at": "2026-11-27T20:54:43Z",
+   "title_original": "How to Unlock the \"In The Beginning...\" Trophy in GTA 6",
+   "popularity": 3468,
+   "thumbnail": "https://i.ytimg.com/vi/-xVtEyyoWzc/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cómo desbloquear el trofeo \"In The Beginning...\"",
+   "resumen": "Para desbloquear el trofeo hay que ir al Ocean View Hotel en Ocean Beach, subir por el ascensor al bar de la azotea, pedir un Apple Martini y disfrutarlo sentado mirando al océano.",
+   "zona": "Ocean Beach, Ocean View Hotel",
+   "como_conseguirlo": "Ir al Ocean View Hotel en Ocean Beach, tomar el ascensor hasta el bar de la azotea, pedir un Apple Martini y sentarse con vista al océano hasta terminarlo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Para desbloquear el trofeo \"In The Beginning...\" hay que ir al Ocean View Hotel, en Ocean Beach.\n\nLa guía lo presenta como una forma rápida y fácil de conseguirlo.",
+   "pasos": [
+    "Ir al Ocean View Hotel en Ocean Beach.",
+    "Tomar el ascensor hasta el bar de la azotea.",
+    "Pedir un Apple Martini.",
+    "Sentarse con vista al océano y terminarlo."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Como desbloquear o troféu \"In The Beginning...\"",
+    "resumen": "Para desbloquear o troféu, vá ao Ocean View Hotel em Ocean Beach, suba de elevador até o bar do terraço, peça um Apple Martini e aprecie sentado olhando para o oceano.",
+    "detalle": "Para desbloquear o troféu \"In The Beginning...\", vá ao Ocean View Hotel, em Ocean Beach.\n\nO guia apresenta isso como uma forma rápida e fácil de conseguir o troféu.",
+    "pasos": [
+     "Ir ao Ocean View Hotel em Ocean Beach.",
+     "Pegar o elevador até o bar do terraço.",
+     "Pedir um Apple Martini.",
+     "Sentar com vista para o oceano e terminar o drinque."
+    ],
+    "src": "39f140e2f1"
+   },
+   "en": {
+    "titulo": "How to unlock the \"In The Beginning...\" trophy",
+    "resumen": "To unlock the trophy, go to the Ocean View Hotel in Ocean Beach, take the elevator up to the rooftop bar, order an Apple Martini and enjoy it sitting and looking out at the ocean.",
+    "detalle": "To unlock the \"In The Beginning...\" trophy, go to the Ocean View Hotel in Ocean Beach.\n\nThe guide presents it as a quick and easy way to get it.",
+    "pasos": [
+     "Go to the Ocean View Hotel in Ocean Beach.",
+     "Take the elevator up to the rooftop bar.",
+     "Order an Apple Martini.",
+     "Sit with a view of the ocean and finish it."
+    ],
+    "src": "39f140e2f1"
+   },
+   "slug": "como-desbloquear-el-trofeo-in-the-beginning-13764"
   },
   {
    "id": "yt:1-XFVTMZVrY",
@@ -160,6 +722,145 @@
    "slug": "recuperar-la-primera-pistola-de-lucia-del-prologo-7e6d9"
   },
   {
+   "id": "yt:zBDr7-jlQNE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zBDr7-jlQNE",
+   "video_id": "zBDr7-jlQNE",
+   "author": "GTA 6 Secretos",
+   "published_at": "2026-11-27T20:00:18Z",
+   "title_original": "5 cosas GRATIS escondidas en GTA 6 💰🚀 (cógelas YA) #gta6 #gta",
+   "popularity": 7895,
+   "thumbnail": "https://i.ytimg.com/vi/zBDr7-jlQNE/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Armas y dinero escondidos en Key Lento y alrededores",
+   "resumen": "Cinco ubicaciones con dinero y armas (pistola con silenciador, francotirador con paracaídas, subfusil y lanzacohetes). Las ubicaciones se detallan en la publicación con pistas de cada una.",
+   "zona": "Key Lento, Permit Keys, Pelican Valley, Griffin",
+   "como_conseguirlo": "Dinero: en la trastienda de Three Sheets Liquor en Key Lento, seguir la pista del loro y buscar la rejilla junto al generador. Pistola: trampilla en la cubierta de un barco varado en Permit Keys, al oeste de Maroon Key. Francotirador y paracaídas: arriba de la torre de radio de Key Lento. Subfusil: laboratorio abandonado al suroeste de Pelican Valley con claves CLEAVES, 0072 y 0212. Lanzacohetes: cruzar la carretera desde el campo de tiro Griffin, caravana azul, trampilla en la cocina.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Cinco ubicaciones con dinero y armas en Key Lento y alrededores: dinero, una pistola con silenciador, un rifle de francotirador con paracaídas, un subfusil y un lanzacohetes. Cada ubicación tiene pistas propias para encontrarla.\n\nEl subfusil requiere usar las claves del laboratorio abandonado (CLEAVES, 0072 y 0212), y según la descripción hay un cangrejo gigante en la zona.",
+   "pasos": [
+    "Dinero: ir a la trastienda de Three Sheets Liquor en Key Lento, seguir la pista del loro y buscar la rejilla junto al generador.",
+    "Pistola con silenciador: buscar la trampilla en la cubierta de un barco varado en Permit Keys, al oeste de Maroon Key.",
+    "Francotirador con paracaídas: subir arriba de la torre de radio de Key Lento.",
+    "Subfusil: ir al laboratorio abandonado al suroeste de Pelican Valley y usar las claves CLEAVES (ordenador), 0072 (caja fuerte) y 0212 (puerta).",
+    "Lanzacohetes: cruzar la carretera desde el campo de tiro Griffin, buscar la caravana azul y la trampilla en el suelo de la cocina."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Armas e dinheiro escondidos em Key Lento e arredores",
+    "resumen": "Cinco locais com dinheiro e armas (pistola com silenciador, rifle de precisão com paraquedas, submetralhadora e lança-foguetes). Os locais são detalhados na publicação, com pistas de cada um.",
+    "detalle": "Cinco locais com dinheiro e armas em Key Lento e arredores: dinheiro, uma pistola com silenciador, um rifle de precisão com paraquedas, uma submetralhadora e um lança-foguetes. Cada local tem pistas próprias para ser encontrado.\n\nA submetralhadora exige usar os códigos do laboratório abandonado (CLEAVES, 0072 e 0212), e, segundo a descrição, há um caranguejo gigante na área.",
+    "pasos": [
+     "Dinheiro: ir aos fundos da Three Sheets Liquor em Key Lento, seguir a pista do papagaio e procurar a grade ao lado do gerador.",
+     "Pistola com silenciador: procurar o alçapão no convés de um barco encalhado em Permit Keys, a oeste de Maroon Key.",
+     "Rifle de precisão com paraquedas: subir no alto da torre de rádio de Key Lento.",
+     "Submetralhadora: ir ao laboratório abandonado a sudoeste de Pelican Valley e usar os códigos CLEAVES (computador), 0072 (cofre) e 0212 (porta).",
+     "Lança-foguetes: atravessar a estrada a partir do campo de tiro Griffin, procurar o trailer azul e o alçapão no chão da cozinha."
+    ],
+    "src": "ef7e7d876c"
+   },
+   "en": {
+    "titulo": "Hidden weapons and money in Key Lento and surroundings",
+    "resumen": "Five locations with money and weapons (silenced pistol, sniper rifle with parachute, submachine gun and rocket launcher). The locations are detailed in the post with hints for each one.",
+    "detalle": "Five locations with money and weapons in Key Lento and surroundings: money, a silenced pistol, a sniper rifle with a parachute, a submachine gun and a rocket launcher. Each location has its own hints to find it.\n\nThe submachine gun requires using the codes from the abandoned laboratory (CLEAVES, 0072 and 0212), and according to the description there is a giant crab in the area.",
+    "pasos": [
+     "Money: go to the back room of Three Sheets Liquor in Key Lento, follow the parrot's hint and look for the grate next to the generator.",
+     "Silenced pistol: look for the hatch on the deck of a stranded boat in Permit Keys, west of Maroon Key.",
+     "Sniper rifle with parachute: climb to the top of the radio tower in Key Lento.",
+     "Submachine gun: go to the abandoned laboratory southwest of Pelican Valley and use the codes CLEAVES (computer), 0072 (safe) and 0212 (door).",
+     "Rocket launcher: cross the road from the Griffin shooting range, look for the blue trailer and the hatch in the kitchen floor."
+    ],
+    "src": "ef7e7d876c"
+   },
+   "slug": "armas-y-dinero-escondidos-en-key-lento-y-alrededores-b4292"
+  },
+  {
+   "id": "yt:KgoFpJLzj-w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KgoFpJLzj-w",
+   "video_id": "KgoFpJLzj-w",
+   "author": "Ray Snakeyes",
+   "published_at": "2026-11-27T20:00:17Z",
+   "title_original": "GTA 6: ES UNA PENA QUE HAYAN ESCONDIDO LO MEJOR DEL JUEGO",
+   "popularity": 61757,
+   "thumbnail": "https://i.ytimg.com/vi/KgoFpJLzj-w/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Compilado de secretos en Vice City",
+   "resumen": "Video con varios secretos: una misión oculta, un combate especial, una camiseta de Tommy, un Bugatti Thrax, un búnker presidencial con tanque y mejoras de salud. El video no muestra los pasos detallados en el texto, solo los marcadores de tiempo.",
+   "zona": "Vice City",
+   "como_conseguirlo": "Ver el video en los marcadores indicados: misión secreta de desbloqueo de Huracanes, portal a Vice City original para la camisa, Bugatti Thrax y el búnker del presidente.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Compilado de segredos em Vice City",
+    "resumen": "Vídeo com vários segredos: uma missão oculta, um combate especial, uma camiseta do Tommy, um Bugatti Thrax, um bunker presidencial com tanque e melhorias de saúde. O vídeo não mostra os passos detalhados no texto, apenas os marcadores de tempo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e81173148e"
+   },
+   "en": {
+    "titulo": "Vice City secrets compilation",
+    "resumen": "A video with several secrets: a hidden mission, a special combat encounter, a Tommy t-shirt, a Bugatti Thrax, a presidential bunker with a tank and health upgrades. The video does not show detailed steps in the text, only timestamps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e81173148e"
+   },
+   "slug": "compilado-de-secretos-en-vice-city-caa94"
+  },
+  {
+   "id": "yt:nhd4zpUPKIs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nhd4zpUPKIs",
+   "video_id": "nhd4zpUPKIs",
+   "author": "GTA 6 Facts",
+   "published_at": "2026-11-27T20:00:04Z",
+   "title_original": "This SECRET Spot In GTA 6 Has A GOLDEN Rifle + Free Car 💰🔫 #gta6",
+   "popularity": 2881,
+   "thumbnail": "https://i.ytimg.com/vi/nhd4zpUPKIs/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Lugar secreto con rifle dorado y dinero",
+   "resumen": "Un edificio con una furgoneta estrellada esconde un auto de lujo sin rastreador, un reloj raro, efectivo, una caja fuerte con dinero, un rifle de asalto dorado, un chaleco antibalas y bolsas de joyas. Según el video, hay $14.000 afuera.",
+   "zona": "",
+   "como_conseguirlo": "Ir al edificio donde una furgoneta chocó contra la fachada y revisar el techo, los pisos y el exterior, según el video.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En un edificio donde una furgoneta chocó contra la fachada hay un auto de lujo sin rastreador, un reloj raro y efectivo bajo una tabla de madera en el techo. En otro piso hay una caja fuerte con dinero, un rifle de asalto dorado, un chaleco antibalas y bolsas de joyas. Afuera hay $14.000 según el video.",
+   "pasos": [
+    "Ir al edificio donde una furgoneta chocó contra la fachada.",
+    "Revisar el techo, los pisos y el exterior del edificio."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Local secreto com rifle dourado e dinheiro",
+    "resumen": "Um prédio com uma van batida na fachada esconde um carro de luxo sem rastreador, um relógio raro, dinheiro vivo, um cofre com dinheiro, um fuzil de assalto dourado, um colete à prova de balas e sacolas de joias. Segundo o vídeo, há $14.000 do lado de fora.",
+    "detalle": "Em um prédio onde uma van bateu contra a fachada, há um carro de luxo sem rastreador, um relógio raro e dinheiro vivo embaixo de uma tábua de madeira no telhado. Em outro andar há um cofre com dinheiro, um fuzil de assalto dourado, um colete à prova de balas e sacolas de joias. Do lado de fora há $14.000, segundo o vídeo.",
+    "pasos": [
+     "Ir ao prédio onde uma van bateu contra a fachada.",
+     "Revistar o telhado, os andares e o exterior do prédio."
+    ],
+    "src": "5b26d46a44"
+   },
+   "en": {
+    "titulo": "Secret spot with golden rifle and cash",
+    "resumen": "A building with a crashed van hides a luxury car with no tracker, a rare watch, cash, a safe with money, a golden assault rifle, a body armor vest and jewel bags. According to the video, there is $14,000 outside.",
+    "detalle": "In a building where a van crashed into the facade, there is a luxury car with no tracker, a rare watch and cash under a wooden board on the roof. On another floor there is a safe with money, a golden assault rifle, a body armor vest and jewel bags. Outside there is $14,000 according to the video.",
+    "pasos": [
+     "Go to the building where a van crashed into the facade.",
+     "Check the roof, the floors and the exterior of the building."
+    ],
+    "src": "5b26d46a44"
+   },
+   "slug": "lugar-secreto-con-rifle-dorado-y-dinero-6c91c"
+  },
+  {
    "id": "yt:dt-eUX7iDhk",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=dt-eUX7iDhk",
@@ -197,6 +898,81 @@
    "slug": "objetos-ocultos-que-no-se-venden-en-tiendas-dda47"
   },
   {
+   "id": "yt:ukUGLwy5Kcg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ukUGLwy5Kcg",
+   "video_id": "ukUGLwy5Kcg",
+   "author": "Best4Life",
+   "published_at": "2026-11-27T18:55:37Z",
+   "title_original": "*SCARFACE EE* Grab this legendary suppressed SMG in GTA 6 ✅ #shorts #gta6 #vicecity #easteregg",
+   "popularity": 4934,
+   "thumbnail": "https://i.ytimg.com/vi/ukUGLwy5Kcg/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "SMG silenciada legendaria con easter egg de Scarface",
+   "resumen": "Un short muestra cómo conseguir una SMG silenciada legendaria mediante un easter egg de Scarface. No se explican los pasos en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un short muestra cómo conseguir una SMG silenciada legendaria mediante un easter egg de Scarface. El texto no explica los pasos para obtenerla.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "SMG silenciada lendária com easter egg de Scarface",
+    "resumen": "Um short mostra como conseguir uma SMG silenciada lendária por meio de um easter egg de Scarface. Os passos não são explicados no texto.",
+    "detalle": "Um short mostra como conseguir uma SMG silenciada lendária por meio de um easter egg de Scarface. O texto não explica os passos para obtê-la.",
+    "pasos": [],
+    "src": "2c0b0456de"
+   },
+   "en": {
+    "titulo": "Legendary silenced SMG with Scarface easter egg",
+    "resumen": "A short shows how to get a legendary silenced SMG through a Scarface easter egg. The steps are not explained in the text.",
+    "detalle": "A short shows how to get a legendary silenced SMG through a Scarface easter egg. The text does not explain the steps to obtain it.",
+    "pasos": [],
+    "src": "2c0b0456de"
+   },
+   "slug": "smg-silenciada-legendaria-con-easter-egg-de-scarface-8bade"
+  },
+  {
+   "id": "yt:-8Vkilp7zcM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-8Vkilp7zcM",
+   "video_id": "-8Vkilp7zcM",
+   "author": "Millzaa",
+   "published_at": "2026-11-27T18:54:54Z",
+   "title_original": "30 GAME-CHANGING GTA 6 Tips & Secrets You NEED to Know",
+   "popularity": 115073,
+   "thumbnail": "https://i.ytimg.com/vi/-8Vkilp7zcM/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "30 tips y secretos de GTA 6",
+   "resumen": "Video con una lista de 30 consejos y mecánicas, como dinero marcado, atajos de vehículos y armas legendarias. La descripción solo muestra los títulos de cada sección, sin detalles.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "30 dicas e segredos de GTA 6",
+    "resumen": "Vídeo com uma lista de 30 dicas e mecânicas, como dinheiro marcado, atalhos de veículos e armas lendárias. A descrição mostra apenas os títulos de cada seção, sem detalhes.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ec6e1ced2e"
+   },
+   "en": {
+    "titulo": "30 GTA 6 tips and secrets",
+    "resumen": "A video with a list of 30 tips and mechanics, such as marked money, vehicle shortcuts and legendary weapons. The description only shows the title of each section, without details.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ec6e1ced2e"
+   },
+   "slug": "30-tips-y-secretos-de-gta-6-da37b"
+  },
+  {
    "id": "yt:Z3aaa4STZkA",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=Z3aaa4STZkA",
@@ -232,6 +1008,158 @@
     "src": "eb37c36c8d"
    },
    "slug": "donde-conseguir-el-mclaren-senna-80cfa"
+  },
+  {
+   "id": "yt:ezvpi3Nadu8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ezvpi3Nadu8",
+   "video_id": "ezvpi3Nadu8",
+   "author": "OG Rivals",
+   "published_at": "2026-11-27T17:56:39Z",
+   "title_original": "You 100% MISSED This Secret in GTA 6 !! 😭  #gta #gta6 #grandtheftauto6",
+   "popularity": 12263,
+   "thumbnail": "https://i.ytimg.com/vi/ezvpi3Nadu8/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Planeta oculto en la misión de abducción alienígena",
+   "resumen": "Durante la misión alienígena, al sueño posterior a interactuar con la nave cerca de Port Gellhorn aparece un planeta escondido en la oscuridad, opuesto al sol. Se puede interactuar con él, pero no viajar allí.",
+   "zona": "Port Gellhorn",
+   "como_conseguirlo": "Durante la misión de abducción, tras interactuar con la nave de Port Gellhorn, dormir y despertar en la dimensión secreta. En lugar de ir hacia la Tierra, dirigirse al lado oscuro opuesto al sol y buscar el planeta.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Durante la misión de abducción alienígena aparece un planeta secreto. Después de interactuar con la nave cerca de Port Gellhorn, el jugador se duerme y despierta en una dimensión secreta con huevos alienígenas. En lugar de ir hacia la Tierra, hay que dirigirse al lado oscuro, opuesto al sol, donde está el planeta oculto.\n\nSe puede interactuar con el planeta, que muestra una versión avanzada de la Tierra, pero no se puede viajar allí. Según el video, podría ser una pista sobre el planeta de los aliens o la Tierra del futuro.",
+   "pasos": [
+    "Completar la misión de abducción alienígena y interactuar con la nave cerca de Port Gellhorn.",
+    "Dormir y despertar en la dimensión secreta.",
+    "No ir hacia la Tierra; dirigirse al lado oscuro, opuesto al sol.",
+    "Buscar el planeta oculto en la oscuridad e interactuar con él."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Planeta oculto na missão de abdução alienígena",
+    "resumen": "Durante a missão alienígena, ao dormir após interagir com a nave perto de Port Gellhorn, aparece um planeta escondido na escuridão, oposto ao sol. É possível interagir com ele, mas não viajar até lá.",
+    "detalle": "Durante a missão de abdução alienígena aparece um planeta secreto. Depois de interagir com a nave perto de Port Gellhorn, o jogador dorme e acorda em uma dimensão secreta com ovos alienígenas. Em vez de ir em direção à Terra, é preciso ir para o lado escuro, oposto ao sol, onde está o planeta oculto.\n\nÉ possível interagir com o planeta, que mostra uma versão avançada da Terra, mas não é possível viajar até lá. Segundo o vídeo, pode ser uma pista sobre o planeta dos aliens ou a Terra do futuro.",
+    "pasos": [
+     "Completar a missão de abdução alienígena e interagir com a nave perto de Port Gellhorn.",
+     "Dormir e acordar na dimensão secreta.",
+     "Não ir em direção à Terra; seguir para o lado escuro, oposto ao sol.",
+     "Procurar o planeta oculto na escuridão e interagir com ele."
+    ],
+    "src": "e62d1c8253"
+   },
+   "en": {
+    "titulo": "Hidden planet in the alien abduction mission",
+    "resumen": "During the alien mission, after interacting with the ship near Port Gellhorn and sleeping, a planet hidden in the darkness, opposite the sun, appears. You can interact with it, but not travel there.",
+    "detalle": "During the alien abduction mission a secret planet appears. After interacting with the ship near Port Gellhorn, the player falls asleep and wakes up in a secret dimension with alien eggs. Instead of heading toward Earth, you must head to the dark side, opposite the sun, where the hidden planet is.\n\nYou can interact with the planet, which shows an advanced version of Earth, but you cannot travel there. According to the video, it could be a clue about the aliens' planet or the future Earth.",
+    "pasos": [
+     "Complete the alien abduction mission and interact with the ship near Port Gellhorn.",
+     "Sleep and wake up in the secret dimension.",
+     "Don't head toward Earth; head to the dark side, opposite the sun.",
+     "Look for the hidden planet in the darkness and interact with it."
+    ],
+    "src": "e62d1c8253"
+   },
+   "slug": "planeta-oculto-en-la-mision-de-abduccion-alienigena-d3955"
+  },
+  {
+   "id": "yt:QZtnfNTKCc8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QZtnfNTKCc8",
+   "video_id": "QZtnfNTKCc8",
+   "author": "LOOKY",
+   "published_at": "2026-11-27T17:40:19Z",
+   "title_original": "GTA 6: 20 mécaniques de Combat Secrètes",
+   "popularity": 12323,
+   "thumbnail": "https://i.ytimg.com/vi/QZtnfNTKCc8/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Mecánicas ocultas de combate cuerpo a cuerpo",
+   "resumen": "Video en francés con 20 mecánicas de combate sin armas, como sumisiones, contras y gestión de resistencia. Las diferencias entre Jason y Lucia se mencionan como parte del contenido.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video en francés sobre 20 mecánicas ocultas del combate cuerpo a cuerpo sin armas. Menciona saisies direccionales, contras con buen timing, sumisiones y gestión de resistencia. También señala diferencias de estilo entre Jason (más pesado, orientado a catch y proyecciones) y Lucia (más vivaz, orientada a MMA y kickboxing y sumisiones).",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mecânicas ocultas de combate corpo a corpo",
+    "resumen": "Vídeo em francês com 20 mecânicas de combate sem armas, como submissões, contra-ataques e gestão de resistência. As diferenças entre Jason e Lucia são mencionadas como parte do conteúdo.",
+    "detalle": "Vídeo em francês sobre 20 mecânicas ocultas do combate corpo a corpo sem armas. Menciona agarrões direcionais, contra-ataques com bom timing, submissões e gestão de resistência. Também aponta diferenças de estilo entre Jason (mais pesado, orientado a catch e projeções) e Lucia (mais vivaz, orientada a MMA, kickboxing e submissões).",
+    "pasos": [],
+    "src": "631af88c5b"
+   },
+   "en": {
+    "titulo": "Hidden melee combat mechanics",
+    "resumen": "French-language video with 20 unarmed combat mechanics, such as submissions, counters and stamina management. The differences between Jason and Lucia are mentioned as part of the content.",
+    "detalle": "French-language video about 20 hidden unarmed melee combat mechanics. It covers directional holds, counters with good timing, submissions and stamina management. It also points out style differences between Jason (heavier, focused on catch wrestling and throws) and Lucia (more lively, focused on MMA, kickboxing and submissions).",
+    "pasos": [],
+    "src": "631af88c5b"
+   },
+   "slug": "mecanicas-ocultas-de-combate-cuerpo-a-cuerpo-53170"
+  },
+  {
+   "id": "yt:9IrdHlSdE-M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9IrdHlSdE-M",
+   "video_id": "9IrdHlSdE-M",
+   "author": "GTA Series Videos",
+   "published_at": "2026-11-27T17:17:59Z",
+   "title_original": "GTA 6 - How to Unlock the Tallaloko Secret Room ($67,200 + Unique Knife)",
+   "popularity": 28886,
+   "thumbnail": "https://i.ytimg.com/vi/9IrdHlSdE-M/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Sala secreta de Tallaloko y cuchillo único",
+   "resumen": "Guía de una sala cerrada en la cabaña Evergreen del complejo Tallaloko, con caja fuerte de joyas por 67.200 dólares y un cuchillo único. Se requiere completar el Capítulo 2 y leer un email.",
+   "zona": "Cabaña Evergreen, Tallaloko Lakeside Resort",
+   "como_conseguirlo": "Leer el email de Marcus Fielding en la computadora de Corey Stuart en la trastienda de Poppers Convenience, completar el Capítulo 2, ir a la cabaña Evergreen y poner el código 7304 en el teclado del piso superior.",
+   "spoiler": true,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=jlyFrTzgKTQ",
+     "video_id": "jlyFrTzgKTQ",
+     "author": "Misleading",
+     "popularity": 26854,
+     "published_at": "2026-11-27T06:20:16Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Dentro de la cabaña Evergreen del complejo Tallaloko Lakeside Resort hay una sala cerrada con una caja fuerte de joyas por 67.200 dólares y un cuchillo único (Tallaloko Knife).\n\nLa sala no se abre hasta completar el Capítulo 2 y leer el email de Marcus Fielding. Según la descripción, el código del teclado sale de los símbolos de cuatro estatuas: el Blanco Memorial, la Big Entrance en Dalton Island, la campana del Tallaloko Amphitheater y el Monument of Leonidan Supremacy.\n\nAdentro hay una presentación de diapositivas en un proyector que cuenta la historia de los Tallaloko Lovers, un club secreto de súper ricos que atrae gente y la sacrifica en rituales con máscaras.",
+   "pasos": [
+    "Leer el email de Marcus Fielding en la computadora de Corey Stuart, en la trastienda de Poppers Convenience.",
+    "Completar el Capítulo 2.",
+    "Ir a la cabaña Evergreen.",
+    "Poner el código 7304 en el teclado del piso superior."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sala secreta do Tallaloko e faca única",
+    "resumen": "Guia de uma sala fechada na cabana Evergreen do complexo Tallaloko, com cofre de joias de 67.200 dólares e uma faca única. É preciso completar o Capítulo 2 e ler um e-mail.",
+    "detalle": "Dentro da cabana Evergreen do complexo Tallaloko Lakeside Resort há uma sala fechada com um cofre de joias de 67.200 dólares e uma faca única (Tallaloko Knife).\n\nA sala não abre até completar o Capítulo 2 e ler o e-mail de Marcus Fielding. Segundo a descrição, o código do teclado sai dos símbolos de quatro estátuas: o Blanco Memorial, a Big Entrance na Dalton Island, o sino do Tallaloko Amphitheater e o Monument of Leonidan Supremacy.\n\nLá dentro há uma apresentação de slides em um projetor que conta a história dos Tallaloko Lovers, um clube secreto de superricos que atrai pessoas e as sacrifica em rituais com máscaras.",
+    "pasos": [
+     "Ler o e-mail de Marcus Fielding no computador de Corey Stuart, nos fundos da Poppers Convenience.",
+     "Completar o Capítulo 2.",
+     "Ir até a cabana Evergreen.",
+     "Digitar o código 7304 no teclado do andar de cima."
+    ],
+    "src": "337750ad49"
+   },
+   "en": {
+    "titulo": "Tallaloko secret room and unique knife",
+    "resumen": "Guide to a locked room in the Evergreen cabin at the Tallaloko complex, with a jewelry safe worth $67,200 and a unique knife. Requires completing Chapter 2 and reading an email.",
+    "detalle": "Inside the Evergreen cabin at the Tallaloko Lakeside Resort complex there is a locked room with a jewelry safe worth $67,200 and a unique knife (Tallaloko Knife).\n\nThe room doesn't open until you complete Chapter 2 and read the email from Marcus Fielding. According to the description, the keypad code comes from the symbols on four statues: the Blanco Memorial, the Big Entrance on Dalton Island, the bell at the Tallaloko Amphitheater and the Monument of Leonidan Supremacy.\n\nInside there is a slideshow on a projector that tells the story of the Tallaloko Lovers, a secret club of ultra-rich people who lure people in and sacrifice them in masked rituals.",
+    "pasos": [
+     "Read Marcus Fielding's email on Corey Stuart's computer, in the back room of Poppers Convenience.",
+     "Complete Chapter 2.",
+     "Go to the Evergreen cabin.",
+     "Enter code 7304 on the keypad on the upper floor."
+    ],
+    "src": "337750ad49"
+   },
+   "slug": "sala-secreta-de-tallaloko-y-cuchillo-unico-d3e59"
   },
   {
    "id": "yt:2UGKHFvOl5Y",
@@ -401,6 +1329,133 @@
    "slug": "diez-motos-secretas-para-robar-6f95e"
   },
   {
+   "id": "yt:xe3eTC4QVN8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xe3eTC4QVN8",
+   "video_id": "xe3eTC4QVN8",
+   "author": "Raf",
+   "published_at": "2026-11-27T16:00:18Z",
+   "title_original": "GTA 6 Hid a Ninja Turtles Easter Egg in This Canal 🐢#gta6  #gta  #ninjaturtles  #easteregg #shorts",
+   "popularity": 20839,
+   "thumbnail": "https://i.ytimg.com/vi/xe3eTC4QVN8/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de las Tortugas Ninja en un canal",
+   "resumen": "Un short muestra un easter egg de las Tortugas Ninja en un canal, con ooze verde, cajas de pizza y tortugas. Hay que volver de noche.",
+   "zona": "Canal (no especificado)",
+   "como_conseguirlo": "Visitar el canal de noche.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=56kjqAQfoX8",
+     "video_id": "56kjqAQfoX8",
+     "author": "GTA 6 Radar",
+     "popularity": 2258,
+     "published_at": "2026-11-28T02:02:12Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Un short muestra un easter egg de las Tortugas Ninja en un canal, con ooze verde, cajas de pizza y tortugas. Según la descripción, hay que volver de noche para verlo. El canal no está identificado con más precisión en los datos.",
+   "pasos": [
+    "Visitar el canal de noche."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg das Tartarugas Ninja em um canal",
+    "resumen": "Um short mostra um easter egg das Tartarugas Ninja em um canal, com gosma verde, caixas de pizza e tartarugas. É preciso voltar à noite.",
+    "detalle": "Um short mostra um easter egg das Tartarugas Ninja em um canal, com gosma verde, caixas de pizza e tartarugas. Segundo a descrição, é preciso voltar à noite para vê-lo. O canal não está identificado com mais precisão nos dados.",
+    "pasos": [
+     "Visitar o canal à noite."
+    ],
+    "src": "0c17cdf7e3"
+   },
+   "en": {
+    "titulo": "Teenage Mutant Ninja Turtles easter egg in a canal",
+    "resumen": "A short shows a Teenage Mutant Ninja Turtles easter egg in a canal, with green ooze, pizza boxes and turtles. You need to come back at night.",
+    "detalle": "A short shows a Teenage Mutant Ninja Turtles easter egg in a canal, with green ooze, pizza boxes and turtles. According to the description, you need to come back at night to see it. The canal is not identified more precisely in the data.",
+    "pasos": [
+     "Visit the canal at night."
+    ],
+    "src": "0c17cdf7e3"
+   },
+   "slug": "easter-egg-de-las-tortugas-ninja-en-un-canal-fbca4"
+  },
+  {
+   "id": "yt:O9iNZT3DrWM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=O9iNZT3DrWM",
+   "video_id": "O9iNZT3DrWM",
+   "author": "HAYDZ",
+   "published_at": "2026-11-27T14:04:58Z",
+   "title_original": "How to get ULTRA RARE FERRARI SF90 RACE CAR + FASTEST/MOST EXPENSIVE CAR in GTA 6 🤯🏎️",
+   "popularity": 6221,
+   "thumbnail": "https://i.ytimg.com/vi/O9iNZT3DrWM/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Ferrari SF90 de carrera",
+   "resumen": "El video dice explicar cómo obtener un Ferrari SF90 de carrera ultra raro, que sería el auto más rápido y caro. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video promete explicar cómo conseguir un Ferrari SF90 de carrera ultra raro, que sería el auto más rápido y caro del juego. La descripción no detalla los pasos ni la ubicación.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Ferrari SF90 de corrida",
+    "resumen": "O vídeo diz explicar como obter um Ferrari SF90 de corrida ultrarraro, que seria o carro mais rápido e caro. A descrição não detalha os passos.",
+    "detalle": "O vídeo promete explicar como conseguir um Ferrari SF90 de corrida ultrarraro, que seria o carro mais rápido e caro do jogo. A descrição não detalha os passos nem a localização.",
+    "pasos": [],
+    "src": "361cc23b0c"
+   },
+   "en": {
+    "titulo": "How to get the race-spec Ferrari SF90",
+    "resumen": "The video says it explains how to obtain an ultra-rare race-spec Ferrari SF90, which would be the fastest and most expensive car. The description does not detail the steps.",
+    "detalle": "The video promises to explain how to get an ultra-rare race-spec Ferrari SF90, which would be the fastest and most expensive car in the game. The description does not detail the steps or the location.",
+    "pasos": [],
+    "src": "361cc23b0c"
+   },
+   "slug": "como-conseguir-el-ferrari-sf90-de-carrera-e304e"
+  },
+  {
+   "id": "yt:7vJqftMQDZ8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8",
+   "video_id": "7vJqftMQDZ8",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-11-27T14:00:20Z",
+   "title_original": "How to Unlock the Hidden Military Bunker in GTA 6 (Free Tank + Legendary Weapons)",
+   "popularity": 33857,
+   "thumbnail": "https://i.ytimg.com/vi/7vJqftMQDZ8/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Búnker militar oculto con tanque gratis",
+   "resumen": "Guía de un búnker presidencial oculto que requiere completar varios pasos antes de entrar al búnker final. Según el video, dentro hay un tanque gratis y armas legendarias.",
+   "zona": "Búnker presidencial (no especificado)",
+   "como_conseguirlo": "Completar los pasos 1, 2 y 3 indicados en el video, encontrar el búnker final y entrar. Los pasos detallados están en los timestamps.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bunker militar oculto com tanque grátis",
+    "resumen": "Guia de um bunker presidencial oculto que exige completar vários passos antes de entrar no bunker final. Segundo o vídeo, lá dentro há um tanque grátis e armas lendárias.",
+    "detalle": "",
+    "pasos": [],
+    "src": "64d675ee36"
+   },
+   "en": {
+    "titulo": "Hidden military bunker with free tank",
+    "resumen": "A guide to a hidden presidential bunker that requires completing several steps before entering the final bunker. According to the video, inside there is a free tank and legendary weapons.",
+    "detalle": "",
+    "pasos": [],
+    "src": "64d675ee36"
+   },
+   "slug": "bunker-militar-oculto-con-tanque-gratis-17b8c"
+  },
+  {
    "id": "yt:dFStBhWRHBA",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=dFStBhWRHBA",
@@ -523,58 +1578,6 @@
     "src": "53d5fb8a63"
    },
    "slug": "clunker-556-en-brooks-boatworks-b7ce8"
-  },
-  {
-   "id": "yt:jlyFrTzgKTQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=jlyFrTzgKTQ",
-   "video_id": "jlyFrTzgKTQ",
-   "author": "Misleading",
-   "published_at": "2026-11-27T06:20:16Z",
-   "title_original": "GTA 6’s HUGE Tallaloko Easter Egg! Secret Weapon + $67,200",
-   "popularity": 26854,
-   "thumbnail": "https://i.ytimg.com/vi/jlyFrTzgKTQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Sala secreta de Tallaloko",
-   "resumen": "Una sala secreta relacionada con Tallaloko que, según el video, da un cuchillo Tallaloko y joyas por 67.200 dólares, además de un coleccionable en la planta baja.",
-   "zona": "Instalaciones submarinas, cabaña",
-   "como_conseguirlo": "Seguir la ruta: instalaciones submarinas, la caja fuerte del meteorito, la foto del email de Poppers y la puerta de la cabaña. Caja fuerte con código 80085 y puerta de la cabaña con código 7304.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una sala secreta relacionada con Tallaloko. Según el video, en esa ruta se obtienen un cuchillo Tallaloko y joyas por 67.200 dólares, además de un coleccionable en la planta baja.\n\nLa ruta pasa por las instalaciones submarinas, la caja fuerte del meteorito, la foto del email de Poppers y la puerta de la cabaña. La caja fuerte tiene el código 80085 y la puerta de la cabaña el código 7304.",
-   "pasos": [
-    "Ir a las instalaciones submarinas.",
-    "Abrir la caja fuerte del meteorito con el código 80085.",
-    "Buscar la foto del email de Poppers.",
-    "Abrir la puerta de la cabaña con el código 7304."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Sala secreta do Tallaloko",
-    "resumen": "Uma sala secreta relacionada ao Tallaloko que, segundo o vídeo, dá uma faca Tallaloko e joias por 67.200 dólares, além de um colecionável no térreo.",
-    "detalle": "É uma sala secreta relacionada ao Tallaloko. Segundo o vídeo, nessa rota se obtêm uma faca Tallaloko e joias por 67.200 dólares, além de um colecionável no térreo.\n\nA rota passa pelas instalações submarinas, pelo cofre do meteorito, pela foto do e-mail do Poppers e pela porta da cabana. O cofre tem o código 80085 e a porta da cabana o código 7304.",
-    "pasos": [
-     "Ir às instalações submarinas.",
-     "Abrir o cofre do meteorito com o código 80085.",
-     "Procurar a foto do e-mail do Poppers.",
-     "Abrir a porta da cabana com o código 7304."
-    ],
-    "src": "c465098b99"
-   },
-   "en": {
-    "titulo": "Tallaloko's Secret Room",
-    "resumen": "A secret room related to Tallaloko that, according to the video, gives a Tallaloko knife and jewelry worth $67,200, plus a collectible on the ground floor.",
-    "detalle": "This is a secret room related to Tallaloko. According to the video, this route gives a Tallaloko knife and jewelry worth $67,200, plus a collectible on the ground floor.\n\nThe route passes through the underwater facility, the meteorite safe, the photo from Poppers' email, and the cabin door. The safe code is 80085 and the cabin door code is 7304.",
-    "pasos": [
-     "Go to the underwater facility.",
-     "Open the meteorite safe with the code 80085.",
-     "Find the photo from Poppers' email.",
-     "Open the cabin door with the code 7304."
-    ],
-    "src": "c465098b99"
-   },
-   "slug": "sala-secreta-de-tallaloko-8f3ba"
   },
   {
    "id": "yt:W5L459RZG6w",
@@ -851,7 +1854,17 @@
     ],
     "src": "7f12a5ef9b"
    },
-   "slug": "agacharse-en-el-auto-y-menu-del-vehiculo-7e912"
+   "slug": "agacharse-en-el-auto-y-menu-del-vehiculo-7e912",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=-1mRQ8aBS_k",
+     "video_id": "-1mRQ8aBS_k",
+     "author": "Nightlennn",
+     "popularity": 11658,
+     "published_at": "2026-11-28T00:54:58Z"
+    }
+   ]
   },
   {
    "id": "yt:rFndV2t6Kg4",
@@ -4380,6 +5393,14 @@
      "author": "Ray Snakeyes",
      "popularity": 10100,
      "published_at": "2026-11-24T22:00:37Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=957dKSQG7mE",
+     "video_id": "957dKSQG7mE",
+     "author": "GhillieMaster",
+     "popularity": 7360,
+     "published_at": "2026-11-27T18:00:04Z"
     }
    ],
    "enriched": true,
@@ -11711,6 +12732,14 @@
      "author": "LegoUnlocked",
      "popularity": 32350,
      "published_at": "2026-11-22T17:12:15Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Og3gpks6LLo",
+     "video_id": "Og3gpks6LLo",
+     "author": "Loredonia",
+     "popularity": 17974,
+     "published_at": "2026-11-27T17:00:16Z"
     },
     {
      "source": "youtube",
