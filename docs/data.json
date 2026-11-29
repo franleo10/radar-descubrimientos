@@ -1,7 +1,422 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-11-29T13:23:35Z",
+ "updated_at": "2026-11-29T21:46:43Z",
  "entries": [
+  {
+   "id": "yt:oHtysBC1W2Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=oHtysBC1W2Y",
+   "video_id": "oHtysBC1W2Y",
+   "author": "Camodo Gaming",
+   "published_at": "2026-11-29T20:15:01Z",
+   "title_original": "I Found an ABANDONED Muscle Car and Restored It in GTA 6!",
+   "popularity": 4990,
+   "thumbnail": "https://i.ytimg.com/vi/oHtysBC1W2Y/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Muscle car abandonado en un granero",
+   "resumen": "Un Bravado Revenant Gauntlet (Dodge Charger Daytona 1969) escondido dentro de un granero, que el video recupera y lleva al taller para restaurar.",
+   "zona": "Granero (ubicación no especificada)",
+   "como_conseguirlo": "Encontrarlo en un granero abandonado y llevarlo a un taller para restaurarlo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un Bravado Revenant Gauntlet, equivalente a un Dodge Charger Daytona de 1969, abandonado dentro de un granero.\n\nEl video lo recupera y lo lleva al taller para restaurarlo.",
+   "pasos": [
+    "Encontrar el granero abandonado donde está el auto",
+    "Recuperar el Bravado Revenant Gauntlet",
+    "Llevarlo a un taller para restaurarlo"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Muscle car abandonado em um celeiro",
+    "resumen": "Um Bravado Revenant Gauntlet (Dodge Charger Daytona 1969) escondido dentro de um celeiro, que o vídeo recupera e leva à oficina para restaurar.",
+    "detalle": "É um Bravado Revenant Gauntlet, equivalente a um Dodge Charger Daytona de 1969, abandonado dentro de um celeiro.\n\nO vídeo o recupera e o leva à oficina para restauração.",
+    "pasos": [
+     "Encontrar o celeiro abandonado onde está o carro",
+     "Recuperar o Bravado Revenant Gauntlet",
+     "Levá-lo a uma oficina para restaurá-lo"
+    ],
+    "src": "e0dedbdc55"
+   },
+   "en": {
+    "titulo": "Abandoned muscle car in a barn",
+    "resumen": "A Bravado Revenant Gauntlet (1969 Dodge Charger Daytona) hidden inside a barn, which the video recovers and takes to the shop to restore.",
+    "detalle": "It is a Bravado Revenant Gauntlet, equivalent to a 1969 Dodge Charger Daytona, abandoned inside a barn.\n\nThe video recovers it and takes it to the shop to restore it.",
+    "pasos": [
+     "Find the abandoned barn where the car is",
+     "Recover the Bravado Revenant Gauntlet",
+     "Take it to a shop to restore it"
+    ],
+    "src": "e0dedbdc55"
+   },
+   "slug": "muscle-car-abandonado-en-un-granero-5eb8c"
+  },
+  {
+   "id": "yt:mn-mUkaLHnA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=mn-mUkaLHnA",
+   "video_id": "mn-mUkaLHnA",
+   "author": "Dyce",
+   "published_at": "2026-11-29T18:00:17Z",
+   "title_original": "Randy's 7 Secret Cars in GTA 6 (All Locations)",
+   "popularity": 3842,
+   "thumbnail": "https://i.ytimg.com/vi/mn-mUkaLHnA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "7 autos secretos de la lista de deseos de Randy",
+   "resumen": "La lista de deseos de Randy incluye siete autos que el mapa no muestra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax. El video indica dónde encontrar cada uno.",
+   "zona": "",
+   "como_conseguirlo": "Completar la lista de deseos de Randy con los siete autos indicados; el video muestra la ubicación de cada uno.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La lista de deseos de Randy incluye siete autos que el mapa no muestra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax.\n\nEl video indica dónde encontrar cada uno.",
+   "pasos": [
+    "Completar la lista de deseos de Randy con los siete autos: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax",
+    "Ubicar cada auto siguiendo las indicaciones del video"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "7 carros secretos da lista de desejos do Randy",
+    "resumen": "A lista de desejos do Randy inclui sete carros que o mapa não mostra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax. O vídeo indica onde encontrar cada um.",
+    "detalle": "A lista de desejos do Randy inclui sete carros que o mapa não mostra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax.\n\nO vídeo indica onde encontrar cada um.",
+    "pasos": [
+     "Completar a lista de desejos do Randy com os sete carros: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax",
+     "Localizar cada carro seguindo as indicações do vídeo"
+    ],
+    "src": "5e3f7e23db"
+   },
+   "en": {
+    "titulo": "7 secret cars from Randy's wishlist",
+    "resumen": "Randy's wishlist includes seven cars that the map does not show: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax. The video indicates where to find each one.",
+    "detalle": "Randy's wishlist includes seven cars that the map does not show: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax.\n\nThe video indicates where to find each one.",
+    "pasos": [
+     "Complete Randy's wishlist with the seven cars: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax",
+     "Locate each car following the directions in the video"
+    ],
+    "src": "5e3f7e23db"
+   },
+   "slug": "7-autos-secretos-de-la-lista-de-deseos-de-randy-d7842"
+  },
+  {
+   "id": "yt:HE-FePH7CVc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HE-FePH7CVc",
+   "video_id": "HE-FePH7CVc",
+   "author": "lowbitt",
+   "published_at": "2026-11-29T16:15:28Z",
+   "title_original": "El BÚNKER SECRETO del presidente en GTA 6",
+   "popularity": 2052,
+   "thumbnail": "https://i.ytimg.com/vi/HE-FePH7CVc/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Búnker secreto del presidente en Sharktooth Island",
+   "resumen": "Un búnker oculto en Sharktooth Island con una caja fuerte que, según el video, da la pistola 1922 de Russo, un arma única. El video menciona un segundo búnker con un tanque, pero no lo muestra.",
+   "zona": "Sharktooth Island",
+   "como_conseguirlo": "Buscar la puerta llena de grafitis, ingresar el código 010317, llegar al despacho y abrir la caja fuerte con el código 2975.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un búnker secreto del presidente Joe Russo en Sharktooth Island, relacionado con una nota del agente Trogon que menciona la descripción del video.\n\nEn el búnker hay una caja fuerte que, según el video, da la pistola 1922 de Russo, un arma única. Para llegar a ella hay que usar dos códigos: el de la puerta y el de la caja fuerte. Según la descripción, el código de la puerta corresponde al cumpleaños de Russo.\n\nEl video también menciona un segundo búnker que esconde un tanque, pero no lo muestra.",
+   "pasos": [
+    "Buscar la puerta llena de grafitis en Sharktooth Island.",
+    "Ingresar el código 010317 en la puerta.",
+    "Entrar hasta el despacho.",
+    "Abrir la caja fuerte con el código 2975 para obtener la pistola 1922 de Russo."
+   ],
+   "region": "Sharktooth Island",
+   "pt": {
+    "titulo": "Bunker secreto do presidente em Sharktooth Island",
+    "resumen": "Um bunker escondido em Sharktooth Island com um cofre que, segundo o vídeo, dá a pistola 1922 de Russo, uma arma única. O vídeo menciona um segundo bunker com um tanque, mas não o mostra.",
+    "detalle": "Um bunker secreto do presidente Joe Russo em Sharktooth Island, relacionado a uma nota do agente Trogon que menciona a descrição do vídeo.\n\nNo bunker há um cofre que, segundo o vídeo, dá a pistola 1922 de Russo, uma arma única. Para chegar até ele é preciso usar dois códigos: o da porta e o do cofre. Segundo a descrição, o código da porta corresponde ao aniversário de Russo.\n\nO vídeo também menciona um segundo bunker que esconde um tanque, mas não o mostra.",
+    "pasos": [
+     "Procurar a porta cheia de grafites em Sharktooth Island.",
+     "Digitar o código 010317 na porta.",
+     "Entrar até o escritório.",
+     "Abrir o cofre com o código 2975 para pegar a pistola 1922 de Russo."
+    ],
+    "src": "8e59d51104"
+   },
+   "en": {
+    "titulo": "President's Secret Bunker on Sharktooth Island",
+    "resumen": "A hidden bunker on Sharktooth Island with a safe that, according to the video, gives Russo's 1922 pistol, a unique weapon. The video mentions a second bunker with a tank, but does not show it.",
+    "detalle": "A secret bunker belonging to President Joe Russo on Sharktooth Island, tied to a note from Agent Trogon that is mentioned in the video description.\n\nInside the bunker is a safe that, according to the video, gives Russo's 1922 pistol, a unique weapon. To get to it, you need two codes: one for the door and one for the safe. According to the description, the door code corresponds to Russo's birthday.\n\nThe video also mentions a second bunker that hides a tank, but does not show it.",
+    "pasos": [
+     "Find the graffiti-covered door on Sharktooth Island.",
+     "Enter the code 010317 on the door.",
+     "Go inside to the office.",
+     "Open the safe with the code 2975 to get Russo's 1922 pistol."
+    ],
+    "src": "8e59d51104"
+   },
+   "slug": "bunker-secreto-del-presidente-en-sharktooth-island-58534"
+  },
+  {
+   "id": "yt:vs0Nxo20Lnk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vs0Nxo20Lnk",
+   "video_id": "vs0Nxo20Lnk",
+   "author": "LOOKY",
+   "published_at": "2026-11-29T16:00:00Z",
+   "title_original": "GTA 6 : 16 véhicules complément FOU et insolite ! (localisation)",
+   "popularity": 8993,
+   "thumbnail": "https://i.ytimg.com/vi/vs0Nxo20Lnk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "16 vehículos ocultos en GTA 6",
+   "resumen": "Recopilación de vehículos insólitos y prototipos escondidos, incluidos algunos en los pantanos, según la descripción. El texto no detalla los vehículos concretos ni los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "16 veículos escondidos no GTA 6",
+    "resumen": "Compilação de veículos incomuns e protótipos escondidos, incluindo alguns nos pântanos, segundo a descrição. O texto não detalha os veículos específicos nem os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d976c69f59"
+   },
+   "en": {
+    "titulo": "16 hidden vehicles in GTA 6",
+    "resumen": "A compilation of unusual vehicles and hidden prototypes, including some in the swamps, according to the description. The text does not detail the specific vehicles or the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d976c69f59"
+   },
+   "slug": "16-vehiculos-ocultos-en-gta-6-d252f"
+  },
+  {
+   "id": "yt:4LyjEBNjVD8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=4LyjEBNjVD8",
+   "video_id": "4LyjEBNjVD8",
+   "author": "Player's Almanac",
+   "published_at": "2026-11-29T15:00:13Z",
+   "title_original": "GTA 6 Cars You Can't Get Back If You Sell Them",
+   "popularity": 6805,
+   "thumbnail": "https://i.ytimg.com/vi/4LyjEBNjVD8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos que no conviene vender en GTA 6",
+   "resumen": "Tres autos únicos que se pierden si se venden: el Maibatsu Penumbra FF de Vespucci Island, el Royal Ruby Emerus y el Charred Toros. Las correcciones del video indican que la pintura puede restaurarse en un taller de mods y que la recuperación al vender es incierta.",
+   "zona": "Vespucci Island",
+   "como_conseguirlo": "Ubicar los autos en un garaje de Vespucci Island y no venderlos; si se pinta el Charred Toros, restaurar la pintura con la opción 'Restore paint job' de un taller de mods tras registrarlo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay tres autos únicos que se pierden si los vendés: el Maibatsu Penumbra FF (el auto de Fast and Furious), el Royal Ruby Emerus y el Charred Toros, el amarillo que se vuelve negro. Los tres están en Vespucci Island.\n\nEl Penumbra FF y el Emerus están en un garaje de la isla. El Penumbra FF se vende por unos 1.200 dólares y repintarlo elimina la librea de la película. El Emerus se vende por 33.000 dólares, pero es único.\n\nLas correcciones del video indican que la pintura del Charred Toros puede restaurarse después de registrarlo, con la opción 'Restore paint job' de un taller de mods. Sobre la recuperación al vender, el video dice que no está comprobada.",
+   "pasos": [
+    "Ubicar los autos en un garaje de Vespucci Island",
+    "No vender el Maibatsu Penumbra FF, el Royal Ruby Emerus ni el Charred Toros",
+    "Si pintás el Charred Toros, registrarlo y usar 'Restore paint job' en un taller de mods para recuperar la pintura original"
+   ],
+   "region": "Vespucci Island",
+   "pt": {
+    "titulo": "Carros que não vale a pena vender no GTA 6",
+    "resumen": "Três carros únicos que se perdem se forem vendidos: o Maibatsu Penumbra FF de Vespucci Island, o Royal Ruby Emerus e o Charred Toros. As correções do vídeo indicam que a pintura pode ser restaurada em uma oficina de mods e que a recuperação ao vender não é garantida.",
+    "detalle": "Há três carros únicos que se perdem se você vendê-los: o Maibatsu Penumbra FF (o carro de Fast and Furious), o Royal Ruby Emerus e o Charred Toros, o amarelo que vira preto. Os três estão em Vespucci Island.\n\nO Penumbra FF e o Emerus estão em uma garagem da ilha. O Penumbra FF é vendido por cerca de 1.200 dólares, e repintá-lo elimina a pintura do filme. O Emerus é vendido por 33.000 dólares, mas é único.\n\nAs correções do vídeo indicam que a pintura do Charred Toros pode ser restaurada depois de registrá-lo, com a opção 'Restore paint job' em uma oficina de mods. Sobre a recuperação ao vender, o vídeo diz que não foi comprovada.",
+    "pasos": [
+     "Localizar os carros em uma garagem de Vespucci Island",
+     "Não vender o Maibatsu Penumbra FF, o Royal Ruby Emerus nem o Charred Toros",
+     "Se você pintar o Charred Toros, registrá-lo e usar 'Restore paint job' em uma oficina de mods para recuperar a pintura original"
+    ],
+    "src": "6d44793cbd"
+   },
+   "en": {
+    "titulo": "Cars you shouldn't sell in GTA 6",
+    "resumen": "Three unique cars are lost if sold: the Maibatsu Penumbra FF from Vespucci Island, the Royal Ruby Emerus, and the Charred Toros. The video's corrections indicate the paint can be restored at a mod shop, and that the recovery when selling is uncertain.",
+    "detalle": "There are three unique cars that you lose if you sell them: the Maibatsu Penumbra FF (the Fast and Furious car), the Royal Ruby Emerus, and the Charred Toros, the yellow one that turns black. All three are on Vespucci Island.\n\nThe Penumbra FF and the Emerus are in a garage on the island. The Penumbra FF sells for about $1,200, and repainting it removes the movie livery. The Emerus sells for $33,000, but it is unique.\n\nThe video's corrections indicate that the Charred Toros' paint can be restored after registering it, using the 'Restore paint job' option at a mod shop. Regarding recovery when selling, the video says it has not been verified.",
+    "pasos": [
+     "Locate the cars in a garage on Vespucci Island",
+     "Don't sell the Maibatsu Penumbra FF, the Royal Ruby Emerus, or the Charred Toros",
+     "If you repaint the Charred Toros, register it and use 'Restore paint job' at a mod shop to recover the original paint"
+    ],
+    "src": "6d44793cbd"
+   },
+   "slug": "autos-que-no-conviene-vender-en-gta-6-74b5b"
+  },
+  {
+   "id": "yt:R6ivzISbsxo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=R6ivzISbsxo",
+   "video_id": "R6ivzISbsxo",
+   "author": "JULEX",
+   "published_at": "2026-11-29T14:00:13Z",
+   "title_original": "Die BESTEN GEHEIMEN EVENTS in GTA 6 | Portal, Polizei-Folterkeller & Teufel",
+   "popularity": 3493,
+   "thumbnail": "https://i.ytimg.com/vi/R6ivzISbsxo/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Eventos secretos: portal, sótano policial y ritual del diablo",
+   "resumen": "Video en alemán con varios secretos: un sótano de interrogatorios de la policía, un ritual en el infierno, un portal con 14 ubicaciones, un QR secreto, autos y una villa ocultos, armas y dinero. El texto no detalla pasos concretos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Eventos secretos: portal, porão policial e ritual do diabo",
+    "resumen": "Vídeo em alemão com vários segredos: um porão de interrogatórios da polícia, um ritual no inferno, um portal com 14 localizações, um QR secreto, carros e uma vila escondidos, armas e dinheiro. O texto não detalha passos específicos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "43d4d63c38"
+   },
+   "en": {
+    "titulo": "Secret events: portal, police basement and devil's ritual",
+    "resumen": "German-language video with several secrets: a police interrogation basement, a ritual in hell, a portal with 14 locations, a secret QR code, hidden cars and a villa, weapons and money. The text does not detail specific steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "43d4d63c38"
+   },
+   "slug": "eventos-secretos-portal-sotano-policial-y-ritual-del-diablo-e8476"
+  },
+  {
+   "id": "yt:Hh-2VJbxBi0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Hh-2VJbxBi0",
+   "video_id": "Hh-2VJbxBi0",
+   "author": "Godca",
+   "published_at": "2026-11-29T12:20:14Z",
+   "title_original": "5 CONTROLES SECRETOS de GTA 6 que casi nadie usa 🎮",
+   "popularity": 3785,
+   "thumbnail": "https://i.ytimg.com/vi/Hh-2VJbxBi0/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cinco controles secretos poco conocidos",
+   "resumen": "Menciona cinco controles como sentarse donde uno quiera, interactuar con NPC y trucos con moto y auto. No detalla los comandos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco controles secretos pouco conhecidos",
+    "resumen": "Menciona cinco controles, como sentar onde você quiser, interagir com NPCs e truques com moto e carro. Não detalha os comandos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5820f9f04c"
+   },
+   "en": {
+    "titulo": "Five little-known secret controls",
+    "resumen": "Mentions five controls, such as sitting wherever you want, interacting with NPCs, and bike and car tricks. It does not detail the commands.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5820f9f04c"
+   },
+   "slug": "cinco-controles-secretos-poco-conocidos-7763a"
+  },
+  {
+   "id": "yt:_XKGlISG-oY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_XKGlISG-oY",
+   "video_id": "_XKGlISG-oY",
+   "author": "DPJ",
+   "published_at": "2026-11-29T11:38:01Z",
+   "title_original": "GTA 6 - How To Get TONY MONTANA'S SCARFACE CAR! (1968 Impala, Weapon & Shirt Location)",
+   "popularity": 5155,
+   "thumbnail": "https://i.ytimg.com/vi/_XKGlISG-oY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto, arma y camisa de Tony Montana (Scarface)",
+   "resumen": "Easter egg de Scarface con un auto inspirado en el Chevrolet Impala de 1968, un arma única (la SMG Little Friend) y una camisa hawaiana. El video muestra las ubicaciones de los tres objetos.",
+   "zona": "",
+   "como_conseguirlo": "Seguir la guía del video: el arma está en el easter egg (aprox. minuto 1:07) y el auto y la camisa en la ubicación indicada (aprox. minuto 2:27).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un easter egg de Scarface con tres objetos: un auto inspirado en el Chevrolet Impala de 1968, un arma única (la SMG Little Friend) y una camisa hawaiana de Tony Montana.\n\nEl video muestra dónde está cada objeto. El arma aparece en el easter egg, alrededor del minuto 1:07. El auto y la camisa están en la ubicación indicada, alrededor del minuto 2:27.",
+   "pasos": [
+    "Ir al easter egg que se muestra alrededor del minuto 1:07 para conseguir el arma Little Friend SMG",
+    "Ir a la ubicación indicada alrededor del minuto 2:27 para conseguir el auto inspirado en el Impala de 1968",
+    "Conseguir la camisa hawaiana en la misma ubicación del minuto 2:27"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carro, arma e camisa de Tony Montana (Scarface)",
+    "resumen": "Easter egg de Scarface com um carro inspirado no Chevrolet Impala de 1968, uma arma única (a SMG Little Friend) e uma camisa havaiana. O vídeo mostra as localizações dos três itens.",
+    "detalle": "É um easter egg de Scarface com três itens: um carro inspirado no Chevrolet Impala de 1968, uma arma única (a SMG Little Friend) e uma camisa havaiana de Tony Montana.\n\nO vídeo mostra onde está cada item. A arma aparece no easter egg, por volta do minuto 1:07. O carro e a camisa estão no local indicado, por volta do minuto 2:27.",
+    "pasos": [
+     "Ir ao easter egg mostrado por volta do minuto 1:07 para conseguir a arma Little Friend SMG",
+     "Ir ao local indicado por volta do minuto 2:27 para conseguir o carro inspirado no Impala de 1968",
+     "Conseguir a camisa havaiana no mesmo local do minuto 2:27"
+    ],
+    "src": "71e9adc80e"
+   },
+   "en": {
+    "titulo": "Tony Montana's car, gun and shirt (Scarface)",
+    "resumen": "A Scarface easter egg with a car inspired by the 1968 Chevrolet Impala, a unique weapon (the Little Friend SMG), and a Hawaiian shirt. The video shows the locations of all three items.",
+    "detalle": "It is a Scarface easter egg with three items: a car inspired by the 1968 Chevrolet Impala, a unique weapon (the Little Friend SMG), and Tony Montana's Hawaiian shirt.\n\nThe video shows where each item is. The weapon appears in the easter egg, around the 1:07 mark. The car and the shirt are at the indicated location, around the 2:27 mark.",
+    "pasos": [
+     "Go to the easter egg shown around the 1:07 mark to get the Little Friend SMG",
+     "Go to the location indicated around the 2:27 mark to get the car inspired by the 1968 Impala",
+     "Get the Hawaiian shirt at the same location at the 2:27 mark"
+    ],
+    "src": "71e9adc80e"
+   },
+   "slug": "auto-arma-y-camisa-de-tony-montana-scarface-0d671"
+  },
+  {
+   "id": "yt:FDy2NkkwIZw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FDy2NkkwIZw",
+   "video_id": "FDy2NkkwIZw",
+   "author": "ChazSG",
+   "published_at": "2026-11-29T11:30:12Z",
+   "title_original": "GTA 6 Hidden '64 Coquette: From Rust to Fully Restored 🚗",
+   "popularity": 2559,
+   "thumbnail": "https://i.ytimg.com/vi/FDy2NkkwIZw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Coupé '64 oculto en un contenedor SCOOP",
+   "resumen": "Un '64 Coquette oxidado está escondido en un contenedor SCOOP amarillo y se puede restaurar hasta dejarlo en buen estado. Según el video, es de los autos con mejor sonido del juego.",
+   "zona": "La Perle, estacionamiento",
+   "como_conseguirlo": "Conseguir la Cut-Off Tool (misión Meet the Heders, capítulo 3), ubicar el contenedor SCOOP amarillo en un estacionamiento de La Perle y usar la herramienta. Registrar el auto en Pay 'n' Spray (unos 29 mil dólares) para que pase a llamarse '64 Coquette de Lucia. Restaurarlo en Capri Classic en Capri; la restauración de carrocería cuesta 200 dólares.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es un '64 Coquette oxidado escondido en un contenedor SCOOP amarillo. Se puede restaurar hasta dejarlo en buen estado, y según el video es de los autos con mejor sonido del juego.\n\nEl contenedor está en un estacionamiento de La Perle. Para usar la herramienta necesitás la Cut-Off Tool, que se consigue en la misión Meet the Heders (capítulo 3). Después hay que registrar el auto en Pay 'n' Spray (unos 29 mil dólares), que cambia su nombre a '64 Coquette de Lucia.\n\nLa restauración se hace en Capri Classic, en Capri. La restauración de carrocería cuesta 200 dólares y se paga una sola vez.",
+   "pasos": [
+    "Conseguir la Cut-Off Tool en la misión Meet the Heders (capítulo 3)",
+    "Ubicar el contenedor SCOOP amarillo en un estacionamiento de La Perle",
+    "Usar la Cut-Off Tool sobre el contenedor para sacar el auto",
+    "Registrar el auto en Pay 'n' Spray (unos 29 mil dólares)",
+    "Llevar el auto a Capri Classic, en Capri, y restaurar o cambiar cada pieza",
+    "Pagar 200 dólares por la restauración de carrocería"
+   ],
+   "region": "La Perle",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Cupê '64 escondido em um contêiner SCOOP",
+    "resumen": "Um '64 Coquette enferrujado está escondido em um contêiner SCOOP amarelo e pode ser restaurado até ficar em bom estado. Segundo o vídeo, é um dos carros com melhor som do jogo.",
+    "detalle": "É um '64 Coquette enferrujado escondido em um contêiner SCOOP amarelo. Pode ser restaurado até ficar em bom estado e, segundo o vídeo, é um dos carros com melhor som do jogo.\n\nO contêiner fica em um estacionamento de La Perle. Para usar a ferramenta você precisa da Cut-Off Tool, que se consegue na missão Meet the Heders (capítulo 3). Depois, é preciso registrar o carro na Pay 'n' Spray (cerca de 29 mil dólares), que muda seu nome para '64 Coquette de Lucia.\n\nA restauração é feita na Capri Classic, em Capri. A restauração de carroceria custa 200 dólares e é paga uma única vez.",
+    "pasos": [
+     "Conseguir a Cut-Off Tool na missão Meet the Heders (capítulo 3)",
+     "Localizar o contêiner SCOOP amarelo em um estacionamento de La Perle",
+     "Usar a Cut-Off Tool sobre o contêiner para tirar o carro",
+     "Registrar o carro na Pay 'n' Spray (cerca de 29 mil dólares)",
+     "Levar o carro à Capri Classic, em Capri, e restaurar ou trocar cada peça",
+     "Pagar 200 dólares pela restauração de carroceria"
+    ],
+    "src": "b6c471f981"
+   },
+   "en": {
+    "titulo": "'64 Coupe hidden in a SCOOP container",
+    "resumen": "A rusted '64 Coquette is hidden in a yellow SCOOP container and can be restored to good condition. According to the video, it is one of the best-sounding cars in the game.",
+    "detalle": "It is a rusted '64 Coquette hidden in a yellow SCOOP container. It can be restored to good condition, and according to the video it is one of the cars with the best sound in the game.\n\nThe container is in a parking lot in La Perle. To use the tool you need the Cut-Off Tool, which is obtained in the mission Meet the Heders (chapter 3). Then you register the car at Pay 'n' Spray (about $29,000), which renames it to '64 Coquette de Lucia.\n\nThe restoration is done at Capri Classic, in Capri. The bodywork restoration costs $200 and is paid only once.",
+    "pasos": [
+     "Get the Cut-Off Tool in the mission Meet the Heders (chapter 3)",
+     "Locate the yellow SCOOP container in a parking lot in La Perle",
+     "Use the Cut-Off Tool on the container to get the car out",
+     "Register the car at Pay 'n' Spray (about $29,000)",
+     "Take the car to Capri Classic, in Capri, and restore or change each part",
+     "Pay $200 for the bodywork restoration"
+    ],
+    "src": "b6c471f981"
+   },
+   "slug": "coupe-64-oculto-en-un-contenedor-scoop-3d9b2"
+  },
   {
    "id": "yt:FVACSiLHLpE",
    "source": "youtube",
@@ -75,6 +490,55 @@
     "src": "35f92b2b4b"
    },
    "slug": "cambiar-de-ropa-en-cualquier-lugar-para-perder-a-la-policia-a24c6"
+  },
+  {
+   "id": "yt:qcE3xgEszyc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qcE3xgEszyc",
+   "video_id": "qcE3xgEszyc",
+   "author": "Misleading",
+   "published_at": "2026-11-29T05:42:04Z",
+   "title_original": "How to Lose 6 Stars in GTA 6! Secret Bunker Escape",
+   "popularity": 5619,
+   "thumbnail": "https://i.ytimg.com/vi/qcE3xgEszyc/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Escape del búnker secreto para perder las 6 estrellas",
+   "resumen": "Muestra la ubicación de un búnker secreto y la ruta usada para escapar de la policía y perder las seis estrellas de búsqueda. Se menciona la entrada por escotilla.",
+   "zona": "Búnker secreto (sin especificar)",
+   "como_conseguirlo": "Ir al búnker indicado en el video, entrar por la escotilla y seguir la ruta mostrada para despistar a la policía.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ir al búnker indicado en el video",
+    "Entrar por la escotilla",
+    "Seguir la ruta mostrada en el video para despistar a la policía y perder las seis estrellas"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Fuga do bunker secreto para perder as 6 estrelas",
+    "resumen": "Mostra a localização de um bunker secreto e a rota usada para fugir da polícia e perder as seis estrelas de busca. Menciona a entrada pela escotilha.",
+    "detalle": "",
+    "pasos": [
+     "Ir ao bunker indicado no vídeo",
+     "Entrar pela escotilha",
+     "Seguir a rota mostrada no vídeo para despistar a polícia e perder as seis estrelas"
+    ],
+    "src": "59dd51263f"
+   },
+   "en": {
+    "titulo": "Secret bunker escape to lose the 6 stars",
+    "resumen": "Shows the location of a secret bunker and the route used to escape the police and lose all six wanted stars. The hatch entrance is mentioned.",
+    "detalle": "",
+    "pasos": [
+     "Go to the bunker shown in the video",
+     "Enter through the hatch",
+     "Follow the route shown in the video to shake off the police and lose the six stars"
+    ],
+    "src": "59dd51263f"
+   },
+   "slug": "escape-del-bunker-secreto-para-perder-las-6-estrellas-9aa94"
   },
   {
    "id": "yt:2bOGKT18nxw",
@@ -236,6 +700,55 @@
     "src": "50f84cbbad"
    },
    "slug": "diez-secretos-y-easter-eggs-parte-3-9990e"
+  },
+  {
+   "id": "yt:5lhB1LDu-Rw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5lhB1LDu-Rw",
+   "video_id": "5lhB1LDu-Rw",
+   "author": "SPSR Gaming",
+   "published_at": "2026-11-28T23:38:22Z",
+   "title_original": "SECRET Military Hummer H1 Location in GTA 6! (Mammoth '92 Patriot) #gta6 #grandtheftauto6",
+   "popularity": 5003,
+   "thumbnail": "https://i.ytimg.com/vi/5lhB1LDu-Rw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Hummer H1 militar secreta",
+   "resumen": "Un Mammoth '92 Patriot (Hummer H1 militar) que se puede robar en una ubicación específica. Se recomienda guardarlo en el garaje apenas se obtiene.",
+   "zona": "",
+   "como_conseguirlo": "Ir a la ubicación de aparición indicada en el video, robar el Mammoth '92 Patriot y guardarlo en el garaje de inmediato.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un Mammoth '92 Patriot, la versión militar del Hummer H1 (Humvee), que se puede robar en una ubicación de aparición específica.\n\nEl video recomienda guardarlo en el garaje apenas lo obtenés.",
+   "pasos": [
+    "Ir a la ubicación de aparición indicada en el video",
+    "Robar el Mammoth '92 Patriot",
+    "Guardarlo en el garaje de inmediato"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Hummer H1 militar secreta",
+    "resumen": "Um Mammoth '92 Patriot (Hummer H1 militar) que pode ser roubado em um local específico. Recomenda-se guardá-lo na garagem assim que for obtido.",
+    "detalle": "É um Mammoth '92 Patriot, a versão militar do Hummer H1 (Humvee), que pode ser roubado em um local de aparição específico.\n\nO vídeo recomenda guardá-lo na garagem assim que você o obtiver.",
+    "pasos": [
+     "Ir ao local de aparição indicado no vídeo",
+     "Roubar o Mammoth '92 Patriot",
+     "Guardá-lo na garagem imediatamente"
+    ],
+    "src": "27e46a3f2f"
+   },
+   "en": {
+    "titulo": "Secret military Hummer H1",
+    "resumen": "A Mammoth '92 Patriot (military Hummer H1) that can be stolen at a specific location. It is recommended to store it in the garage as soon as you get it.",
+    "detalle": "It is a Mammoth '92 Patriot, the military version of the Hummer H1 (Humvee), which can be stolen at a specific spawn location.\n\nThe video recommends storing it in the garage as soon as you get it.",
+    "pasos": [
+     "Go to the spawn location indicated in the video",
+     "Steal the Mammoth '92 Patriot",
+     "Store it in the garage right away"
+    ],
+    "src": "27e46a3f2f"
+   },
+   "slug": "hummer-h1-militar-secreta-49a65"
   },
   {
    "id": "yt:_t7h9K2dEhI",
@@ -1000,7 +1513,8 @@
     ],
     "src": "a377cd16d7"
    },
-   "slug": "reloj-kaleidoscope-gratis-en-casanova-island-6e82c"
+   "slug": "reloj-kaleidoscope-gratis-en-casanova-island-6e82c",
+   "macro": "Vice Beach"
   },
   {
    "id": "yt:fbhsmbs8Y38",
@@ -2051,7 +2565,17 @@
     ],
     "src": "39f140e2f1"
    },
-   "slug": "como-desbloquear-el-trofeo-in-the-beginning-13764"
+   "slug": "como-desbloquear-el-trofeo-in-the-beginning-13764",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=jJXK3HPS3fk",
+     "video_id": "jJXK3HPS3fk",
+     "author": "Raf",
+     "popularity": 3255,
+     "published_at": "2026-11-29T16:00:02Z"
+    }
+   ]
   },
   {
    "id": "yt:1-XFVTMZVrY",
@@ -2932,6 +3456,14 @@
      "author": "Putther",
      "popularity": 26323,
      "published_at": "2026-11-28T17:14:28Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=jXLfzbNjIaQ",
+     "video_id": "jXLfzbNjIaQ",
+     "author": "Ten'O'Clock",
+     "popularity": 5838,
+     "published_at": "2026-11-29T09:19:26Z"
     }
    ]
   },
@@ -3679,6 +4211,14 @@
    },
    "slug": "escondite-de-bonnie-y-clyde-con-martha-e6d60",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=H54j3mYL36U",
+     "video_id": "H54j3mYL36U",
+     "author": "Dynasty",
+     "popularity": 6683,
+     "published_at": "2026-11-29T10:35:33Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=Cgafd4_IJPo",
@@ -13477,7 +14017,17 @@
      "Find the East antenna, the West antenna, and the South antenna."
     ],
     "src": "209dde5097"
-   }
+   },
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=0y2DNa6hnxM",
+     "video_id": "0y2DNa6hnxM",
+     "author": "HarryNinetyFour",
+     "popularity": 2999,
+     "published_at": "2026-11-29T00:23:12Z"
+    }
+   ]
   },
   {
    "id": "yt:b2iIu_WEb4s",
