@@ -1,7 +1,112 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-11-29T21:46:43Z",
+ "updated_at": "2026-11-30T03:28:05Z",
  "entries": [
+  {
+   "id": "yt:0pEpwdSfOas",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0pEpwdSfOas",
+   "video_id": "0pEpwdSfOas",
+   "author": "Aiming4Gaming",
+   "published_at": "2026-11-29T21:17:08Z",
+   "title_original": "7 Secrets GTA 6 Does NOT Tell You!",
+   "popularity": 3077,
+   "thumbnail": "https://i.ytimg.com/vi/0pEpwdSfOas/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Siete mecánicas poco conocidas",
+   "resumen": "Lista de mecánicas ocultas: recuperar armas legendarias caídas, misiones secretas por Snapmatic, cambiar diseño de armas, lanchas más rápidas y Sea Sharks, mantener el motor encendido, piloto automático de lancha y cambiar de ropa para evitar reconocimiento policial.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Sete mecânicas pouco conhecidas",
+    "resumen": "Lista de mecânicas ocultas: recuperar armas lendárias caídas, missões secretas pelo Snapmatic, mudar o design das armas, lanchas mais rápidas e Sea Sharks, manter o motor ligado, piloto automático de lancha e trocar de roupa para evitar o reconhecimento policial.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f99b27736a"
+   },
+   "en": {
+    "titulo": "Seven Lesser-Known Mechanics",
+    "resumen": "A list of hidden mechanics: recovering dropped legendary weapons, secret Snapmatic missions, changing weapon designs, faster boats and Sea Sharks, keeping the engine running, boat autopilot, and changing clothes to avoid police recognition.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f99b27736a"
+   },
+   "slug": "siete-mecanicas-poco-conocidas-b4c45"
+  },
+  {
+   "id": "yt:U-_xJamRv64",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=U-_xJamRv64",
+   "video_id": "U-_xJamRv64",
+   "author": "Arekkz Gaming",
+   "published_at": "2026-11-29T21:00:23Z",
+   "title_original": "GTA 6 - How to Get a FREE Supercar & Secret Garage! (All 1010 Car Mural Locations)",
+   "popularity": 23273,
+   "thumbnail": "https://i.ytimg.com/vi/U-_xJamRv64/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Grotti 1010 Cheetah gratis y garaje secreto",
+   "resumen": "Completando el desafío de los murales del 1010 en Vice City se desbloquea el Grotti 1010 Cheetah y un garaje secreto con armero. La guía cubre la misión del Snapmatic y los 5 murales.",
+   "zona": "Vice City",
+   "como_conseguirlo": "Iniciar la misión secreta del Snapmatic, fotografiar correctamente los 5 murales del 1010 repartidos por Vice City (el 5/5 está en un tren pintado) y reclamar la recompensa, que incluye el auto y el garaje.",
+   "spoiler": true,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=059Yvvdcc1s",
+     "video_id": "059Yvvdcc1s",
+     "author": "SNIR",
+     "popularity": 5685,
+     "published_at": "2026-11-27T17:00:29Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=dN2IB_Xll_U",
+     "video_id": "dN2IB_Xll_U",
+     "author": "Caspahz",
+     "popularity": 4483,
+     "published_at": "2026-11-23T07:50:58Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El Grotti 1010 Cheetah es un auto personalizado que se consigue gratis al completar el desafío de los murales del 1010, que se activa con una misión secreta del Snapmatic.\n\nLos cinco murales del 1010 están repartidos por Vice City, y el quinto está en un tren pintado. Hay que fotografiarlos correctamente para completar el desafío.\n\nAl terminar, la recompensa incluye el auto y un garaje secreto con armero.",
+   "pasos": [
+    "Iniciar la misión secreta del Snapmatic",
+    "Fotografiar correctamente los 5 murales del 1010 repartidos por Vice City (el 5/5 está en un tren pintado)",
+    "Reclamar la recompensa, que incluye el Grotti 1010 Cheetah y el garaje"
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Grotti 1010 Cheetah grátis e garagem secreta",
+    "resumen": "Ao completar o desafio dos murais do 1010 em Vice City, desbloqueia-se o Grotti 1010 Cheetah e uma garagem secreta com armeiro. O guia cobre a missão do Snapmatic e os 5 murais.",
+    "detalle": "O Grotti 1010 Cheetah é um carro personalizado que se consegue grátis ao completar o desafio dos murais do 1010, que é ativado por uma missão secreta do Snapmatic.\n\nOs cinco murais do 1010 estão espalhados por Vice City, e o quinto fica em um trem pintado. É preciso fotografá-los corretamente para completar o desafio.\n\nAo terminar, a recompensa inclui o carro e uma garagem secreta com armeiro.",
+    "pasos": [
+     "Iniciar a missão secreta do Snapmatic",
+     "Fotografar corretamente os 5 murais do 1010 espalhados por Vice City (o 5/5 fica em um trem pintado)",
+     "Resgatar a recompensa, que inclui o Grotti 1010 Cheetah e a garagem"
+    ],
+    "src": "3cb869cf67"
+   },
+   "en": {
+    "titulo": "Free Grotti 1010 Cheetah and Secret Garage",
+    "resumen": "Completing the 1010 mural challenge in Vice City unlocks the Grotti 1010 Cheetah and a secret garage with a gunsmith. The guide covers the Snapmatic mission and the 5 murals.",
+    "detalle": "The Grotti 1010 Cheetah is a custom car that you can get for free by completing the 1010 mural challenge, which is triggered by a secret Snapmatic mission.\n\nThe five 1010 murals are spread across Vice City, and the fifth one is on a painted train. You have to photograph them correctly to complete the challenge.\n\nOnce finished, the reward includes the car and a secret garage with a gunsmith.",
+    "pasos": [
+     "Start the secret Snapmatic mission",
+     "Photograph all 5 of the 1010 murals spread across Vice City correctly (the 5/5 is on a painted train)",
+     "Claim the reward, which includes the Grotti 1010 Cheetah and the garage"
+    ],
+    "src": "3cb869cf67"
+   },
+   "slug": "grotti-1010-cheetah-gratis-y-garaje-secreto-7b13f"
+  },
   {
    "id": "yt:oHtysBC1W2Y",
    "source": "youtube",
@@ -52,6 +157,58 @@
    "slug": "muscle-car-abandonado-en-un-granero-5eb8c"
   },
   {
+   "id": "yt:zd85kLl6ar0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
+   "video_id": "zd85kLl6ar0",
+   "author": "GosuNoob",
+   "published_at": "2026-11-29T18:03:52Z",
+   "title_original": "GTA 6 Thrax Locations - How to get Truffade Thrax fastest car - No Flushers Tag Locations",
+   "popularity": 7455,
+   "thumbnail": "https://i.ytimg.com/vi/zd85kLl6ar0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Truffade Thrax",
+   "resumen": "Guía para conseguir el Truffade Thrax, un auto deportivo gratuito, completando la misión No Flushers. Requiere encontrar 10 grafitis de tag y obtener el código de seguridad del garaje.",
+   "zona": "",
+   "como_conseguirlo": "Iniciar la misión No Flushers, encontrar los 10 tags de grafiti, obtener el código de seguridad del garaje y registrar el Thrax.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El Truffade Thrax es un auto deportivo que se consigue gratis completando la misión No Flushers. Según el video, es el auto más rápido del juego.\n\nLa misión requiere encontrar 10 grafitis de tag y obtener el código de seguridad del garaje. Después, el Thrax se puede registrar.",
+   "pasos": [
+    "Iniciar la misión No Flushers",
+    "Encontrar los 10 tags de grafiti",
+    "Obtener el código de seguridad del garaje",
+    "Registrar el Thrax"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Truffade Thrax",
+    "resumen": "Guia para conseguir o Truffade Thrax, um carro esportivo gratuito, completando a missão No Flushers. É preciso encontrar 10 grafites de tag e obter o código de segurança da garagem.",
+    "detalle": "O Truffade Thrax é um carro esportivo que se consegue grátis completando a missão No Flushers. Segundo o vídeo, é o carro mais rápido do jogo.\n\nA missão exige encontrar 10 grafites de tag e obter o código de segurança da garagem. Depois, o Thrax pode ser registrado.",
+    "pasos": [
+     "Iniciar a missão No Flushers",
+     "Encontrar os 10 tags de grafite",
+     "Obter o código de segurança da garagem",
+     "Registrar o Thrax"
+    ],
+    "src": "6a472b334e"
+   },
+   "en": {
+    "titulo": "How to Get the Truffade Thrax",
+    "resumen": "A guide to getting the Truffade Thrax, a free sports car, by completing the No Flushers mission. It requires finding 10 tag graffiti and obtaining the garage security code.",
+    "detalle": "The Truffade Thrax is a sports car you can get for free by completing the No Flushers mission. According to the video, it is the fastest car in the game.\n\nThe mission requires finding 10 tag graffiti and obtaining the garage security code. After that, the Thrax can be registered.",
+    "pasos": [
+     "Start the No Flushers mission",
+     "Find the 10 graffiti tags",
+     "Obtain the garage security code",
+     "Register the Thrax"
+    ],
+    "src": "6a472b334e"
+   },
+   "slug": "como-conseguir-el-truffade-thrax-a82c0"
+  },
+  {
    "id": "yt:mn-mUkaLHnA",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=mn-mUkaLHnA",
@@ -96,6 +253,139 @@
     "src": "5e3f7e23db"
    },
    "slug": "7-autos-secretos-de-la-lista-de-deseos-de-randy-d7842"
+  },
+  {
+   "id": "yt:bQ1UsVzbr9g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=bQ1UsVzbr9g",
+   "video_id": "bQ1UsVzbr9g",
+   "author": "JZ3REP",
+   "published_at": "2026-11-29T17:46:43Z",
+   "title_original": "GTA 6: CONSIGUE LA PRINCIPE BURNISHED ALVINO - UBICACIÓN EXACTA",
+   "popularity": 16878,
+   "thumbnail": "https://i.ytimg.com/vi/bQ1UsVzbr9g/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Príncipe Burnished Alvino: cómo conseguirla",
+   "resumen": "Según la publicación, la Príncipe Burnished Alvino modificada se puede robar sin eliminar guardias y registrarla como vehículo personal por unos $9.000.",
+   "zona": "",
+   "como_conseguirlo": "Robarla sin eliminar a ningún guardia y registrarla como vehículo personal por unos $9.000. La ubicación exacta se muestra en el video, no en el texto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Robar la Príncipe Burnished Alvino modificada sin eliminar a ningún guardia",
+    "Registrarla como vehículo personal por unos $9.000"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Príncipe Burnished Alvino: como conseguir",
+    "resumen": "Segundo a publicação, o Príncipe Burnished Alvino modificado pode ser roubado sem eliminar guardas e registrado como veículo pessoal por cerca de $9.000.",
+    "detalle": "",
+    "pasos": [
+     "Roubar o Príncipe Burnished Alvino modificado sem eliminar nenhum guarda",
+     "Registrá-lo como veículo pessoal por cerca de $9.000"
+    ],
+    "src": "4c986c7238"
+   },
+   "en": {
+    "titulo": "Prince Burnished Alvino: How to Get It",
+    "resumen": "According to the post, the modified Prince Burnished Alvino can be stolen without killing guards and registered as a personal vehicle for about $9,000.",
+    "detalle": "",
+    "pasos": [
+     "Steal the modified Prince Burnished Alvino without killing any guards",
+     "Register it as a personal vehicle for about $9,000"
+    ],
+    "src": "4c986c7238"
+   },
+   "slug": "principe-burnished-alvino-como-conseguirla-500fd"
+  },
+  {
+   "id": "yt:NP02EJWbOn8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
+   "video_id": "NP02EJWbOn8",
+   "author": "Legacy Gaming",
+   "published_at": "2026-11-29T17:43:50Z",
+   "title_original": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
+   "popularity": 13484,
+   "thumbnail": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "10 armas legendarias difíciles de encontrar",
+   "resumen": "Video que recorre 10 armas legendarias poco visibles, como Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 y Kolt & Associates Vatra, con su ubicación y estadísticas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "10 armas lendárias difíceis de encontrar",
+    "resumen": "Vídeo que percorre 10 armas lendárias pouco visíveis, como Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 e Kolt & Associates Vatra, com sua localização e estatísticas.",
+    "detalle": "",
+    "pasos": [],
+    "src": "02b6dfc2b9"
+   },
+   "en": {
+    "titulo": "10 Hard-to-Find Legendary Weapons",
+    "resumen": "A video going through 10 little-seen legendary weapons, such as the Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 and Kolt & Associates Vatra, with their locations and stats.",
+    "detalle": "",
+    "pasos": [],
+    "src": "02b6dfc2b9"
+   },
+   "slug": "10-armas-legendarias-dificiles-de-encontrar-8445a"
+  },
+  {
+   "id": "yt:4rO-olBEVw4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
+   "video_id": "4rO-olBEVw4",
+   "author": "Flasky_GTA_6",
+   "published_at": "2026-11-29T17:10:56Z",
+   "title_original": "How to get the FASTEST car in GTA 6 with NO Tracker (Bugatti) #shorts",
+   "popularity": 2494,
+   "thumbnail": "https://i.ytimg.com/vi/4rO-olBEVw4/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el auto más rápido sin rastreador",
+   "resumen": "Según el video, escaneando los 10 graffitis de tiza en Vice Beach con la app WAiNK It se desbloquea un garaje oculto donde está el Truffade Thrax.",
+   "zona": "Vice Beach",
+   "como_conseguirlo": "Escanear los 10 graffitis de tiza en Vice Beach con la app WAiNK It, desbloquear el garaje oculto y sacar el Truffade Thrax.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Escanear los 10 graffitis de tiza en Vice Beach con la app WAiNK It.",
+    "Desbloquear el garaje oculto que aparece al completar el escaneo.",
+    "Sacar el Truffade Thrax del garaje."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Como conseguir o carro mais rápido sem rastreador",
+    "resumen": "Segundo o vídeo, escaneando os 10 grafites de giz em Vice Beach com o app WAiNK It é desbloqueada uma garagem escondida onde está o Truffade Thrax.",
+    "detalle": "",
+    "pasos": [
+     "Escanear os 10 grafites de giz em Vice Beach com o app WAiNK It.",
+     "Desbloquear a garagem escondida que aparece ao completar o escaneamento.",
+     "Pegar o Truffade Thrax na garagem."
+    ],
+    "src": "9bfdf7b120"
+   },
+   "en": {
+    "titulo": "How to Get the Fastest Car Without a Tracker",
+    "resumen": "According to the video, scanning the 10 chalk graffitis in Vice Beach with the WAiNK It app unlocks a hidden garage where the Truffade Thrax is located.",
+    "detalle": "",
+    "pasos": [
+     "Scan the 10 chalk graffitis in Vice Beach with the WAiNK It app.",
+     "Unlock the hidden garage that appears after completing the scan.",
+     "Take the Truffade Thrax out of the garage."
+    ],
+    "src": "9bfdf7b120"
+   },
+   "slug": "como-conseguir-el-auto-mas-rapido-sin-rastreador-74b0c"
   },
   {
    "id": "yt:HE-FePH7CVc",
@@ -150,6 +440,43 @@
    "slug": "bunker-secreto-del-presidente-en-sharktooth-island-58534"
   },
   {
+   "id": "yt:-z4SyskNdHw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-z4SyskNdHw",
+   "video_id": "-z4SyskNdHw",
+   "author": "DZ",
+   "published_at": "2026-11-29T16:00:35Z",
+   "title_original": "Hidden Locations Luxury Watches in GTA 6 #gta6",
+   "popularity": 9040,
+   "thumbnail": "https://i.ytimg.com/vi/-z4SyskNdHw/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Lugar oculto con relojes de lujo",
+   "resumen": "Según el video, en un punto secreto aparecen gratis dos relojes de lujo: un AP Royal Oak esmeralda y un Rolex Day-Date con diamantes.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Local oculto com relógios de luxo",
+    "resumen": "Segundo o vídeo, em um ponto secreto aparecem de graça dois relógios de luxo: um AP Royal Oak esmeralda e um Rolex Day-Date com diamantes.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4a11d78d66"
+   },
+   "en": {
+    "titulo": "Hidden Spot with Luxury Watches",
+    "resumen": "According to the video, at a secret spot two luxury watches appear for free: an emerald AP Royal Oak and a diamond-set Rolex Day-Date.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4a11d78d66"
+   },
+   "slug": "lugar-oculto-con-relojes-de-lujo-7def5"
+  },
+  {
    "id": "yt:vs0Nxo20Lnk",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=vs0Nxo20Lnk",
@@ -185,6 +512,58 @@
     "src": "d976c69f59"
    },
    "slug": "16-vehiculos-ocultos-en-gta-6-d252f"
+  },
+  {
+   "id": "yt:W546cqClmfc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=W546cqClmfc",
+   "video_id": "W546cqClmfc",
+   "author": "Vice City @ 6",
+   "published_at": "2026-11-29T15:35:38Z",
+   "title_original": "GTA 6 Best Money Method, Chapter 5: Follow the Truck to a $144,000 Vault",
+   "popularity": 2705,
+   "thumbnail": "https://i.ytimg.com/vi/W546cqClmfc/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo al camión blindado con dinero marcado",
+   "resumen": "Tras completar la misión opcional de Yasmani al final del capítulo 4, se puede seguir al camión blindado hasta un banco y entrar a la bóveda detrás del guardia. El dinero son billetes marcados que solo se pueden vender con el Dye Pack Jammer.",
+   "zona": "Café Orquídea y banco principal",
+   "como_conseguirlo": "Completar la misión opcional de Yasmani 'That's Where The Money Is' al final del capítulo 4, esperar en el Café Orquídea a la camioneta de seguridad, seguirla hasta el banco, entrar a la bóveda detrás del guardia y robarla. Conseguir antes el Dye Pack Jammer (Credit Check, capítulo 3) para vender el dinero marcado.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un método de dinero que se activa en el capítulo 5. El botín sale de un camión blindado que se puede seguir hasta un banco, donde el guardia lleva el dinero a la bóveda, que queda abierta por un rato.\n\nEl efecto es que el dinero son billetes marcados. Los compradores comunes no los compran hasta que se consiga el Dye Pack Jammer, que se obtiene con Credit Check en el capítulo 3. Según la descripción, Yasmani es quien paga más por ese dinero.\n\nAl robar la bóveda aparecen cuatro estrellas de búsqueda desde el primer momento.",
+   "pasos": [
+    "Completar la misión opcional de Yasmani \"That's Where The Money Is\" al final del capítulo 4.",
+    "Esperar en el Café Orquídea a que llegue la camioneta de seguridad.",
+    "Seguir al camión blindado hasta el banco y entrar a la bóveda detrás del guardia.",
+    "Robar el dinero marcado y venderlo con el Dye Pack Jammer (conseguido con Credit Check, capítulo 3)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubo ao carro-forte com dinheiro marcado",
+    "resumen": "Depois de completar a missão opcional do Yasmani no final do capítulo 4, dá para seguir o carro-forte até um banco e entrar no cofre atrás do guarda. O dinheiro são notas marcadas que só podem ser vendidas com o Dye Pack Jammer.",
+    "detalle": "É um método de dinheiro que é ativado no capítulo 5. O saque sai de um carro-forte que pode ser seguido até um banco, onde o guarda leva o dinheiro para o cofre, que fica aberto por um tempo.\n\nO efeito é que o dinheiro são notas marcadas. Os compradores comuns não compram até que se consiga o Dye Pack Jammer, que é obtido com Credit Check no capítulo 3. Segundo a descrição, o Yasmani é quem paga mais por esse dinheiro.\n\nAo roubar o cofre, aparecem quatro estrelas de busca desde o primeiro momento.",
+    "pasos": [
+     "Completar a missão opcional do Yasmani \"That's Where The Money Is\" no final do capítulo 4.",
+     "Esperar no Café Orquídea até que chegue a van de segurança.",
+     "Seguir o carro-forte até o banco e entrar no cofre atrás do guarda.",
+     "Roubar o dinheiro marcado e vendê-lo com o Dye Pack Jammer (conseguido com Credit Check, capítulo 3)."
+    ],
+    "src": "fded2c6687"
+   },
+   "en": {
+    "titulo": "Armored Truck Heist with Marked Money",
+    "resumen": "After completing Yasmani's optional mission at the end of Chapter 4, you can follow the armored truck to a bank and enter the vault behind the guard. The money is marked bills that can only be sold with the Dye Pack Jammer.",
+    "detalle": "This is a money method that becomes available in Chapter 5. The loot comes from an armored truck that can be followed to a bank, where the guard takes the money to the vault, which stays open for a while.\n\nThe effect is that the money is marked bills. Regular buyers won't purchase them until you get the Dye Pack Jammer, which is obtained with Credit Check in Chapter 3. According to the description, Yasmani is the one who pays the most for this money.\n\nWhen you rob the vault, four wanted stars appear right away.",
+    "pasos": [
+     "Complete Yasmani's optional mission \"That's Where The Money Is\" at the end of Chapter 4.",
+     "Wait at Café Orquídea for the security van to arrive.",
+     "Follow the armored truck to the bank and enter the vault behind the guard.",
+     "Steal the marked money and sell it with the Dye Pack Jammer (obtained with Credit Check, Chapter 3)."
+    ],
+    "src": "fded2c6687"
+   },
+   "slug": "robo-al-camion-blindado-con-dinero-marcado-65d18"
   },
   {
    "id": "yt:4LyjEBNjVD8",
@@ -310,6 +689,55 @@
    "slug": "cinco-controles-secretos-poco-conocidos-7763a"
   },
   {
+   "id": "yt:rGxYWzx0xLY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=rGxYWzx0xLY",
+   "video_id": "rGxYWzx0xLY",
+   "author": "Caffeine15",
+   "published_at": "2026-11-29T11:49:50Z",
+   "title_original": "¡Música secreta de GTA 4 y Vice City en GTA 6! 😲🎹 #gta6 #easteregg",
+   "popularity": 6117,
+   "thumbnail": "https://i.ytimg.com/vi/rGxYWzx0xLY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Música secreta de GTA 4 y Vice City",
+   "resumen": "En un estudio de grabación secreto de Leonida hay un teclado que, en modo demo, reproduce temas de GTA 4 y Vice City y también la melodía de un camión de helados.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Ir al estudio de grabación secreto en Leonida, interactuar con el teclado y activar la función demo.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En un estudio de grabación secreto de Leonida hay un teclado que, al activar su función demo, reproduce temas de GTA 4 y Vice City.\n\nTambién suena la melodía de un camión de helados, como un guiño de nostalgia para los jugadores veteranos.",
+   "pasos": [
+    "Ir al estudio de grabación secreto en Leonida",
+    "Interactuar con el teclado",
+    "Activar la función demo"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Música secreta de GTA 4 e Vice City",
+    "resumen": "Em um estúdio de gravação secreto em Leonida há um teclado que, no modo demo, toca músicas de GTA 4 e Vice City e também a melodia de um caminhão de sorvete.",
+    "detalle": "Em um estúdio de gravação secreto em Leonida há um teclado que, ao ativar sua função demo, toca músicas de GTA 4 e Vice City.\n\nTambém toca a melodia de um caminhão de sorvete, como uma piscadela de nostalgia para os jogadores veteranos.",
+    "pasos": [
+     "Ir ao estúdio de gravação secreto em Leonida",
+     "Interagir com o teclado",
+     "Ativar a função demo"
+    ],
+    "src": "325c77d1f8"
+   },
+   "en": {
+    "titulo": "Secret GTA 4 and Vice City Music",
+    "resumen": "In a secret Leonida recording studio there is a keyboard that, in demo mode, plays GTA 4 and Vice City tracks and also the melody of an ice cream truck.",
+    "detalle": "In a secret Leonida recording studio there is a keyboard that, when you activate its demo function, plays GTA 4 and Vice City tracks.\n\nThe melody of an ice cream truck also plays, as a nostalgic nod for veteran players.",
+    "pasos": [
+     "Go to the secret recording studio in Leonida",
+     "Interact with the keyboard",
+     "Activate the demo function"
+    ],
+    "src": "325c77d1f8"
+   },
+   "slug": "musica-secreta-de-gta-4-y-vice-city-f00c5"
+  },
+  {
    "id": "yt:_XKGlISG-oY",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=_XKGlISG-oY",
@@ -418,6 +846,69 @@
    "slug": "coupe-64-oculto-en-un-contenedor-scoop-3d9b2"
   },
   {
+   "id": "yt:oMnpQFPSr8M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=oMnpQFPSr8M",
+   "video_id": "oMnpQFPSr8M",
+   "author": "Gamified",
+   "published_at": "2026-11-29T08:00:25Z",
+   "title_original": "How to Get the Truffade Thrax (Bugatti) in GTA 6 for Free",
+   "popularity": 15559,
+   "thumbnail": "https://i.ytimg.com/vi/oMnpQFPSr8M/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Truffade Thrax gratis",
+   "resumen": "El Truffade Thrax (un Bugatti) aparece sobre un trailer de auto en un descampado al sur de Boone Speedway, en Hamlet. Para obtenerlo hay que subirse al vehículo y bajarlo de las rampas; si el trailer está vacío, se guarda, se sale y se vuelve a cargar hasta que aparezca.",
+   "zona": "Boone Speedway, Hamlet",
+   "como_conseguirlo": "Ir por Mayhaw Street pasando la tienda Used Auto Parts, subirse al auto del trailer en el descampado al sur de Boone Speedway y retrocederlo para bajarlo de las rampas. Si no aparece, guardar, salir y volver a cargar.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=0Q1jxBZCgTA",
+     "video_id": "0Q1jxBZCgTA",
+     "author": "Anubis_RD",
+     "popularity": 3567,
+     "published_at": "2026-11-23T20:30:06Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El Truffade Thrax (un Bugatti) aparece sobre un trailer de auto en un descampado al sur de Boone Speedway, en Hamlet. Para obtenerlo gratis hay que subirse al vehículo y bajarlo de las rampas.\n\nSi el trailer aparece vacío, la descripción indica guardar la partida, salir del juego y volver a cargarla hasta que el auto aparezca.",
+   "pasos": [
+    "Ir por Mayhaw Street pasando la tienda Used Auto Parts",
+    "Subirse al auto del trailer en el descampado al sur de Boone Speedway",
+    "Retrocederlo para bajarlo de las rampas",
+    "Si no aparece, guardar, salir y volver a cargar hasta que aparezca"
+   ],
+   "region": "Hamlet",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Como conseguir o Truffade Thrax grátis",
+    "resumen": "O Truffade Thrax (um Bugatti) aparece sobre um reboque de carro em um terreno baldio ao sul do Boone Speedway, em Hamlet. Para obtê-lo, é preciso subir no veículo e descê-lo das rampas; se o reboque estiver vazio, salva-se o jogo, sai-se e carrega-se novamente até que ele apareça.",
+    "detalle": "O Truffade Thrax (um Bugatti) aparece sobre um reboque de carro em um terreno baldio ao sul do Boone Speedway, em Hamlet. Para obtê-lo grátis, é preciso subir no veículo e descê-lo das rampas.\n\nSe o reboque aparecer vazio, a descrição indica salvar o jogo, sair e carregá-lo novamente até que o carro apareça.",
+    "pasos": [
+     "Ir pela Mayhaw Street, passando pela loja Used Auto Parts",
+     "Subir no carro do reboque no terreno baldio ao sul do Boone Speedway",
+     "Dar ré para descê-lo das rampas",
+     "Se não aparecer, salvar, sair e carregar novamente até que apareça"
+    ],
+    "src": "7561d6b46f"
+   },
+   "en": {
+    "titulo": "How to Get the Truffade Thrax for Free",
+    "resumen": "The Truffade Thrax (a Bugatti) appears on a car trailer in a clearing south of Boone Speedway, in Hamlet. To get it, you have to get in the vehicle and drive it off the ramps; if the trailer is empty, save, quit and reload until it appears.",
+    "detalle": "The Truffade Thrax (a Bugatti) appears on a car trailer in a clearing south of Boone Speedway, in Hamlet. To get it for free, you have to get in the vehicle and drive it off the ramps.\n\nIf the trailer appears empty, the description says to save the game, quit and reload it until the car appears.",
+    "pasos": [
+     "Head down Mayhaw Street past the Used Auto Parts shop",
+     "Get in the car on the trailer in the clearing south of Boone Speedway",
+     "Reverse it to drive it off the ramps",
+     "If it doesn't appear, save, quit and reload until it shows up"
+    ],
+    "src": "7561d6b46f"
+   },
+   "slug": "como-conseguir-el-truffade-thrax-gratis-e7f4a"
+  },
+  {
    "id": "yt:FVACSiLHLpE",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=FVACSiLHLpE",
@@ -492,6 +983,55 @@
    "slug": "cambiar-de-ropa-en-cualquier-lugar-para-perder-a-la-policia-a24c6"
   },
   {
+   "id": "yt:hlqUWWlCg9Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=hlqUWWlCg9Q",
+   "video_id": "hlqUWWlCg9Q",
+   "author": "Dynasty",
+   "published_at": "2026-11-29T05:44:48Z",
+   "title_original": "GTA 6 Easter Eggs & Secrets – UFO Hunter Discovers a CRASHED SATELLITE! (Random Encounter)",
+   "popularity": 2852,
+   "thumbnail": "https://i.ytimg.com/vi/hlqUWWlCg9Q/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Satélite caído y el encuentro con Bud",
+   "resumen": "Continuación del encuentro OVNI en la Spaceship House: en Leonida, Bud y el jugador ven caer un satélite en llamas y pueden investigar el cráter, con dos desenlaces posibles.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Reencontrarse con Bud en otra ubicación de Leonida y seguirlo hasta el sitio del impacto del satélite. La ubicación exacta no está en el texto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es la continuación del encuentro OVNI en la Spaceship House. En Leonida, el jugador vuelve a encontrarse con Bud en otro lugar y los dos ven caer un satélite en llamas desde el cielo.\n\nDespués siguen el humo hasta el sitio del impacto, donde Bud intenta interactuar con los restos, convencido de que son tecnología extraterrestre. Según el video, el encuentro tiene dos desenlaces posibles: Bud sobrevive a la descarga eléctrica o muere al intentar hacer contacto.\n\nEl video muestra el lugar del choque y lo explora en gameplay crudo, pero la ubicación exacta del satélite no figura en los datos.",
+   "pasos": [
+    "Reencontrarse con Bud en otra ubicación de Leonida.",
+    "Seguir a Bud hasta el sitio del impacto del satélite, siguiendo el humo.",
+    "Interactuar con los restos del satélite para ver los desenlaces posibles (la ubicación exacta no está en los datos)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Satélite caído e o encontro com Bud",
+    "resumen": "Continuação do encontro OVNI na Spaceship House: em Leonida, Bud e o jogador veem um satélite em chamas cair e podem investigar a cratera, com dois desfechos possíveis.",
+    "detalle": "É a continuação do encontro OVNI na Spaceship House. Em Leonida, o jogador volta a encontrar Bud em outro lugar e os dois veem um satélite em chamas cair do céu.\n\nDepois seguem a fumaça até o local do impacto, onde Bud tenta interagir com os destroços, convencido de que são tecnologia extraterrestre. Segundo o vídeo, o encontro tem dois desfechos possíveis: Bud sobrevive à descarga elétrica ou morre ao tentar fazer contato.\n\nO vídeo mostra o local da queda e o explora em gameplay bruto, mas a localização exata do satélite não consta nos dados.",
+    "pasos": [
+     "Reencontrar Bud em outro local de Leonida.",
+     "Seguir Bud até o local do impacto do satélite, seguindo a fumaça.",
+     "Interagir com os destroços do satélite para ver os desfechos possíveis (a localização exata não consta nos dados)."
+    ],
+    "src": "24c3d999d9"
+   },
+   "en": {
+    "titulo": "Fallen Satellite and the Encounter with Bud",
+    "resumen": "Continuation of the UFO encounter at the Spaceship House: in Leonida, Bud and the player watch a burning satellite fall and can investigate the crater, with two possible outcomes.",
+    "detalle": "This is the continuation of the UFO encounter at the Spaceship House. In Leonida, the player meets Bud again somewhere else and the two watch a burning satellite fall from the sky.\n\nThey then follow the smoke to the impact site, where Bud tries to interact with the wreckage, convinced it is alien technology. According to the video, the encounter has two possible outcomes: Bud survives the electric discharge or dies trying to make contact.\n\nThe video shows the crash site and explores it in raw gameplay, but the satellite's exact location is not included in the data.",
+    "pasos": [
+     "Meet Bud again at another location in Leonida.",
+     "Follow Bud to the satellite impact site, following the smoke.",
+     "Interact with the satellite wreckage to see the possible outcomes (the exact location is not in the data)."
+    ],
+    "src": "24c3d999d9"
+   },
+   "slug": "satelite-caido-y-el-encuentro-con-bud-9b21f"
+  },
+  {
    "id": "yt:qcE3xgEszyc",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=qcE3xgEszyc",
@@ -539,6 +1079,80 @@
     "src": "59dd51263f"
    },
    "slug": "escape-del-bunker-secreto-para-perder-las-6-estrellas-9aa94"
+  },
+  {
+   "id": "yt:lxpRsa6HjUA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=lxpRsa6HjUA",
+   "video_id": "lxpRsa6HjUA",
+   "author": "BiggySweats",
+   "published_at": "2026-11-29T05:26:32Z",
+   "title_original": "GTA 6: The 8 BEST CARS And What They REALLY Cost",
+   "popularity": 35687,
+   "thumbnail": "https://i.ytimg.com/vi/lxpRsa6HjUA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Los 8 mejores autos y sus costos reales",
+   "resumen": "Repaso de ocho vehículos destacados, como el Thrax, el Caracara, el Growler gratis de Vanessa y el Toros quemado, con costos de registro y utilidad. Se indica que todos se consiguen hasta el capítulo 3.",
+   "zona": "",
+   "como_conseguirlo": "Ver el video para la ubicación de cada vehículo. Varios se obtienen en el capítulo 3 o antes.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video repasa ocho vehículos destacados del juego, como el Thrax, el Caracara, el Emerus, el Schafter, el Growler gratis de Vanessa, el Gauntlet, el Shifter y el Toros quemado. Se analizan sus costos reales de registro, utilidad y puntos fuertes.\n\nSegún la descripción, todos se consiguen hasta el capítulo 3, incluido un auto deportivo gratis que viene con su propio garaje.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Os 8 melhores carros e seus custos reais",
+    "resumen": "Resumo de oito veículos destacados, como o Thrax, o Caracara, o Growler grátis da Vanessa e o Toros queimado, com custos de registro e utilidade. Indica-se que todos podem ser obtidos até o capítulo 3.",
+    "detalle": "O vídeo repassa oito veículos destacados do jogo, como o Thrax, o Caracara, o Emerus, o Schafter, o Growler grátis da Vanessa, o Gauntlet, o Shifter e o Toros queimado. São analisados seus custos reais de registro, utilidade e pontos fortes.\n\nSegundo a descrição, todos podem ser obtidos até o capítulo 3, incluindo um carro esportivo grátis que vem com sua própria garagem.",
+    "pasos": [],
+    "src": "025d881a13"
+   },
+   "en": {
+    "titulo": "The 8 Best Cars and Their Real Costs",
+    "resumen": "A rundown of eight standout vehicles, including the Thrax, the Caracara, Vanessa's free Growler and the burned Toros, with registration and utility costs. It's noted that all of them can be obtained by Chapter 3.",
+    "detalle": "The video goes over eight standout vehicles in the game, including the Thrax, the Caracara, the Emerus, the Schafter, Vanessa's free Growler, the Gauntlet, the Shifter and the burned Toros. It analyzes their real registration costs, utility and strong points.\n\nAccording to the description, all of them can be obtained by Chapter 3, including a free sports car that comes with its own garage.",
+    "pasos": [],
+    "src": "025d881a13"
+   },
+   "slug": "los-8-mejores-autos-y-sus-costos-reales-304df"
+  },
+  {
+   "id": "yt:O4SFaowmZQ8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=O4SFaowmZQ8",
+   "video_id": "O4SFaowmZQ8",
+   "author": "FlayHQ",
+   "published_at": "2026-11-29T05:25:55Z",
+   "title_original": "Get INSANELY RICH FAST in GTA 6 With 3 SECRET Loot Spots!",
+   "popularity": 2514,
+   "thumbnail": "https://i.ytimg.com/vi/O4SFaowmZQ8/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Tres lugares secretos con botín",
+   "resumen": "Anuncia tres lugares secretos con botín de unos 130.000 dólares, armas legendarias y un auto raro. La publicación no detalla los pasos concretos dentro del texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três locais secretos com saque",
+    "resumen": "Anuncia três locais secretos com saque de cerca de 130.000 dólares, armas lendárias e um carro raro. A publicação não detalha os passos concretos no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "03c611cd4f"
+   },
+   "en": {
+    "titulo": "Three Secret Loot Locations",
+    "resumen": "Announces three secret loot locations worth about $130,000, legendary weapons, and a rare car. The post does not detail the specific steps within the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "03c611cd4f"
+   },
+   "slug": "tres-lugares-secretos-con-botin-88b84"
   },
   {
    "id": "yt:2bOGKT18nxw",
@@ -1514,7 +2128,7 @@
     "src": "a377cd16d7"
    },
    "slug": "reloj-kaleidoscope-gratis-en-casanova-island-6e82c",
-   "macro": "Vice Beach"
+   "macro": ""
   },
   {
    "id": "yt:fbhsmbs8Y38",
@@ -3118,6 +3732,14 @@
      "author": "THE Patman Studios",
      "popularity": 11087,
      "published_at": "2026-11-29T01:41:43Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=w5ADSMoiEJI",
+     "video_id": "w5ADSMoiEJI",
+     "author": "Nachitto",
+     "popularity": 3046,
+     "published_at": "2026-11-29T19:26:19Z"
     }
    ],
    "enriched": true,
@@ -3228,62 +3850,6 @@
     "src": "a2c6f5a1b0"
    },
    "slug": "glitch-para-jugar-con-lucia-sin-pantalon-en-modo-libre-36d33"
-  },
-  {
-   "id": "yt:059Yvvdcc1s",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=059Yvvdcc1s",
-   "video_id": "059Yvvdcc1s",
-   "author": "SNIR",
-   "published_at": "2026-11-27T17:00:29Z",
-   "title_original": "99 % des joueurs de GTA 6 ont Raté ça ! (Ferrari MANQUABLE, Secret Vice City PS2, Radios SECRÈTES)",
-   "popularity": 5685,
-   "thumbnail": "https://i.ytimg.com/vi/059Yvvdcc1s/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ferrari secreta Grotti Cheetah 1010",
-   "resumen": "Una Ferrari secreta (Grotti Cheetah 1010) que se desbloquea resolviendo el enigma de las frescos 1010 en el garaje secreto de Saltor Towing. Es gratis y se puede perder si no se consigue en el capítulo 3.",
-   "zona": "Saltor Towing",
-   "como_conseguirlo": "Resolver el enigma de las frescos 1010 y entrar al garaje secreto de Saltor Towing durante el capítulo 3.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=dN2IB_Xll_U",
-     "video_id": "dN2IB_Xll_U",
-     "author": "Caspahz",
-     "popularity": 4483,
-     "published_at": "2026-11-23T07:50:58Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "La Ferrari secreta Grotti Cheetah 1010 se desbloquea resolviendo el enigma de los frescos 1010 y entrando al garaje secreto de Saltor Towing. Es gratuita.\n\nSegún los datos, se puede perder si no se consigue durante el capítulo 3.",
-   "pasos": [
-    "Resolver el enigma de los frescos 1010.",
-    "Entrar al garaje secreto de Saltor Towing durante el capítulo 3."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Ferrari secreta Grotti Cheetah 1010",
-    "resumen": "Uma Ferrari secreta (Grotti Cheetah 1010) que é desbloqueada ao resolver o enigma dos afrescos 1010 na garagem secreta da Saltor Towing. É grátis e pode ser perdida se não for conseguida no capítulo 3.",
-    "detalle": "A Ferrari secreta Grotti Cheetah 1010 é desbloqueada ao resolver o enigma dos afrescos 1010 e entrar na garagem secreta da Saltor Towing. É gratuita.\n\nSegundo as informações, ela pode ser perdida se não for conseguida durante o capítulo 3.",
-    "pasos": [
-     "Resolver o enigma dos afrescos 1010.",
-     "Entrar na garagem secreta da Saltor Towing durante o capítulo 3."
-    ],
-    "src": "52a5852c24"
-   },
-   "en": {
-    "titulo": "Secret Grotti Cheetah 1010 Ferrari",
-    "resumen": "A secret Ferrari (Grotti Cheetah 1010) that is unlocked by solving the 1010 fresco puzzle in the secret garage at Saltor Towing. It is free and can be lost if not obtained in Chapter 3.",
-    "detalle": "The secret Ferrari Grotti Cheetah 1010 is unlocked by solving the 1010 fresco puzzle and entering the secret garage at Saltor Towing. It is free.\n\nAccording to the details, it can be lost if not obtained during Chapter 3.",
-    "pasos": [
-     "Solve the 1010 fresco puzzle.",
-     "Enter the secret garage at Saltor Towing during Chapter 3."
-    ],
-    "src": "52a5852c24"
-   },
-   "slug": "ferrari-secreta-grotti-cheetah-1010-3a01f"
   },
   {
    "id": "yt:sDiKez7e8a0",
@@ -4218,6 +4784,14 @@
      "author": "Dynasty",
      "popularity": 6683,
      "published_at": "2026-11-29T10:35:33Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=iN0EfMWU7zY",
+     "video_id": "iN0EfMWU7zY",
+     "author": "Pixel Evidence",
+     "popularity": 5103,
+     "published_at": "2026-11-29T13:30:23Z"
     },
     {
      "source": "youtube",
@@ -7641,6 +8215,14 @@
     },
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ct5Y0yLlZHA",
+     "video_id": "Ct5Y0yLlZHA",
+     "author": "Reinforced Gaming",
+     "popularity": 6377,
+     "published_at": "2026-11-29T03:34:15Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=47Mdfl4ziow",
      "video_id": "47Mdfl4ziow",
      "author": "Pixel Intel",
@@ -8697,6 +9279,14 @@
      "author": "Avxry",
      "popularity": 18183,
      "published_at": "2026-11-24T04:55:00Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=EwogJe8XPdA",
+     "video_id": "EwogJe8XPdA",
+     "author": "Tristan",
+     "popularity": 7391,
+     "published_at": "2026-11-29T16:00:00Z"
     },
     {
      "source": "youtube",
@@ -9997,58 +10587,6 @@
     "detalle": "",
     "pasos": [],
     "src": "d8b66785b5"
-   }
-  },
-  {
-   "id": "yt:0Q1jxBZCgTA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0Q1jxBZCgTA",
-   "video_id": "0Q1jxBZCgTA",
-   "author": "Anubis_RD",
-   "published_at": "2026-11-23T20:30:06Z",
-   "title_original": "GTA 6: STEAL THIS RARE BUGATTI DIVO FOR FREE! (SECRET LOCATION) #gta6 #viralshrotvideo #shortsvideo",
-   "popularity": 3567,
-   "thumbnail": "https://i.ytimg.com/vi/0Q1jxBZCgTA/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Truffade Thrax en un transportador en Hamlet",
-   "resumen": "El Truffade Thrax aparece en un transportador de vehículos cerca de Boone Speedway, en Hamlet, y se puede robar sin completar una misión difícil. Esa versión trae un rastreador avanzado que hay que desbloquear antes de registrarlo como vehículo personal.",
-   "zona": "Hamlet, cerca de Boone Speedway",
-   "como_conseguirlo": "Ir al transportador de vehículos cerca de Boone Speedway en Hamlet, robar el Truffade Thrax y manejarlo. Para registrarlo como vehículo personal hay que desbloquear antes el servicio requerido por el rastreador avanzado.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El Truffade Thrax, inspirado en el Bugatti Divo, aparece en un transportador de vehículos cerca de Boone Speedway, en Hamlet. Según el video, no hace falta completar una misión difícil para llegar a él.\n\nEsta versión trae un rastreador avanzado. Para registrarla como vehículo personal hay que desbloquear antes el servicio que requiere ese rastreador.",
-   "pasos": [
-    "Ir al transportador de vehículos cerca de Boone Speedway, en Hamlet.",
-    "Robar el Truffade Thrax y manejarlo.",
-    "Desbloquear el servicio requerido por el rastreador avanzado.",
-    "Registrar el Truffade Thrax como vehículo personal."
-   ],
-   "region": "",
-   "slug": "truffade-thrax-en-un-transportador-en-hamlet-a0948",
-   "pt": {
-    "titulo": "Truffade Thrax em um cegonha em Hamlet",
-    "resumen": "O Truffade Thrax aparece em um caminhão transportador de veículos perto do Boone Speedway, em Hamlet, e pode ser roubado sem completar uma missão difícil. Essa versão traz um rastreador avançado que precisa ser desbloqueado antes de registrar o carro como veículo pessoal.",
-    "detalle": "O Truffade Thrax, inspirado no Bugatti Divo, aparece em um caminhão transportador de veículos perto do Boone Speedway, em Hamlet. Segundo o vídeo, não é preciso completar uma missão difícil para chegar até ele.\n\nEssa versão traz um rastreador avançado. Para registrá-lo como veículo pessoal, é preciso desbloquear antes o serviço que exige esse rastreador.",
-    "pasos": [
-     "Ir ao caminhão transportador de veículos perto do Boone Speedway, em Hamlet.",
-     "Roubar o Truffade Thrax e dirigi-lo.",
-     "Desbloquear o serviço exigido pelo rastreador avançado.",
-     "Registrar o Truffade Thrax como veículo pessoal."
-    ],
-    "src": "c399f9d613"
-   },
-   "en": {
-    "titulo": "Truffade Thrax on a Car Carrier in Hamlet",
-    "resumen": "The Truffade Thrax appears on a car carrier near Boone Speedway in Hamlet and can be stolen without completing a difficult mission. This version comes with an advanced tracker that must be unlocked before registering it as a personal vehicle.",
-    "detalle": "The Truffade Thrax, inspired by the Bugatti Divo, appears on a car carrier near Boone Speedway in Hamlet. According to the video, you don't need to complete a difficult mission to reach it.\n\nThis version comes with an advanced tracker. To register it as a personal vehicle, you first have to unlock the service that requires that tracker.",
-    "pasos": [
-     "Go to the car carrier near Boone Speedway in Hamlet.",
-     "Steal the Truffade Thrax and drive it.",
-     "Unlock the service required by the advanced tracker.",
-     "Register the Truffade Thrax as a personal vehicle."
-    ],
-    "src": "c399f9d613"
    }
   },
   {
@@ -11682,6 +12220,14 @@
      "author": "ConCon",
      "popularity": 33289,
      "published_at": "2026-11-24T16:15:10Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Pg_koW8jmdw",
+     "video_id": "Pg_koW8jmdw",
+     "author": "Maka91Productions",
+     "popularity": 17924,
+     "published_at": "2026-11-29T20:07:50Z"
     }
    ],
    "en": {
