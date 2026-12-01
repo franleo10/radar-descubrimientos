@@ -1,7 +1,462 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-11-30T15:25:48Z",
+ "updated_at": "2026-12-01T06:53:40Z",
  "entries": [
+  {
+   "id": "yt:_-Dt4DXmzmQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_-Dt4DXmzmQ",
+   "video_id": "_-Dt4DXmzmQ",
+   "author": "Incitable",
+   "published_at": "2026-12-01T02:44:49Z",
+   "title_original": "HIDDEN Mercedes AMG Location in GTA 6! 🔥📍",
+   "popularity": 2359,
+   "thumbnail": "https://i.ytimg.com/vi/_-Dt4DXmzmQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Mercedes-AMG oculto en Vice Beach",
+   "resumen": "Un AMG modificado escondido en Vice Beach, con nitro y kit de carrocería, que se puede registrar por $12.000 sin rastreador. Se abre el contenedor amarillo con una cortadora.",
+   "zona": "Vice Beach",
+   "como_conseguirlo": "Ir a Vice Beach, usar la herramienta cortadora para abrir el contenedor amarillo y registrar el auto por $12.000.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un Mercedes-AMG modificado escondido en Vice Beach. El auto viene con nitro, un kit de carrocería único y underglow, y no tiene rastreador ni seguridad.\n\nPara quedártelo hay que registrarlo por $12.000.",
+   "pasos": [
+    "Ir a Vice Beach.",
+    "Usar la herramienta cortadora para abrir el contenedor amarillo.",
+    "Registrar el auto por $12.000."
+   ],
+   "region": "Vice Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Mercedes-AMG escondido em Vice Beach",
+    "resumen": "Um AMG modificado escondido em Vice Beach, com nitro e kit de carroceria, que pode ser registrado por $12.000 sem rastreador. O contêiner amarelo é aberto com um cortador.",
+    "detalle": "Há um Mercedes-AMG modificado escondido em Vice Beach. O carro vem com nitro, um kit de carroceria único e underglow, e não tem rastreador nem segurança.\n\nPara ficar com ele, é preciso registrá-lo por $12.000.",
+    "pasos": [
+     "Ir até Vice Beach.",
+     "Usar a ferramenta cortador para abrir o contêiner amarelo.",
+     "Registrar o carro por $12.000."
+    ],
+    "src": "ad225d467a"
+   },
+   "en": {
+    "titulo": "Hidden Mercedes-AMG in Vice Beach",
+    "resumen": "A modified AMG hidden in Vice Beach, with nitro and a body kit, which can be registered for $12,000 with no tracker. The yellow container is opened with a bolt cutter.",
+    "detalle": "There is a modified Mercedes-AMG hidden in Vice Beach. The car comes with nitro, a unique body kit and underglow, and has no tracker or security.\n\nTo keep it, you have to register it for $12,000.",
+    "pasos": [
+     "Go to Vice Beach.",
+     "Use the bolt cutter tool to open the yellow container.",
+     "Register the car for $12,000."
+    ],
+    "src": "ad225d467a"
+   },
+   "slug": "mercedes-amg-oculto-en-vice-beach-8222b"
+  },
+  {
+   "id": "yt:nVkw6F1jPeg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nVkw6F1jPeg",
+   "video_id": "nVkw6F1jPeg",
+   "author": "IGN",
+   "published_at": "2026-12-01T01:00:34Z",
+   "title_original": "GTA 6: Saw Trap Easter Egg – How to Escape and Get a Secret Sniper Rifle",
+   "popularity": 21719,
+   "thumbnail": "https://i.ytimg.com/vi/nVkw6F1jPeg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Trampa tipo Saw en Hyde Island",
+   "resumen": "Easter egg inspirado en Saw en Hyde Island, en el norte del condado de Lummox. Sobrevivir al desafío da un rifle de francotirador único, el FF-50 Island Poacher, y una recompensa en dinero.",
+   "zona": "Hyde Island, norte del condado de Lummox",
+   "como_conseguirlo": "Ubicar la trampa en Hyde Island, sobrevivir al desafío, derrotar al Cazador y reclamar el rifle FF-50 Island Poacher y la recompensa.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es una trampa inspirada en Saw ubicada en Hyde Island, en el norte del condado de Lummox. Según la descripción, hay que sobrevivir al desafío, derrotar al Cazador y reclamar el rifle FF-50 Island Poacher junto con una recompensa en dinero, además de recuperar tus pertenencias antes de escapar de la isla.",
+   "pasos": [
+    "Ubicar la trampa tipo Saw en Hyde Island, en el norte del condado de Lummox",
+    "Sobrevivir al desafío de la trampa",
+    "Buscar armas y suministros en la isla",
+    "Derrotar al Cazador",
+    "Reclamar el rifle FF-50 Island Poacher",
+    "Cobrar la recompensa en dinero",
+    "Recuperar tus pertenencias antes de escapar de la isla"
+   ],
+   "region": "",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Armadilha estilo Jogos Mortais em Hyde Island",
+    "resumen": "Easter egg inspirado em Jogos Mortais em Hyde Island, no norte do condado de Lummox. Sobreviver ao desafio rende um rifle de precisão único, o FF-50 Island Poacher, e uma recompensa em dinheiro.",
+    "detalle": "É uma armadilha inspirada em Jogos Mortais localizada em Hyde Island, no norte do condado de Lummox. Segundo a descrição, é preciso sobreviver ao desafio, derrotar o Caçador e reivindicar o rifle FF-50 Island Poacher junto com uma recompensa em dinheiro, além de recuperar seus pertences antes de escapar da ilha.",
+    "pasos": [
+     "Localizar a armadilha estilo Jogos Mortais em Hyde Island, no norte do condado de Lummox",
+     "Sobreviver ao desafio da armadilha",
+     "Procurar armas e suprimentos na ilha",
+     "Derrotar o Caçador",
+     "Reivindicar o rifle FF-50 Island Poacher",
+     "Coletar a recompensa em dinheiro",
+     "Recuperar seus pertences antes de escapar da ilha"
+    ],
+    "src": "5a23db3a4d"
+   },
+   "en": {
+    "titulo": "Saw-Style Trap on Hyde Island",
+    "resumen": "Saw-inspired easter egg on Hyde Island, in the north of Lummox County. Surviving the challenge rewards a unique sniper rifle, the FF-50 Island Poacher, plus a cash reward.",
+    "detalle": "It's a Saw-inspired trap located on Hyde Island, in the north of Lummox County. According to the description, you have to survive the challenge, defeat the Hunter and claim the FF-50 Island Poacher rifle along with a cash reward, as well as recover your belongings before escaping the island.",
+    "pasos": [
+     "Locate the Saw-style trap on Hyde Island, in the north of Lummox County",
+     "Survive the trap's challenge",
+     "Search the island for weapons and supplies",
+     "Defeat the Hunter",
+     "Claim the FF-50 Island Poacher rifle",
+     "Collect the cash reward",
+     "Recover your belongings before escaping the island"
+    ],
+    "src": "5a23db3a4d"
+   },
+   "slug": "trampa-tipo-saw-en-hyde-island-13bae"
+  },
+  {
+   "id": "yt:sH1ySs2n0io",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sH1ySs2n0io",
+   "video_id": "sH1ySs2n0io",
+   "author": "FrankBaun Gaming",
+   "published_at": "2026-12-01T00:26:05Z",
+   "title_original": "El Arma Legendaria de GTA 6 MÁS ROTA (Cucaracha Extremista) 🤯",
+   "popularity": 3128,
+   "thumbnail": "https://i.ytimg.com/vi/sH1ySs2n0io/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Fusil Cucaracha Extremista en Vicedale",
+   "resumen": "Fusil de asalto legendario 556 Cucaracha Extremista que se encuentra en un garaje de un edificio con helipuerto. Ahí también hay varios chalecos antibalas.",
+   "zona": "Condado de Vicedale",
+   "como_conseguirlo": "Ir al edificio con helipuerto en el Condado de Vicedale y entrar al garaje donde está el arma.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Recorrer el Condado de Vicedale hasta encontrar un edificio con helipuerto",
+    "Entrar al garaje de ese edificio",
+    "Tomar el fusil 556 Cucaracha Extremista y los chalecos antibalas que hay ahí"
+   ],
+   "region": "Condado de Vicedale",
+   "pt": {
+    "titulo": "Fuzil Cucaracha Extremista em Vicedale",
+    "resumen": "Fuzil de assalto lendário 556 Cucaracha Extremista que fica em uma garagem de um prédio com heliponto. Lá também há vários coletes à prova de balas.",
+    "detalle": "",
+    "pasos": [
+     "Percorrer o Condado de Vicedale até encontrar um prédio com heliponto",
+     "Entrar na garagem desse prédio",
+     "Pegar o fuzil 556 Cucaracha Extremista e os coletes à prova de balas que estão lá"
+    ],
+    "src": "fca34fa494"
+   },
+   "en": {
+    "titulo": "Cucaracha Extremista Rifle in Vicedale",
+    "resumen": "Legendary 556 Cucaracha Extremista assault rifle found in the garage of a building with a helipad. Several body armor vests are also there.",
+    "detalle": "",
+    "pasos": [
+     "Drive around Vicedale County until you find a building with a helipad",
+     "Enter the garage of that building",
+     "Take the 556 Cucaracha Extremista rifle and the body armor vests there"
+    ],
+    "src": "fca34fa494"
+   },
+   "slug": "fusil-cucaracha-extremista-en-vicedale-f7157"
+  },
+  {
+   "id": "yt:EtNdzSVdmv4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=EtNdzSVdmv4",
+   "video_id": "EtNdzSVdmv4",
+   "author": "NIXNE",
+   "published_at": "2026-11-30T22:58:22Z",
+   "title_original": "GTA 6 - How to Get The Fastest Car Early!",
+   "popularity": 3175,
+   "thumbnail": "https://i.ytimg.com/vi/EtNdzSVdmv4/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Truffade Thrax azul temprano",
+   "resumen": "Cómo conseguir antes el auto más rápido del juego, un Truffade Thrax azul, siguiendo los grafitis del inodoro azul. La descripción menciona también una misión secreta y un código de garaje en Mariposa Avenue.",
+   "zona": "Vice Beach; Mariposa Avenue",
+   "como_conseguirlo": "Encontrar todos los grafitis de inodoro azul y completar la misión secreta asociada para obtener el Truffade Thrax azul.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Encontrar todos los grafitis de inodoro azul",
+    "Completar la misión secreta asociada",
+    "Obtener el Truffade Thrax azul"
+   ],
+   "region": "Vice Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Truffade Thrax azul mais cedo",
+    "resumen": "Como conseguir antes o carro mais rápido do jogo, um Truffade Thrax azul, seguindo os grafites do vaso sanitário azul. A descrição também menciona uma missão secreta e um código de garagem na Mariposa Avenue.",
+    "detalle": "",
+    "pasos": [
+     "Encontrar todos os grafites de vaso sanitário azul",
+     "Completar a missão secreta associada",
+     "Obter o Truffade Thrax azul"
+    ],
+    "src": "37414a56ba"
+   },
+   "en": {
+    "titulo": "Early Blue Truffade Thrax",
+    "resumen": "How to get the fastest car in the game, a blue Truffade Thrax, early by following the blue toilet graffiti. The description also mentions a secret mission and a garage code on Mariposa Avenue.",
+    "detalle": "",
+    "pasos": [
+     "Find all the blue toilet graffiti",
+     "Complete the associated secret mission",
+     "Obtain the blue Truffade Thrax"
+    ],
+    "src": "37414a56ba"
+   },
+   "slug": "truffade-thrax-azul-temprano-51ec1"
+  },
+  {
+   "id": "yt:gCmnaPvU070",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
+   "video_id": "gCmnaPvU070",
+   "author": "IGN",
+   "published_at": "2026-11-30T21:40:10Z",
+   "title_original": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
+   "popularity": 35205,
+   "thumbnail": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo de cajeros automáticos",
+   "resumen": "Robar cajeros automáticos portátiles da dinero marcado, de unos 6.000 a 10.000 dólares cada uno. Para hacerlo de forma regular conviene desbloquear en el Capítulo 3 el Dye Pack Jammer durante la misión Credit Check, y luego cambiar el dinero marcado con Yasmani.",
+   "zona": "",
+   "como_conseguirlo": "Conseguir una camioneta con cabrestante, robar cajeros portátiles, desbloquear el Dye Pack Jammer en la misión Credit Check (Capítulo 3) y cambiar el dinero marcado con Yasmani.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Robar cajeros automáticos portátiles da dinero marcado, de unos 6.000 a 10.000 dólares cada uno.\n\nPara hacerlo de forma regular conviene desbloquear el Dye Pack Jammer en el Capítulo 3, durante la misión Credit Check. Después, el dinero marcado se cambia por efectivo utilizable con Yasmani.",
+   "pasos": [
+    "Conseguir una camioneta con cabrestante",
+    "Robar cajeros automáticos portátiles",
+    "Desbloquear el Dye Pack Jammer en la misión Credit Check (Capítulo 3)",
+    "Cambiar el dinero marcado con Yasmani"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubo de caixas eletrônicos",
+    "resumen": "Roubar caixas eletrônicos portáteis rende dinheiro marcado, de cerca de 6.000 a 10.000 dólares cada uma. Para fazer isso de forma regular, vale desbloquear o Dye Pack Jammer no Capítulo 3, durante a missão Credit Check, e depois trocar o dinheiro marcado com Yasmani.",
+    "detalle": "Roubar caixas eletrônicos portáteis rende dinheiro marcado, de cerca de 6.000 a 10.000 dólares cada uma.\n\nPara fazer isso de forma regular, vale desbloquear o Dye Pack Jammer no Capítulo 3, durante a missão Credit Check. Depois, o dinheiro marcado é trocado por dinheiro utilizável com Yasmani.",
+    "pasos": [
+     "Conseguir uma caminhonete com guincho",
+     "Roubar caixas eletrônicos portáteis",
+     "Desbloquear o Dye Pack Jammer na missão Credit Check (Capítulo 3)",
+     "Trocar o dinheiro marcado com Yasmani"
+    ],
+    "src": "c47af66e60"
+   },
+   "en": {
+    "titulo": "ATM Robbery",
+    "resumen": "Robbing portable ATMs pays marked money, around $6,000 to $10,000 each. To do it regularly, it's worth unlocking the Dye Pack Jammer in Chapter 3 during the Credit Check mission, and then exchanging the marked money with Yasmani.",
+    "detalle": "Robbing portable ATMs pays marked money, around $6,000 to $10,000 each.\n\nTo do it regularly, it's worth unlocking the Dye Pack Jammer in Chapter 3, during the Credit Check mission. After that, the marked money is exchanged for usable cash with Yasmani.",
+    "pasos": [
+     "Get a truck with a winch",
+     "Rob portable ATMs",
+     "Unlock the Dye Pack Jammer in the Credit Check mission (Chapter 3)",
+     "Exchange the marked money with Yasmani"
+    ],
+    "src": "c47af66e60"
+   },
+   "slug": "robo-de-cajeros-automaticos-6d724"
+  },
+  {
+   "id": "yt:A9NaOdgMAac",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=A9NaOdgMAac",
+   "video_id": "A9NaOdgMAac",
+   "author": "Player Two Club",
+   "published_at": "2026-11-30T21:09:26Z",
+   "title_original": "How to get the FREE Buggati in GTA 6 📍 #gta6 #bugatti",
+   "popularity": 5376,
+   "thumbnail": "https://i.ytimg.com/vi/A9NaOdgMAac/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Bugatti gratis en Vice Beach",
+   "resumen": "Según la publicación, diez tizas de dibujo en las veredas de Vice Beach llevan a un garaje en Starfish Island, donde se consigue un Bugatti sin glitches ni rastreadores.",
+   "zona": "Vice Beach / Starfish Island",
+   "como_conseguirlo": "Encontrar las diez marcas de tiza en las veredas de Vice Beach; siguen hasta un garaje en Starfish Island.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
+     "video_id": "4rO-olBEVw4",
+     "author": "Flasky_GTA_6",
+     "popularity": 2494,
+     "published_at": "2026-11-29T17:10:56Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Según la descripción, diez marcas de tiza en las veredas de Vice Beach llevan hasta un garaje en Starfish Island, donde se consigue un Bugatti. El video asegura que no requiere glitch ni rastreador.",
+   "pasos": [
+    "Encontrar las diez marcas de tiza en las veredas de Vice Beach",
+    "Seguir las marcas hasta el garaje en Starfish Island",
+    "Obtener el Bugatti"
+   ],
+   "region": "Vice Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Bugatti grátis em Vice Beach",
+    "resumen": "Segundo a publicação, dez marcas de giz nas calçadas de Vice Beach levam a uma garagem em Starfish Island, onde se consegue um Bugatti sem glitches nem rastreadores.",
+    "detalle": "Segundo a descrição, dez marcas de giz nas calçadas de Vice Beach levam até uma garagem em Starfish Island, onde se consegue um Bugatti. O vídeo garante que não é necessário glitch nem rastreador.",
+    "pasos": [
+     "Encontrar as dez marcas de giz nas calçadas de Vice Beach",
+     "Seguir as marcas até a garagem em Starfish Island",
+     "Obter o Bugatti"
+    ],
+    "src": "f7a28fe8f9"
+   },
+   "en": {
+    "titulo": "Free Bugatti in Vice Beach",
+    "resumen": "According to the post, ten chalk drawings on the sidewalks of Vice Beach lead to a garage on Starfish Island, where you can get a Bugatti with no glitches or trackers.",
+    "detalle": "According to the description, ten chalk marks on the sidewalks of Vice Beach lead to a garage on Starfish Island, where you can get a Bugatti. The video claims it requires no glitch or tracker.",
+    "pasos": [
+     "Find the ten chalk marks on the sidewalks of Vice Beach",
+     "Follow the marks to the garage on Starfish Island",
+     "Obtain the Bugatti"
+    ],
+    "src": "f7a28fe8f9"
+   },
+   "slug": "bugatti-gratis-en-vice-beach-434e5"
+  },
+  {
+   "id": "yt:IE7lhsBdpdU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=IE7lhsBdpdU",
+   "video_id": "IE7lhsBdpdU",
+   "author": "Bosco Play",
+   "published_at": "2026-11-30T20:52:36Z",
+   "title_original": "COMO AUMENTAR TODOS OS STATUS PERMANENTEMENTE NO GTA 6 (Guia Completo)",
+   "popularity": 5079,
+   "thumbnail": "https://i.ytimg.com/vi/IE7lhsBdpdU/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cómo subir los estados permanentemente",
+   "resumen": "Guía que enumera lugares para aumentar fôlego, foco y salud de forma permanente, como la Fuente de la Juventud en Capri y una base secreta bajo Hamlet. El video está lleno de enlaces de productos y no da pasos detallados en la descripción.",
+   "zona": "Capri; Lumox Este; Hamlet; Corser Key; Port Gelhorn",
+   "como_conseguirlo": "Visitar la Fuente de la Juventud en Capri, los contenedores de Lumox Este, la base secreta bajo Hamlet, el QR de Corser Key y el desafío de tiro en Port Gelhorn.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video reúne lugares donde subir de forma permanente el fôlego, el foco y la salud. Entre ellos están la Fuente de la Juventud en Capri, los contenedores de Lumox Este, una base secreta bajo Hamlet, un QR en Corser Key y un desafío de tiro en Port Gelhorn.\n\nLa descripción está llena de enlaces de productos y no da pasos detallados para cada uno de estos lugares.",
+   "pasos": [
+    "Visitar la Fuente de la Juventud en Capri (fôlego, foco y salud)",
+    "Revisar los contenedores de Lumox Este (fôlego)",
+    "Visitar la base secreta bajo Hamlet y rescatar al ET (todos los estados)",
+    "Encontrar el QR Code en Corser Key y completar la misión Descarga Derradeira (fôlego)",
+    "Completar el desafío de tiro y las iguanas en Port Gelhorn (foco)",
+    "Participar del encuentro nocturno en Port Gelhorn y vencer al boss (salud)"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como subir os status permanentemente",
+    "resumen": "Guia que lista locais para aumentar fôlego, foco e saúde de forma permanente, como a Fonte da Juventude em Capri e uma base secreta embaixo de Hamlet. O vídeo está cheio de links de produtos e não dá passos detalhados na descrição.",
+    "detalle": "O vídeo reúne locais onde subir de forma permanente o fôlego, o foco e a saúde. Entre eles estão a Fonte da Juventude em Capri, os contêineres de Lumox Este, uma base secreta embaixo de Hamlet, um QR em Corser Key e um desafio de tiro em Port Gelhorn.\n\nA descrição está cheia de links de produtos e não dá passos detalhados para cada um desses locais.",
+    "pasos": [
+     "Visitar a Fonte da Juventude em Capri (fôlego, foco e saúde)",
+     "Revisar os contêineres de Lumox Este (fôlego)",
+     "Visitar a base secreta embaixo de Hamlet e resgatar o ET (todos os status)",
+     "Encontrar o QR Code em Corser Key e completar a missão Descarga Derradeira (fôlego)",
+     "Completar o desafio de tiro e as iguanas em Port Gelhorn (foco)",
+     "Participar do encontro noturno em Port Gelhorn e vencer o chefe (saúde)"
+    ],
+    "src": "75be68e46b"
+   },
+   "en": {
+    "titulo": "How to Permanently Raise Your Stats",
+    "resumen": "Guide listing places to permanently increase stamina, focus and health, such as the Fountain of Youth in Capri and a secret base under Hamlet. The video is full of product links and doesn't give detailed steps in the description.",
+    "detalle": "The video gathers places where you can permanently raise stamina, focus and health. These include the Fountain of Youth in Capri, the containers in East Lumox, a secret base under Hamlet, a QR code in Corser Key and a shooting challenge in Port Gelhorn.\n\nThe description is full of product links and does not give detailed steps for each of these locations.",
+    "pasos": [
+     "Visit the Fountain of Youth in Capri (stamina, focus and health)",
+     "Check the containers in East Lumox (stamina)",
+     "Visit the secret base under Hamlet and rescue the ET (all stats)",
+     "Find the QR Code in Corser Key and complete the Descarga Derradeira mission (stamina)",
+     "Complete the shooting challenge and the iguanas in Port Gelhorn (focus)",
+     "Take part in the nighttime event in Port Gelhorn and defeat the boss (health)"
+    ],
+    "src": "75be68e46b"
+   },
+   "slug": "como-subir-los-estados-permanentemente-223b4"
+  },
+  {
+   "id": "yt:QT1YWJ9lb-4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QT1YWJ9lb-4",
+   "video_id": "QT1YWJ9lb-4",
+   "author": "GameV",
+   "published_at": "2026-11-30T19:39:03Z",
+   "title_original": "I Found a SECRET Tunnel Leading to GTA 6’s Prison… and LEGENDARY Rewards! | GTA 6 PS5 Pro Gameplay",
+   "popularity": 6286,
+   "thumbnail": "https://i.ytimg.com/vi/QT1YWJ9lb-4/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Túnel secreto hacia la prisión",
+   "resumen": "Según el video, existe un túnel subterráneo oculto que lleva a la prisión de Leonida, con recompensas legendarias dentro. El texto no detalla la ubicación exacta ni las recompensas.",
+   "zona": "Prisión de Leonida",
+   "como_conseguirlo": "El video supuestamente muestra dónde encontrar la entrada del túnel, pero el texto no da pasos concretos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Túnel secreto até a prisão",
+    "resumen": "Segundo o vídeo, existe um túnel subterrâneo escondido que leva à prisão de Leonida, com recompensas lendárias lá dentro. O texto não detalha a localização exata nem as recompensas.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b51bc8a3d9"
+   },
+   "en": {
+    "titulo": "Secret Tunnel to the Prison",
+    "resumen": "According to the video, a hidden underground tunnel leads to the Leonida prison, with legendary rewards inside. The text does not detail the exact location or the rewards.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b51bc8a3d9"
+   },
+   "slug": "tunel-secreto-hacia-la-prision-5abbf"
+  },
+  {
+   "id": "yt:KD6P7BkSgIM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KD6P7BkSgIM",
+   "video_id": "KD6P7BkSgIM",
+   "author": "Xakon Gaming",
+   "published_at": "2026-11-30T08:33:34Z",
+   "title_original": "3 Secret Unique Cars in GTA 6",
+   "popularity": 24004,
+   "thumbnail": "https://i.ytimg.com/vi/KD6P7BkSgIM/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres autos únicos ocultos",
+   "resumen": "El video muestra tres autos secretos del juego. La descripción no detalla cuáles son ni dónde están.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três carros únicos escondidos",
+    "resumen": "O vídeo mostra três carros secretos do jogo. A descrição não detalha quais são nem onde estão.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e001c24482"
+   },
+   "en": {
+    "titulo": "Three Hidden Unique Cars",
+    "resumen": "The video shows three secret cars in the game. The description does not detail which they are or where they are.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e001c24482"
+   },
+   "slug": "tres-autos-unicos-ocultos-818ec"
+  },
   {
    "id": "yt:V-UuunVIBGE",
    "source": "youtube",
@@ -814,56 +1269,6 @@
     "src": "02b6dfc2b9"
    },
    "slug": "10-armas-legendarias-dificiles-de-encontrar-8445a"
-  },
-  {
-   "id": "yt:4rO-olBEVw4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
-   "video_id": "4rO-olBEVw4",
-   "author": "Flasky_GTA_6",
-   "published_at": "2026-11-29T17:10:56Z",
-   "title_original": "How to get the FASTEST car in GTA 6 with NO Tracker (Bugatti) #shorts",
-   "popularity": 2494,
-   "thumbnail": "https://i.ytimg.com/vi/4rO-olBEVw4/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el auto más rápido sin rastreador",
-   "resumen": "Según el video, escaneando los 10 graffitis de tiza en Vice Beach con la app WAiNK It se desbloquea un garaje oculto donde está el Truffade Thrax.",
-   "zona": "Vice Beach",
-   "como_conseguirlo": "Escanear los 10 graffitis de tiza en Vice Beach con la app WAiNK It, desbloquear el garaje oculto y sacar el Truffade Thrax.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Escanear los 10 graffitis de tiza en Vice Beach con la app WAiNK It.",
-    "Desbloquear el garaje oculto que aparece al completar el escaneo.",
-    "Sacar el Truffade Thrax del garaje."
-   ],
-   "region": "Vice City",
-   "macro": "Vice City",
-   "pt": {
-    "titulo": "Como conseguir o carro mais rápido sem rastreador",
-    "resumen": "Segundo o vídeo, escaneando os 10 grafites de giz em Vice Beach com o app WAiNK It é desbloqueada uma garagem escondida onde está o Truffade Thrax.",
-    "detalle": "",
-    "pasos": [
-     "Escanear os 10 grafites de giz em Vice Beach com o app WAiNK It.",
-     "Desbloquear a garagem escondida que aparece ao completar o escaneamento.",
-     "Pegar o Truffade Thrax na garagem."
-    ],
-    "src": "9bfdf7b120"
-   },
-   "en": {
-    "titulo": "How to Get the Fastest Car Without a Tracker",
-    "resumen": "According to the video, scanning the 10 chalk graffitis in Vice Beach with the WAiNK It app unlocks a hidden garage where the Truffade Thrax is located.",
-    "detalle": "",
-    "pasos": [
-     "Scan the 10 chalk graffitis in Vice Beach with the WAiNK It app.",
-     "Unlock the hidden garage that appears after completing the scan.",
-     "Take the Truffade Thrax out of the garage."
-    ],
-    "src": "9bfdf7b120"
-   },
-   "slug": "como-conseguir-el-auto-mas-rapido-sin-rastreador-74b0c"
   },
   {
    "id": "yt:HE-FePH7CVc",
@@ -2531,7 +2936,7 @@
     "Tomar el reloj que está en la mesita.",
     "Ir al armario, sección accesorios, relojes, y ponértelo."
    ],
-   "region": "Rialto Islands",
+   "region": "",
    "pt": {
     "titulo": "Relógio Kaleidoscope grátis em Casanova Island",
     "resumen": "Um relógio de luxo (Crowex Octane 'Kaleidoscope', versão do Rolex Daytona arco-íris) que pode ser conseguido de graça na casa de Casanova Island. O vídeo também menciona dois carros de luxo próximos que podem ser levados.",
@@ -2556,8 +2961,7 @@
     ],
     "src": "a377cd16d7"
    },
-   "slug": "reloj-kaleidoscope-gratis-en-casanova-island-6e82c",
-   "macro": ""
+   "slug": "reloj-kaleidoscope-gratis-en-casanova-island-6e82c"
   },
   {
    "id": "yt:fbhsmbs8Y38",
@@ -4169,6 +4573,14 @@
      "author": "THE Patman Studios",
      "popularity": 11087,
      "published_at": "2026-11-29T01:41:43Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=eu7fsGNzcQs",
+     "video_id": "eu7fsGNzcQs",
+     "author": "Harry17P",
+     "popularity": 4759,
+     "published_at": "2026-11-30T23:26:50Z"
     },
     {
      "source": "youtube",
@@ -6234,7 +6646,17 @@
     ],
     "src": "d823393168"
    },
-   "slug": "robo-de-cajeros-automaticos-para-ganar-dinero-2976b"
+   "slug": "robo-de-cajeros-automaticos-para-ganar-dinero-2976b",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=iCbJZh9bwtQ",
+     "video_id": "iCbJZh9bwtQ",
+     "author": "Anubis_RD",
+     "popularity": 3580,
+     "published_at": "2026-11-30T07:30:23Z"
+    }
+   ]
   },
   {
    "id": "yt:nQHwbGcymFg",
@@ -6306,6 +6728,14 @@
    "spoiler": false,
    "confianza": "media",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=NXcDSBTBUZ4",
+     "video_id": "NXcDSBTBUZ4",
+     "author": "Leonida Files",
+     "popularity": 2455,
+     "published_at": "2026-11-30T22:00:40Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=oqNPMGOxLrk",
@@ -8067,6 +8497,14 @@
     },
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=h2Bxj3TnCE4",
+     "video_id": "h2Bxj3TnCE4",
+     "author": "JS GameTalk",
+     "popularity": 4824,
+     "published_at": "2026-11-30T19:29:51Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=NVXXMZ9YDvY",
      "video_id": "NVXXMZ9YDvY",
      "author": "zWillyx",
@@ -9716,6 +10154,14 @@
      "author": "Avxry",
      "popularity": 18183,
      "published_at": "2026-11-24T04:55:00Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=7zrmvn06QYc",
+     "video_id": "7zrmvn06QYc",
+     "author": "O Meu Canal de Games",
+     "popularity": 11717,
+     "published_at": "2026-11-30T21:16:53Z"
     },
     {
      "source": "youtube",
@@ -15764,6 +16210,14 @@
     },
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=G7S5S81xybM",
+     "video_id": "G7S5S81xybM",
+     "author": "Fresh Gaming",
+     "popularity": 14990,
+     "published_at": "2026-11-30T17:00:34Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=AUYehTwXWmw",
      "video_id": "AUYehTwXWmw",
      "author": "GiosephTheGamer",
@@ -16484,6 +16938,14 @@
      "author": "Eckinox",
      "popularity": 11036,
      "published_at": "2026-11-23T09:07:15Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ke50P68VKpk",
+     "video_id": "ke50P68VKpk",
+     "author": "Termite Gamer",
+     "popularity": 5168,
+     "published_at": "2026-11-30T09:25:04Z"
     },
     {
      "source": "youtube",
