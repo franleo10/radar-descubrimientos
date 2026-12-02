@@ -1,56 +1,1124 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-01T06:53:40Z",
+ "updated_at": "2026-12-02T05:49:20Z",
  "entries": [
   {
-   "id": "yt:_-Dt4DXmzmQ",
+   "id": "yt:hNclGSMjyOo",
    "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_-Dt4DXmzmQ",
-   "video_id": "_-Dt4DXmzmQ",
-   "author": "Incitable",
-   "published_at": "2026-12-01T02:44:49Z",
-   "title_original": "HIDDEN Mercedes AMG Location in GTA 6! 🔥📍",
-   "popularity": 2359,
-   "thumbnail": "https://i.ytimg.com/vi/_-Dt4DXmzmQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=hNclGSMjyOo",
+   "video_id": "hNclGSMjyOo",
+   "author": "Misleading",
+   "published_at": "2026-12-02T00:11:17Z",
+   "title_original": "GTA 6 Hidden House Has a SECRET Car + Free Loot!",
+   "popularity": 2729,
+   "thumbnail": "https://i.ytimg.com/vi/hNclGSMjyOo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Casa escondida con auto secreto en The Keys",
+   "resumen": "Casa amarilla escondida antes del puente en The Keys. Al juntar el reloj, la revista y la tarjeta se desbloquea un garaje con un auto secreto.",
+   "zona": "The Keys, casa amarilla antes del puente",
+   "como_conseguirlo": "Seguir el mapa hasta la casa amarilla antes del puente, juntar el reloj, la revista y la tarjeta, y usar el código 092319 en el garaje.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Dentro de The Keys hay una casa amarilla escondida antes del puente. Al juntar el reloj, la revista y la tarjeta que están en la casa, se desbloquea un garaje con un auto secreto.\n\nEl código del garaje es 092319.",
+   "pasos": [
+    "Seguir el mapa hasta la casa amarilla antes del puente.",
+    "Juntar el reloj, la revista y la tarjeta.",
+    "Usar el código 092319 en el garaje para acceder al auto secreto."
+   ],
+   "region": "The Keys",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Casa escondida com carro secreto em The Keys",
+    "resumen": "Casa amarela escondida antes da ponte em The Keys. Ao juntar o relógio, a revista e o cartão, desbloqueia-se uma garagem com um carro secreto.",
+    "detalle": "Dentro de The Keys há uma casa amarela escondida antes da ponte. Ao juntar o relógio, a revista e o cartão que estão na casa, desbloqueia-se uma garagem com um carro secreto.\n\nO código da garagem é 092319.",
+    "pasos": [
+     "Seguir o mapa até a casa amarela antes da ponte.",
+     "Juntar o relógio, a revista e o cartão.",
+     "Usar o código 092319 na garagem para acessar o carro secreto."
+    ],
+    "src": "16bde43870"
+   },
+   "en": {
+    "titulo": "Hidden house with secret car in The Keys",
+    "resumen": "Yellow house hidden before the bridge in The Keys. Collecting the watch, the magazine and the card unlocks a garage with a secret car.",
+    "detalle": "Inside The Keys there is a yellow house hidden before the bridge. Collecting the watch, the magazine and the card found in the house unlocks a garage with a secret car.\n\nThe garage code is 092319.",
+    "pasos": [
+     "Follow the map to the yellow house before the bridge.",
+     "Collect the watch, the magazine and the card.",
+     "Use the code 092319 at the garage to access the secret car."
+    ],
+    "src": "16bde43870"
+   },
+   "slug": "casa-escondida-con-auto-secreto-en-the-keys-35931"
+  },
+  {
+   "id": "yt:7C4w2eLLjiM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
+   "video_id": "7C4w2eLLjiM",
+   "author": "Caspahz",
+   "published_at": "2026-12-01T23:48:01Z",
+   "title_original": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
+   "popularity": 26860,
+   "thumbnail": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg",
    "categoria": "vehiculo",
-   "titulo": "Mercedes-AMG oculto en Vice Beach",
-   "resumen": "Un AMG modificado escondido en Vice Beach, con nitro y kit de carrocería, que se puede registrar por $12.000 sin rastreador. Se abre el contenedor amarillo con una cortadora.",
-   "zona": "Vice Beach",
-   "como_conseguirlo": "Ir a Vice Beach, usar la herramienta cortadora para abrir el contenedor amarillo y registrar el auto por $12.000.",
+   "titulo": "25 autos gratis con ubicaciones",
+   "resumen": "Guía con marcas de tiempo que ubica autos gratis como el Bugatti Thrax, el Lamborghini Urus y el Eclipse de Paul Walker. Incluye códigos de garaje y de caja fuerte mencionados en el video.",
+   "zona": "",
+   "como_conseguirlo": "Usar los timestamps del video para cada auto; códigos del video: caja fuerte 5800, garaje Coquette 092319, garaje Thrax 8554013.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video es una guía de 25 autos gratis con marcas de tiempo para cada uno, incluyendo el Bugatti Thrax, el Lamborghini Urus, el Eclipse de Paul Walker y el Charger de Dom Toretto. Según la descripción, la mayoría no tiene rastreador, y el video indica cuáles conviene registrar y cuáles vender.\n\nEl video menciona tres códigos: caja fuerte 5800 (auto 11), garaje Coquette 092319 (auto 21) y garaje del Thrax 8554013 (auto 23). El glitch del garaje del Thrax podría estar parcheado según cuándo se vea el video.",
+   "pasos": [
+    "Usar las marcas de tiempo del video para ubicar el auto que quieras.",
+    "Para el auto 11, usar el código de caja fuerte 5800.",
+    "Para el auto 21 (Coquette), usar el código de garaje 092319.",
+    "Para el auto 23 (Thrax), usar el código de garaje 8554013.",
+    "Tener en cuenta que el glitch del garaje del Thrax podría estar parcheado."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "25 carros grátis com localizações",
+    "resumen": "Guia com marcas de tempo que localiza carros grátis como o Bugatti Thrax, o Lamborghini Urus e o Eclipse de Paul Walker. Inclui códigos de garagem e de cofre mencionados no vídeo.",
+    "detalle": "O vídeo é um guia de 25 carros grátis com marcas de tempo para cada um, incluindo o Bugatti Thrax, o Lamborghini Urus, o Eclipse de Paul Walker e o Charger de Dom Toretto. Segundo a descrição, a maioria não tem rastreador, e o vídeo indica quais vale a pena registrar e quais vender.\n\nO vídeo menciona três códigos: cofre 5800 (carro 11), garagem Coquette 092319 (carro 21) e garagem do Thrax 8554013 (carro 23). O glitch da garagem do Thrax pode ter sido corrigido dependendo de quando você assistir ao vídeo.",
+    "pasos": [
+     "Usar as marcas de tempo do vídeo para localizar o carro que você quiser.",
+     "Para o carro 11, usar o código do cofre 5800.",
+     "Para o carro 21 (Coquette), usar o código de garagem 092319.",
+     "Para o carro 23 (Thrax), usar o código de garagem 8554013.",
+     "Ter em mente que o glitch da garagem do Thrax pode ter sido corrigido."
+    ],
+    "src": "5172cd2b20"
+   },
+   "en": {
+    "titulo": "25 free cars with locations",
+    "resumen": "Guide with timestamps that locates free cars such as the Bugatti Thrax, the Lamborghini Urus and Paul Walker's Eclipse. It includes safe and garage codes mentioned in the video.",
+    "detalle": "The video is a guide to 25 free cars with timestamps for each one, including the Bugatti Thrax, the Lamborghini Urus, Paul Walker's Eclipse and Dom Toretto's Charger. According to the description, most do not have a tracker, and the video indicates which ones are worth registering and which ones are worth selling.\n\nThe video mentions three codes: safe 5800 (car 11), Coquette garage 092319 (car 21) and Thrax garage 8554013 (car 23). The Thrax garage glitch could be patched depending on when you watch the video.",
+    "pasos": [
+     "Use the timestamps in the video to locate the car you want.",
+     "For car 11, use the safe code 5800.",
+     "For car 21 (Coquette), use the garage code 092319.",
+     "For car 23 (Thrax), use the garage code 8554013.",
+     "Keep in mind that the Thrax garage glitch could be patched."
+    ],
+    "src": "5172cd2b20"
+   },
+   "slug": "25-autos-gratis-con-ubicaciones-6f916"
+  },
+  {
+   "id": "yt:S94qsR5yYB0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=S94qsR5yYB0",
+   "video_id": "S94qsR5yYB0",
+   "author": "IGN",
+   "published_at": "2026-12-01T23:44:04Z",
+   "title_original": "GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg",
+   "popularity": 20412,
+   "thumbnail": "https://i.ytimg.com/vi/S94qsR5yYB0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Aumento permanente de resistencia en Rushwood Logging",
+   "resumen": "Completar un easter egg extraño en Rushwood Logging, cerca del lago Tallaloko, da un aumento permanente de la resistencia máxima y un tatuaje nuevo. Implica un laberinto de hongos y un recorrido de parkour con contenedores.",
+   "zona": "Rushwood Logging, cerca del lago Tallaloko",
+   "como_conseguirlo": "Ir a Rushwood Logging, cerca del lago Tallaloko, seguir el encuentro con Jason o Lucia, superar el laberinto de hongos y completar el desafío de parkour sobre contenedores de envío.",
+   "spoiler": true,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=YIHoJBaUACE",
+     "video_id": "YIHoJBaUACE",
+     "author": "2 PLAYER MX",
+     "popularity": 4378,
+     "published_at": "2026-11-23T01:15:21Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Completar un easter egg extraño en Rushwood Logging, cerca del lago Tallaloko, da un aumento permanente de la resistencia máxima y un tatuaje nuevo.\n\nEl recorrido incluye un encuentro con Jason o Lucia que los lleva a una experiencia fuera del cuerpo, un laberinto de hongos y un desafío de parkour sobre contenedores de envío.",
+   "pasos": [
+    "Ir a Rushwood Logging, cerca del lago Tallaloko.",
+    "Seguir el encuentro con Jason o Lucia.",
+    "Superar el laberinto de hongos.",
+    "Completar el desafío de parkour sobre contenedores de envío."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Aumento permanente de resistência em Rushwood Logging",
+    "resumen": "Completar um easter egg estranho em Rushwood Logging, perto do lago Tallaloko, concede um aumento permanente da resistência máxima e uma nova tatuagem. Envolve um labirinto de cogumelos e um percurso de parkour com contêineres.",
+    "detalle": "Completar um easter egg estranho em Rushwood Logging, perto do lago Tallaloko, concede um aumento permanente da resistência máxima e uma nova tatuagem.\n\nO percurso inclui um encontro com Jason ou Lucia que leva a uma experiência fora do corpo, um labirinto de cogumelos e um desafio de parkour sobre contêineres de transporte.",
+    "pasos": [
+     "Ir a Rushwood Logging, perto do lago Tallaloko.",
+     "Seguir o encontro com Jason ou Lucia.",
+     "Superar o labirinto de cogumelos.",
+     "Completar o desafio de parkour sobre os contêineres de transporte."
+    ],
+    "src": "74b127695d"
+   },
+   "en": {
+    "titulo": "Permanent stamina boost at Rushwood Logging",
+    "resumen": "Completing a strange easter egg at Rushwood Logging, near Lake Tallaloko, grants a permanent increase to maximum stamina and a new tattoo. It involves a mushroom maze and a parkour course on containers.",
+    "detalle": "Completing a strange easter egg at Rushwood Logging, near Lake Tallaloko, grants a permanent increase to maximum stamina and a new tattoo.\n\nThe route includes an encounter with Jason or Lucia that leads to an out-of-body experience, a mushroom maze and a parkour challenge across shipping containers.",
+    "pasos": [
+     "Go to Rushwood Logging, near Lake Tallaloko.",
+     "Follow the encounter with Jason or Lucia.",
+     "Get through the mushroom maze.",
+     "Complete the parkour challenge across shipping containers."
+    ],
+    "src": "74b127695d"
+   },
+   "slug": "aumento-permanente-de-resistencia-en-rushwood-logging-36d92"
+  },
+  {
+   "id": "yt:fD4ndsHH9eI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=fD4ndsHH9eI",
+   "video_id": "fD4ndsHH9eI",
+   "author": "TheGigaDad",
+   "published_at": "2026-12-01T22:49:03Z",
+   "title_original": "I Made Supercars ACTUALLY Useful in GTA 6! (Locations & Best Upgrades)",
+   "popularity": 11454,
+   "thumbnail": "https://i.ytimg.com/vi/fD4ndsHH9eI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Superdeportivos útiles y dónde encontrarlos en GTA 6",
+   "resumen": "Guía que muestra superdeportivos prácticos para uso diario, fuera de camino y para escapar de la policía, con ubicaciones y mejoras. Incluye un easter egg para desbloquear el Truffade Thrax de Andrew Node.",
+   "zona": "",
+   "como_conseguirlo": "Seguir el easter egg que el video explica para desbloquear el Truffade Thrax de Andrew Node; el resto de ubicaciones de superdeportivos está en el video.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía de superdeportivos pensados para uso diario, para moverse fuera de camino y para escapar de la policía. Incluye ubicaciones, variantes personalizadas y mejoras de rendimiento.\n\nEntre los autos que muestra están el Truffade Thrax, el Grotti Dolce Vita RSX, el Piccia Furia, el Pegassi Gold Rush Tempesta, el Pegassi Splattered Vitello, el Pegassi Infernus '96 y el Progen Emerus. También habla de modificaciones prácticas como suspensión elevada y neumáticos todoterreno.",
+   "pasos": [
+    "Seguir el easter egg que explica el video para desbloquear el Truffade Thrax de Andrew Node"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Superesportivos úteis e onde encontrá-los em GTA 6",
+    "resumen": "Guia que mostra superesportivos práticos para uso diário, fora de estrada e para fugir da polícia, com localizações e melhorias. Inclui um easter egg para desbloquear o Truffade Thrax de Andrew Node.",
+    "detalle": "Guia de superesportivos pensados para uso diário, para se deslocar fora de estrada e para fugir da polícia. Inclui localizações, variantes personalizadas e melhorias de desempenho.\n\nEntre os carros mostrados estão o Truffade Thrax, o Grotti Dolce Vita RSX, o Piccia Furia, o Pegassi Gold Rush Tempesta, o Pegassi Splattered Vitello, o Pegassi Infernus '96 e o Progen Emerus. Também fala de modificações práticas como suspensão elevada e pneus para todo terreno.",
+    "pasos": [
+     "Seguir o easter egg explicado no vídeo para desbloquear o Truffade Thrax de Andrew Node"
+    ],
+    "src": "3b5a8fb280"
+   },
+   "en": {
+    "titulo": "Useful supercars and where to find them in GTA 6",
+    "resumen": "Guide showing practical supercars for daily use, off-road driving and escaping the police, with locations and upgrades. It includes an easter egg to unlock Andrew Node's Truffade Thrax.",
+    "detalle": "Guide to supercars designed for daily use, off-road travel and escaping the police. It includes locations, customized variants and performance upgrades.\n\nThe cars shown include the Truffade Thrax, the Grotti Dolce Vita RSX, the Piccia Furia, the Pegassi Gold Rush Tempesta, the Pegassi Splattered Vitello, the Pegassi Infernus '96 and the Progen Emerus. It also covers practical modifications such as raised suspension and all-terrain tires.",
+    "pasos": [
+     "Follow the easter egg explained in the video to unlock Andrew Node's Truffade Thrax"
+    ],
+    "src": "3b5a8fb280"
+   },
+   "slug": "superdeportivos-utiles-y-donde-encontrarlos-en-gta-6-593b8"
+  },
+  {
+   "id": "yt:VWQYHOaBgZY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=VWQYHOaBgZY",
+   "video_id": "VWQYHOaBgZY",
+   "author": "Camodo Gaming",
+   "published_at": "2026-12-01T22:30:12Z",
+   "title_original": "I Found & Restored Dom's Abandoned Muscle Car in GTA 6!",
+   "popularity": 64896,
+   "thumbnail": "https://i.ytimg.com/vi/VWQYHOaBgZY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dodge Charger abandonado restaurado",
+   "resumen": "Video donde se encuentra un Dodge Charger abandonado detrás de una casa, llamado Bravado Revenant Gauntlet, y se lleva al garaje para restaurarlo.",
+   "zona": "Detrás de una casa",
+   "como_conseguirlo": "Buscar el Charger abandonado detrás de una casa y llevarlo al garaje para restaurarlo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=oHtysBC1W2Y",
+     "video_id": "oHtysBC1W2Y",
+     "author": "Camodo Gaming",
+     "popularity": 4990,
+     "published_at": "2026-11-29T20:15:01Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Buscar el Dodge Charger abandonado detrás de una casa.",
+    "Llevarlo al garaje para restaurarlo."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Dodge Charger abandonado restaurado",
+    "resumen": "Vídeo em que se encontra um Dodge Charger abandonado atrás de uma casa, chamado Bravado Revenant Gauntlet, e se leva para a garagem para restaurá-lo.",
+    "detalle": "",
+    "pasos": [
+     "Procurar o Dodge Charger abandonado atrás de uma casa.",
+     "Levá-lo para a garagem para restaurá-lo."
+    ],
+    "src": "90aa582c37"
+   },
+   "en": {
+    "titulo": "Abandoned Dodge Charger restored",
+    "resumen": "Video where an abandoned Dodge Charger, called the Bravado Revenant Gauntlet, is found behind a house and taken to the garage to be restored.",
+    "detalle": "",
+    "pasos": [
+     "Look for the abandoned Dodge Charger behind a house.",
+     "Take it to the garage to restore it."
+    ],
+    "src": "90aa582c37"
+   },
+   "slug": "dodge-charger-abandonado-restaurado-3fecb"
+  },
+  {
+   "id": "yt:E2hn-nz30YQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=E2hn-nz30YQ",
+   "video_id": "E2hn-nz30YQ",
+   "author": "THE Patman Studios",
+   "published_at": "2026-12-01T21:23:57Z",
+   "title_original": "GTA 6 Haunted Car Mystery – All 6 SECRET Locations! 👻",
+   "popularity": 2439,
+   "thumbnail": "https://i.ytimg.com/vi/E2hn-nz30YQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Auto embrujado: seis ubicaciones secretas en GTA 6",
+   "resumen": "Easter egg de un auto embrujado con seis ubicaciones y un encuentro fantasma secreto que afecta al vehículo. La descripción no detalla los pasos para activarlo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carro assombrado: seis locais secretos em GTA 6",
+    "resumen": "Easter egg de um carro assombrado com seis locais e um encontro fantasma secreto que afeta o veículo. A descrição não detalha os passos para ativá-lo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b813b3f91d"
+   },
+   "en": {
+    "titulo": "Haunted car: six secret locations in GTA 6",
+    "resumen": "Easter egg about a haunted car with six locations and a secret ghost encounter that affects the vehicle. The description does not detail the steps to activate it.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b813b3f91d"
+   },
+   "slug": "auto-embrujado-seis-ubicaciones-secretas-en-gta-6-b2048"
+  },
+  {
+   "id": "yt:pJKNcy5QssY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=pJKNcy5QssY",
+   "video_id": "pJKNcy5QssY",
+   "author": "ohnepixel raw",
+   "published_at": "2026-12-01T20:49:48Z",
+   "title_original": "Stealing The Fastest Car in GTA 6 (Using a Glitch)",
+   "popularity": 72369,
+   "thumbnail": "https://i.ytimg.com/vi/pJKNcy5QssY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Conseguir el Bugatti Thrax",
+   "resumen": "Video que muestra cómo obtener el Thrax, el auto más rápido, escaneando 10 etiquetas No Flusher repartidas por el mapa, aunque también muestra un método con glitch.",
+   "zona": "Dalton Island; Starfish Island",
+   "como_conseguirlo": "Escanear las 10 etiquetas No Flusher (las ubicaciones están en el video) y reclamar el Thrax; alternativamente, entrar al garaje del Thrax mediante un glitch.",
+   "spoiler": true,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
+     "video_id": "zd85kLl6ar0",
+     "author": "GosuNoob",
+     "popularity": 7455,
+     "published_at": "2026-11-29T18:03:52Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=N4ANJfwxRgM",
+     "video_id": "N4ANJfwxRgM",
+     "author": "TheGamingRevolution",
+     "popularity": 2399,
+     "published_at": "2026-11-30T00:32:11Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El video muestra cómo conseguir el Bugatti Thrax, el auto más rápido del juego, y también un método con glitch para entrar al garaje del Thrax.\n\nLa vía oficial consiste en escanear 10 etiquetas No Flusher repartidas por el mapa, cuyas ubicaciones se muestran en el video, y después reclamar el Thrax. Las zonas mencionadas son Dalton Island y Starfish Island.",
+   "pasos": [
+    "Escanear las 10 etiquetas No Flusher repartidas por el mapa (las ubicaciones están en el video).",
+    "Reclamar el Thrax una vez escaneadas las 10 etiquetas.",
+    "Alternativa: entrar al garaje del Thrax mediante un glitch."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Conseguir el Bugatti Thrax",
+    "resumen": "Video que muestra cómo obtener el Thrax, el carro más rápido, escaneando 10 etiquetas No Flusher espalhadas pelo mapa, embora também mostre um método com glitch.",
+    "detalle": "O vídeo mostra como conseguir o Bugatti Thrax, o carro mais rápido do jogo, e também um método com glitch para entrar na garagem do Thrax.\n\nO caminho oficial consiste em escanear 10 etiquetas No Flusher espalhadas pelo mapa, cujas localizações aparecem no vídeo, e depois reivindicar o Thrax. As áreas mencionadas são Dalton Island e Starfish Island.",
+    "pasos": [
+     "Escanear as 10 etiquetas No Flusher espalhadas pelo mapa (as localizações estão no vídeo).",
+     "Reivindicar o Thrax depois de escanear as 10 etiquetas.",
+     "Alternativa: entrar na garagem do Thrax usando um glitch."
+    ],
+    "src": "a08ae696ab"
+   },
+   "en": {
+    "titulo": "Getting the Bugatti Thrax",
+    "resumen": "Video showing how to get the Thrax, the fastest car, by scanning 10 No Flusher tags spread across the map, though it also shows a glitch method.",
+    "detalle": "The video shows how to get the Bugatti Thrax, the fastest car in the game, and also a glitch method to enter the Thrax garage.\n\nThe official route is to scan 10 No Flusher tags spread across the map, whose locations are shown in the video, and then claim the Thrax. The areas mentioned are Dalton Island and Starfish Island.",
+    "pasos": [
+     "Scan the 10 No Flusher tags spread across the map (locations are in the video).",
+     "Claim the Thrax once all 10 tags have been scanned.",
+     "Alternative: enter the Thrax garage using a glitch."
+    ],
+    "src": "a08ae696ab"
+   },
+   "slug": "conseguir-el-bugatti-thrax-4eb73"
+  },
+  {
+   "id": "yt:RyqxUNN5Ftk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=RyqxUNN5Ftk",
+   "video_id": "RyqxUNN5Ftk",
+   "author": "Red Dead Boah",
+   "published_at": "2026-12-01T19:13:45Z",
+   "title_original": "Rockstar Really Hid This Easter Egg 💀 | GTA 6 #shorts",
+   "popularity": 22079,
+   "thumbnail": "https://i.ytimg.com/vi/RyqxUNN5Ftk/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Posible cameo de Sam Houser",
+   "resumen": "Un NPC llamado Sam se parece al cofundador de Rockstar, Sam Houser, y lleva una remera con el logo de Rockstar Games. El video lo plantea como posible cameo, sin confirmarlo.",
+   "zona": "",
+   "como_conseguirlo": "",
    "spoiler": false,
    "confianza": "media",
    "enriched": true,
-   "detalle": "Hay un Mercedes-AMG modificado escondido en Vice Beach. El auto viene con nitro, un kit de carrocería único y underglow, y no tiene rastreador ni seguridad.\n\nPara quedártelo hay que registrarlo por $12.000.",
-   "pasos": [
-    "Ir a Vice Beach.",
-    "Usar la herramienta cortadora para abrir el contenedor amarillo.",
-    "Registrar el auto por $12.000."
-   ],
-   "region": "Vice Beach",
-   "macro": "Vice Beach",
+   "detalle": "",
+   "pasos": [],
+   "region": "",
    "pt": {
-    "titulo": "Mercedes-AMG escondido em Vice Beach",
-    "resumen": "Um AMG modificado escondido em Vice Beach, com nitro e kit de carroceria, que pode ser registrado por $12.000 sem rastreador. O contêiner amarelo é aberto com um cortador.",
-    "detalle": "Há um Mercedes-AMG modificado escondido em Vice Beach. O carro vem com nitro, um kit de carroceria único e underglow, e não tem rastreador nem segurança.\n\nPara ficar com ele, é preciso registrá-lo por $12.000.",
-    "pasos": [
-     "Ir até Vice Beach.",
-     "Usar a ferramenta cortador para abrir o contêiner amarelo.",
-     "Registrar o carro por $12.000."
-    ],
-    "src": "ad225d467a"
+    "titulo": "Possível cameo de Sam Houser",
+    "resumen": "Um NPC chamado Sam se parece com o cofundador da Rockstar, Sam Houser, e usa uma camiseta com o logo da Rockstar Games. O vídeo levanta a possibilidade de ser um cameo, sem confirmar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "716155c893"
    },
    "en": {
-    "titulo": "Hidden Mercedes-AMG in Vice Beach",
-    "resumen": "A modified AMG hidden in Vice Beach, with nitro and a body kit, which can be registered for $12,000 with no tracker. The yellow container is opened with a bolt cutter.",
-    "detalle": "There is a modified Mercedes-AMG hidden in Vice Beach. The car comes with nitro, a unique body kit and underglow, and has no tracker or security.\n\nTo keep it, you have to register it for $12,000.",
-    "pasos": [
-     "Go to Vice Beach.",
-     "Use the bolt cutter tool to open the yellow container.",
-     "Register the car for $12,000."
-    ],
-    "src": "ad225d467a"
+    "titulo": "Possible Sam Houser cameo",
+    "resumen": "An NPC named Sam looks like Rockstar co-founder Sam Houser and wears a shirt with the Rockstar Games logo. The video presents it as a possible cameo, without confirming it.",
+    "detalle": "",
+    "pasos": [],
+    "src": "716155c893"
    },
-   "slug": "mercedes-amg-oculto-en-vice-beach-8222b"
+   "slug": "posible-cameo-de-sam-houser-5dec9"
+  },
+  {
+   "id": "yt:ZLG6TsGYrjU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ZLG6TsGYrjU",
+   "video_id": "ZLG6TsGYrjU",
+   "author": "MrBossFTW",
+   "published_at": "2026-12-01T19:11:03Z",
+   "title_original": "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!",
+   "popularity": 19682,
+   "thumbnail": "https://i.ytimg.com/vi/ZLG6TsGYrjU/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Final secreto del misterio del asesino en serie",
+   "resumen": "El video dice que el misterio del asesino en serie tiene un final oculto, con una cuarta foto y un cuerpo escondidos en la investigación, y un encuentro distinto si volvés a la cueva después de la misión. No detalla los pasos exactos.",
+   "zona": "Cueva del asesino",
+   "como_conseguirlo": "Según el video: completar el misterio como Jason y como Lucia, y volver a la cueva del asesino después de terminar la misión original.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video dice que el misterio del asesino en serie tiene un final secreto, con una cuarta foto inquietante y un cuerpo escondidos en la investigación. Ese final cambia según si completás el misterio como Jason y como Lucia.\n\nAdemás, el misterio no termina con la misión original: si volvés a la cueva del asesino después, hay más secretos, detalles ocultos y un encuentro distinto que cambia lo que se sabe sobre este asesino.",
+   "pasos": [
+    "Completar el misterio como Jason",
+    "Completar el misterio como Lucia",
+    "Volver a la cueva del asesino después de terminar la misión original"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Final secreto do mistério do assassino em série",
+    "resumen": "O vídeo diz que o mistério do assassino em série tem um final oculto, com uma quarta foto e um corpo escondidos na investigação, e um encontro diferente se você voltar à caverna depois da missão. Não detalha os passos exatos.",
+    "detalle": "O vídeo diz que o mistério do assassino em série tem um final secreto, com uma quarta foto perturbadora e um corpo escondidos na investigação. Esse final muda dependendo de você completar o mistério como Jason e como Lucia.\n\nALém disso, o mistério não termina com a missão original: se você voltar à caverna do assassino depois, há mais segredos, detalhes ocultos e um encontro diferente que muda o que se sabe sobre esse assassino.",
+    "pasos": [
+     "Completar o mistério como Jason",
+     "Completar o mistério como Lucia",
+     "Voltar à caverna do assassino depois de terminar a missão original"
+    ],
+    "src": "0c8e9d7101"
+   },
+   "en": {
+    "titulo": "Secret ending to the serial killer mystery",
+    "resumen": "The video says the serial killer mystery has a hidden ending, with a fourth photo and a body hidden within the investigation, and a different encounter if you return to the cave after the mission. It does not detail the exact steps.",
+    "detalle": "The video says the serial killer mystery has a secret ending, with a disturbing fourth photo and a body hidden within the investigation. That ending changes depending on whether you complete the mystery as Jason or as Lucia.\n\nAlso, the mystery does not end with the original mission: if you return to the killer's cave afterwards, there are more secrets, hidden details and a different encounter that changes what is known about this killer.",
+    "pasos": [
+     "Complete the mystery as Jason",
+     "Complete the mystery as Lucia",
+     "Return to the killer's cave after finishing the original mission"
+    ],
+    "src": "0c8e9d7101"
+   },
+   "slug": "final-secreto-del-misterio-del-asesino-en-serie-88aa5"
+  },
+  {
+   "id": "yt:b8ylwePbzxQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=b8ylwePbzxQ",
+   "video_id": "b8ylwePbzxQ",
+   "author": "GTA 6 Facts",
+   "published_at": "2026-12-01T19:00:09Z",
+   "title_original": "3 RARE Cars In GTA 6 Most Players Never Find 🚗🔥 (+ A $5,000 Card) #gta6",
+   "popularity": 5063,
+   "thumbnail": "https://i.ytimg.com/vi/b8ylwePbzxQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres autos raros",
+   "resumen": "Un short muestra un AMG personalizado en un contenedor de Vice Beach, un muscle car en un garaje de Ambrosia con una carta coleccionable de 5000 dólares y un Eclipse con nitro en la pista de Gellhorn.",
+   "zona": "Vice Beach; Ambrosia; Gellhorn",
+   "como_conseguirlo": "Buscar el contenedor en Vice Beach, el garaje en Ambrosia y la pista de Gellhorn según el video.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=_-Dt4DXmzmQ",
+     "video_id": "_-Dt4DXmzmQ",
+     "author": "Incitable",
+     "popularity": 2359,
+     "published_at": "2026-12-01T02:44:49Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três carros raros",
+    "resumen": "Um short mostra um AMG personalizado em um contêiner de Vice Beach, um muscle car em uma garagem de Ambrosia com um cartão colecionável de 5000 dólares e um Eclipse com nitro na pista de Gellhorn.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5825c78d65"
+   },
+   "en": {
+    "titulo": "Three rare cars",
+    "resumen": "A short shows a customized AMG in a Vice Beach container, a muscle car in an Ambrosia garage with a $5,000 collectible card, and an Eclipse with nitro on the Gellhorn track.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5825c78d65"
+   },
+   "slug": "tres-autos-raros-518b9"
+  },
+  {
+   "id": "yt:PMYQRCmAOtU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PMYQRCmAOtU",
+   "video_id": "PMYQRCmAOtU",
+   "author": "Stract",
+   "published_at": "2026-12-01T18:38:02Z",
+   "title_original": "I Robbed Bank Vaults with a Secret Gold Pistol in GTA 6",
+   "popularity": 2511,
+   "thumbnail": "https://i.ytimg.com/vi/PMYQRCmAOtU/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Pistola dorada secreta para robar bóvedas",
+   "resumen": "Muestra el uso de una pistola dorada secreta para robar todas las bóvedas del juego con sigilo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Pistola dourada secreta para roubar cofres",
+    "resumen": "Mostra o uso de uma pistola dourada secreta para roubar todos os cofres do jogo de forma furtiva.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5e5c5b7727"
+   },
+   "en": {
+    "titulo": "Secret golden pistol for robbing vaults",
+    "resumen": "Shows the use of a secret golden pistol to rob all the vaults in the game with stealth.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5e5c5b7727"
+   },
+   "slug": "pistola-dorada-secreta-para-robar-bovedas-9542e"
+  },
+  {
+   "id": "yt:l6npnpoPecw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=l6npnpoPecw",
+   "video_id": "l6npnpoPecw",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-01T18:36:33Z",
+   "title_original": "RDR2 Braithwaite Manor Found in GTA 6! (GTA 6 Easter Eggs & Secrets)",
+   "popularity": 9856,
+   "thumbnail": "https://i.ytimg.com/vi/l6npnpoPecw/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Casa Braithwaite en Capri",
+   "resumen": "El video afirma que la mansión Braithwaite de Red Dead Redemption 2 aparece en Capri, junto con un sombrero de Arthur Morgan escondido. La descripción no detalla cómo llegar a ellos.",
+   "zona": "Capri",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Casa Braithwaite em Capri",
+    "resumen": "O vídeo afirma que a mansão Braithwaite de Red Dead Redemption 2 aparece em Capri, junto com um chapéu de Arthur Morgan escondido. A descrição não detalha como chegar até eles.",
+    "detalle": "",
+    "pasos": [],
+    "src": "81847fa5a1"
+   },
+   "en": {
+    "titulo": "Braithwaite House in Capri",
+    "resumen": "The video claims the Braithwaite mansion from Red Dead Redemption 2 appears in Capri, along with a hidden Arthur Morgan hat. The description does not detail how to reach them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "81847fa5a1"
+   },
+   "slug": "casa-braithwaite-en-capri-3add3"
+  },
+  {
+   "id": "yt:o3iCa-g9IiM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=o3iCa-g9IiM",
+   "video_id": "o3iCa-g9IiM",
+   "author": "CYBEREYE",
+   "published_at": "2026-12-01T16:59:23Z",
+   "title_original": "WHERE TO FIND THIS UNIQUE WEAPON IN GTA 6!",
+   "popularity": 19959,
+   "thumbnail": "https://i.ytimg.com/vi/o3iCa-g9IiM/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Arma secreta del Shrewsbury Gun Nut",
+   "resumen": "Muestra cómo conseguir un arma legendaria asociada al SMS #01 del Shrewsbury Gun Nut.",
+   "zona": "Shrewsbury",
+   "como_conseguirlo": "Encontrar el SMS #01 del Shrewsbury Gun Nut y seguir sus pasos para obtener el arma.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Encontrar el SMS #01 del Shrewsbury Gun Nut",
+    "Seguir sus pasos para obtener el arma legendaria"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Arma secreta do Shrewsbury Gun Nut",
+    "resumen": "Mostra como conseguir uma arma lendária associada ao SMS #01 do Shrewsbury Gun Nut.",
+    "detalle": "",
+    "pasos": [
+     "Encontrar o SMS #01 do Shrewsbury Gun Nut",
+     "Seguir seus passos para obter a arma lendária"
+    ],
+    "src": "98f09c33cd"
+   },
+   "en": {
+    "titulo": "Shrewsbury Gun Nut secret weapon",
+    "resumen": "Shows how to get a legendary weapon associated with SMS #01 from the Shrewsbury Gun Nut.",
+    "detalle": "",
+    "pasos": [
+     "Find SMS #01 from the Shrewsbury Gun Nut",
+     "Follow its steps to obtain the legendary weapon"
+    ],
+    "src": "98f09c33cd"
+   },
+   "slug": "arma-secreta-del-shrewsbury-gun-nut-7f9a4"
+  },
+  {
+   "id": "yt:2VdF4gcbQko",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2VdF4gcbQko",
+   "video_id": "2VdF4gcbQko",
+   "author": "Swrve",
+   "published_at": "2026-12-01T16:45:14Z",
+   "title_original": "ALL JURASSIC PARK EASTER EGGS IN GRAND THEFT AUTO VI! (GTA 6)",
+   "popularity": 20160,
+   "thumbnail": "https://i.ytimg.com/vi/2VdF4gcbQko/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias a Jurassic Park y dinosaurios",
+   "resumen": "Video que recopila referencias a Jurassic Park y dinosaurios dispersas por Leonida. La descripción no detalla cuáles son ni dónde están.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referências a Jurassic Park e dinossauros",
+    "resumen": "Vídeo que reúne referências a Jurassic Park e dinossauros espalhadas por Leonida. A descrição não detalha quais são nem onde estão.",
+    "detalle": "",
+    "pasos": [],
+    "src": "808845cce4"
+   },
+   "en": {
+    "titulo": "Jurassic Park and dinosaur references",
+    "resumen": "Video compiling Jurassic Park and dinosaur references scattered across Leonida. The description does not detail what they are or where they are.",
+    "detalle": "",
+    "pasos": [],
+    "src": "808845cce4"
+   },
+   "slug": "referencias-a-jurassic-park-y-dinosaurios-1a896"
+  },
+  {
+   "id": "yt:Mgu7iLPpNDo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Mgu7iLPpNDo",
+   "video_id": "Mgu7iLPpNDo",
+   "author": "Raylo",
+   "published_at": "2026-12-01T16:43:01Z",
+   "title_original": "HIDDEN GTA 5 References in GTA 6",
+   "popularity": 16882,
+   "thumbnail": "https://i.ytimg.com/vi/Mgu7iLPpNDo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias de GTA 5 en GTA 6",
+   "resumen": "Cinco referencias a GTA 5 en GTA 6, como el bote de Michael en la casa de Jason, un instructor de yoga en una revista, una aparición radial de Steven Ogg y colores del rostro de personaje de GTA 5 en el dormitorio.",
+   "zona": "Casa de Jason",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video que identifica cinco referencias a GTA 5 en GTA 6. Entre ellas: un bote que podría ser el robado por Michael y que aparece afuera de la casa de Jason, un instructor de yoga conocido en una revista de fitness de Jason, y una aparición radial de Steven Ogg, la voz de Trevor.\n\nTambién menciona que los colores para pintar el dormitorio de Jason se parecen a los del rueda de personajes de GTA 5.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referências de GTA 5 em GTA 6",
+    "resumen": "Cinco referências a GTA 5 em GTA 6, como o barco de Michael na casa de Jason, um instrutor de ioga em uma revista, uma aparição de rádio de Steven Ogg e cores do rosto de personagem de GTA 5 no quarto.",
+    "detalle": "Vídeo que identifica cinco referências a GTA 5 em GTA 6. Entre elas: um barco que pode ser o roubado por Michael e que aparece do lado de fora da casa de Jason, um instrutor de ioga conhecido em uma revista de fitness de Jason, e uma aparição no rádio de Steven Ogg, a voz de Trevor.\n\nTambém menciona que as cores para pintar o quarto de Jason se parecem com as da roda de personagens de GTA 5.",
+    "pasos": [],
+    "src": "ca71f39186"
+   },
+   "en": {
+    "titulo": "GTA 5 references in GTA 6",
+    "resumen": "Five references to GTA 5 in GTA 6, such as Michael's boat outside Jason's house, a yoga instructor in a magazine, a radio appearance by Steven Ogg and GTA 5 character face colors in the bedroom.",
+    "detalle": "Video that identifies five references to GTA 5 in GTA 6. Among them: a boat that could be the one stolen by Michael, which appears outside Jason's house; a known yoga instructor in one of Jason's fitness magazines; and a radio appearance by Steven Ogg, the voice of Trevor.\n\nIt also notes that the colors for painting Jason's bedroom resemble those on the GTA 5 character wheel.",
+    "pasos": [],
+    "src": "ca71f39186"
+   },
+   "slug": "referencias-de-gta-5-en-gta-6-1cd12"
+  },
+  {
+   "id": "yt:ehTbDe3jSLQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ehTbDe3jSLQ",
+   "video_id": "ehTbDe3jSLQ",
+   "author": "IDzock",
+   "published_at": "2026-12-01T15:59:35Z",
+   "title_original": "Ich muss den PRÄSIDENTEN töten in GTA 6!! (Easter Egg)",
+   "popularity": 14734,
+   "thumbnail": "https://i.ytimg.com/vi/ehTbDe3jSLQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Bunker y el presidente en GTA 6",
+   "resumen": "El video muestra un supuesto easter egg en el que hay que entrar a un bunker y usar una viaje en el tiempo para eliminar al presidente. La descripción no indica la ubicación exacta.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bunker e o presidente em GTA 6",
+    "resumen": "O vídeo mostra um suposto easter egg em que é preciso entrar em um bunker e usar uma viagem no tempo para eliminar o presidente. A descrição não indica a localização exata.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7595d9277c"
+   },
+   "en": {
+    "titulo": "Bunker and the president in GTA 6",
+    "resumen": "The video shows an alleged easter egg in which you have to enter a bunker and use time travel to eliminate the president. The description does not indicate the exact location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7595d9277c"
+   },
+   "slug": "bunker-y-el-presidente-en-gta-6-03f70"
+  },
+  {
+   "id": "yt:VkDSg328JKw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=VkDSg328JKw",
+   "video_id": "VkDSg328JKw",
+   "author": "Fateh2r Gaming",
+   "published_at": "2026-12-01T14:55:19Z",
+   "title_original": "2 Legendary Auto Pistols You Missed in GTA 6 😳 #gta6 #gtavi #shorts",
+   "popularity": 2595,
+   "thumbnail": "https://i.ytimg.com/vi/VkDSg328JKw/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Dos pistolas automáticas legendarias",
+   "resumen": "Guía que muestra dónde encontrar la Guardian ES18 en Vice City y la PTT Youngins K17 cerca de Peacock Bay. No detalla los pasos exactos.",
+   "zona": "Vice City; Peacock Bay",
+   "como_conseguirlo": "Seguir la guía del video para ubicar cada arma en Vice City y cerca de Peacock Bay.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Duas pistolas automáticas lendárias",
+    "resumen": "Guia que mostra onde encontrar a Guardian ES18 em Vice City e a PTT Youngins K17 perto de Peacock Bay. Não detalha os passos exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b9512c15a5"
+   },
+   "en": {
+    "titulo": "Two legendary automatic pistols",
+    "resumen": "Guide showing where to find the Guardian ES18 in Vice City and the PTT Youngins K17 near Peacock Bay. It does not detail the exact steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "b9512c15a5"
+   },
+   "slug": "dos-pistolas-automaticas-legendarias-ab0d5"
+  },
+  {
+   "id": "yt:PNEG4i6sxh0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PNEG4i6sxh0",
+   "video_id": "PNEG4i6sxh0",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-12-01T14:00:30Z",
+   "title_original": "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)",
+   "popularity": 27525,
+   "thumbnail": "https://i.ytimg.com/vi/PNEG4i6sxh0/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Contenedores secretos con armas, dinero y un auto",
+   "resumen": "Contenedores de carga escondidos que, según el video, tienen armas legendarias, dinero en efectivo y un muscle car raro. La descripción no detalla los pasos para abrirlos.",
+   "zona": "Barcos portacontenedores",
+   "como_conseguirlo": "Ver el video para ubicar y abrir los contenedores; el texto no da pasos concretos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay contenedores de carga escondidos que, según el video, contienen armas legendarias, dinero en efectivo (la descripción habla de miles) y un muscle car raro.\n\nEl video recorre varios contenedores, entre ellos el dos y el tres, y muestra cómo sacar lo que hay adentro. El texto no da pasos concretos para abrirlos, así que hay que verlo en el video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Contêineres secretos com armas, dinheiro e um carro",
+    "resumen": "Contêineres de carga escondidos que, segundo o vídeo, têm armas lendárias, dinheiro em espécie e um muscle car raro. A descrição não detalha os passos para abri-los.",
+    "detalle": "Há contêineres de carga escondidos que, segundo o vídeo, contêm armas lendárias, dinheiro em espécie (a descrição fala em milhares) e um muscle car raro.\n\nO vídeo percorre vários contêineres, entre eles o dois e o três, e mostra como tirar o que há dentro. O texto não dá passos concretos para abri-los, então é preciso assistir ao vídeo.",
+    "pasos": [],
+    "src": "0fa591379f"
+   },
+   "en": {
+    "titulo": "Secret containers with weapons, money and a car",
+    "resumen": "Hidden cargo containers that, according to the video, hold legendary weapons, cash and a rare muscle car. The description does not detail the steps to open them.",
+    "detalle": "There are hidden cargo containers that, according to the video, contain legendary weapons, cash (the description mentions thousands) and a rare muscle car.\n\nThe video goes through several containers, including containers two and three, and shows how to get what is inside. The text gives no concrete steps for opening them, so you will need to watch the video.",
+    "pasos": [],
+    "src": "0fa591379f"
+   },
+   "slug": "contenedores-secretos-con-armas-dinero-y-un-auto-84f21"
+  },
+  {
+   "id": "yt:vRb4bKITOZ4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vRb4bKITOZ4",
+   "video_id": "vRb4bKITOZ4",
+   "author": "DarkViperAU",
+   "published_at": "2026-12-01T13:28:36Z",
+   "title_original": "GTA VI Facts and Glitches You Don't Know #1",
+   "popularity": 302517,
+   "thumbnail": "https://i.ytimg.com/vi/vRb4bKITOZ4/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Varios easter eggs y detalles ocultos (episodio 1)",
+   "resumen": "Recopilación de easter eggs y mecánicas poco conocidas, como un easter egg de viaje en el tiempo a Vice City y referencias a Tortugas Ninja y Super Mario. La descripción no explica cómo activarlos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Vários easter eggs e detalhes ocultos (episódio 1)",
+    "resumen": "Compilação de easter eggs e mecânicas pouco conhecidas, como um easter egg de viagem no tempo para Vice City e referências a Tartarugas Ninja e Super Mario. A descrição não explica como ativá-los.",
+    "detalle": "",
+    "pasos": [],
+    "src": "55a1d239d1"
+   },
+   "en": {
+    "titulo": "Various easter eggs and hidden details (episode 1)",
+    "resumen": "Compilation of easter eggs and little-known mechanics, such as a time travel easter egg to Vice City and references to Teenage Mutant Ninja Turtles and Super Mario. The description does not explain how to trigger them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "55a1d239d1"
+   },
+   "slug": "varios-easter-eggs-y-detalles-ocultos-episodio-1-488af"
+  },
+  {
+   "id": "yt:L-TWZ265_5I",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=L-TWZ265_5I",
+   "video_id": "L-TWZ265_5I",
+   "author": "GTA Secretos",
+   "published_at": "2026-12-01T13:00:08Z",
+   "title_original": "BLINDADO con CAÑÓN en un BÚNKER SECRETO de GTA 6 (códigos) 🔑",
+   "popularity": 4249,
+   "thumbnail": "https://i.ytimg.com/vi/L-TWZ265_5I/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Búnkeres secretos con códigos de acceso",
+   "resumen": "Lista los códigos de la puerta de Sharktooth Island, la caja fuerte del presidente y un búnker en el bosque. Para activar el misterio, hay que hablar antes con el hombre del monumento de guerra de Vice City.",
+   "zona": "Sharktooth Island, Vice City, bosque",
+   "como_conseguirlo": "Hablar con el hombre del monumento de guerra de Vice City e ingresar los códigos: 010317 en la puerta de Sharktooth Island, 2975 en la caja fuerte del presidente y 085355 en el búnker del bosque.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, el misterio de los búnkeres se activa hablando antes con el hombre del monumento de guerra de Vice City.\n\nDespués hay que ingresar tres códigos: 010317 en la puerta de Sharktooth Island, 2975 en la caja fuerte del presidente y 085355 en el búnker del bosque.",
+   "pasos": [
+    "Hablar con el hombre del monumento de guerra de Vice City.",
+    "Ingresar el código 010317 en la puerta de Sharktooth Island.",
+    "Ingresar el código 2975 en la caja fuerte del presidente.",
+    "Ingresar el código 085355 en el búnker del bosque."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Bunkers secretos com códigos de acesso",
+    "resumen": "Lista os códigos da porta de Sharktooth Island, do cofre do presidente e de um bunker na floresta. Para ativar o mistério, é preciso falar antes com o homem do monumento de guerra de Vice City.",
+    "detalle": "Segundo o vídeo, o mistério dos bunkers é ativado ao falar antes com o homem do monumento de guerra de Vice City.\n\nDepois é preciso inserir três códigos: 010317 na porta de Sharktooth Island, 2975 no cofre do presidente e 085355 no bunker da floresta.",
+    "pasos": [
+     "Falar com o homem do monumento de guerra de Vice City.",
+     "Inserir o código 010317 na porta de Sharktooth Island.",
+     "Inserir o código 2975 no cofre do presidente.",
+     "Inserir o código 085355 no bunker da floresta."
+    ],
+    "src": "446a63b228"
+   },
+   "en": {
+    "titulo": "Secret bunkers with access codes",
+    "resumen": "Lists the codes for the Sharktooth Island door, the president's safe and a forest bunker. To activate the mystery, you must first talk to the man at the Vice City war memorial.",
+    "detalle": "According to the video, the bunker mystery is activated by first talking to the man at the Vice City war memorial.\n\nThen you must enter three codes: 010317 at the Sharktooth Island door, 2975 at the president's safe and 085355 at the forest bunker.",
+    "pasos": [
+     "Talk to the man at the Vice City war memorial.",
+     "Enter the code 010317 at the Sharktooth Island door.",
+     "Enter the code 2975 at the president's safe.",
+     "Enter the code 085355 at the forest bunker."
+    ],
+    "src": "446a63b228"
+   },
+   "slug": "bunkeres-secretos-con-codigos-de-acceso-64706"
+  },
+  {
+   "id": "yt:sDCywhYV3EA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sDCywhYV3EA",
+   "video_id": "sDCywhYV3EA",
+   "author": "LunarGaming",
+   "published_at": "2026-12-01T12:00:23Z",
+   "title_original": "GTA 6 – SECRET Silenced Sniper Rifle Location (3 Unique Snipers)",
+   "popularity": 2384,
+   "thumbnail": "https://i.ytimg.com/vi/sDCywhYV3EA/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Rifle de francotirador silenciado secreto",
+   "resumen": "Guía de un rifle de francotirador silenciado escondido y tres rifles legendarios desbloqueables, ligados a un misterio en Washington Beach y un easter egg con un OVNI.",
+   "zona": "Washington Beach",
+   "como_conseguirlo": "Completar el misterio del garaje de estacionamiento en Washington Beach y ubicar las tres armas en las azoteas, según el video.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía sobre un rifle de francotirador silenciado secreto en GTA 6, junto con tres rifles legendarios desbloqueables. Según el video, todo está ligado a un misterio escondido en Washington Beach y a un easter egg con un OVNI.\n\nLos datos mencionan el rifle FF-SR de Internal Affairs como arma silenciada, además del IAA SMS-01 y el FIB SM-69, y ubican las tres armas secretas en las azoteas. No se detallan más condiciones ni ubicaciones exactas dentro de la zona.",
+   "pasos": [
+    "Completar el misterio del garaje de estacionamiento en Washington Beach.",
+    "Ubicar las tres armas en las azoteas, según el video."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Rifle de precisão silenciado secreto",
+    "resumen": "Guia de um rifle de precisão silenciado escondido e três rifles lendários desbloqueáveis, ligados a um mistério em Washington Beach e a um easter egg com um OVNI.",
+    "detalle": "Guia sobre um rifle de precisão silenciado secreto em GTA 6, junto com três rifles lendários desbloqueáveis. Segundo o vídeo, tudo está ligado a um mistério escondido em Washington Beach e a um easter egg com um OVNI.\n\nOs dados mencionam o rifle FF-SR da Internal Affairs como arma silenciada, além do IAA SMS-01 e do FIB SM-69, e situam as três armas secretas nos telhados. Não são detalhadas mais condições nem localizações exatas dentro da área.",
+    "pasos": [
+     "Completar o mistério da garagem de estacionamento em Washington Beach.",
+     "Localizar as três armas nos telhados, segundo o vídeo."
+    ],
+    "src": "b9bdb05ee7"
+   },
+   "en": {
+    "titulo": "Secret silenced sniper rifle",
+    "resumen": "Guide to a hidden silenced sniper rifle and three unlockable legendary rifles, tied to a mystery in Washington Beach and a UFO easter egg.",
+    "detalle": "Guide to a secret silenced sniper rifle in GTA 6, along with three unlockable legendary rifles. According to the video, everything is tied to a hidden mystery in Washington Beach and a UFO easter egg.\n\nThe data mentions the FF-SR rifle from Internal Affairs as the silenced weapon, plus the IAA SMS-01 and the FIB SM-69, and places the three secret weapons on the rooftops. No further conditions or exact locations within the area are detailed.",
+    "pasos": [
+     "Complete the mystery of the parking garage in Washington Beach.",
+     "Locate the three weapons on the rooftops, according to the video."
+    ],
+    "src": "b9bdb05ee7"
+   },
+   "slug": "rifle-de-francotirador-silenciado-secreto-1dbd6"
+  },
+  {
+   "id": "yt:73uxuYZTCVU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=73uxuYZTCVU",
+   "video_id": "73uxuYZTCVU",
+   "author": "supergashbell",
+   "published_at": "2026-12-01T12:00:11Z",
+   "title_original": "50 MITI ed EASTER EGG che Rockstar ha NASCOSTO in GTA 6 🤫",
+   "popularity": 9958,
+   "thumbnail": "https://i.ytimg.com/vi/73uxuYZTCVU/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Prueba de 50 secretos y mecánicas",
+   "resumen": "Video en italiano que prueba 50 supuestos secretos, como el huevo de Pascua en la torre de radio, la reacción de la policía al día siguiente y el robo de auto por un peatón. Muestra varias mecánicas en el juego.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video en italiano en el que se prueban uno por uno 50 supuestos secretos de GTA 6. Entre los temas que aparecen en los capítulos están el huevo de Pascua en la torre de radio, la reacción de la policía al día siguiente, el robo de auto por un peatón, el UFO, el alligator fuera del agua, la casa de San Andreas, el auto de Paul Walker, el apartamento de Dexter y el Skunk Ape.\n\nLos datos no dicen cuáles de estos secretos son reales ni cómo encontrar cada uno, así que no se pueden dar pasos concretos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Teste de 50 segredos e mecânicas",
+    "resumen": "Vídeo em italiano que testa 50 supostos segredos, como o ovo de Páscoa na torre de rádio, a reação da polícia no dia seguinte e o roubo de carro por um pedestre. Mostra várias mecânicas do jogo.",
+    "detalle": "Vídeo em italiano no qual se testam um por um 50 supostos segredos de GTA 6. Entre os temas que aparecem nos capítulos estão o ovo de Páscoa na torre de rádio, a reação da polícia no dia seguinte, o roubo de carro por um pedestre, o UFO, o alligator fora da água, a casa de San Andreas, o carro de Paul Walker, o apartamento de Dexter e o Skunk Ape.\n\nOs dados não dizem quais desses segredos são reais nem como encontrar cada um, então não é possível dar passos concretos.",
+    "pasos": [],
+    "src": "7a74b09513"
+   },
+   "en": {
+    "titulo": "Test of 50 secrets and mechanics",
+    "resumen": "Italian-language video testing 50 alleged secrets, such as the Easter egg on the radio tower, the police reaction the next day, and a pedestrian stealing a car. It shows several mechanics in the game.",
+    "detalle": "Italian-language video in which 50 alleged GTA 6 secrets are tested one by one. Topics covered in the chapters include the Easter egg on the radio tower, the police reaction the next day, a pedestrian stealing a car, the UFO, the alligator out of water, the San Andreas house, Paul Walker's car, Dexter's apartment and the Skunk Ape.\n\nThe data does not say which of these secrets are real or how to find each one, so no concrete steps can be given.",
+    "pasos": [],
+    "src": "7a74b09513"
+   },
+   "slug": "prueba-de-50-secretos-y-mecanicas-f9cb7"
+  },
+  {
+   "id": "yt:y1ddBdreVA4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=y1ddBdreVA4",
+   "video_id": "y1ddBdreVA4",
+   "author": "Zancudo",
+   "published_at": "2026-12-01T11:53:54Z",
+   "title_original": "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)",
+   "popularity": 58197,
+   "thumbnail": "https://i.ytimg.com/vi/y1ddBdreVA4/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "17 autos escondidos en Port Gellhorn",
+   "resumen": "Lista de 17 autos destacados sin ícono en el mapa, como un Firebug Dominator en el motel de los Kolts y un Chino de Sal. También hay un código de garaje para el huerto de manzanas.",
+   "zona": "Port Gellhorn",
+   "como_conseguirlo": "Ubicar cada auto según el video, como el Firebug Dominator en el motel de los Kolts; el código del huerto de manzanas es 360782.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video reúne 17 autos destacados en Port Gellhorn que no aparecen con ícono en el mapa. Entre ellos hay un Firebug Dominator sobrealimentado en el motel de los Kolts, el Chino de Sal, una camioneta de un satanista, tres autos de carrera en el circuito, un avión en Wild Hog Point y un auto de un tramposo que se destruye a lo largo de tres días. También hay una carcasa que se puede reconstruir.\n\nEl código de garaje del huerto de manzanas es 360782.",
+   "pasos": [
+    "Ir al motel de los Kolts y buscar el Firebug Dominator sobrealimentado.",
+    "Ir al huerto de manzanas (Red Apple Orchard) y usar el código de garaje 360782.",
+    "Seguir el video para ubicar el resto de los 17 autos."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "17 carros escondidos em Port Gellhorn",
+    "resumen": "Lista de 17 carros em destaque sem ícone no mapa, como um Firebug Dominator no motel dos Kolts e um Chino de Sal. Também há um código de garagem para o pomar de maçãs.",
+    "detalle": "O vídeo reúne 17 carros em destaque em Port Gellhorn que não aparecem com ícone no mapa. Entre eles estão um Firebug Dominator turbinado no motel dos Kolts, o Chino de Sal, uma picape de um satanista, três carros de corrida no circuito, um avião em Wild Hog Point e um carro de um trapaceiro que se destrói ao longo de três dias. Também há uma carcaça que pode ser reconstruída.\n\nO código de garagem do pomar de maçãs é 360782.",
+    "pasos": [
+     "Ir ao motel dos Kolts e procurar o Firebug Dominator turbinado.",
+     "Ir ao pomar de maçãs (Red Apple Orchard) e usar o código de garagem 360782.",
+     "Seguir o vídeo para localizar os outros 17 carros."
+    ],
+    "src": "5fffa26524"
+   },
+   "en": {
+    "titulo": "17 hidden cars in Port Gellhorn",
+    "resumen": "List of 17 notable cars with no map icon, such as a supercharged Firebug Dominator at the Kolts' motel and a Chino from Sal. There is also a garage code for the apple orchard.",
+    "detalle": "The video gathers 17 notable cars in Port Gellhorn that do not appear with an icon on the map. Among them are a supercharged Firebug Dominator at the Kolts' motel, the Chino from Sal, a pickup truck belonging to a Satanist, three race cars on the circuit, a plane at Wild Hog Point, and a cheater's car that gets destroyed over three days. There is also a shell that can be rebuilt.\n\nThe garage code for the apple orchard is 360782.",
+    "pasos": [
+     "Go to the Kolts' motel and look for the supercharged Firebug Dominator.",
+     "Go to the Red Apple Orchard and use the garage code 360782.",
+     "Follow the video to locate the rest of the 17 cars."
+    ],
+    "src": "5fffa26524"
+   },
+   "slug": "17-autos-escondidos-en-port-gellhorn-3b475"
+  },
+  {
+   "id": "yt:goDNVlombu0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=goDNVlombu0",
+   "video_id": "goDNVlombu0",
+   "author": "TheNamesRiddell",
+   "published_at": "2026-12-01T08:34:47Z",
+   "title_original": "Check out this Easter Egg Cutscene in GTA 6!",
+   "popularity": 3286,
+   "thumbnail": "https://i.ytimg.com/vi/goDNVlombu0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg al norte de Hamlet",
+   "resumen": "Hay un objeto al norte de Hamlet que, al interactuar con él, activa una escena secreta de easter egg.",
+   "zona": "Norte de Hamlet",
+   "como_conseguirlo": "Ir al norte de Hamlet e interactuar con el objeto indicado en el video.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Hamlet",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Easter egg ao norte de Hamlet",
+    "resumen": "Há um objeto ao norte de Hamlet que, ao interagir com ele, ativa uma cena secreta de easter egg.",
+    "detalle": "",
+    "pasos": [],
+    "src": "34afa95e42"
+   },
+   "en": {
+    "titulo": "Easter egg north of Hamlet",
+    "resumen": "There is an object north of Hamlet that, when interacted with, triggers a secret easter egg scene.",
+    "detalle": "",
+    "pasos": [],
+    "src": "34afa95e42"
+   },
+   "slug": "easter-egg-al-norte-de-hamlet-206f7"
+  },
+  {
+   "id": "yt:v3GgAFh37H4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
+   "video_id": "v3GgAFh37H4",
+   "author": "Misleading",
+   "published_at": "2026-12-01T07:02:50Z",
+   "title_original": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
+   "popularity": 41679,
+   "thumbnail": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Cinco cajas SCOOP con autos y armas",
+   "resumen": "Cinco cajas SCOOP con vehículos y armas, entre ellas un lanzagranadas H-AT junto al naufragio Meerwunder. Hace falta una herramienta de corte para las cajas cerradas y pagar el registro del vehículo.",
+   "zona": "Naufragio Meerwunder",
+   "como_conseguirlo": "Abrir las cajas SCOOP indicadas en el video usando la herramienta de corte para las cerradas y pagar el registro de los vehículos.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video muestra cinco cajas SCOOP que vale la pena abrir, con vehículos y armas: Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette y el lanzagranadas H-AT junto al naufragio Meerwunder.\n\nLas cajas cerradas requieren una herramienta de corte, y hay que contar con el pago del registro de los vehículos.",
+   "pasos": [
+    "Ir a las cajas SCOOP indicadas en el video.",
+    "Usar la herramienta de corte en las cajas cerradas.",
+    "Pagar el registro de los vehículos obtenidos."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco caixas SCOOP com carros e armas",
+    "resumen": "Cinco caixas SCOOP com veículos e armas, entre elas um lança-granadas H-AT ao lado do naufrágio Meerwunder. É preciso uma ferramenta de corte para as caixas fechadas e pagar o registro do veículo.",
+    "detalle": "O vídeo mostra cinco caixas SCOOP que valem a pena abrir, com veículos e armas: Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette e o lança-granadas H-AT ao lado do naufrágio Meerwunder.\n\nAs caixas fechadas exigem uma ferramenta de corte, e é preciso contar com o pagamento do registro dos veículos.",
+    "pasos": [
+     "Ir às caixas SCOOP indicadas no vídeo.",
+     "Usar a ferramenta de corte nas caixas fechadas.",
+     "Pagar o registro dos veículos obtidos."
+    ],
+    "src": "ea747e63bf"
+   },
+   "en": {
+    "titulo": "Five SCOOP crates with cars and weapons",
+    "resumen": "Five SCOOP crates with vehicles and weapons, including an H-AT grenade launcher next to the Meerwunder wreck. A cutting tool is needed for the locked crates, and vehicle registration must be paid.",
+    "detalle": "The video shows five SCOOP crates worth opening, with vehicles and weapons: the Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette, and the H-AT grenade launcher next to the Meerwunder wreck.\n\nThe locked crates require a cutting tool, and you need to be prepared to pay the registration fee for the vehicles.",
+    "pasos": [
+     "Go to the SCOOP crates shown in the video.",
+     "Use the cutting tool on the locked crates.",
+     "Pay the registration for the vehicles obtained."
+    ],
+    "src": "ea747e63bf"
+   },
+   "slug": "cinco-cajas-scoop-con-autos-y-armas-5c252"
   },
   {
    "id": "yt:nVkw6F1jPeg",
@@ -81,7 +1149,6 @@
     "Recuperar tus pertenencias antes de escapar de la isla"
    ],
    "region": "",
-   "macro": "Mount Kalaga",
    "pt": {
     "titulo": "Armadilha estilo Jogos Mortais em Hyde Island",
     "resumen": "Easter egg inspirado em Jogos Mortais em Hyde Island, no norte do condado de Lummox. Sobreviver ao desafio rende um rifle de precisão único, o FF-50 Island Poacher, e uma recompensa em dinheiro.",
@@ -599,7 +1666,7 @@
     "Buscar el televisor de la habitación y revisar el mueble que está debajo.",
     "Recoger la carta de Dartanyon Pearson."
    ],
-   "region": "Key Lento",
+   "region": "The Keys",
    "macro": "Leonida Keys",
    "pt": {
     "titulo": "Espingarda lendária e carta colecionável em Key Lento",
@@ -908,55 +1975,6 @@
    "slug": "hypercar-secreto-tipo-anime-56de2"
   },
   {
-   "id": "yt:oHtysBC1W2Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=oHtysBC1W2Y",
-   "video_id": "oHtysBC1W2Y",
-   "author": "Camodo Gaming",
-   "published_at": "2026-11-29T20:15:01Z",
-   "title_original": "I Found an ABANDONED Muscle Car and Restored It in GTA 6!",
-   "popularity": 4990,
-   "thumbnail": "https://i.ytimg.com/vi/oHtysBC1W2Y/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Muscle car abandonado en un granero",
-   "resumen": "Un Bravado Revenant Gauntlet (Dodge Charger Daytona 1969) escondido dentro de un granero, que el video recupera y lleva al taller para restaurar.",
-   "zona": "Granero (ubicación no especificada)",
-   "como_conseguirlo": "Encontrarlo en un granero abandonado y llevarlo a un taller para restaurarlo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un Bravado Revenant Gauntlet, equivalente a un Dodge Charger Daytona de 1969, abandonado dentro de un granero.\n\nEl video lo recupera y lo lleva al taller para restaurarlo.",
-   "pasos": [
-    "Encontrar el granero abandonado donde está el auto",
-    "Recuperar el Bravado Revenant Gauntlet",
-    "Llevarlo a un taller para restaurarlo"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Muscle car abandonado em um celeiro",
-    "resumen": "Um Bravado Revenant Gauntlet (Dodge Charger Daytona 1969) escondido dentro de um celeiro, que o vídeo recupera e leva à oficina para restaurar.",
-    "detalle": "É um Bravado Revenant Gauntlet, equivalente a um Dodge Charger Daytona de 1969, abandonado dentro de um celeiro.\n\nO vídeo o recupera e o leva à oficina para restauração.",
-    "pasos": [
-     "Encontrar o celeiro abandonado onde está o carro",
-     "Recuperar o Bravado Revenant Gauntlet",
-     "Levá-lo a uma oficina para restaurá-lo"
-    ],
-    "src": "e0dedbdc55"
-   },
-   "en": {
-    "titulo": "Abandoned muscle car in a barn",
-    "resumen": "A Bravado Revenant Gauntlet (1969 Dodge Charger Daytona) hidden inside a barn, which the video recovers and takes to the shop to restore.",
-    "detalle": "It is a Bravado Revenant Gauntlet, equivalent to a 1969 Dodge Charger Daytona, abandoned inside a barn.\n\nThe video recovers it and takes it to the shop to restore it.",
-    "pasos": [
-     "Find the abandoned barn where the car is",
-     "Recover the Bravado Revenant Gauntlet",
-     "Take it to a shop to restore it"
-    ],
-    "src": "e0dedbdc55"
-   },
-   "slug": "muscle-car-abandonado-en-un-granero-5eb8c"
-  },
-  {
    "id": "yt:tj6NX3Q7AOM",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
@@ -1041,68 +2059,6 @@
     "src": "a2d58479ad"
    },
    "slug": "donk-secreto-willard-lasso-de-1990-c3348"
-  },
-  {
-   "id": "yt:zd85kLl6ar0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
-   "video_id": "zd85kLl6ar0",
-   "author": "GosuNoob",
-   "published_at": "2026-11-29T18:03:52Z",
-   "title_original": "GTA 6 Thrax Locations - How to get Truffade Thrax fastest car - No Flushers Tag Locations",
-   "popularity": 7455,
-   "thumbnail": "https://i.ytimg.com/vi/zd85kLl6ar0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Truffade Thrax",
-   "resumen": "Guía para conseguir el Truffade Thrax, un auto deportivo gratuito, completando la misión No Flushers. Requiere encontrar 10 grafitis de tag y obtener el código de seguridad del garaje.",
-   "zona": "",
-   "como_conseguirlo": "Iniciar la misión No Flushers, encontrar los 10 tags de grafiti, obtener el código de seguridad del garaje y registrar el Thrax.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El Truffade Thrax es un auto deportivo que se consigue gratis completando la misión No Flushers. Según el video, es el auto más rápido del juego.\n\nLa misión requiere encontrar 10 grafitis de tag y obtener el código de seguridad del garaje. Después, el Thrax se puede registrar.",
-   "pasos": [
-    "Iniciar la misión No Flushers",
-    "Encontrar los 10 tags de grafiti",
-    "Obtener el código de seguridad del garaje",
-    "Registrar el Thrax"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir o Truffade Thrax",
-    "resumen": "Guia para conseguir o Truffade Thrax, um carro esportivo gratuito, completando a missão No Flushers. É preciso encontrar 10 grafites de tag e obter o código de segurança da garagem.",
-    "detalle": "O Truffade Thrax é um carro esportivo que se consegue grátis completando a missão No Flushers. Segundo o vídeo, é o carro mais rápido do jogo.\n\nA missão exige encontrar 10 grafites de tag e obter o código de segurança da garagem. Depois, o Thrax pode ser registrado.",
-    "pasos": [
-     "Iniciar a missão No Flushers",
-     "Encontrar os 10 tags de grafite",
-     "Obter o código de segurança da garagem",
-     "Registrar o Thrax"
-    ],
-    "src": "6a472b334e"
-   },
-   "en": {
-    "titulo": "How to Get the Truffade Thrax",
-    "resumen": "A guide to getting the Truffade Thrax, a free sports car, by completing the No Flushers mission. It requires finding 10 tag graffiti and obtaining the garage security code.",
-    "detalle": "The Truffade Thrax is a sports car you can get for free by completing the No Flushers mission. According to the video, it is the fastest car in the game.\n\nThe mission requires finding 10 tag graffiti and obtaining the garage security code. After that, the Thrax can be registered.",
-    "pasos": [
-     "Start the No Flushers mission",
-     "Find the 10 graffiti tags",
-     "Obtain the garage security code",
-     "Register the Thrax"
-    ],
-    "src": "6a472b334e"
-   },
-   "slug": "como-conseguir-el-truffade-thrax-a82c0",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=N4ANJfwxRgM",
-     "video_id": "N4ANJfwxRgM",
-     "author": "TheGamingRevolution",
-     "popularity": 2399,
-     "published_at": "2026-11-30T00:32:11Z"
-    }
-   ]
   },
   {
    "id": "yt:uaIY5pjhpsg",
@@ -2605,7 +3561,7 @@
     "Encontrar el código QR dentro de un baño.",
     "Seguir el código QR."
    ],
-   "region": "Islas Frampton",
+   "region": "",
    "pt": {
     "titulo": "Código QR em um banheiro com bunker oculto",
     "resumen": "Um código QR num banheiro leva ao doutor Merle, a uma conspiração de clonagem e a um bunker escondido nas ilhas Frampton.",
@@ -10141,6 +11097,14 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=7WkUv9MILOM",
+     "video_id": "7WkUv9MILOM",
+     "author": "Typical Gamer",
+     "popularity": 78699,
+     "published_at": "2026-12-01T21:56:57Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=xZRVqsgJbRY",
      "video_id": "xZRVqsgJbRY",
      "author": "MrDalekJD",
@@ -13217,6 +14181,14 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=qqPIE5AFTHg",
+     "video_id": "qqPIE5AFTHg",
+     "author": "Edgy ",
+     "popularity": 5001,
+     "published_at": "2026-12-01T14:00:07Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=eAJEIDg-RFo",
      "video_id": "eAJEIDg-RFo",
      "author": "xGarbett",
@@ -13455,6 +14427,14 @@
      "author": "TheGamingRevolution",
      "popularity": 3312,
      "published_at": "2026-11-23T07:15:06Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=y0xxV7Z3eBs",
+     "video_id": "y0xxV7Z3eBs",
+     "author": "Bentekkers",
+     "popularity": 2733,
+     "published_at": "2026-12-01T18:30:03Z"
     }
    ],
    "slug": "jefe-satanas-escopeta-legendaria-y-salud-permanente-29c2d",
@@ -13931,61 +14911,6 @@
     "detalle": "",
     "pasos": [],
     "src": "69b72bbeee"
-   }
-  },
-  {
-   "id": "yt:YIHoJBaUACE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=YIHoJBaUACE",
-   "video_id": "YIHoJBaUACE",
-   "author": "2 PLAYER MX",
-   "published_at": "2026-11-23T01:15:21Z",
-   "title_original": "¡Puedes entrar a OTRA DIMENSIÓN en GTA 6!",
-   "popularity": 4378,
-   "thumbnail": "https://i.ytimg.com/vi/YIHoJBaUACE/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg del viaje psicodélico (Mushroom Trip)",
-   "resumen": "Un objeto misterioso transporta a Jason a un mundo surrealista con plataformas flotantes. Al terminarlo se obtiene una mejora permanente de resistencia y un tatuaje nuevo.",
-   "zona": "Millport, Lummox County, orilla este de Lake Tallaloko",
-   "como_conseguirlo": "Buscar la zona de excavaciones cerca de una operación de la banda M7, entrar al contenedor y revisar el objeto marcado con ??? sobre la mesa. Después superar el recorrido de plataformas y la zona bajo el agua hasta llegar al final. Lleva unos 10 minutos.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "easter-egg-del-viaje-psicodelico-mushroom-trip-9024d",
-   "enriched": true,
-   "detalle": "Es un easter egg que transporta a Jason a un mundo psicodélico con plataformas flotantes y contenedores imposibles, conocido por la comunidad como Mushroom Trip o Backrooms Easter Egg.\n\nLas recompensas reportadas son una mejora permanente de resistencia máxima y un nuevo diseño de tatuaje. Según el video, se puede encontrar desde las primeras horas del juego y tarda unos 10 minutos en completarse.",
-   "pasos": [
-    "Buscar la zona de excavaciones cerca de una operación de la banda M7",
-    "Entrar al contenedor y revisar el objeto marcado con ??? sobre la mesa",
-    "Superar el recorrido de plataformas",
-    "Atravesar la zona bajo el agua",
-    "Llegar hasta el final para volver al mundo normal"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg da viagem psicodélica (Mushroom Trip)",
-    "resumen": "Um objeto misterioso transporta Jason para um mundo surreal com plataformas flutuantes. Ao terminá-lo, obtém-se uma melhoria permanente de resistência e uma tatuagem nova.",
-    "detalle": "É um easter egg que transporta Jason para um mundo psicodélico com plataformas flutuantes e contêineres impossíveis, conhecido pela comunidade como Mushroom Trip ou Backrooms Easter Egg.\n\nAs recompensas relatadas são uma melhoria permanente de resistência máxima e um novo design de tatuagem. Segundo o vídeo, pode ser encontrado desde as primeiras horas do jogo e leva cerca de 10 minutos para ser concluído.",
-    "pasos": [
-     "Procurar a zona de escavações perto de uma operação da gangue M7.",
-     "Entrar no contêiner e revisar o objeto marcado com ??? sobre a mesa.",
-     "Superar o percurso de plataformas.",
-     "Atravessar a área debaixo d'água.",
-     "Chegar até o final para voltar ao mundo normal."
-    ],
-    "src": "0637289e8b"
-   },
-   "en": {
-    "titulo": "Psychedelic trip easter egg (Mushroom Trip)",
-    "resumen": "A mysterious object transports Jason to a surreal world with floating platforms. Completing it grants a permanent stamina upgrade and a new tattoo.",
-    "detalle": "This is an easter egg that transports Jason to a psychedelic world with floating platforms and impossible containers, known by the community as the Mushroom Trip or Backrooms Easter Egg.\n\nThe reported rewards are a permanent maximum stamina upgrade and a new tattoo design. According to the video, it can be found from the first hours of the game and takes about 10 minutes to complete.",
-    "pasos": [
-     "Find the excavation area near an M7 gang operation",
-     "Enter the container and check the object marked ??? on the table",
-     "Get through the platform course",
-     "Cross the underwater area",
-     "Reach the end to return to the normal world"
-    ],
-    "src": "0637289e8b"
    }
   },
   {
