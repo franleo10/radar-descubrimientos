@@ -1,7 +1,957 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-03T07:15:54Z",
+ "updated_at": "2026-12-04T06:52:29Z",
  "entries": [
+  {
+   "id": "yt:DHezzKb2Cso",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=DHezzKb2Cso",
+   "video_id": "DHezzKb2Cso",
+   "author": "Schlayer",
+   "published_at": "2026-12-03T22:20:03Z",
+   "title_original": "Did You Find The Secret Spy Plot In GTA 6? 🧐 #gta6",
+   "popularity": 7167,
+   "thumbnail": "https://i.ytimg.com/vi/DHezzKb2Cso/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Misterio de espionaje en la carpa",
+   "resumen": "Un easter egg con vigilancia y filtraciones de datos en la carpa, más un Jeep de Jurassic Park escondido en la naturaleza de Leonida. La descripción es vaga y especulativa sobre la conexión con el gobierno chino.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un easter egg con vigilancia y filtraciones de datos en la carpa de Leonida, según el video. Además, se muestra un Jeep de Jurassic Park escondido en la naturaleza de la zona.\n\nLa descripción es vaga y especulativa sobre la conexión entre United y el gobierno chino, así que no se pueden confirmar esos detalles a partir de los datos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mistério de espionagem na barraca",
+    "resumen": "Um easter egg com vigilância e vazamentos de dados na barraca, além de um Jeep de Jurassic Park escondido na natureza de Leonida. A descrição é vaga e especulativa sobre a ligação com o governo chinês.",
+    "detalle": "Um easter egg com vigilância e vazamentos de dados na barraca de Leonida, segundo o vídeo. Além disso, aparece um Jeep de Jurassic Park escondido na natureza da região.\n\nA descrição é vaga e especulativa sobre a ligação entre a United e o governo chinês, então esses detalhes não podem ser confirmados a partir dos dados.",
+    "pasos": [],
+    "src": "2c741027e9"
+   },
+   "en": {
+    "titulo": "Espionage Mystery at the Tent",
+    "resumen": "An easter egg involving surveillance and data leaks at the tent, plus a Jurassic Park Jeep hidden in Leonida's wilderness. The description is vague and speculative about the link to the Chinese government.",
+    "detalle": "An easter egg involving surveillance and data leaks at the tent in Leonida, according to the video. A Jurassic Park Jeep hidden in the area's wilderness is also shown.\n\nThe description is vague and speculative about the connection between United and the Chinese government, so those details cannot be confirmed from the data.",
+    "pasos": [],
+    "src": "2c741027e9"
+   },
+   "slug": "misterio-de-espionaje-en-la-carpa-ba5a2"
+  },
+  {
+   "id": "yt:B8T0lsVPXG8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=B8T0lsVPXG8",
+   "video_id": "B8T0lsVPXG8",
+   "author": "IGN",
+   "published_at": "2026-12-03T22:04:07Z",
+   "title_original": "GTA 6: How to Stealthily Rob a Bank (No Wanted Level)",
+   "popularity": 25595,
+   "thumbnail": "https://i.ytimg.com/vi/B8T0lsVPXG8/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo sigiloso a un banco sin nivel de búsqueda",
+   "resumen": "La guía de IGN muestra cómo robar un banco sin generar nivel de búsqueda, usando el Snap Gun, el Dye Pack Jammer y el Modo Enfoque. Ejemplifica el robo en la sucursal Fleeca del centro.",
+   "zona": "Downtown, Fleeca Bank",
+   "como_conseguirlo": "Desbloquear el Snap Gun y el Dye Pack Jammer, elegir el banco, usar el Modo Enfoque, encontrar el código de la caja fuerte y escapar limpio.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Robar un banco sin generar nivel de búsqueda es posible con el equipo adecuado, la preparación y algo de paciencia. La guía de IGN muestra el método usando el Snap Gun y el Dye Pack Jammer, y ejemplifica el robo en la sucursal Fleeca del centro.\n\nEl video explica cómo desbloquear esas herramientas, elegir el banco, usar el Modo Enfoque para localizar el código de la caja fuerte y escapar sin llamar la atención de la policía.",
+   "pasos": [
+    "Desbloquear el Snap Gun y el Dye Pack Jammer.",
+    "Elegir el banco a robar (el ejemplo es la sucursal Fleeca del centro).",
+    "Usar el Modo Enfoque para encontrar el código de la caja fuerte.",
+    "Escapar limpio sin generar nivel de búsqueda."
+   ],
+   "region": "",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Assalto silencioso a banco sem nível de procurado",
+    "resumen": "O guia da IGN mostra como assaltar um banco sem gerar nível de procurado, usando o Snap Gun, o Dye Pack Jammer e o Modo Foco. Exemplifica o assalto na agência Fleeca do centro.",
+    "detalle": "Assaltar um banco sem gerar nível de procurado é possível com o equipamento certo, preparação e um pouco de paciência. O guia da IGN mostra o método usando o Snap Gun e o Dye Pack Jammer, e exemplifica o assalto na agência Fleeca do centro.\n\nO vídeo explica como desbloquear essas ferramentas, escolher o banco, usar o Modo Foco para localizar o código do cofre e escapar sem chamar a atenção da polícia.",
+    "pasos": [
+     "Desbloquear o Snap Gun e o Dye Pack Jammer.",
+     "Escolher o banco a assaltar (o exemplo é a agência Fleeca do centro).",
+     "Usar o Modo Foco para encontrar o código do cofre.",
+     "Escapar limpo sem gerar nível de procurado."
+    ],
+    "src": "ffe856b6d0"
+   },
+   "en": {
+    "titulo": "Stealthy Bank Robbery Without a Wanted Level",
+    "resumen": "IGN's guide shows how to rob a bank without earning a wanted level, using the Snap Gun, the Dye Pack Jammer and Focus Mode. It demonstrates the robbery at the downtown Fleeca branch.",
+    "detalle": "Robbing a bank without earning a wanted level is possible with the right gear, preparation and some patience. IGN's guide shows the method using the Snap Gun and the Dye Pack Jammer, and demonstrates the robbery at the downtown Fleeca branch.\n\nThe video explains how to unlock those tools, choose the bank, use Focus Mode to locate the safe code and escape without drawing police attention.",
+    "pasos": [
+     "Unlock the Snap Gun and the Dye Pack Jammer.",
+     "Choose the bank to rob (the example is the downtown Fleeca branch).",
+     "Use Focus Mode to find the safe code.",
+     "Escape clean without generating a wanted level."
+    ],
+    "src": "ffe856b6d0"
+   },
+   "slug": "robo-sigiloso-a-un-banco-sin-nivel-de-busqueda-9c700"
+  },
+  {
+   "id": "yt:DWUyeuhTtZY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=DWUyeuhTtZY",
+   "video_id": "DWUyeuhTtZY",
+   "author": "Hazard",
+   "published_at": "2026-12-03T21:00:28Z",
+   "title_original": "GTA 6: The ONLY Jewelry Store Heist Guide You'll EVER Need (Professional, No Cops, Easy Getaways)",
+   "popularity": 12384,
+   "thumbnail": "https://i.ytimg.com/vi/DWUyeuhTtZY/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Guía para robar joyerías y casas de empeño",
+   "resumen": "Guía para robar joyerías, casas de empeño y centros de préstamos con el Snap Gun, desactivando alarmas, evitando cámaras y encontrando códigos de caja fuerte. Son métodos de robo legítimos dentro del juego.",
+   "zona": "",
+   "como_conseguirlo": "Desbloquear el Snap Gun, desactivar sistemas de seguridad, evitar cámaras, encontrar códigos de caja fuerte y escapar.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía para robar joyerías, casas de empeño y centros de préstamos en GTA 6, con el objetivo de maximizar el botín y reducir el riesgo de ser atrapado.\n\nEl método se basa en desbloquear el Snap Gun, desactivar los sistemas de seguridad, evitar las cámaras de vigilancia, encontrar los códigos de las cajas fuertes y escapar. Los datos no indican una zona específica del mapa.",
+   "pasos": [
+    "Desbloquear el Snap Gun.",
+    "Desactivar los sistemas de seguridad.",
+    "Evitar las cámaras de vigilancia.",
+    "Encontrar los códigos de las cajas fuertes.",
+    "Escapar tras el robo."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Guia para roubar joalherias e casas de penhor",
+    "resumen": "Guia para roubar joalherias, casas de penhor e centros de empréstimo com o Snap Gun, desativando alarmes, evitando câmeras e encontrando códigos de cofre. São métodos de roubo legítimos dentro do jogo.",
+    "detalle": "Guia para roubar joalherias, casas de penhor e centros de empréstimo no GTA 6, com o objetivo de maximizar o butim e reduzir o risco de ser pego.\n\nO método se baseia em desbloquear o Snap Gun, desativar os sistemas de segurança, evitar as câmeras de vigilância, encontrar os códigos dos cofres e escapar. Os dados não indicam uma zona específica do mapa.",
+    "pasos": [
+     "Desbloquear o Snap Gun.",
+     "Desativar os sistemas de segurança.",
+     "Evitar as câmeras de vigilância.",
+     "Encontrar os códigos dos cofres.",
+     "Escapar após o roubo."
+    ],
+    "src": "9290d1eb1f"
+   },
+   "en": {
+    "titulo": "Guide to Robbing Jewelry Stores and Pawn Shops",
+    "resumen": "A guide to robbing jewelry stores, pawn shops and loan centers with the Snap Gun, disabling alarms, avoiding cameras and finding safe codes. These are legitimate robbery methods within the game.",
+    "detalle": "A guide to robbing jewelry stores, pawn shops and loan centers in GTA 6, aiming to maximize loot and reduce the risk of being caught.\n\nThe method is based on unlocking the Snap Gun, disabling security systems, avoiding surveillance cameras, finding safe codes and escaping. The data does not indicate a specific map area.",
+    "pasos": [
+     "Unlock the Snap Gun.",
+     "Disable the security systems.",
+     "Avoid the surveillance cameras.",
+     "Find the safe codes.",
+     "Escape after the robbery."
+    ],
+    "src": "9290d1eb1f"
+   },
+   "slug": "guia-para-robar-joyerias-y-casas-de-empeno-d438e"
+  },
+  {
+   "id": "yt:joE87fy-qe4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=joE87fy-qe4",
+   "video_id": "joE87fy-qe4",
+   "author": "Arekkz Gaming",
+   "published_at": "2026-12-03T21:00:14Z",
+   "title_original": "GTA 6 - 30+ GAME CHANGING Mechanics You Didn't Know About!",
+   "popularity": 55444,
+   "thumbnail": "https://i.ytimg.com/vi/joE87fy-qe4/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Más de 30 mecánicas ocultas",
+   "resumen": "Compilado de mecánicas poco conocidas como sincronizar disparos, robar cajeros con la pareja, reparar el auto casi en cualquier lado y vender botín desde el garage. Lista con marcas de tiempo, sin pasos detallados en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video recopila más de 30 mecánicas poco conocidas, como sincronizar disparos, pedirle a la pareja que robe cajeros, reparar el auto casi en cualquier lugar o vender botín desde el garage. Cada una aparece con su marca de tiempo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mais de 30 mecânicas ocultas",
+    "resumen": "Compilado de mecânicas pouco conhecidas, como sincronizar tiros, roubar caixas eletrônicos com a parceira, consertar o carro quase em qualquer lugar e vender o butim pela garagem. Lista com marcas de tempo, sem passos detalhados no texto.",
+    "detalle": "O vídeo reúne mais de 30 mecânicas pouco conhecidas, como sincronizar tiros, pedir para a parceira roubar caixas eletrônicos, consertar o carro quase em qualquer lugar ou vender o butim pela garagem. Cada uma aparece com sua marca de tempo.",
+    "pasos": [],
+    "src": "34d8c4b0d6"
+   },
+   "en": {
+    "titulo": "30+ Hidden Mechanics",
+    "resumen": "A compilation of little-known mechanics such as syncing shots, having your partner rob ATMs, repairing your car almost anywhere and selling loot from the garage. A list with timestamps, without detailed steps in the text.",
+    "detalle": "The video compiles more than 30 little-known mechanics, such as syncing shots, asking your partner to rob ATMs, repairing your car almost anywhere or selling loot from the garage. Each one appears with its timestamp.",
+    "pasos": [],
+    "src": "34d8c4b0d6"
+   },
+   "slug": "mas-de-30-mecanicas-ocultas-12069"
+  },
+  {
+   "id": "yt:OI6clKM4RPE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=OI6clKM4RPE",
+   "video_id": "OI6clKM4RPE",
+   "author": "VyceFrame",
+   "published_at": "2026-12-03T20:52:09Z",
+   "title_original": "How to Save $2 Million Fast in GTA 6 (Best Ending)",
+   "popularity": 2908,
+   "thumbnail": "https://i.ytimg.com/vi/OI6clKM4RPE/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Juntar 2 millones en ahorros familiares",
+   "resumen": "Explica cómo reunir 2.000.000 de dólares en Ahorros Familiares capítulo por capítulo para el mejor final. Combina venta de autos, joyerías y bancos, con un límite de 5.000 de dinero que pasa de un capítulo al otro.",
+   "zona": "",
+   "como_conseguirlo": "Antes de terminar el Capítulo 1, guardar el efectivo en Ahorros Familiares (se conservan hasta 5.000). Capítulo 2: vender autos robados a Moses (~1.000 c/u). Capítulo 3: joyerías (hasta 25.000) y autos de la lista de Randy (30.000 o más). Fin del Capítulo 4: bóvedas bancarias (hasta 200.000).",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video explica cómo reunir 2.000.000 de dólares en Ahorros Familiares para conseguir el mejor final, capítulo por capítulo.\n\nLa combinación incluye venta de autos, joyerías y bancos. Los ahorros conservan hasta 5.000 de dinero que pasa de un capítulo al otro.",
+   "pasos": [
+    "Antes de terminar el Capítulo 1, guardar el efectivo en Ahorros Familiares (se conservan hasta 5.000).",
+    "Capítulo 2: vender autos robados a Moses (unos 1.000 cada uno).",
+    "Capítulo 3: robar joyerías (hasta 25.000) y vender autos de la lista de Randy (30.000 o más por auto).",
+    "Fin del Capítulo 4: robar bóvedas bancarias (hasta 200.000), sabiendo que genera un nivel de búsqueda de 4 estrellas al instante."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Juntar 2 milhões em economias da família",
+    "resumen": "Explica como reunir 2.000.000 de dólares em Economias da Família capítulo por capítulo para o melhor final. Combina venda de carros, joalherias e bancos, com um limite de 5.000 de dinheiro que passa de um capítulo para o outro.",
+    "detalle": "O vídeo explica como reunir 2.000.000 de dólares em Economias da Família para conseguir o melhor final, capítulo por capítulo.\n\nA combinação inclui venda de carros, joalherias e bancos. As economias guardam até 5.000 de dinheiro que passa de um capítulo para o outro.",
+    "pasos": [
+     "Antes de terminar o Capítulo 1, guardar o dinheiro em espécie em Economias da Família (são mantidos até 5.000).",
+     "Capítulo 2: vender carros roubados para Moses (cerca de 1.000 cada um).",
+     "Capítulo 3: roubar joalherias (até 25.000) e vender os carros da lista do Randy (30.000 ou mais por carro).",
+     "Fim do Capítulo 4: roubar cofres bancários (até 200.000), sabendo que isso gera um nível de procura de 4 estrelas instantaneamente."
+    ],
+    "src": "def4ad076c"
+   },
+   "en": {
+    "titulo": "Getting to $2 Million in Family Savings",
+    "resumen": "Explains how to gather $2,000,000 in Family Savings chapter by chapter for the best ending. Combines car sales, jewelry stores and banks, with up to $5,000 in cash carried over from one chapter to the next.",
+    "detalle": "The video explains how to gather $2,000,000 in Family Savings for the best ending, chapter by chapter.\n\nThe combination includes car sales, jewelry stores and banks. Savings keep up to $5,000 in cash that carries over from one chapter to the next.",
+    "pasos": [
+     "Before finishing Chapter 1, store your cash in Family Savings (up to $5,000 is kept).",
+     "Chapter 2: sell stolen cars to Moses (around $1,000 each).",
+     "Chapter 3: rob jewelry stores (up to $25,000) and sell the cars on Randy's list ($30,000 or more per car).",
+     "End of Chapter 4: rob bank vaults (up to $200,000), knowing it instantly triggers a 4-star wanted level."
+    ],
+    "src": "def4ad076c"
+   },
+   "slug": "juntar-2-millones-en-ahorros-familiares-bf6c3"
+  },
+  {
+   "id": "yt:0lLEiIyIjA0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0lLEiIyIjA0",
+   "video_id": "0lLEiIyIjA0",
+   "author": "Termite Gamer",
+   "published_at": "2026-12-03T18:53:41Z",
+   "title_original": "Hidden $1.5M Lamborghini SVJ in GTA 6! 🤯🪎",
+   "popularity": 5035,
+   "thumbnail": "https://i.ytimg.com/vi/0lLEiIyIjA0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Lamborghini SVJ escondido",
+   "resumen": "Muestra la ubicación de un Lamborghini SVJ oculto en GTA 6. La descripción promete el lugar pero no lo detalla en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Lamborghini SVJ escondido",
+    "resumen": "Mostra a localização de um Lamborghini SVJ oculto no GTA 6. A descrição promete o local, mas não o detalha no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8a1a55e736"
+   },
+   "en": {
+    "titulo": "Hidden Lamborghini SVJ",
+    "resumen": "Shows the location of a hidden Lamborghini SVJ in GTA 6. The description promises the spot but does not detail it in the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8a1a55e736"
+   },
+   "slug": "lamborghini-svj-escondido-661eb"
+  },
+  {
+   "id": "yt:tQeZxGPDLAc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tQeZxGPDLAc",
+   "video_id": "tQeZxGPDLAc",
+   "author": "Anubis_RD",
+   "published_at": "2026-12-03T18:30:33Z",
+   "title_original": "GTA 6 - 16 SECRET FREE CARS & BIKES HIDDEN IN SCOOP CONTAINERS #gta6 #viralshrotvideo #shortsvideo",
+   "popularity": 3830,
+   "thumbnail": "https://i.ytimg.com/vi/tQeZxGPDLAc/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "16 autos y motos ocultos en contenedores de scoop",
+   "resumen": "Guía que muestra 16 vehículos escondidos dentro de contenedores amarillos de scoop, que se pueden obtener sin comprarlos. Algunos contenedores están custodiados o bloqueados por equipo pesado.",
+   "zona": "",
+   "como_conseguirlo": "Ir a cada contenedor amarillo de scoop, abrirlo (algunos requieren herramientas especiales o escalar) y recoger el vehículo oculto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video es una guía de 16 vehículos ocultos dentro de contenedores amarillos de scoop, que se pueden obtener sin comprarlos.\n\nAlgunos contenedores están custodiados o bloqueados por equipo pesado, y algunos requieren herramientas especiales o un poco de escalada para llegar.",
+   "pasos": [
+    "Ir a cada contenedor amarillo de scoop.",
+    "Abrir el contenedor (algunos requieren herramientas especiales o escalar).",
+    "Recoger el vehículo oculto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "16 carros e motos escondidos em contêineres de scoop",
+    "resumen": "Guia que mostra 16 veículos escondidos dentro de contêineres amarelos de scoop, que podem ser obtidos sem comprá-los. Alguns contêineres são guardados ou bloqueados por equipamento pesado.",
+    "detalle": "O vídeo é um guia de 16 veículos escondidos dentro de contêineres amarelos de scoop, que podem ser obtidos sem comprá-los.\n\nAlguns contêineres são guardados ou bloqueados por equipamento pesado, e alguns exigem ferramentas especiais ou um pouco de escalada para chegar até eles.",
+    "pasos": [
+     "Ir a cada contêiner amarelo de scoop.",
+     "Abrir o contêiner (alguns exigem ferramentas especiais ou escalada).",
+     "Pegar o veículo escondido."
+    ],
+    "src": "10def58442"
+   },
+   "en": {
+    "titulo": "16 hidden cars and bikes in scoop containers",
+    "resumen": "Guide showing 16 vehicles hidden inside yellow scoop containers, which can be obtained without buying them. Some containers are guarded or blocked by heavy equipment.",
+    "detalle": "The video is a guide to 16 vehicles hidden inside yellow scoop containers, which can be obtained without buying them.\n\nSome containers are guarded or blocked by heavy equipment, and some require special tools or a bit of climbing to reach.",
+    "pasos": [
+     "Go to each yellow scoop container.",
+     "Open the container (some require special tools or climbing).",
+     "Collect the hidden vehicle."
+    ],
+    "src": "10def58442"
+   },
+   "slug": "16-autos-y-motos-ocultos-en-contenedores-de-scoop-95fa0"
+  },
+  {
+   "id": "yt:2px8YpdTxzI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2px8YpdTxzI",
+   "video_id": "2px8YpdTxzI",
+   "author": "KhrazeGaming",
+   "published_at": "2026-12-03T18:22:26Z",
+   "title_original": "The Best WEAPONS You Need To Get in GTA 6 ",
+   "popularity": 36048,
+   "thumbnail": "https://i.ytimg.com/vi/2px8YpdTxzI/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Mejores armas del juego",
+   "resumen": "Ranking de armas con nombres de modelos como pistola silenciada, SMG, rifles de asalto, francotirador y LMG. Lista con marcas de tiempo, sin ubicaciones en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un ranking de las mejores armas del juego, con pistolas silenciadas, SMG, rifles de asalto, francotiradores, una LMG y una escopeta de largo alcance. Cada categoría tiene su marca de tiempo en el video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Melhores armas do jogo",
+    "resumen": "Ranking de armas com nomes de modelos como pistola silenciada, SMG, fuzis de assalto, sniper e LMG. Lista com marcas de tempo, sem localizações no texto.",
+    "detalle": "É um ranking das melhores armas do jogo, com pistolas silenciadas, SMGs, fuzis de assalto, snipers, uma LMG e uma espingarda de longo alcance. Cada categoria tem sua marca de tempo no vídeo.",
+    "pasos": [],
+    "src": "53c251c549"
+   },
+   "en": {
+    "titulo": "Best Guns in the Game",
+    "resumen": "A ranking of weapons by model names such as the suppressed pistol, SMG, assault rifles, sniper and LMG. A list with timestamps, without locations in the text.",
+    "detalle": "This is a ranking of the best guns in the game, including suppressed pistols, SMGs, assault rifles, sniper rifles, an LMG and a long-range shotgun. Each category has its timestamp in the video.",
+    "pasos": [],
+    "src": "53c251c549"
+   },
+   "slug": "mejores-armas-del-juego-c3b94"
+  },
+  {
+   "id": "yt:nCrZytpOaP0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nCrZytpOaP0",
+   "video_id": "nCrZytpOaP0",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-12-03T18:00:16Z",
+   "title_original": "The FASTEST Way to Rob the Guardia Brothers in GTA 6 (Stealth Guide)",
+   "popularity": 7475,
+   "thumbnail": "https://i.ytimg.com/vi/nCrZytpOaP0/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Operaciones de los hermanos Guardia en sigilo",
+   "resumen": "Guía para completar las operaciones de los hermanos Guardia en Casa Guardia y en dos instalaciones de Saber Shipping sin ser detectado. Incluye dónde están los objetos de valor.",
+   "zona": "Casa Guardia; Saber Shipping Facility 1 y 2",
+   "como_conseguirlo": "Completar Casa Guardia y las dos Saber Shipping Facilities de forma sigilosa, recolectando los objetos de valor de cada una.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía para completar las operaciones de los hermanos Guardia de forma sigilosa, sin ser detectado, en Casa Guardia y en dos instalaciones de Saber Shipping.\n\nEl video muestra dónde están los objetos de valor de cada lugar para maximizar el botín en cada operación.",
+   "pasos": [
+    "Completar Casa Guardia de forma sigilosa, recolectando sus objetos de valor.",
+    "Completar Saber Shipping Facility 1 de forma sigilosa, recolectando sus objetos de valor.",
+    "Completar Saber Shipping Facility 2 de forma sigilosa, recolectando sus objetos de valor."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Operações dos irmãos Guardia furtivamente",
+    "resumen": "Guia para completar as operações dos irmãos Guardia na Casa Guardia e em duas instalações da Saber Shipping sem ser detectado. Inclui onde estão os objetos de valor.",
+    "detalle": "Guia para completar as operações dos irmãos Guardia de forma furtiva, sem ser detectado, na Casa Guardia e em duas instalações da Saber Shipping.\n\nO vídeo mostra onde estão os objetos de valor de cada local para maximizar o butim em cada operação.",
+    "pasos": [
+     "Completar a Casa Guardia de forma furtiva, coletando seus objetos de valor.",
+     "Completar a Saber Shipping Facility 1 de forma furtiva, coletando seus objetos de valor.",
+     "Completar a Saber Shipping Facility 2 de forma furtiva, coletando seus objetos de valor."
+    ],
+    "src": "5e4c1cd083"
+   },
+   "en": {
+    "titulo": "Stealth Guardia Brothers Operations",
+    "resumen": "A guide to completing the Guardia brothers' operations at Casa Guardia and two Saber Shipping facilities without being detected. Includes where the valuables are located.",
+    "detalle": "A guide to completing the Guardia brothers' operations stealthily, without being detected, at Casa Guardia and two Saber Shipping facilities.\n\nThe video shows where the valuables are in each location to maximize loot in each operation.",
+    "pasos": [
+     "Complete Casa Guardia stealthily, collecting its valuables.",
+     "Complete Saber Shipping Facility 1 stealthily, collecting its valuables.",
+     "Complete Saber Shipping Facility 2 stealthily, collecting its valuables."
+    ],
+    "src": "5e4c1cd083"
+   },
+   "slug": "operaciones-de-los-hermanos-guardia-en-sigilo-0b342"
+  },
+  {
+   "id": "yt:klIuTinpVzY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=klIuTinpVzY",
+   "video_id": "klIuTinpVzY",
+   "author": "Dan Allen Gaming",
+   "published_at": "2026-12-03T17:42:47Z",
+   "title_original": "GTA 6 - Jason & Lucia Get Matching Tattoos (Secret Scene)",
+   "popularity": 6303,
+   "thumbnail": "https://i.ytimg.com/vi/klIuTinpVzY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Jason y Lucía se tatúan juntos",
+   "resumen": "Una escena secreta muestra a Jason y Lucía haciéndose tatuajes a juego como parte de su romance. Es un momento narrativo oculto que el video presenta como hallazgo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Una escena secreta muestra a Jason y Lucía haciéndose tatuajes a juego como parte de su romance.\n\nEs un momento narrativo oculto que el video presenta como hallazgo. Los datos no indican cómo activarla ni dónde ocurre.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Jason e Lucia fazem tatuagens juntos",
+    "resumen": "Uma cena secreta mostra o Jason e a Lucia fazendo tatuagens combinando como parte do romance deles. É um momento narrativo oculto que o vídeo apresenta como descoberta.",
+    "detalle": "Uma cena secreta mostra o Jason e a Lucia fazendo tatuagens combinando como parte do romance deles.\n\nÉ um momento narrativo oculto que o vídeo apresenta como descoberta. Os dados não indicam como ativá-la nem onde ela acontece.",
+    "pasos": [],
+    "src": "eb2ffe7451"
+   },
+   "en": {
+    "titulo": "Jason and Lucia get matching tattoos",
+    "resumen": "A secret scene shows Jason and Lucia getting matching tattoos as part of their romance. It is a hidden story moment that the video presents as a discovery.",
+    "detalle": "A secret scene shows Jason and Lucia getting matching tattoos as part of their romance.\n\nThis is a hidden story moment that the video presents as a discovery. The details do not indicate how to trigger it or where it happens.",
+    "pasos": [],
+    "src": "eb2ffe7451"
+   },
+   "slug": "jason-y-lucia-se-tatuan-juntos-b247d"
+  },
+  {
+   "id": "yt:KG1ugI8ksYs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KG1ugI8ksYs",
+   "video_id": "KG1ugI8ksYs",
+   "author": "Rockstar World",
+   "published_at": "2026-12-03T16:52:53Z",
+   "title_original": "GTA 6's secret love tree almost nobody knows about #gta6 #gtavi #gaming #games",
+   "popularity": 5011,
+   "thumbnail": "https://i.ytimg.com/vi/KG1ugI8ksYs/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Árbol del amor en Ambrosia",
+   "resumen": "En Ambrosia hay un árbol donde Jason y Lucia pueden tallar sus nombres, lo que mejora la relación entre ambos.",
+   "zona": "Ambrosia",
+   "como_conseguirlo": "Acercarse al árbol de Ambrosia y tallar los nombres de Jason y Lucia.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Ambrosia hay un árbol donde Jason y Lucia pueden tallar sus nombres, y eso mejora la relación entre ambos.",
+   "pasos": [
+    "Acercarse al árbol de Ambrosia.",
+    "Tallar los nombres de Jason y Lucia."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Árvore do amor em Ambrosia",
+    "resumen": "Em Ambrosia há uma árvore onde Jason e Lucia podem entalhar seus nomes, o que melhora o relacionamento entre os dois.",
+    "detalle": "Em Ambrosia há uma árvore onde Jason e Lucia podem entalhar seus nomes, e isso melhora o relacionamento entre os dois.",
+    "pasos": [
+     "Ir até a árvore de Ambrosia.",
+     "Entalhar os nomes de Jason e Lucia."
+    ],
+    "src": "0c026ef9d0"
+   },
+   "en": {
+    "titulo": "Love tree in Ambrosia",
+    "resumen": "In Ambrosia there is a tree where Jason and Lucia can carve their names, which improves their relationship.",
+    "detalle": "In Ambrosia there is a tree where Jason and Lucia can carve their names, and doing so improves their relationship.",
+    "pasos": [
+     "Approach the tree in Ambrosia.",
+     "Carve the names of Jason and Lucia."
+    ],
+    "src": "0c026ef9d0"
+   },
+   "slug": "arbol-del-amor-en-ambrosia-c3db2"
+  },
+  {
+   "id": "yt:UJPtvLzc-3E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=UJPtvLzc-3E",
+   "video_id": "UJPtvLzc-3E",
+   "author": "Hazard",
+   "published_at": "2026-12-03T16:36:58Z",
+   "title_original": "GTA 6: The BEST Weapons You NEED to Get As Soon As Possible",
+   "popularity": 14707,
+   "thumbnail": "https://i.ytimg.com/vi/UJPtvLzc-3E/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Mejores armas para conseguir pronto",
+   "resumen": "Repaso de armas potentes como escopetas, rifles de francotirador y armas doradas o silenciadas, algunas ocultas en Leonida. La descripción no detalla ubicaciones concretas.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Repaso de armas potentes de GTA 6, como escopetas, rifles de francotirador, armas doradas y armas silenciadas, algunas escondidas en Leonida.\n\nLa descripción del video menciona que una de estas armas requiere tomar una decisión correcta durante una misión de la historia, pero no detalla ubicaciones concretas ni cómo desbloquearlas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Melhores armas para conseguir logo",
+    "resumen": "Panorama de armas poderosas, como espingardas, fuzis de sniper e armas douradas ou silenciadas, algumas escondidas em Leonida. A descrição não detalha localizações específicas.",
+    "detalle": "Panorama de armas poderosas do GTA 6, como espingardas, fuzis de sniper, armas douradas e armas silenciadas, algumas escondidas em Leonida.\n\nA descrição do vídeo menciona que uma dessas armas exige tomar a decisão certa durante uma missão da história, mas não detalha localizações específicas nem como desbloqueá-las.",
+    "pasos": [],
+    "src": "6ad04d6122"
+   },
+   "en": {
+    "titulo": "Best Guns to Get Early",
+    "resumen": "A rundown of powerful weapons such as shotguns, sniper rifles and gold or suppressed guns, some hidden in Leonida. The description does not detail specific locations.",
+    "detalle": "A rundown of powerful GTA 6 weapons, such as shotguns, sniper rifles, gold guns and suppressed guns, some hidden in Leonida.\n\nThe video description mentions that one of these weapons requires making a correct choice during a story mission, but it does not detail specific locations or how to unlock them.",
+    "pasos": [],
+    "src": "6ad04d6122"
+   },
+   "slug": "mejores-armas-para-conseguir-pronto-fd105"
+  },
+  {
+   "id": "yt:nvOtZ6_bWUI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nvOtZ6_bWUI",
+   "video_id": "nvOtZ6_bWUI",
+   "author": "Respawn Center",
+   "published_at": "2026-12-03T16:07:37Z",
+   "title_original": "The Craziest Hidden Missions in GTA 6 🤯🗺️",
+   "popularity": 7004,
+   "thumbnail": "https://i.ytimg.com/vi/nvOtZ6_bWUI/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misiones secundarias ocultas en Leonida",
+   "resumen": "Muestra misiones secundarias secretas en Leonida, como la caza del Skunk Ape de Kirk o una misión que lleva a Vice City de 2002. Una de ellas da 6000 dólares, un G-Wagon dorado y desbloquea huracanes.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Muestra misiones secundarias secretas en Leonida, entre ellas la caza del Skunk Ape de Kirk, y una misión que lleva a Vice City de 2002 a través de un portal.\n\nSegún el video, una de estas misiones da 6.000 dólares, un G-Wagon dorado y desbloquea huracanes. El video también menciona la torre de radio de Key Lento y el búnker secreto de Freddy, aunque los datos no detallan cómo llegar a ellos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Missões secundárias ocultas em Leonida",
+    "resumen": "Mostra missões secundárias secretas em Leonida, como a caça ao Skunk Ape do Kirk ou uma missão que leva a Vice City de 2002. Uma delas dá 6000 dólares, um G-Wagon dourado e desbloqueia furacões.",
+    "detalle": "Mostra missões secundárias secretas em Leonida, entre elas a caça ao Skunk Ape do Kirk, e uma missão que leva a Vice City de 2002 por meio de um portal.\n\nSegundo o vídeo, uma dessas missões dá 6.000 dólares, um G-Wagon dourado e desbloqueia furacões. O vídeo também menciona a torre de rádio de Key Lento e o bunker secreto do Freddy, embora os dados não detalhem como chegar até eles.",
+    "pasos": [],
+    "src": "37fbc9ccc1"
+   },
+   "en": {
+    "titulo": "Secret side missions in Leonida",
+    "resumen": "Shows secret side missions in Leonida, such as Kirk's Skunk Ape hunt and a mission that takes you to 2002 Vice City. One of them rewards $6,000, a gold G-Wagon, and unlocks hurricanes.",
+    "detalle": "Shows secret side missions in Leonida, including Kirk's Skunk Ape hunt, and a mission that takes you from 2002 Vice City through a portal.\n\nAccording to the video, one of these missions rewards $6,000, a gold G-Wagon, and unlocks hurricanes. The video also mentions the Key Lento radio tower and Freddy's secret bunker, although the details do not explain how to reach them.",
+    "pasos": [],
+    "src": "37fbc9ccc1"
+   },
+   "slug": "misiones-secundarias-ocultas-en-leonida-60221"
+  },
+  {
+   "id": "yt:CTPHg-W02Cc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=CTPHg-W02Cc",
+   "video_id": "CTPHg-W02Cc",
+   "author": "LunarGaming",
+   "published_at": "2026-12-03T16:00:10Z",
+   "title_original": "GTA 6 - How To Get Lucia's Bunny Pajamas & Unlock Hurricanes",
+   "popularity": 6441,
+   "thumbnail": "https://i.ytimg.com/vi/CTPHg-W02Cc/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Pijama de conejo de Lucia y huracanes",
+   "resumen": "Guía de la misión del bunker secreto de Freddie para conseguir el pijama de conejo de Lucia, activar huracanes y obtener un auto único. Hay que tomar decisiones correctas porque el pijama es perdible.",
+   "zona": "Norte de North Leonard County",
+   "como_conseguirlo": "Completar la misión del bunker secreto de Freddie, sortear cercas, minas y drones, y activar su segundo encuentro.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "La guía explica cómo conseguir el pijama de conejo de Lucia, un atuendo que se puede perder si no se toman las decisiones correctas durante la misión del bunker secreto de Freddie. El mismo proceso permite activar las tormentas de huracanes de forma aleatoria y obtener un auto único.\n\nEl video también aclara cómo evitar perder un nivel de romance con Jason durante la misión.",
+   "pasos": [
+    "Completar la misión del bunker secreto de Freddie.",
+    "Sortear las cercas eléctricas, las minas y los drones.",
+    "Activar el segundo encuentro con Freddie.",
+    "Tomar las decisiones correctas para no perder el pijama ni el nivel de romance con Jason."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Pijama de coelho da Lucia e furacões",
+    "resumen": "Guia da missão do bunker secreto do Freddie para conseguir o pijama de coelho da Lucia, ativar furacões e obter um carro único. É preciso tomar as decisões certas, porque o pijama pode ser perdido.",
+    "detalle": "O guia explica como conseguir o pijama de coelho da Lucia, uma roupa que pode ser perdida se não forem tomadas as decisões certas durante a missão do bunker secreto do Freddie. O mesmo processo permite ativar as tempestades de furacões de forma aleatória e obter um carro único.\n\nO vídeo também esclarece como evitar perder um nível de romance com o Jason durante a missão.",
+    "pasos": [
+     "Completar a missão do bunker secreto do Freddie.",
+     "Driblar as cercas elétricas, as minas e os drones.",
+     "Ativar o segundo encontro com o Freddie.",
+     "Tomar as decisões certas para não perder o pijama nem o nível de romance com o Jason."
+    ],
+    "src": "2a9bbe7820"
+   },
+   "en": {
+    "titulo": "Lucia's bunny pajamas and hurricanes",
+    "resumen": "Guide to Freddie's secret bunker mission for getting Lucia's bunny pajamas, activating hurricanes, and obtaining a unique car. Correct choices are required because the pajamas can be lost.",
+    "detalle": "The guide explains how to get Lucia's bunny pajamas, an outfit that can be lost if the wrong choices are made during Freddie's secret bunker mission. The same process randomly activates hurricane storms and unlocks a unique car.\n\nThe video also clarifies how to avoid losing a romance level with Jason during the mission.",
+    "pasos": [
+     "Complete Freddie's secret bunker mission.",
+     "Get past the electric fences, mines, and drones.",
+     "Trigger the second encounter with Freddie.",
+     "Make the correct choices so you don't lose the pajamas or the romance level with Jason."
+    ],
+    "src": "2a9bbe7820"
+   },
+   "slug": "pijama-de-conejo-de-lucia-y-huracanes-44c49"
+  },
+  {
+   "id": "yt:U8KmMS6fhIM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=U8KmMS6fhIM",
+   "video_id": "U8KmMS6fhIM",
+   "author": "Captain Eggcellent",
+   "published_at": "2026-12-03T15:57:33Z",
+   "title_original": "ALL GTA 6 Easter Eggs, Secrets & Hidden Details (Part 2)",
+   "popularity": 48837,
+   "thumbnail": "https://i.ytimg.com/vi/U8KmMS6fhIM/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter eggs de GTA 6 (parte 2)",
+   "resumen": "Recorrido por easter eggs como referencias a Mario y Luigi, el apartamento de Dexter, un auto de Fast & Furious, un oso polar secreto y un NPC de Terminator. Explica cómo activar algunos encuentros.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es la segunda parte de un recorrido por easter eggs de GTA 6, con referencias a Mario y Luigi, el apartamento de Dexter, un auto de Fast & Furious, un oso polar secreto y un NPC de Terminator. El video explica cómo activar algunos de estos encuentros.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Easter eggs de GTA 6 (parte 2)",
+    "resumen": "Passeio por easter eggs como referências a Mario e Luigi, o apartamento do Dexter, um carro de Velozes e Furiosos, um urso polar secreto e um NPC de Exterminador do Futuro. Explica como ativar alguns encontros.",
+    "detalle": "É a segunda parte de um passeio por easter eggs de GTA 6, com referências a Mario e Luigi, o apartamento do Dexter, um carro de Velozes e Furiosos, um urso polar secreto e um NPC de Exterminador do Futuro. O vídeo explica como ativar alguns desses encontros.",
+    "pasos": [],
+    "src": "39801c8c7c"
+   },
+   "en": {
+    "titulo": "GTA 6 Easter Eggs (Part 2)",
+    "resumen": "A tour of easter eggs including references to Mario and Luigi, Dexter's apartment, a Fast & Furious car, a secret polar bear and a Terminator NPC. Explains how to trigger some of these encounters.",
+    "detalle": "This is the second part of a tour of GTA 6 easter eggs, with references to Mario and Luigi, Dexter's apartment, a Fast & Furious car, a secret polar bear and a Terminator NPC. The video explains how to trigger some of these encounters.",
+    "pasos": [],
+    "src": "39801c8c7c"
+   },
+   "slug": "easter-eggs-de-gta-6-parte-2-4059d"
+  },
+  {
+   "id": "yt:1aVo3Y9HiUk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1aVo3Y9HiUk",
+   "video_id": "1aVo3Y9HiUk",
+   "author": "Danny Costa",
+   "published_at": "2026-12-03T15:48:04Z",
+   "title_original": "How to get the FASTEST car in GTA 6 early (the Thrax) #gta6 #shorts",
+   "popularity": 3386,
+   "thumbnail": "https://i.ytimg.com/vi/1aVo3Y9HiUk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Thrax, el auto más rápido antes de la misión",
+   "resumen": "Se puede conseguir el Thrax antes de la misión yendo al estacionamiento del Boone Speedway en Hamlet y reiniciando hasta que aparezca. Es un truco de spawn explicado en el video.",
+   "zona": "Hamlet, estacionamiento del Boone Speedway",
+   "como_conseguirlo": "Ir al estacionamiento del Boone Speedway en Hamlet, guardar y recargar la partida hasta que aparezca el Thrax.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Se puede conseguir el Thrax antes de la misión, que es un truco de spawn explicado en el video. Está en el estacionamiento del Boone Speedway, en Hamlet.",
+   "pasos": [
+    "Ir al estacionamiento del Boone Speedway en Hamlet.",
+    "Guardar y recargar la partida hasta que aparezca el Thrax."
+   ],
+   "region": "",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Thrax, o carro mais rápido antes da missão",
+    "resumen": "É possível conseguir o Thrax antes da missão indo ao estacionamento do Boone Speedway em Hamlet e reiniciando até que ele apareça. É um truque de spawn explicado no vídeo.",
+    "detalle": "É possível conseguir o Thrax antes da missão, um truque de spawn explicado no vídeo. Ele fica no estacionamento do Boone Speedway, em Hamlet.",
+    "pasos": [
+     "Ir ao estacionamento do Boone Speedway em Hamlet.",
+     "Salvar e recarregar o jogo até que o Thrax apareça."
+    ],
+    "src": "ab1f65a25f"
+   },
+   "en": {
+    "titulo": "Thrax, the fastest car before the mission",
+    "resumen": "You can get the Thrax before the mission by going to the Boone Speedway parking lot in Hamlet and restarting until it appears. It is a spawn trick explained in the video.",
+    "detalle": "You can get the Thrax before the mission, which is a spawn trick explained in the video. It is in the Boone Speedway parking lot, in Hamlet.",
+    "pasos": [
+     "Go to the Boone Speedway parking lot in Hamlet.",
+     "Save and reload the game until the Thrax appears."
+    ],
+    "src": "ab1f65a25f"
+   },
+   "slug": "thrax-el-auto-mas-rapido-antes-de-la-mision-4e269"
+  },
+  {
+   "id": "yt:9o8mjN4Ar7o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9o8mjN4Ar7o",
+   "video_id": "9o8mjN4Ar7o",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-12-03T14:00:16Z",
+   "title_original": "GTA 6 - How To Do Yasmani's ATM ROBBERIES Like A Pro (Max Cash, Clean Getaways)",
+   "popularity": 14568,
+   "thumbnail": "https://i.ytimg.com/vi/9o8mjN4Ar7o/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo de cajeros automáticos para ganar dinero",
+   "resumen": "Robar cajeros automáticos arrancándolos de la pared da unos 40.000 dólares en cinco minutos según el video. Requiere conectar el cajero y escapar limpio.",
+   "zona": "",
+   "como_conseguirlo": "Conectar el cajero, arrancarlo de la pared y escapar sin ser atrapado.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, robar cajeros automáticos arrancándolos de la pared permite conseguir unos 40.000 dólares en cinco minutos.\n\nEl método consiste en conectar el cajero, arrancarlo de la pared y escapar sin ser atrapado. Los datos no indican en qué zona del mapa se encuentran los cajeros.",
+   "pasos": [
+    "Conectar el cajero automático.",
+    "Arrancarlo de la pared.",
+    "Escapar sin ser atrapado."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubo de caixas eletrônicos para ganhar dinheiro",
+    "resumen": "Arrancar caixas eletrônicos da parede rende cerca de 40.000 dólares em cinco minutos, segundo o vídeo. Exige conectar o caixa e escapar limpo.",
+    "detalle": "Segundo o vídeo, roubar caixas eletrônicos arrancando-os da parede permite conseguir cerca de 40.000 dólares em cinco minutos.\n\nO método consiste em conectar o caixa, arrancá-lo da parede e escapar sem ser pego. Os dados não indicam em qual região do mapa estão os caixas.",
+    "pasos": [
+     "Conectar o caixa eletrônico.",
+     "Arrancá-lo da parede.",
+     "Escapar sem ser pego."
+    ],
+    "src": "c221e79e5a"
+   },
+   "en": {
+    "titulo": "ATM Robbery for Easy Money",
+    "resumen": "Ripping ATMs out of the wall yields about $40,000 in five minutes according to the video. It requires connecting the ATM and escaping clean.",
+    "detalle": "According to the video, ripping ATMs out of the wall can earn about $40,000 in five minutes.\n\nThe method consists of connecting the ATM, ripping it out of the wall and escaping without being caught. The data does not indicate which areas of the map the ATMs are located in.",
+    "pasos": [
+     "Connect the ATM.",
+     "Rip it out of the wall.",
+     "Escape without being caught."
+    ],
+    "src": "c221e79e5a"
+   },
+   "slug": "robo-de-cajeros-automaticos-para-ganar-dinero-eb0c0"
+  },
+  {
+   "id": "yt:B6RyC77bQ5s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s",
+   "video_id": "B6RyC77bQ5s",
+   "author": "TheThirdMeteorite",
+   "published_at": "2026-12-03T13:00:14Z",
+   "title_original": "8 UNMARKED Loot Locations in GTA 6 Most Players Will NEVER Find!",
+   "popularity": 5492,
+   "thumbnail": "https://i.ytimg.com/vi/B6RyC77bQ5s/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "8 ubicaciones de botín sin marcar en Leonida",
+   "resumen": "Guía de ocho lugares con botín no marcado en el mapa, incluyendo cajas fuertes, armas legendarias, una sala de ritual secreta y una forma repetible de ganar dinero. Menciona combinaciones de cajas fuertes sin detallarlas todas.",
+   "zona": "Leonida (Caravan, Stone Hills, Tau Loco, Big Day Motel, Country Club, Apollo of Greats)",
+   "como_conseguirlo": "Visitar cada ubicación indicada en la guía: caravana (pistola Dead Ringer legendaria), aserradero de Stone Hills, resort Tau Loco (sala de ritual), cabañas, Big Day Motel (habitación 115), caja fuerte del Country Club (código 1818) y depósito de Apollo of Greats.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía de ocho lugares con botín no marcado en el mapa de Leonida, que incluyen cajas fuertes, armas legendarias, una sala de ritual secreta y una forma repetible de ganar dinero.\n\nEntre los lugares mencionados están la caravana, el aserradero de Stone Hills, el resort Tau Loco, cabañas, el Big Day Motel, el Country Club y el depósito de Apollo of Greats. La guía también menciona combinaciones de cajas fuertes, aunque los datos solo detallan algunas.",
+   "pasos": [
+    "Visitar la caravana y conseguir la pistola legendaria Dead Ringer.",
+    "Visitar el aserradero de Stone Hills.",
+    "Visitar el resort Tau Loco y encontrar la sala de ritual secreta.",
+    "Visitar las cabañas cercanas con cajas fuertes.",
+    "Visitar el Big Day Motel y revisar la habitación 115.",
+    "Abrir la caja fuerte del Country Club con el código 1818.",
+    "Visitar el depósito de Apollo of Greats."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "8 locais de saque não marcados em Leonida",
+    "resumen": "Guia de oito lugares com saque não marcado no mapa, incluindo cofres, armas lendárias, uma sala de ritual secreta e uma forma repetível de ganhar dinheiro. Menciona combinações de cofres sem detalhar todas.",
+    "detalle": "Guia de oito lugares com saque não marcado no mapa de Leonida, que incluem cofres, armas lendárias, uma sala de ritual secreta e uma forma repetível de ganhar dinheiro.\n\nEntre os locais citados estão a caravana, a serraria de Stone Hills, o resort Tau Loco, as cabanas, o Big Day Motel, o Country Club e o depósito da Apollo of Greats. O guia também menciona combinações de cofres, embora os dados detalhem apenas algumas.",
+    "pasos": [
+     "Visitar a caravana e conseguir a pistola lendária Dead Ringer.",
+     "Visitar a serraria de Stone Hills.",
+     "Visitar o resort Tau Loco e encontrar a sala de ritual secreta.",
+     "Visitar as cabanas próximas com cofres.",
+     "Visitar o Big Day Motel e revistar o quarto 115.",
+     "Abrir o cofre do Country Club com o código 1818.",
+     "Visitar o depósito da Apollo of Greats."
+    ],
+    "src": "c83fd4ce48"
+   },
+   "en": {
+    "titulo": "8 unmarked loot locations in Leonida",
+    "resumen": "Guide to eight loot spots not marked on the map, including safes, legendary weapons, a secret ritual room, and a repeatable way to make money. Mentions safe combinations without detailing all of them.",
+    "detalle": "Guide to eight loot spots not marked on the Leonida map, including safes, legendary weapons, a secret ritual room, and a repeatable way to make money.\n\nThe places mentioned include the caravan, the Stone Hills sawmill, the Tau Loco resort, cabins, the Big Day Motel, the Country Club, and the Apollo of Greats warehouse. The guide also mentions safe combinations, although the details only cover some of them.",
+    "pasos": [
+     "Visit the caravan and get the Dead Ringer legendary pistol.",
+     "Visit the Stone Hills sawmill.",
+     "Visit the Tau Loco resort and find the secret ritual room.",
+     "Visit the nearby cabins with safes.",
+     "Visit the Big Day Motel and check room 115.",
+     "Open the Country Club safe with the code 1818.",
+     "Visit the Apollo of Greats warehouse."
+    ],
+    "src": "c83fd4ce48"
+   },
+   "slug": "8-ubicaciones-de-botin-sin-marcar-en-leonida-e8155"
+  },
+  {
+   "id": "yt:JwaZVoOjVeM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=JwaZVoOjVeM",
+   "video_id": "JwaZVoOjVeM",
+   "author": "CtrlZ Gaming",
+   "published_at": "2026-12-03T12:52:06Z",
+   "title_original": "GTA 6 Hidden American Flag Easter Egg! 🇺🇸🦅",
+   "popularity": 25969,
+   "thumbnail": "https://i.ytimg.com/vi/JwaZVoOjVeM/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de la bandera estadounidense",
+   "resumen": "Un easter egg con una bandera estadounidense oculta que, al colocarla en una colina, produce un efecto que el video muestra sin detallar en el texto.",
+   "zona": "Colina (ubicación no especificada)",
+   "como_conseguirlo": "Encontrar la bandera, llegar a la cima de la colina y colocarla.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un easter egg con una bandera estadounidense oculta. Según el video, al encontrar la bandera, llevarla a la cima de una colina y colocarla, sucede algo, aunque el efecto no se detalla en los datos.",
+   "pasos": [
+    "Encontrar la bandera estadounidense oculta.",
+    "Llegar a la cima de una colina.",
+    "Colocar la bandera para ver qué sucede."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg da bandeira americana",
+    "resumen": "Um easter egg com uma bandeira americana escondida que, ao ser colocada em uma colina, produz um efeito que o vídeo mostra sem detalhar no texto.",
+    "detalle": "Há um easter egg com uma bandeira americana escondida. Segundo o vídeo, ao encontrar a bandeira, levá-la ao topo de uma colina e colocá-la, acontece algo, embora o efeito não seja detalhado nos dados.",
+    "pasos": [
+     "Encontrar a bandeira americana escondida.",
+     "Chegar ao topo de uma colina.",
+     "Colocar a bandeira para ver o que acontece."
+    ],
+    "src": "45f61d6e76"
+   },
+   "en": {
+    "titulo": "American Flag Easter Egg",
+    "resumen": "An easter egg with a hidden American flag that, when placed on a hill, produces an effect the video shows without detailing it in the text.",
+    "detalle": "There is an easter egg with a hidden American flag. According to the video, finding the flag, taking it to the top of a hill and placing it causes something to happen, although the effect is not detailed in the data.",
+    "pasos": [
+     "Find the hidden American flag.",
+     "Reach the top of a hill.",
+     "Place the flag to see what happens."
+    ],
+    "src": "45f61d6e76"
+   },
+   "slug": "easter-egg-de-la-bandera-estadounidense-e18b0"
+  },
+  {
+   "id": "yt:0taHKKBLg1w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0taHKKBLg1w",
+   "video_id": "0taHKKBLg1w",
+   "author": "FlayHQ",
+   "published_at": "2026-12-03T10:49:42Z",
+   "title_original": "How to Get This INSANE Truck in GTA 6!",
+   "popularity": 58090,
+   "thumbnail": "https://i.ytimg.com/vi/0taHKKBLg1w/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Camioneta difícil de conseguir",
+   "resumen": "Muestra dónde encontrar una camioneta que puede arrancar cajeros, cruzar agua y escapar de la policía fuera de camino. Para conservarla hay que registrarla.",
+   "zona": "",
+   "como_conseguirlo": "Seguir el video para desbloquearla y registrarla.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay una camioneta difícil de conseguir que puede arrancar cajeros de las paredes, atravesar agua y dejar atrás a la policía fuera de camino. Para conservarla hay que registrarla.",
+   "pasos": [
+    "Seguir el video para desbloquear la camioneta.",
+    "Registrarla para poder conservarla."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Picape difícil de conseguir",
+    "resumen": "Mostra onde encontrar uma picape que pode arrancar caixas eletrônicos da parede, atravessar água e deixar a polícia para trás fora de estrada. Para mantê-la é preciso registrá-la.",
+    "detalle": "Há uma picape difícil de conseguir que pode arrancar caixas eletrônicos das paredes, atravessar água e deixar a polícia para trás fora de estrada. Para mantê-la é preciso registrá-la.",
+    "pasos": [
+     "Seguir o vídeo para desbloquear a picape.",
+     "Registrá-la para poder mantê-la."
+    ],
+    "src": "37175d4f48"
+   },
+   "en": {
+    "titulo": "Hard-to-get truck",
+    "resumen": "Shows where to find a truck that can rip ATMs off walls, cross water, and outrun police off-road. It must be registered to keep it.",
+    "detalle": "There is a hard-to-get truck that can rip ATMs off walls, drive through water, and leave police behind off-road. It must be registered to keep it.",
+    "pasos": [
+     "Follow the video to unlock the truck.",
+     "Register it so you can keep it."
+    ],
+    "src": "37175d4f48"
+   },
+   "slug": "camioneta-dificil-de-conseguir-291e7"
+  },
+  {
+   "id": "yt:ohsz2ZItuLw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ohsz2ZItuLw",
+   "video_id": "ohsz2ZItuLw",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-03T07:48:10Z",
+   "title_original": "10 BEST CARS You Can Get EARLY in GTA 6 (Chapter 2)",
+   "popularity": 5672,
+   "thumbnail": "https://i.ytimg.com/vi/ohsz2ZItuLw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "10 mejores autos del capítulo 2",
+   "resumen": "Lista de vehículos robables en el capítulo 2, con precios de registro y un easter egg de DOOM que da salud. Incluye autos como el Kamacho y el Emerus, con marcas de tiempo.",
+   "zona": "Capítulo 2",
+   "como_conseguirlo": "Robar cada vehículo en su ubicación indicada y registrarlo con Moses si conviene.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video reúne diez de los mejores vehículos robables del Capítulo 2, entre superdeportivos, camionetas todoterreno y muscle cars. Para cada uno indica la ubicación, cómo robarlo y cuáles conviene registrar con Moses. Entre los extras aparecen un easter egg de DOOM que da salud y el Progen Emerus.",
+   "pasos": [
+    "Robar cada vehículo en la ubicación indicada en el video.",
+    "Registrar con Moses los vehículos que convenga conservar."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "10 melhores carros do capítulo 2",
+    "resumen": "Lista de veículos roubáveis no capítulo 2, com preços de registro e um easter egg de DOOM que dá vida. Inclui carros como o Kamacho e o Emerus, com marcas de tempo.",
+    "detalle": "O vídeo reúne dez dos melhores veículos roubáveis do Capítulo 2, entre superesportivos, picapes off-road e muscle cars. Para cada um indica a localização, como roubá-lo e quais convém registrar com o Moses. Entre os extras aparecem um easter egg de DOOM que dá vida e o Progen Emerus.",
+    "pasos": [
+     "Roubar cada veículo no local indicado no vídeo.",
+     "Registrar com o Moses os veículos que valha a pena manter."
+    ],
+    "src": "7e95c07c67"
+   },
+   "en": {
+    "titulo": "Top 10 best cars in Chapter 2",
+    "resumen": "List of stealable vehicles in Chapter 2, with registration prices and a DOOM easter egg that restores health. Includes cars like the Kamacho and the Emerus, with timestamps.",
+    "detalle": "The video covers ten of the best stealable vehicles in Chapter 2, including supercars, off-road trucks, and muscle cars. For each one it shows the location, how to steal it, and which ones are worth registering with Moses. Extras include a DOOM easter egg that restores health and the Progen Emerus.",
+    "pasos": [
+     "Steal each vehicle at the location shown in the video.",
+     "Register with Moses the vehicles worth keeping."
+    ],
+    "src": "7e95c07c67"
+   },
+   "slug": "10-mejores-autos-del-capitulo-2-15c5e"
+  },
   {
    "id": "yt:ZIONKK0XM-8",
    "source": "youtube",
@@ -291,7 +1241,17 @@
     ],
     "src": "cda74682a0"
    },
-   "slug": "tunel-de-fuga-de-la-prision-y-auto-secreto-82133"
+   "slug": "tunel-de-fuga-de-la-prision-y-auto-secreto-82133",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4T_kwDEFYq0",
+     "video_id": "4T_kwDEFYq0",
+     "author": "DEX ON GTA",
+     "popularity": 2762,
+     "published_at": "2026-12-03T15:00:00Z"
+    }
+   ]
   },
   {
    "id": "yt:306ipC1VntU",
@@ -878,8 +1838,7 @@
     "Ir a la zona de Little Cuba en Vice City",
     "Encontrar al Dumpster Lawyer y entrar a su oficina para que te borre el nivel de búsqueda"
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Escritório do Dumpster Lawyer em Little Cuba",
     "resumen": "O Dumpster Lawyer tem um escritório oculto dentro de uma caçamba de lixo. Só aparece com nível de procurado e apaga o nível de procurado; em um encontro, presenteou com uma submetralhadora única.",
@@ -1463,8 +2422,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Capri",
-   "macro": "Capri",
+   "region": "",
    "pt": {
     "titulo": "Casa Braithwaite em Capri",
     "resumen": "O vídeo afirma que a mansão Braithwaite de Red Dead Redemption 2 aparece em Capri, junto com um chapéu de Arthur Morgan escondido. A descrição não detalha como chegar até eles.",
@@ -1908,8 +2866,7 @@
     "Ir al huerto de manzanas (Red Apple Orchard) y usar el código de garaje 360782.",
     "Seguir el video para ubicar el resto de los 17 autos."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "17 carros escondidos em Port Gellhorn",
     "resumen": "Lista de 17 carros em destaque sem ícone no mapa, como um Firebug Dominator no motel dos Kolts e um Chino de Sal. Também há um código de garagem para o pomar de maçãs.",
@@ -1954,8 +2911,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Hamlet",
-   "macro": "Hamlet",
+   "region": "",
    "pt": {
     "titulo": "Easter egg ao norte de Hamlet",
     "resumen": "Há um objeto ao norte de Hamlet que, ao interagir com ele, ativa uma cena secreta de easter egg.",
@@ -2156,8 +3112,7 @@
     "Completar la misión secreta asociada",
     "Obtener el Truffade Thrax azul"
    ],
-   "region": "Vice Beach",
-   "macro": "Vice Beach",
+   "region": "",
    "pt": {
     "titulo": "Truffade Thrax azul mais cedo",
     "resumen": "Como conseguir antes o carro mais rápido do jogo, um Truffade Thrax azul, seguindo os grafites do vaso sanitário azul. A descrição também menciona uma missão secreta e um código de garagem na Mariposa Avenue.",
@@ -2268,8 +3223,7 @@
     "Seguir las marcas hasta el garaje en Starfish Island",
     "Obtener el Bugatti"
    ],
-   "region": "Vice Beach",
-   "macro": "Vice Beach",
+   "region": "",
    "pt": {
     "titulo": "Bugatti grátis em Vice Beach",
     "resumen": "Segundo a publicação, dez marcas de giz nas calçadas de Vice Beach levam a uma garagem em Starfish Island, onde se consegue um Bugatti sem glitches nem rastreadores.",
@@ -2822,8 +3776,7 @@
     "Fotografiar correctamente los 5 murales del 1010 repartidos por Vice City (el 5/5 está en un tren pintado)",
     "Reclamar la recompensa, que incluye el Grotti 1010 Cheetah y el garaje"
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Grotti 1010 Cheetah grátis e garagem secreta",
     "resumen": "Ao completar o desafio dos murais do 1010 em Vice City, desbloqueia-se o Grotti 1010 Cheetah e uma garagem secreta com armeiro. O guia cobre a missão do Snapmatic e os 5 murais.",
@@ -3162,7 +4115,7 @@
     "Entrar hasta el despacho.",
     "Abrir la caja fuerte con el código 2975 para obtener la pistola 1922 de Russo."
    ],
-   "region": "Sharktooth Island",
+   "region": "",
    "pt": {
     "titulo": "Bunker secreto do presidente em Sharktooth Island",
     "resumen": "Um bunker escondido em Sharktooth Island com um cofre que, segundo o vídeo, dá a pistola 1922 de Russo, uma arma única. O vídeo menciona um segundo bunker com um tanque, mas não o mostra.",
@@ -3339,7 +4292,7 @@
     "No vender el Maibatsu Penumbra FF, el Royal Ruby Emerus ni el Charred Toros",
     "Si pintás el Charred Toros, registrarlo y usar 'Restore paint job' en un taller de mods para recuperar la pintura original"
    ],
-   "region": "Vespucci Island",
+   "region": "",
    "pt": {
     "titulo": "Carros que não vale a pena vender no GTA 6",
     "resumen": "Três carros únicos que se perdem se forem vendidos: o Maibatsu Penumbra FF de Vespucci Island, o Royal Ruby Emerus e o Charred Toros. As correções do vídeo indicam que a pintura pode ser restaurada em uma oficina de mods e que a recuperação ao vender não é garantida.",
@@ -3363,7 +4316,7 @@
     "src": "6d44793cbd"
    },
    "slug": "autos-que-no-conviene-vender-en-gta-6-74b5b",
-   "macro": "Vice City"
+   "macro": ""
   },
   {
    "id": "yt:R6ivzISbsxo",
@@ -3582,8 +4535,7 @@
     "Retrocederlo para bajarlo de las rampas",
     "Si no aparece, guardar, salir y volver a cargar hasta que aparezca"
    ],
-   "region": "Hamlet",
-   "macro": "Hamlet",
+   "region": "",
    "pt": {
     "titulo": "Como conseguir o Truffade Thrax grátis",
     "resumen": "O Truffade Thrax (um Bugatti) aparece sobre um reboque de carro em um terreno baldio ao sul do Boone Speedway, em Hamlet. Para obtê-lo, é preciso subir no veículo e descê-lo das rampas; se o reboque estiver vazio, salva-se o jogo, sai-se e carrega-se novamente até que ele apareça.",
@@ -3954,8 +4906,7 @@
     "Buscar el McLaren Senna oculto en esa zona.",
     "Buscar la LMG con cargador de 100 balas en los mismos muelles."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "McLaren Senna secreto nos píeres",
     "resumen": "Indica que o McLaren Senna secreto é obtido nos mesmos píeres onde está o Black Widow Emerus personalizado, junto com uma LMG com carregador de 100 balas. Não explica os passos exatos.",
@@ -4388,8 +5339,7 @@
     "Manejar por Capri hasta el puente verde.",
     "Revisar la zona donde se encuentra el saltador de bungee."
    ],
-   "region": "Capri",
-   "macro": "Capri",
+   "region": "",
    "pt": {
     "titulo": "Motoqueiro... bungee jumper morto na ponte verde de Capri",
     "resumen": "Um easter egg em Capri: na ponte verde há um bungee jumper morto, uma cena macabra escondida. O vídeo mostra onde encontrá-la.",
@@ -4432,8 +5382,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Carro esportivo F1 raro",
     "resumen": "Vídeo que mostra onde encontrar um carro esportivo tipo F1 raro em Vice City. Não há texto que descreva a localização.",
@@ -4614,8 +5563,7 @@
     "Comprá el chaleco en Ammu-Nation.",
     "Seguí los pasos del video."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Glitch de roupa da Lucia",
     "resumen": "Um glitch de roupa da Lucia que funciona desde o capítulo 2: compra-se uma jaqueta jeans e guarda-se no guarda-roupa, depois compra-se um colete na Ammu-Nation e seguem-se os passos do vídeo. É um glitch cosmético, e a publicação alerta que pode ser corrigido com um patch.",
@@ -4708,8 +5656,7 @@
    "enriched": true,
    "detalle": "Se pueden desbloquear la emisora The Vault Radio y la playlist The Sniper of La Perle de Kodak Black en Vice City. Para desbloquearlas hay que encontrar pósters escondidos por la ciudad; el video marca cada ubicación.\n\nLas playlists son necesarias para llegar al 100% del juego. Ojo: la descripción del video menciona 5 ubicaciones de pósters, pero el resumen y los capítulos indican 4.",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Emissoras secretas e playlists ocultas em Vice City",
     "resumen": "Dá para desbloquear a rádio The Vault Radio e a playlist de Kodak Black, com 4 localizações de pôsteres escondidos. As playlists são necessárias para 100% do jogo.",
@@ -5333,8 +6280,7 @@
     "Liberá a los presos.",
     "Recuperá tu equipo y tomá la escopeta CPD Moreland 850 del baúl de la patrulla."
    ],
-   "region": "Capri",
-   "macro": "Capri",
+   "region": "",
    "pt": {
     "titulo": "Policiais sequestram o jogador em Capri",
     "resumen": "Em Capri, se a polícia te procurar com uma ou duas estrelas e você se entregar, ela te tranca numa jaula fora da cidade. Dali você pode roubar as chaves de um policial, libertar os outros presos e pegar seu equipamento e uma espingarda CPD Moreland 850 do porta-malas da viatura.",
@@ -5598,8 +6544,7 @@
     "Agacharse, acercarse, entrar y manejar lejos antes de que disparen.",
     "Llevarlo a un Pay 'n' Spray y registrarlo."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Lamborghini Urus dourado grátis desde o início",
     "resumen": "Um Lamborghini Urus dourado (Pegassi Charred Toros) que pode ser roubado desde o início, perto de Vice City. Ao registrá-lo em um Pay 'n' Spray, ele fica como seu, sem rastreador.",
@@ -5764,8 +6709,7 @@
     "Tomar el Nissan GT-R R33.",
     "Registrar el auto por 4.000 dólares."
    ],
-   "region": "Capri",
-   "macro": "Capri",
+   "region": "",
    "pt": {
     "titulo": "Nissan GT-R R33 escondido em Capri",
     "resumen": "Um Nissan GT-R R33 oculto que pode ser obtido de graça em um contêiner ao sul de Capri, após remover os obstáculos do local. Segundo o vídeo, vem sem rastreadores e com bastante espaço no porta-malas.",
@@ -6087,8 +7031,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Compilado de segredos em Vice City",
     "resumen": "Vídeo com vários segredos: uma missão oculta, um combate especial, uma camiseta do Tommy, um Bugatti Thrax, um bunker presidencial com tanque e melhorias de saúde. O vídeo não mostra os passos detalhados no texto, apenas os marcadores de tempo.",
@@ -6208,8 +7151,7 @@
    "enriched": true,
    "detalle": "Un short muestra cómo conseguir una SMG silenciada legendaria mediante un easter egg de Scarface. El texto no explica los pasos para obtenerla.",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "SMG silenciada lendária com easter egg de Scarface",
     "resumen": "Um short mostra como conseguir uma SMG silenciada lendária por meio de um easter egg de Scarface. Os passos não são explicados no texto.",
@@ -6335,8 +7277,7 @@
     "No ir hacia la Tierra; dirigirse al lado oscuro, opuesto al sol.",
     "Buscar el planeta oculto en la oscuridad e interactuar con él."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Planeta oculto na missão de abdução alienígena",
     "resumen": "Durante a missão alienígena, ao dormir após interagir com a nave perto de Port Gellhorn, aparece um planeta escondido na escuridão, oposto ao sol. É possível interagir com ele, mas não viajar até lá.",
@@ -6848,8 +7789,7 @@
     "Ir al edificio pequeño a la derecha del principal.",
     "Tomar el Clunker 556 del interior."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Clunker 556 na Brooks Boatworks",
     "resumen": "Um fuzil de assalto sem coronha, o Clunker 556, guardado por homens armados na Brooks Boatworks. Está no prédio pequeno à direita do principal.",
@@ -7185,8 +8125,7 @@
     "Caminar a través de la pila de papel higiénico para encontrar el escondite.",
     "Saquear la caja fuerte."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Garagem secreta em Vice City com saque",
     "resumen": "Uma garagem escondida ao norte de Tequesta, em Vice City, com um rifle de assalto silenciado lendário com mira vermelha, um lança-granadas e colete à prova de balas. Há também um cofre para saquear e o local não tem guardas.",
@@ -8022,8 +8961,7 @@
     "Visitar Drip Drops, Twa Ponya Tattoo y Aunt Zola's Soul Food.",
     "Ir al club de striptease Jack of Hearts para The Sniper of La Perle."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Duas estações de rádio secretas",
     "resumen": "A Genie descreve duas estações ocultas: The Vault Radio, com mixes de DJ, e The Sniper of La Perle, uma mixtape haitiana. Cada uma é desbloqueada visitando locais específicos de Vice City.",
@@ -9481,8 +10419,7 @@
    "enriched": true,
    "detalle": "El video muestra seis autos ocultos en GTA 6 inspirados en la saga Fast & Furious: Chevrolet Chevelle SS, Dodge Charger Daytona, Mitsubishi Eclipse RS, Dodge Charger R/T, Dodge Challenger SRT8 y Nissan Skyline GT-R. Los autos se ubican en Vice City según la descripción.\n\nLas marcas de tiempo del video indican la ubicación de cada vehículo en el mapa, pero los datos no detallan los pasos exactos para llegar a cada uno.",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Seis carros secretos inspirados em Velozes e Furiosos",
     "resumen": "O vídeo mostra seis carros escondidos no GTA 6 inspirados na franquia Velozes e Furiosos, com suas localizações no mapa indicadas por marcas de tempo. Os modelos incluem Chevelle SS, Charger Daytona, Eclipse RS, Charger R/T, Challenger SRT8 e Skyline GT-R.",
@@ -10017,8 +10954,7 @@
     "Buscar el Legendary Baseball Bat",
     "Abrir la caja fuerte del motel con el código 6969, la de Boatworks con 6823 y la de la bolera con 0300"
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "slug": "objetos-secretos-del-capitulo-2-en-port-gellhorn-03dc9",
    "pt": {
     "titulo": "Itens secretos do capítulo 2 em Port Gellhorn",
@@ -10426,8 +11362,7 @@
     "Activar los 12 interruptores eléctricos de las subestaciones LPL repartidas por el mapa.",
     "Entrar al Malibu Club en Vice City para abrir el portal a la versión de 2002."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Portal para o Vice City de 2002 no Malibu Club",
     "resumen": "Ao ativar 12 interruptores elétricos de subestações LPL espalhados pelo mapa e entrar no Malibu Club, abre-se um portal para uma versão retrô de Vice City, com a camisa havaiana de Tommy Vercetti e sua motocicleta American Glory.",
@@ -12201,8 +13136,7 @@
     "Ir a De'Luge Swimwear y comprar cadenas cubanas",
     "Ir a NOLA y comprar relojes dorados"
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "slug": "donde-comprar-cadenas-y-relojes-ae603",
    "pt": {
     "titulo": "Onde comprar correntes e relógios",
@@ -12759,8 +13693,7 @@
     "Desbloquear a Tyrone (4:35).",
     "Buscar el búnker secreto con la SMG y el lanzacohetes legendarios (9:23)."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "slug": "diez-cosas-para-hacer-primero-en-el-capitulo-3-0421a",
    "en": {
     "titulo": "Ten Things to Do First in Chapter 3",
@@ -12888,8 +13821,7 @@
     "Reclamar las armas gratis y las recompensas de bolos de Kingpin (5:23).",
     "Buscar el auto muscle secreto en La Cascara (6:23)."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "slug": "cosas-antes-de-terminar-el-capitulo-2-bf7f9",
    "en": {
     "titulo": "Things to do before finishing Chapter 2",
@@ -13040,8 +13972,7 @@
     "Investigá las fotos inquietantes que encontrás en el hangar.",
     "Seguí la pista hasta localizar las tres ubicaciones de las personas desaparecidas."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "slug": "mision-oculta-de-asesino-en-serie-en-port-gellhorn-fea5f",
    "pt": {
     "titulo": "Missão oculta de assassino em série em Port Gellhorn",
@@ -13388,8 +14319,7 @@
     "Robar los autos Standout cerca del showroom de Randy en Vice City.",
     "Vender los vehículos robados a Randy."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "slug": "vender-autos-de-alto-valor-a-randy-en-el-capitulo-3-c2eb4",
    "pt": {
     "titulo": "Vender carros de alto valor para Randy no Capítulo 3",
@@ -13819,9 +14749,8 @@
     "Tomar la pistola Quarter Mile ES9 del escritorio de la oficina.",
     "Salir al contenedor abierto del patio y sacar el Progen Emerus."
    ],
-   "region": "Vice City",
+   "region": "",
    "slug": "10-000-dolares-y-un-mclaren-gratis-188e6",
-   "macro": "Vice City",
    "pt": {
     "titulo": "10.000 dólares e um McLaren grátis",
     "resumen": "Você consegue 10.000 dólares de um cofre, uma pistola com silenciador e um Progen Emerus grátis de um contêiner. O carro pode ser registrado na Pay 'N' Spray ou vendido.",
@@ -13959,9 +14888,8 @@
     "Recoger los bolsos de botín.",
     "Repetir el proceso si querés farmear más dinero."
    ],
-   "region": "Vice City",
+   "region": "",
    "slug": "granja-de-dinero-en-el-escondite-de-los-guardia-brothers-1bacf",
-   "macro": "Vice City",
    "pt": {
     "titulo": "Fazenda de dinheiro no esconderijo dos Guardia Brothers",
     "resumen": "Método para ganhar mais de $50.000 saqueando o esconderijo de uma gangue em Vice City sem alertar a polícia, entrando pelo telhado.",
@@ -14867,8 +15795,7 @@
    "enriched": true,
    "detalle": "Es un walkthrough del capítulo 2 que cubre las misiones principales, coleccionables que se pueden perder, un auto legendario, el sombrero de Arthur Morgan y una forma de ganar 15.000 dólares. Incluye spoilers de la historia.\n\nEl video termina con la llegada a Vice City y el inicio del capítulo 3.",
    "pasos": [],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Guia completo do capítulo 2",
     "resumen": "Walkthrough do capítulo 2 com todas as missões, colecionáveis que podem ser perdidos, um carro lendário, o chapéu do Arthur Morgan e uma forma de ganhar 15.000 dólares. Inclui spoilers da história.",
@@ -15170,8 +16097,7 @@
     "Abrir la caja fuerte con la combinación que indica el video.",
     "Desbloquear el trofeo \"Let's Go Bowling\"."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Escopeta dourada no Kingpin Bowling",
     "resumen": "Guia para conseguir uma escopeta de nível dourado em um assalto no Kingpin Bowling, em Port Gellhorn, incluindo o código do cofre e um troféu escondido. A publicação indica o local e o código, mas não os mostra.",
@@ -15375,8 +16301,7 @@
     "Si el garaje está cerrado, alejarte unos 800 metros y volver a la siguiente hora del juego.",
     "Repetir el paso anterior hasta que el garaje abra."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Chefe Satanás: espingarda lendária e saúde permanente",
     "resumen": "Easter egg no estilo DOOM com uma luta contra um chefe no inferno. Dá a espingarda Hellspawn Comshot 12, um aumento permanente de saúde máxima, a camiseta Circles of Hell e tatuagens.",
@@ -15429,8 +16354,7 @@
     "Usar entradas alternativas y el modo foco.",
     "Vender las bolsas de botín en el tráiler de Dunk después de la misión Slam Dunk."
    ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
+   "region": "",
    "pt": {
     "titulo": "Dicas para roubos no capítulo 2",
     "resumen": "Dicas para roubar em Port Gellhorn: onde encontrar a Truth & Justice Caracara, a Smuggler Caracara e a Firebug Dominator, desativar alarmes, apagar gravações de CCTV e abrir cofres. Também explica como vender as sacolas de saque no trailer do Dunk.",
@@ -16391,8 +17315,7 @@
     "Comprar armas y ropa antes del reinicio.",
     "Usar el código 92665 para obtener el garage Growler gratis, cerca de Auntie's Place."
    ],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "100 dicas para começar",
     "resumen": "Guia com dicas principais: o Capítulo 1 zera sua grana, vale guardar $5.000 no Family Savings e comprar armas e roupas antes; inclui uma garagem Growler grátis com código.",
@@ -16631,8 +17554,7 @@
    "enriched": true,
    "detalle": "El clip muestra a un jugador robando un auto clásico muy raro de Vice City mientras la policía estaba presente. Según la descripción, la policía intentaba ponerle una multa al auto y el jugador esperó a que se fueran para robarlo frente a ellos.\n\nEs un momento de gameplay, y los datos no explican un procedimiento para repetirlo.",
    "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
+   "region": "",
    "pt": {
     "titulo": "Roubo de carro clássico na frente da polícia",
     "resumen": "Mostra o roubo de um carro clássico de Vice City na frente da polícia, segundo um clipe do Mythpat. É um momento de gameplay sem procedimento claro.",
