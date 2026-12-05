@@ -1,7 +1,127 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-04T17:01:04Z",
+ "updated_at": "2026-12-05T00:57:16Z",
  "entries": [
+  {
+   "id": "yt:n5ZBY6tgmsI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=n5ZBY6tgmsI",
+   "video_id": "n5ZBY6tgmsI",
+   "author": "GTA Secretos",
+   "published_at": "2026-12-04T17:00:34Z",
+   "title_original": "GTA 6: la CONVERSACIÓN SECRETA de Jason y Lucía en lo alto de la torre 🗼",
+   "popularity": 2036,
+   "thumbnail": "https://i.ytimg.com/vi/n5ZBY6tgmsI/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Conversación secreta en la torre de radio",
+   "resumen": "En la torre de radio, Jason y Lucía tienen un diálogo único que se desbloquea con un huevo de Pascua y una escena especial, según el video.",
+   "zona": "Torre de radio",
+   "como_conseguirlo": "Subir a la torre de radio y realizar el salto base para activar la conversación.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En la torre de radio hay un diálogo único entre Jason y Lucía que se desbloquea con un huevo de Pascua y una escena especial, según el video.\n\nPara activarlo, el video indica subir a la torre de radio y realizar un salto base. La descripción menciona también a una influencer en la escena, pero no hay más datos sobre su papel.",
+   "pasos": [
+    "Subir a la torre de radio.",
+    "Realizar el salto base para activar la conversación entre Jason y Lucía."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Conversa secreta na torre de rádio",
+    "resumen": "Na torre de rádio, Jason e Lucia têm um diálogo único que é desbloqueado com um easter egg e uma cena especial, segundo o vídeo.",
+    "detalle": "Na torre de rádio há um diálogo único entre Jason e Lucia que é desbloqueado com um easter egg e uma cena especial, segundo o vídeo.\n\nPara ativá-lo, o vídeo indica subir na torre de rádio e fazer um salto base. A descrição também menciona uma influenciadora na cena, mas não há mais dados sobre o papel dela.",
+    "pasos": [
+     "Subir na torre de rádio.",
+     "Fazer o salto base para ativar a conversa entre Jason e Lucia."
+    ],
+    "src": "c75b097287"
+   },
+   "en": {
+    "titulo": "Secret Conversation at the Radio Tower",
+    "resumen": "At the radio tower, Jason and Lucia have a unique dialogue that is unlocked with an easter egg and a special scene, according to the video.",
+    "detalle": "At the radio tower there is a unique dialogue between Jason and Lucia that is unlocked with an easter egg and a special scene, according to the video.\n\nTo trigger it, the video says to go up to the radio tower and do a base jump. The description also mentions an influencer in the scene, but there is no further information about her role.",
+    "pasos": [
+     "Go up to the radio tower.",
+     "Do a base jump to trigger the conversation between Jason and Lucia."
+    ],
+    "src": "c75b097287"
+   },
+   "slug": "conversacion-secreta-en-la-torre-de-radio-ea64a"
+  },
+  {
+   "id": "yt:r-n5BwI51pQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r-n5BwI51pQ",
+   "video_id": "r-n5BwI51pQ",
+   "author": "Game Record",
+   "published_at": "2026-12-04T16:40:49Z",
+   "title_original": "What Happens When You Find This Floating Van in GTA 6?",
+   "popularity": 50412,
+   "thumbnail": "https://i.ytimg.com/vi/r-n5BwI51pQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Furgoneta flotante y encuentro extraño",
+   "resumen": "Muestra cómo encontrar una furgoneta flotante que activa un encuentro extraño en el juego.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay una furgoneta flotante que activa un encuentro extraño y oculto. La descripción del video no da más detalles sobre su ubicación.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Van flutuante e encontro estranho",
+    "resumen": "Mostra como encontrar uma van flutuante que ativa um encontro estranho no jogo.",
+    "detalle": "Há uma van flutuante que ativa um encontro estranho e oculto. A descrição do vídeo não traz mais detalhes sobre sua localização.",
+    "pasos": [],
+    "src": "4c79c80cb5"
+   },
+   "en": {
+    "titulo": "Floating Van and Strange Encounter",
+    "resumen": "Shows how to find a floating van that triggers a strange encounter in the game.",
+    "detalle": "There is a floating van that triggers a strange, hidden encounter. The video description does not give more details about its location.",
+    "pasos": [],
+    "src": "4c79c80cb5"
+   },
+   "slug": "furgoneta-flotante-y-encuentro-extrano-f3b02"
+  },
+  {
+   "id": "yt:djrlATDJE_s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=djrlATDJE_s",
+   "video_id": "djrlATDJE_s",
+   "author": "Millzaa",
+   "published_at": "2026-12-04T15:13:58Z",
+   "title_original": "3 INSANE SECRET CAR SPOTS IN GTA 6! Rare Mercedes AMG, Hellcat & 1995 Eclipse with NOS! 🔥#gta6",
+   "popularity": 5328,
+   "thumbnail": "https://i.ytimg.com/vi/djrlATDJE_s/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres lugares con autos raros en GTA 6",
+   "resumen": "Muestra tres ubicaciones con autos poco comunes como un Mercedes AMG, un Hellcat y un Eclipse de 1995 con NOS.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Muestra tres ubicaciones con autos poco comunes: un Mercedes AMG, un Hellcat y un Eclipse de 1995 con NOS. Los datos no indican dónde están estos lugares.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três lugares com carros raros em GTA 6",
+    "resumen": "Mostra três locais com carros incomuns, como um Mercedes AMG, um Hellcat e um Eclipse de 1995 com NOS.",
+    "detalle": "Mostra três locais com carros incomuns: um Mercedes AMG, um Hellcat e um Eclipse de 1995 com NOS. Os dados não indicam onde ficam esses locais.",
+    "pasos": [],
+    "src": "54e100aa22"
+   },
+   "en": {
+    "titulo": "Three Places with Rare Cars in GTA 6",
+    "resumen": "Shows three locations with uncommon cars such as a Mercedes AMG, a Hellcat, and a 1995 Eclipse with NOS.",
+    "detalle": "Shows three locations with uncommon cars: a Mercedes AMG, a Hellcat, and a 1995 Eclipse with NOS. The information does not indicate where these locations are.",
+    "pasos": [],
+    "src": "54e100aa22"
+   },
+   "slug": "tres-lugares-con-autos-raros-en-gta-6-752d9"
+  },
   {
    "id": "yt:lOwVebeMZeQ",
    "source": "youtube",
@@ -46,53 +166,203 @@
    "slug": "easter-egg-de-red-dead-en-leonida-5d9d4"
   },
   {
-   "id": "yt:h8O0Sp_1KoY",
+   "id": "yt:a-hrp-q2BW4",
    "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=h8O0Sp_1KoY",
-   "video_id": "h8O0Sp_1KoY",
-   "author": "비류천무",
-   "published_at": "2026-12-04T06:54:01Z",
-   "title_original": "[GTA 6] 실종된 관광객 3명을 찾는 연쇄살인마 이스터에그",
-   "popularity": 7462,
-   "thumbnail": "https://i.ytimg.com/vi/h8O0Sp_1KoY/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Turistas desaparecidos y un asesino en serie",
-   "resumen": "Video que sigue pistas sobre tres turistas desaparecidos, desde un cartel de búsqueda y una bodega abandonada hasta una mina. Muestra cómo avanzar la historia según se vaya solo o acompañado.",
-   "zona": "Bodega abandonada y mina",
-   "como_conseguirlo": "Seguir el cartel de turistas desaparecidos, investigar la bodega abandonada y luego la mina.",
+   "url": "https://www.youtube.com/watch?v=a-hrp-q2BW4",
+   "video_id": "a-hrp-q2BW4",
+   "author": "The Neon Desk",
+   "published_at": "2026-12-04T14:45:36Z",
+   "title_original": "DarkViperAU finds a GTA 6 easter egg 🚆",
+   "popularity": 3457,
+   "thumbnail": "https://i.ytimg.com/vi/a-hrp-q2BW4/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencia a San Andreas en el metro",
+   "resumen": "Lucia corre por las vías del metro tras el tren, lo pierde y el juego responde con una frase de San Andreas: \"All you had to do was get on the damn train\".",
+   "zona": "Metro",
+   "como_conseguirlo": "Perseguir el tren corriendo por las vías del metro hasta perderlo.",
    "spoiler": true,
    "confianza": "alta",
    "enriched": true,
-   "detalle": "",
+   "detalle": "Lucia corre por las vías del metro detrás del tren. Cuando lo pierde, el juego responde con una frase clásica de San Andreas: \"All you had to do was get on the damn train\". El video señala que es una referencia que muchos no esperaban encontrar en GTA 6.",
    "pasos": [
-    "Seguir el cartel de turistas desaparecidos.",
-    "Investigar la bodega abandonada.",
-    "Seguir las pistas hasta la mina."
+    "Perseguir el tren corriendo por las vías del metro hasta perderlo."
    ],
    "region": "",
    "pt": {
-    "titulo": "Turistas desaparecidos e um assassino em série",
-    "resumen": "Vídeo que segue pistas sobre três turistas desaparecidos, desde um cartaz de busca e um galpão abandonado até uma mina. Mostra como avançar a história sozinho ou acompanhado.",
-    "detalle": "",
+    "titulo": "Referência a San Andreas no metrô",
+    "resumen": "Lucia corre pelos trilhos do metrô atrás do trem, perde o trem e o jogo responde com uma frase de San Andreas: \"All you had to do was get on the damn train\".",
+    "detalle": "Lucia corre pelos trilhos do metrô atrás do trem. Quando ela o perde, o jogo responde com uma frase clássica de San Andreas: \"All you had to do was get on the damn train\". O vídeo destaca que é uma referência que muitos não esperavam encontrar em GTA 6.",
     "pasos": [
-     "Seguir o cartaz de turistas desaparecidos.",
-     "Investigar o galpão abandonado.",
-     "Seguir as pistas até a mina."
+     "Perseguir o trem correndo pelos trilhos do metrô até perdê-lo."
     ],
-    "src": "43b1b79f12"
+    "src": "9a594d1d9b"
    },
    "en": {
-    "titulo": "Missing Tourists and a Serial Killer",
-    "resumen": "A video that follows clues about three missing tourists, from a missing-person poster and an abandoned warehouse to a mine. It shows how to advance the story depending on whether you go alone or with someone.",
-    "detalle": "",
+    "titulo": "San Andreas Reference on the Subway",
+    "resumen": "Lucia runs along the subway tracks after the train, loses it, and the game responds with a San Andreas line: \"All you had to do was get on the damn train\".",
+    "detalle": "Lucia runs along the subway tracks chasing the train. When she loses it, the game responds with a classic San Andreas line: \"All you had to do was get on the damn train\". The video points out that it is a reference many didn't expect to find in GTA 6.",
     "pasos": [
-     "Follow the missing tourists poster.",
-     "Investigate the abandoned warehouse.",
-     "Follow the clues to the mine."
+     "Chase the train on foot along the subway tracks until you lose it."
     ],
-    "src": "43b1b79f12"
+    "src": "9a594d1d9b"
    },
-   "slug": "turistas-desaparecidos-y-un-asesino-en-serie-bab37"
+   "slug": "referencia-a-san-andreas-en-el-metro-4a356"
+  },
+  {
+   "id": "yt:u5ST8PxdNFM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=u5ST8PxdNFM",
+   "video_id": "u5ST8PxdNFM",
+   "author": "WISMA",
+   "published_at": "2026-12-04T14:26:24Z",
+   "title_original": "😳 El PUERTO con más LOOT SECRETO de GTA 6",
+   "popularity": 8050,
+   "thumbnail": "https://i.ytimg.com/vi/u5ST8PxdNFM/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Puerto con botín secreto en GTA 6",
+   "resumen": "Indica que un puerto tiene mucho botín oculto, sin detallar dónde ni cómo conseguirlo.",
+   "zona": "Puerto",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un video indica que un puerto tiene mucho botín oculto, pero no dice dónde está ni cómo conseguirlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Porto com saque secreto em GTA 6",
+    "resumen": "Indica que um porto tem muito saque oculto, sem detalhar onde nem como consegui-lo.",
+    "detalle": "Um vídeo indica que um porto tem muito saque oculto, mas não diz onde fica nem como consegui-lo.",
+    "pasos": [],
+    "src": "9ffbf7185e"
+   },
+   "en": {
+    "titulo": "Port Secret Loot in GTA 6",
+    "resumen": "Indicates that a port has a lot of hidden loot, without detailing where or how to get it.",
+    "detalle": "A video indicates that a port has a lot of hidden loot, but does not say where it is or how to get it.",
+    "pasos": [],
+    "src": "9ffbf7185e"
+   },
+   "slug": "puerto-con-botin-secreto-en-gta-6-470f0"
+  },
+  {
+   "id": "yt:JGJEQv0BmDo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=JGJEQv0BmDo",
+   "video_id": "JGJEQv0BmDo",
+   "author": "Klr Lab",
+   "published_at": "2026-12-04T13:59:14Z",
+   "title_original": "GTA 6 esconde un EVENTO SECRETO en la montaña",
+   "popularity": 8219,
+   "thumbnail": "https://i.ytimg.com/vi/JGJEQv0BmDo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Evento secreto en el Monte Kalaga",
+   "resumen": "Un hombre con una bandera gigante aparece al azar en el Monte Kalaga; si se la quitás y la subís a la cima, donde está el águila, pasa un evento poco conocido.",
+   "zona": "Monte Kalaga",
+   "como_conseguirlo": "Encontrar al hombre con la bandera gigante en el Monte Kalaga, quitársela y subirla hasta la cima con el águila.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ec5CFuqHIQQ",
+     "video_id": "ec5CFuqHIQQ",
+     "author": "Dinero Sucio",
+     "popularity": 6207,
+     "published_at": "2026-12-04T14:47:20Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "En el Monte Kalaga aparece al azar un hombre con una bandera gigante. Si se le quita la bandera y se la sube hasta la cima, donde está el águila, ocurre un evento poco conocido.",
+   "pasos": [
+    "Encontrar al hombre con la bandera gigante en el Monte Kalaga.",
+    "Quitarle la bandera.",
+    "Subir la bandera hasta la cima, donde está el águila."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Evento secreto no Monte Kalaga",
+    "resumen": "Um homem com uma bandeira gigante aparece aleatoriamente no Monte Kalaga; se você tirar a bandeira dele e levá-la ao topo, onde fica a águia, acontece um evento pouco conhecido.",
+    "detalle": "No Monte Kalaga aparece aleatoriamente um homem com uma bandeira gigante. Se você tirar a bandeira dele e levá-la até o topo, onde fica a águia, acontece um evento pouco conhecido.",
+    "pasos": [
+     "Encontrar o homem com a bandeira gigante no Monte Kalaga.",
+     "Tirar a bandeira dele.",
+     "Levar a bandeira até o topo, onde fica a águia."
+    ],
+    "src": "15a0d3ecc7"
+   },
+   "en": {
+    "titulo": "Secret Event on Mount Kalaga",
+    "resumen": "A man carrying a giant flag randomly appears on Mount Kalaga; if you take the flag and carry it to the summit, where the eagle is, a little-known event happens.",
+    "detalle": "On Mount Kalaga, a man carrying a giant flag randomly appears. If you take the flag from him and carry it up to the summit, where the eagle is, a little-known event occurs.",
+    "pasos": [
+     "Find the man with the giant flag on Mount Kalaga.",
+     "Take the flag from him.",
+     "Carry the flag up to the summit, where the eagle is."
+    ],
+    "src": "15a0d3ecc7"
+   },
+   "slug": "evento-secreto-en-el-monte-kalaga-fc05f"
+  },
+  {
+   "id": "yt:nOwuY2mbcbc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nOwuY2mbcbc",
+   "video_id": "nOwuY2mbcbc",
+   "author": "OutplayMode",
+   "published_at": "2026-12-04T10:42:41Z",
+   "title_original": "GTA 6 Has a Silent Hill Easter Egg Hidden in a Haunted Hotel",
+   "popularity": 3195,
+   "thumbnail": "https://i.ytimg.com/vi/nOwuY2mbcbc/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Hotel embrujado con guiño a Silent Hill",
+   "resumen": "Hotel Marbelle embrujado en Vice City con un easter egg de Silent Hill, que da un reloj Crowex Ambassador y dinero al abrir una caja fuerte.",
+   "zona": "Hotel Marbelle, NW 8th Street, sur de Crosstown, junto a Pizza Pete, Vice City",
+   "como_conseguirlo": "Entrar por la puerta lateral del callejón, ir a la oficina pequeña junto a las escaleras de la planta baja y abrir la caja fuerte con el código 955214.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=2Ma9znG8H9k",
+     "video_id": "2Ma9znG8H9k",
+     "author": "NIXNE",
+     "popularity": 2744,
+     "published_at": "2026-11-25T20:00:52Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El Hotel Marbelle, en el sur de Crosstown, tiene un easter egg inspirado en Silent Hill. Al abrir la caja fuerte se obtiene un reloj Crowex Ambassador y dinero.\n\nEl hotel está en NW 8th Street, junto a Pizza Pete. Hay que entrar por la puerta lateral del callejón.",
+   "pasos": [
+    "Entrar al Hotel Marbelle por la puerta lateral del callejón.",
+    "Ir a la oficina pequeña junto a las escaleras de la planta baja.",
+    "Abrir la caja fuerte con el código 955214 para obtener el reloj Crowex Ambassador y dinero."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Hotel assombrado com referência a Silent Hill",
+    "resumen": "Hotel Marbelle assombrado em Vice City com um easter egg de Silent Hill, que dá um relógio Crowex Ambassador e dinheiro ao abrir um cofre.",
+    "detalle": "O Hotel Marbelle, no sul de Crosstown, tem um easter egg inspirado em Silent Hill. Ao abrir o cofre, você ganha um relógio Crowex Ambassador e dinheiro.\n\nO hotel fica na NW 8th Street, ao lado da Pizza Pete. É preciso entrar pela porta lateral do beco.",
+    "pasos": [
+     "Entrar no Hotel Marbelle pela porta lateral do beco.",
+     "Ir até o escritório pequeno ao lado das escadas do térreo.",
+     "Abrir o cofre com o código 955214 para obter o relógio Crowex Ambassador e dinheiro."
+    ],
+    "src": "ed9811be05"
+   },
+   "en": {
+    "titulo": "Haunted Hotel with a Silent Hill Nod",
+    "resumen": "Haunted Hotel Marbelle in Vice City with a Silent Hill easter egg, which gives a Crowex Ambassador watch and money when you open a safe.",
+    "detalle": "Hotel Marbelle, in south Crosstown, has an easter egg inspired by Silent Hill. Opening the safe gives you a Crowex Ambassador watch and money.\n\nThe hotel is on NW 8th Street, next to Pizza Pete. You have to enter through the side door in the alley.",
+    "pasos": [
+     "Enter Hotel Marbelle through the side door in the alley.",
+     "Go to the small office next to the stairs on the ground floor.",
+     "Open the safe with the code 955214 to get the Crowex Ambassador watch and money."
+    ],
+    "src": "ed9811be05"
+   },
+   "slug": "hotel-embrujado-con-guino-a-silent-hill-59583"
   },
   {
    "id": "yt:yXyynAqp3uU",
@@ -132,6 +402,44 @@
    "slug": "gorro-del-capitan-en-el-barco-hundido-5f1c0"
   },
   {
+   "id": "yt:pal11JoMljs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=pal11JoMljs",
+   "video_id": "pal11JoMljs",
+   "author": "Dan Allen Gaming",
+   "published_at": "2026-12-04T03:48:22Z",
+   "title_original": "GTA 6 - All Kent Paul Scenes & Phone Calls (Vice City Easter Egg)",
+   "popularity": 15990,
+   "thumbnail": "https://i.ytimg.com/vi/pal11JoMljs/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Todas las escenas y llamadas de Kent Paul",
+   "resumen": "Video que recopila las escenas y llamadas telefónicas de Kent Paul con Jason, referencia a Vice City. La publicación no detalla cómo activarlas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un video que recopila todas las escenas y llamadas telefónicas de Kent Paul con Jason, una referencia a Vice City. Los datos no explican cómo activarlas.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Todas as cenas e ligações de Kent Paul",
+    "resumen": "Vídeo que reúne as cenas e ligações telefônicas de Kent Paul com Jason, referência a Vice City. A publicação não detalha como ativá-las.",
+    "detalle": "É um vídeo que reúne todas as cenas e ligações telefônicas de Kent Paul com Jason, uma referência a Vice City. Os dados não explicam como ativá-las.",
+    "pasos": [],
+    "src": "1bf6f16446"
+   },
+   "en": {
+    "titulo": "All of Kent Paul's Scenes and Calls",
+    "resumen": "Video compiling Kent Paul's scenes and phone calls with Jason, a Vice City reference. The post does not detail how to trigger them.",
+    "detalle": "This is a video compiling all of Kent Paul's scenes and phone calls with Jason, a reference to Vice City. The information does not explain how to trigger them.",
+    "pasos": [],
+    "src": "1bf6f16446"
+   },
+   "slug": "todas-las-escenas-y-llamadas-de-kent-paul-60144"
+  },
+  {
    "id": "yt:rfGEGjK2Pjo",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=rfGEGjK2Pjo",
@@ -167,6 +475,60 @@
     "src": "f078265270"
    },
    "slug": "personalizar-vehiculos-npc-y-obtener-muchos-d3f9b"
+  },
+  {
+   "id": "yt:J6qYm44xVLU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=J6qYm44xVLU",
+   "video_id": "J6qYm44xVLU",
+   "author": "Hollow",
+   "published_at": "2026-12-04T02:03:42Z",
+   "title_original": "I Got Buried Alive by GTA 6's Serial Killer..",
+   "popularity": 107936,
+   "thumbnail": "https://i.ytimg.com/vi/J6qYm44xVLU/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión secreta del asesino en serie de Port Gellhorn",
+   "resumen": "Describe una misión lateral oculta donde se investigan turistas desaparecidos y el jugador termina atrapado en unas minas abandonadas.",
+   "zona": "Port Gellhorn, minas abandonadas",
+   "como_conseguirlo": "Seguir las pistas sobre los turistas desaparecidos en Port Gellhorn hasta activar la misión oculta.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=h8O0Sp_1KoY",
+     "video_id": "h8O0Sp_1KoY",
+     "author": "비류천무",
+     "popularity": 7462,
+     "published_at": "2026-12-04T06:54:01Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Es una misión lateral oculta relacionada con un asesino en serie y con turistas desaparecidos. Las pistas llevan a una trampa: Alvan West secuestra a Jason y lo deja atrapado en unas minas abandonadas, desde donde el jugador debe escapar.",
+   "pasos": [
+    "Seguir las pistas sobre los turistas desaparecidos en Port Gellhorn hasta activar la misión oculta."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Missão secreta do assassino em série de Port Gellhorn",
+    "resumen": "Descreve uma missão paralela oculta em que se investigam turistas desaparecidos e o jogador acaba preso em minas abandonadas.",
+    "detalle": "É uma missão paralela oculta relacionada a um assassino em série e a turistas desaparecidos. As pistas levam a uma armadilha: Alvan West sequestra Jason e o deixa preso em minas abandonadas, de onde o jogador precisa escapar.",
+    "pasos": [
+     "Seguir as pistas sobre os turistas desaparecidos em Port Gellhorn até ativar a missão oculta."
+    ],
+    "src": "e47071ea92"
+   },
+   "en": {
+    "titulo": "Port Gellhorn Serial Killer Secret Mission",
+    "resumen": "Covers a hidden side mission where missing tourists are investigated and the player ends up trapped in abandoned mines.",
+    "detalle": "This is a hidden side mission tied to a serial killer and missing tourists. The clues lead to a trap: Alvan West kidnaps Jason and leaves him trapped in abandoned mines, from where the player must escape.",
+    "pasos": [
+     "Follow the clues about the missing tourists in Port Gellhorn until the hidden mission is triggered."
+    ],
+    "src": "e47071ea92"
+   },
+   "slug": "mision-secreta-del-asesino-en-serie-de-port-gellhorn-58648"
   },
   {
    "id": "yt:RI5LQgd3TUI",
@@ -267,7 +629,6 @@
     "Ir al naufragio de una isla cercana y buscar la escopeta Smuggler Gorse 425 junto a los restos."
    ],
    "region": "",
-   "macro": "Leonida Keys",
    "pt": {
     "titulo": "Duas armas lendárias nas ilhas",
     "resumen": "Duas armas lendárias podem ser obtidas de graça: a Assassin Nipper .38 em um naufrágio de Permit Keys e a espingarda Smuggler Gorse 425 perto de outro naufrágio. Podem ser acessadas no início da história.",
@@ -6558,7 +6919,7 @@
     "Entrar y sacar el auto.",
     "Registrarlo por 23.750 dólares."
    ],
-   "region": "Grayson",
+   "region": "Lummox County",
    "macro": "Mount Kalaga",
    "pt": {
     "titulo": "Charger do Dom em Grayson",
@@ -11089,55 +11450,6 @@
     "src": "8bb4107fd1"
    },
    "slug": "18-trucos-ocultos-de-gta-6-b64a0"
-  },
-  {
-   "id": "yt:2Ma9znG8H9k",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2Ma9znG8H9k",
-   "video_id": "2Ma9znG8H9k",
-   "author": "NIXNE",
-   "published_at": "2026-11-25T20:00:52Z",
-   "title_original": "GTA 6 - How to Unlock The Silent Hill Easter Egg and Rewards",
-   "popularity": 2744,
-   "thumbnail": "https://i.ytimg.com/vi/2Ma9znG8H9k/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de Silent Hill",
-   "resumen": "Guía de un easter egg de Silent Hill en GTA 6 que da el trofeo The Truth Is Out There. La caja fuerte del Marabelle Hotel usa un código indicado en las etiquetas.",
-   "zona": "Marabelle Hotel",
-   "como_conseguirlo": "Ir al Marabelle Hotel, abrir la caja fuerte con el código indicado en la descripción y seguir la guía del video para el resto de pasos.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía de un easter egg de Silent Hill en GTA 6 que otorga el trofeo \"The Truth Is Out There\". El hallazgo está en el Marabelle Hotel, donde hay una caja fuerte que se abre con un código indicado en las etiquetas del video.\n\nEl video propone seguir la guía para completar el resto de los pasos, pero los datos disponibles no detallan más allá de esto.",
-   "pasos": [
-    "Ir al Marabelle Hotel.",
-    "Abrir la caja fuerte con el código indicado en la descripción del video.",
-    "Seguir la guía del video para el resto de pasos."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg de Silent Hill",
-    "resumen": "Guia de um easter egg de Silent Hill em GTA 6 que concede o troféu The Truth Is Out There. O cofre do Marabelle Hotel usa um código indicado nas etiquetas.",
-    "detalle": "Guia de um easter egg de Silent Hill em GTA 6 que concede o troféu \"The Truth Is Out There\". A descoberta está no Marabelle Hotel, onde há um cofre que se abre com um código indicado nas etiquetas do vídeo.\n\nO vídeo propõe seguir o guia para completar o restante dos passos, mas os dados disponíveis não detalham além disso.",
-    "pasos": [
-     "Ir ao Marabelle Hotel.",
-     "Abrir o cofre com o código indicado na descrição do vídeo.",
-     "Seguir o guia do vídeo para o restante dos passos."
-    ],
-    "src": "ea60763426"
-   },
-   "en": {
-    "titulo": "Silent Hill Easter Egg",
-    "resumen": "Guide to a Silent Hill easter egg in GTA 6 that grants the trophy The Truth Is Out There. The safe at the Marabelle Hotel uses a code shown on the labels.",
-    "detalle": "Guide to a Silent Hill easter egg in GTA 6 that grants the trophy \"The Truth Is Out There\". The discovery is at the Marabelle Hotel, where there is a safe that opens with a code shown on the labels in the video.\n\nThe video suggests following the guide to complete the remaining steps, but the available data does not detail beyond this.",
-    "pasos": [
-     "Go to the Marabelle Hotel.",
-     "Open the safe with the code shown in the video description.",
-     "Follow the video guide for the remaining steps."
-    ],
-    "src": "ea60763426"
-   },
-   "slug": "easter-egg-de-silent-hill-2a25a"
   },
   {
    "id": "yt:G4TicI6-2sc",
