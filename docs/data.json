@@ -1,7 +1,500 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-05T10:41:38Z",
+ "updated_at": "2026-12-05T20:30:03Z",
  "entries": [
+  {
+   "id": "yt:5KFD-Ca1D6U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5KFD-Ca1D6U",
+   "video_id": "5KFD-Ca1D6U",
+   "author": "Harry17P",
+   "published_at": "2026-12-05T17:15:54Z",
+   "title_original": "Barbie's Secret House in GTA 6, Rare Cars & Weapons",
+   "popularity": 2167,
+   "thumbnail": "https://i.ytimg.com/vi/5KFD-Ca1D6U/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Casa secreta de Barbie",
+   "resumen": "Video que muestra una casa rosa escondida con un auto rosa afuera, además de un auto raro y armas gratis cercanos.",
+   "zona": "",
+   "como_conseguirlo": "Ver el video para la ubicación exacta de la casa.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Casa secreta de Barbie",
+    "resumen": "Vídeo que mostra uma casa rosa escondida com um carro rosa do lado de fora, além de um carro raro e armas grátis por perto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "cf9ef8d104"
+   },
+   "en": {
+    "titulo": "Barbie's Secret House",
+    "resumen": "Video showing a hidden pink house with a pink car parked outside, plus a weird car and free weapons nearby.",
+    "detalle": "",
+    "pasos": [],
+    "src": "cf9ef8d104"
+   },
+   "slug": "casa-secreta-de-barbie-cf98f"
+  },
+  {
+   "id": "yt:PgNQdCA6OLc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PgNQdCA6OLc",
+   "video_id": "PgNQdCA6OLc",
+   "author": "GameLore",
+   "published_at": "2026-12-05T15:00:23Z",
+   "title_original": "GTA 6 RAREST CARS IN PORT GELLHORN (Chapter 2) #gta6cars #gta6locations",
+   "popularity": 3650,
+   "thumbnail": "https://i.ytimg.com/vi/PgNQdCA6OLc/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos raros en Port Gellhorn",
+   "resumen": "Video que muestra autos raros ubicados en Port Gellhorn, y aclara que se pueden conseguir en cualquier capítulo.",
+   "zona": "Port Gellhorn",
+   "como_conseguirlo": "Ver el video para la ubicación exacta de cada auto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Muestra autos raros ubicados en Port Gellhorn.\n\nEl video aclara que estos autos se pueden conseguir en cualquier capítulo. La ubicación exacta de cada auto está en el video.",
+   "pasos": [],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Carros raros em Port Gellhorn",
+    "resumen": "Vídeo que mostra carros raros localizados em Port Gellhorn e esclarece que eles podem ser conseguidos em qualquer capítulo.",
+    "detalle": "Mostra carros raros localizados em Port Gellhorn.\n\nO vídeo esclarece que esses carros podem ser conseguidos em qualquer capítulo. A localização exata de cada carro está no vídeo.",
+    "pasos": [],
+    "src": "6d031d7b12"
+   },
+   "en": {
+    "titulo": "Rare Cars in Port Gellhorn",
+    "resumen": "Video showing rare cars located in Port Gellhorn, and clarifies that they can be obtained in any chapter.",
+    "detalle": "Shows rare cars located in Port Gellhorn.\n\nThe video clarifies that these cars can be obtained in any chapter. The exact location of each car is in the video.",
+    "pasos": [],
+    "src": "6d031d7b12"
+   },
+   "slug": "autos-raros-en-port-gellhorn-177fa"
+  },
+  {
+   "id": "yt:SWSKy5pqp5E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=SWSKy5pqp5E",
+   "video_id": "SWSKy5pqp5E",
+   "author": "IceManIsaac",
+   "published_at": "2026-12-05T14:18:44Z",
+   "title_original": "GTA 6 - 40+ UNREAL Mechanics & Tips I Wish I Knew Sooner",
+   "popularity": 69858,
+   "thumbnail": "https://i.ytimg.com/vi/SWSKy5pqp5E/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "40+ mecánicas ocultas y tips de GTA 6",
+   "resumen": "Video que repasa más de 40 mecánicas poco conocidas del juego, según el título y la descripción. El texto no detalla cuáles son, así que el contenido concreto no puede verificarse desde la publicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "40+ mecânicas ocultas e dicas de GTA 6",
+    "resumen": "Vídeo que repassa mais de 40 mecânicas pouco conhecidas do jogo, segundo o título e a descrição. O texto não detalha quais são, então o conteúdo concreto não pode ser verificado pela publicação.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8c3b33c873"
+   },
+   "en": {
+    "titulo": "40+ Hidden Mechanics and GTA 6 Tips",
+    "resumen": "A video that goes over more than 40 little-known mechanics in the game, according to the title and description. The text does not detail which ones they are, so the specific content cannot be verified from the post.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8c3b33c873"
+   },
+   "slug": "40-mecanicas-ocultas-y-tips-de-gta-6-f7604"
+  },
+  {
+   "id": "yt:bpYstyP7d9E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=bpYstyP7d9E",
+   "video_id": "bpYstyP7d9E",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-12-05T14:00:12Z",
+   "title_original": "GTA 6 Wyman Car Fence: ALL Hidden Car Locations (Ultimate Edition)",
+   "popularity": 11618,
+   "thumbnail": "https://i.ytimg.com/vi/bpYstyP7d9E/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos ocultos del fence de Wyman",
+   "resumen": "Guía de ubicaciones de autos ocultos para el car fence de Wyman, exclusivo de la edición Ultimate, con varios modelos que luego quedan restaurados. Según la descripción, es un beneficio solo de la edición Ultimate.",
+   "zona": "Car fence de Wyman",
+   "como_conseguirlo": "Tener la edición Ultimate, visitar las ubicaciones de cada auto oculto (67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car, Schyster Born Free Deviant) y completar la restauración.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El car fence de Wyman es un beneficio exclusivo de la edición Ultimate del juego. El video muestra la ubicación de cada auto oculto: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car y Schyster Born Free Deviant.\n\nAl final de cada recorrido, los autos quedan restaurados y terminados para usarlos.",
+   "pasos": [
+    "Tener la edición Ultimate del juego.",
+    "Visitar la ubicación de cada auto oculto: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car y Schyster Born Free Deviant.",
+    "Completar la restauración de cada auto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carros escondidos do fence do Wyman",
+    "resumen": "Guia com as localizações dos carros escondidos do fence de carros do Wyman, exclusivo da edição Ultimate, com vários modelos que depois ficam restaurados. Segundo a descrição, é um benefício só da edição Ultimate.",
+    "detalle": "O fence de carros do Wyman é um benefício exclusivo da edição Ultimate do jogo. O vídeo mostra a localização de cada carro escondido: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car e Schyster Born Free Deviant.\n\nAo final de cada percurso, os carros ficam restaurados e prontos para uso.",
+    "pasos": [
+     "Ter a edição Ultimate do jogo.",
+     "Visitar a localização de cada carro escondido: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car e Schyster Born Free Deviant.",
+     "Completar a restauração de cada carro."
+    ],
+    "src": "467282f966"
+   },
+   "en": {
+    "titulo": "Hidden Cars from Wyman's Fence",
+    "resumen": "A guide to hidden car locations for Wyman's car fence, exclusive to the Ultimate Edition, with several models that are later restored. According to the description, it is a benefit only available in the Ultimate Edition.",
+    "detalle": "Wyman's car fence is a benefit exclusive to the Ultimate Edition of the game. The video shows the location of each hidden car: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car, and Schyster Born Free Deviant.\n\nAt the end of each route, the cars are restored and finished so they can be used.",
+    "pasos": [
+     "Have the Ultimate Edition of the game.",
+     "Visit the location of each hidden car: 67 Transgressor, 70 Riata, 64 Mamba, Reynolds Kit Car, and Schyster Born Free Deviant.",
+     "Complete the restoration of each car."
+    ],
+    "src": "467282f966"
+   },
+   "slug": "autos-ocultos-del-fence-de-wyman-7a9b6"
+  },
+  {
+   "id": "yt:bsqiQgZkzWk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=bsqiQgZkzWk",
+   "video_id": "bsqiQgZkzWk",
+   "author": "Somi醬",
+   "published_at": "2026-12-05T11:24:47Z",
+   "title_original": "《GTA 6》18台前期必拿稀有車！頂級超跑、氮氣神車、玩命關頭經典座駕，生鏽老車也能改成甩尾車，竟然還有迷你車？！【Somi 遊戲攻略】",
+   "popularity": 7992,
+   "thumbnail": "https://i.ytimg.com/vi/bsqiQgZkzWk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "18 autos raros de la etapa inicial",
+   "resumen": "Guía en chino con un listado de 18 vehículos raros disponibles en la fase temprana, con datos de velocidad, nitro y trucos como atravesar paredes o un auto en miniatura. Incluye también un método rápido para registrar vehículos de forma permanente.",
+   "zona": "",
+   "como_conseguirlo": "Ver los capítulos del video: por ejemplo, el Andrew's Thrax con bug de atravesar paredes, o el auto en miniatura del minuto 17:24 y el coche de la película en 18:15.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una guía en chino con 18 vehículos raros disponibles en la fase temprana del juego, con datos de velocidad, nitro y trucos como atravesar paredes o un auto en miniatura.\n\nIncluye también un método rápido para registrar vehículos de forma permanente. Los capítulos del video indican cada auto, por ejemplo el Andrew's Thrax con el bug de atravesar paredes, el auto en miniatura en el minuto 17:24 y el coche de la película en el 18:15.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "18 carros raros da fase inicial",
+    "resumen": "Guia em chinês com uma lista de 18 veículos raros disponíveis na fase inicial, com dados de velocidade, nitro e truques como atravessar paredes ou um carro em miniatura. Inclui também um método rápido para registrar veículos de forma permanente.",
+    "detalle": "É um guia em chinês com 18 veículos raros disponíveis na fase inicial do jogo, com dados de velocidade, nitro e truques como atravessar paredes ou um carro em miniatura.\n\nInclui também um método rápido para registrar veículos de forma permanente. Os capítulos do vídeo indicam cada carro, por exemplo o Andrew's Thrax com o bug de atravessar paredes, o carro em miniatura no minuto 17:24 e o carro do filme no 18:15.",
+    "pasos": [],
+    "src": "fdd51b2fbc"
+   },
+   "en": {
+    "titulo": "18 Rare Cars from the Early Game",
+    "resumen": "A Chinese-language guide listing 18 rare vehicles available in the early phase, with speed and nitro data and tricks such as driving through walls or a miniature car. It also includes a quick method to register vehicles permanently.",
+    "detalle": "It is a Chinese-language guide with 18 rare vehicles available in the early phase of the game, with speed and nitro data and tricks such as driving through walls or a miniature car.\n\nIt also includes a quick method to register vehicles permanently. The video chapters indicate each car, for example the Andrew's Thrax with the wall-clipping bug, the miniature car at 17:24, and the movie car at 18:15.",
+    "pasos": [],
+    "src": "fdd51b2fbc"
+   },
+   "slug": "18-autos-raros-de-la-etapa-inicial-1e90b"
+  },
+  {
+   "id": "yt:eU-5UfOFMFY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=eU-5UfOFMFY",
+   "video_id": "eU-5UfOFMFY",
+   "author": "GTA 6 Secretos",
+   "published_at": "2026-12-05T11:00:18Z",
+   "title_original": "3 cosas que NO SABÍAS que podías hacer en GTA 6 🤯 #gta6 #gta",
+   "popularity": 2491,
+   "thumbnail": "https://i.ytimg.com/vi/eU-5UfOFMFY/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Tres trucos de conducción poco conocidos",
+   "resumen": "Se describen tres controles: cerrar la puerta a alguien que se acerca al auto con cuadrado, poner el auto sobre sus ruedas con L3 y cuadrado al volcar, y activar piloto automático con cámara de cine y círculo tras marcar destino.",
+   "zona": "",
+   "como_conseguirlo": "Al volcar, pegarse al auto, pulsar L3 y mantener cuadrado. Para piloto automático, marcar un destino, poner la cámara de cine y mantener círculo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video describe tres controles de conducción poco conocidos. Uno sirve para cerrarle la puerta a alguien que se acerca al auto, otro para enderezar un auto volcado y otro para activar el piloto automático.\n\nPara enderezar el auto, hay que pegarse al auto volcado, pulsar L3 y mantener cuadrado. Para el piloto automático, hay que marcar un destino, poner la cámara de cine y mantener círculo; el auto conduce solo.",
+   "pasos": [
+    "Marcar un destino en el mapa.",
+    "Poner la cámara de cine.",
+    "Mantener círculo para que el auto conduzca solo.",
+    "Si el auto está volcado, pegarse al auto.",
+    "Pulsar L3.",
+    "Mantener cuadrado para ponerlo sobre sus ruedas."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três truques de direção pouco conhecidos",
+    "resumen": "São descritos três controles: fechar a porta para alguém que se aproxima do carro com quadrado, colocar o carro sobre as rodas com L3 e quadrado quando ele capota, e ativar o piloto automático com câmera cinematográfica e círculo depois de marcar um destino.",
+    "detalle": "O vídeo descreve três controles de direção pouco conhecidos. Um serve para fechar a porta de alguém que se aproxima do carro, outro para endireitar um carro capotado e outro para ativar o piloto automático.\n\nPara endireitar o carro, é preciso encostar no carro capotado, apertar L3 e manter quadrado. Para o piloto automático, é preciso marcar um destino, colocar a câmera cinematográfica e manter círculo; o carro dirige sozinho.",
+    "pasos": [
+     "Marcar um destino no mapa.",
+     "Colocar a câmera cinematográfica.",
+     "Manter círculo para que o carro dirija sozinho.",
+     "Se o carro estiver capotado, encostar no carro.",
+     "Apertar L3.",
+     "Manter quadrado para colocá-lo sobre as rodas."
+    ],
+    "src": "3aca65a3ef"
+   },
+   "en": {
+    "titulo": "Three Lesser-Known Driving Tricks",
+    "resumen": "Three controls are described: closing the door on someone approaching the car with square, flipping the car upright with L3 and square when it is overturned, and activating autopilot with cinematic camera and circle after setting a destination.",
+    "detalle": "The video describes three lesser-known driving controls. One is for closing the door on someone approaching the car, another for flipping an overturned car, and another for activating autopilot.\n\nTo flip the car upright, stand next to the overturned car, press L3, and hold square. For autopilot, set a destination, switch to the cinematic camera, and hold circle; the car drives on its own.",
+    "pasos": [
+     "Set a destination on the map.",
+     "Switch to the cinematic camera.",
+     "Hold circle so the car drives on its own.",
+     "If the car is overturned, stand next to the car.",
+     "Press L3.",
+     "Hold square to set it back on its wheels."
+    ],
+    "src": "3aca65a3ef"
+   },
+   "slug": "tres-trucos-de-conduccion-poco-conocidos-ad43a"
+  },
+  {
+   "id": "yt:2_TqiPO77WE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2_TqiPO77WE",
+   "video_id": "2_TqiPO77WE",
+   "author": "CR GAMING AND TECH",
+   "published_at": "2026-12-05T10:45:12Z",
+   "title_original": "Hidden Car Location in GTA 6! #gta6 #gta #gameplay #ps5",
+   "popularity": 3464,
+   "thumbnail": "https://i.ytimg.com/vi/2_TqiPO77WE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Ubicación de un auto escondido en GTA 6",
+   "resumen": "Muestra un auto oculto en gameplay de PS5. La publicación no dice qué vehículo es ni dónde está.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Localização de um carro escondido em GTA 6",
+    "resumen": "Mostra um carro oculto em gameplay de PS5. A publicação não diz qual veículo é nem onde está.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8761ed5c4e"
+   },
+   "en": {
+    "titulo": "Location of a Hidden Car in GTA 6",
+    "resumen": "Shows a hidden car in PS5 gameplay. The post does not say what vehicle it is or where it is.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8761ed5c4e"
+   },
+   "slug": "ubicacion-de-un-auto-escondido-en-gta-6-41549"
+  },
+  {
+   "id": "yt:qB1GjrSA35g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qB1GjrSA35g",
+   "video_id": "qB1GjrSA35g",
+   "author": "TheRealGhost",
+   "published_at": "2026-12-05T07:11:20Z",
+   "title_original": "3 Hidden Legendary Weapons In GTA 6 Gold Guns & Silencers 😮‍💨",
+   "popularity": 4336,
+   "thumbnail": "https://i.ytimg.com/vi/qB1GjrSA35g/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "3 variantes doradas de armas ocultas",
+   "resumen": "Muestra tres variantes únicas de armas: la escopeta Marabunta Grande Hobo, la pistola 1922 de Monty y el rifle Cockroach Xtreme 556. No indica dónde conseguirlas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Muestra tres variantes únicas de armas: la escopeta Marabunta Grande Hobo, la pistola 1922 de Monty y el rifle Cockroach Xtreme 556.\n\nNo indica dónde conseguirlas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "3 variantes douradas de armas escondidas",
+    "resumen": "Mostra três variantes únicas de armas: a espingarda Marabunta Grande Hobo, a pistola 1922 do Monty e o rifle Cockroach Xtreme 556. Não indica onde consegui-las.",
+    "detalle": "Mostra três variantes únicas de armas: a espingarda Marabunta Grande Hobo, a pistola 1922 do Monty e o rifle Cockroach Xtreme 556.\n\nNão indica onde consegui-las.",
+    "pasos": [],
+    "src": "16e95de795"
+   },
+   "en": {
+    "titulo": "3 Hidden Golden Weapon Variants",
+    "resumen": "Shows three unique weapon variants: the Hobo Marabunta Grande shotgun, Monty's 1922 pistol, and the Cockroach Xtreme 556 rifle. It does not indicate where to get them.",
+    "detalle": "Shows three unique weapon variants: the Hobo Marabunta Grande shotgun, Monty's 1922 pistol, and the Cockroach Xtreme 556 rifle.\n\nIt does not indicate where to get them.",
+    "pasos": [],
+    "src": "16e95de795"
+   },
+   "slug": "3-variantes-doradas-de-armas-ocultas-53f70"
+  },
+  {
+   "id": "yt:GquMv_lxBh0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=GquMv_lxBh0",
+   "video_id": "GquMv_lxBh0",
+   "author": "GTAnt ",
+   "published_at": "2026-12-05T07:00:35Z",
+   "title_original": "GTA 6 Secret Loot Spot: Collectible Card, Pink Watch & Cash #gta6 #gta #gtavi",
+   "popularity": 3061,
+   "thumbnail": "https://i.ytimg.com/vi/GquMv_lxBh0/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Punto de botín secreto con carta coleccionable y reloj rosa",
+   "resumen": "Video que muestra un punto de botín secreto con una carta coleccionable, un reloj rosa y dinero.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Ponto de saque secreto com carta colecionável e relógio rosa",
+    "resumen": "Vídeo que mostra um ponto de saque secreto com uma carta colecionável, um relógio rosa e dinheiro.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0fac23c6d3"
+   },
+   "en": {
+    "titulo": "Secret Loot Spot with Collectible Card and Pink Watch",
+    "resumen": "Video showing a secret loot spot with a collectible card, a pink watch, and money.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0fac23c6d3"
+   },
+   "slug": "punto-de-botin-secreto-con-carta-coleccionable-y-reloj-rosa-18a6f"
+  },
+  {
+   "id": "yt:S8i3FtY1O6o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=S8i3FtY1O6o",
+   "video_id": "S8i3FtY1O6o",
+   "author": "TheGigaDad",
+   "published_at": "2026-12-05T06:14:01Z",
+   "title_original": "The BEST Cars in GTA 6 You'll NEVER Stop Using! (Locations & Best Upgrades)",
+   "popularity": 42387,
+   "thumbnail": "https://i.ytimg.com/vi/S8i3FtY1O6o/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Mejores autos y ubicaciones raras",
+   "resumen": "Guía de autos destacados como un Pfister Comet '88 sin rastreador en una ubicación, y de un punto de granja de camionetas en el Thrillbilly Mud Club con mods gratis.",
+   "zona": "Thrillbilly Mud Club",
+   "como_conseguirlo": "Buscar el Pfister Comet '88 sin rastreador según indica el video; para camionetas, granjear en el Thrillbilly Mud Club (pasos detallados no incluidos en el texto).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según la descripción, el video muestra dónde encontrar un Pfister Comet '88 sin rastreador y una ubicación para granjear camionetas en el Thrillbilly Mud Club, donde se consiguen mods gratis para camionetas.\n\nTambién incluye builds para autos como el Karin Contender, el Vapid Sandking XL y el Emperor Sultan.",
+   "pasos": [
+    "Buscar el Pfister Comet '88 sin rastreador según indica el video.",
+    "Granjear camionetas en el Thrillbilly Mud Club para conseguir mods gratis (los pasos detallados no están en el texto)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Melhores carros e localizações raras",
+    "resumen": "Guia de carros de destaque como um Pfister Comet '88 sem rastreador em uma localização, e de um ponto de farm de caminhonetes no Thrillbilly Mud Club com mods grátis.",
+    "detalle": "Segundo a descrição, o vídeo mostra onde encontrar um Pfister Comet '88 sem rastreador e uma localização para farmar caminhonetes no Thrillbilly Mud Club, onde se conseguem mods grátis para caminhonetes.\n\nTambém inclui builds para carros como o Karin Contender, o Vapid Sandking XL e o Emperor Sultan.",
+    "pasos": [
+     "Procurar o Pfister Comet '88 sem rastreador, conforme indica o vídeo.",
+     "Farmar caminhonetes no Thrillbilly Mud Club para conseguir mods grátis (os passos detalhados não estão no texto)."
+    ],
+    "src": "0705d57adb"
+   },
+   "en": {
+    "titulo": "Best Cars and Rare Locations",
+    "resumen": "A guide to standout cars such as a Pfister Comet '88 without a tracker in one location, and a truck farming spot at the Thrillbilly Mud Club with free mods.",
+    "detalle": "According to the description, the video shows where to find a Pfister Comet '88 without a tracker and a location for farming trucks at the Thrillbilly Mud Club, where free truck mods can be obtained.\n\nIt also includes builds for cars such as the Karin Contender, the Vapid Sandking XL, and the Emperor Sultan.",
+    "pasos": [
+     "Look for the Pfister Comet '88 without a tracker as indicated in the video.",
+     "Farm trucks at the Thrillbilly Mud Club to get free mods (the detailed steps are not in the text)."
+    ],
+    "src": "0705d57adb"
+   },
+   "slug": "mejores-autos-y-ubicaciones-raras-cd367"
+  },
+  {
+   "id": "yt:aSDtdKenmvE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=aSDtdKenmvE",
+   "video_id": "aSDtdKenmvE",
+   "author": "ViceCityLocs",
+   "published_at": "2026-12-05T06:00:22Z",
+   "title_original": "HIDDEN MONSTER TRUCK BARN FIND IN GTA 6! 🛻🔥",
+   "popularity": 2887,
+   "thumbnail": "https://i.ytimg.com/vi/aSDtdKenmvE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Monster truck escondido en un granero de Leonida",
+   "resumen": "Muestra un monster truck Noxious escondido en un granero en Leonida. La publicación no detalla el camino exacto para llegar.",
+   "zona": "Leonida, granero",
+   "como_conseguirlo": "Buscar el granero en Leonida donde está el monster truck Noxious (ubicación exacta no indicada).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, hay un monster truck Noxious escondido en un granero de Leonida.\n\nLa publicación no indica la ubicación exacta del granero ni el camino para llegar.",
+   "pasos": [
+    "Buscar el granero en Leonida donde está el monster truck Noxious."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Monster truck escondido em um celeiro de Leonida",
+    "resumen": "Mostra um monster truck Noxious escondido em um celeiro em Leonida. A publicação não detalha o caminho exato para chegar lá.",
+    "detalle": "Segundo o vídeo, há um monster truck Noxious escondido em um celeiro de Leonida.\n\nA publicação não indica a localização exata do celeiro nem o caminho para chegar até ele.",
+    "pasos": [
+     "Procurar o celeiro em Leonida onde está o monster truck Noxious."
+    ],
+    "src": "e62ffbbb77"
+   },
+   "en": {
+    "titulo": "Monster Truck Hidden in a Leonida Barn",
+    "resumen": "Shows a Noxious monster truck hidden in a barn in Leonida. The post does not detail the exact route to get there.",
+    "detalle": "According to the video, there is a Noxious monster truck hidden in a barn in Leonida.\n\nThe post does not indicate the exact location of the barn or the route to get there.",
+    "pasos": [
+     "Find the barn in Leonida where the Noxious monster truck is."
+    ],
+    "src": "e62ffbbb77"
+   },
+   "slug": "monster-truck-escondido-en-un-granero-de-leonida-eae99"
+  },
+  {
+   "id": "yt:3lREzyYSOL4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3lREzyYSOL4",
+   "video_id": "3lREzyYSOL4",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-05T04:52:51Z",
+   "title_original": "Searching For The Missing Fairy Lane Secret In GTA 6",
+   "popularity": 8450,
+   "thumbnail": "https://i.ytimg.com/vi/3lREzyYSOL4/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Puzzle secreto en Fairy Lane cerca de Grayson",
+   "resumen": "Un puzzle oculto en Fairy Lane, cerca de Grayson, con pistas repartidas por la zona. La publicación promete mostrar la ubicación exacta y las pistas, pero el texto no las detalla.",
+   "zona": "Fairy Lane, cerca de Grayson, Leonida",
+   "como_conseguirlo": "Ir a Fairy Lane cerca de Grayson y buscar el puzzle y las pistas alrededor (detalle no incluido en el texto).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un puzzle secreto escondido en Fairy Lane, cerca de Grayson, con pistas repartidas por la zona.\n\nLa publicación promete mostrar la ubicación exacta y las pistas, pero el texto no las detalla.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Quebra-cabeça secreto na Fairy Lane perto de Grayson",
+    "resumen": "Um quebra-cabeça escondido na Fairy Lane, perto de Grayson, com pistas espalhadas pela região. A publicação promete mostrar a localização exata e as pistas, mas o texto não as detalha.",
+    "detalle": "Há um quebra-cabeça secreto escondido na Fairy Lane, perto de Grayson, com pistas espalhadas pela região.\n\nA publicação promete mostrar a localização exata e as pistas, mas o texto não as detalha.",
+    "pasos": [],
+    "src": "0487f5785e"
+   },
+   "en": {
+    "titulo": "Secret Puzzle on Fairy Lane Near Grayson",
+    "resumen": "A hidden puzzle on Fairy Lane, near Grayson, with clues scattered around the area. The post promises to show the exact location and the clues, but the text does not detail them.",
+    "detalle": "There is a secret puzzle hidden on Fairy Lane, near Grayson, with clues scattered around the area.\n\nThe post promises to show the exact location and the clues, but the text does not detail them.",
+    "pasos": [],
+    "src": "0487f5785e"
+   },
+   "slug": "puzzle-secreto-en-fairy-lane-cerca-de-grayson-2a355"
+  },
   {
    "id": "yt:w8BU1lr2ztw",
    "source": "youtube",
@@ -96,6 +589,144 @@
    "slug": "moto-sanchez-pistola-k17-y-botin-de-ej-278e4"
   },
   {
+   "id": "yt:son0UOcvjZA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=son0UOcvjZA",
+   "video_id": "son0UOcvjZA",
+   "author": "MrRoflWaffles",
+   "published_at": "2026-12-05T02:22:57Z",
+   "title_original": "40+ *ADVANCED* SECRET MECHANICS I Wish I Knew Sooner in GTA 6",
+   "popularity": 106867,
+   "thumbnail": "https://i.ytimg.com/vi/son0UOcvjZA/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "40+ mecánicas secretas avanzadas en GTA 6",
+   "resumen": "Video con una lista de mecánicas ocultas (robos, escape de la policía, compañeros, armas y dinero, loot infinito, entre otros) según los capítulos indicados. La descripción no explica los pasos de cada una.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "40+ mecânicas secretas avançadas no GTA 6",
+    "resumen": "Vídeo com uma lista de mecânicas ocultas (roubos, fuga da polícia, parceiros, armas e dinheiro, loot infinito, entre outras) de acordo com os capítulos indicados. A descrição não explica os passos de cada uma.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1284bddc3b"
+   },
+   "en": {
+    "titulo": "40+ Advanced Secret Mechanics in GTA 6",
+    "resumen": "A video with a list of hidden mechanics (heists, police escape, companions, weapons and money, infinite loot, among others) according to the indicated chapters. The description does not explain the steps for each one.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1284bddc3b"
+   },
+   "slug": "40-mecanicas-secretas-avanzadas-en-gta-6-398e9"
+  },
+  {
+   "id": "yt:71mGe1xnIx4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=71mGe1xnIx4",
+   "video_id": "71mGe1xnIx4",
+   "author": "THE Patman Studios",
+   "published_at": "2026-12-05T02:06:01Z",
+   "title_original": "This Prisoner NEVER Escaped in GTA 6… His Car Is Still Waiting!",
+   "popularity": 4352,
+   "thumbnail": "https://i.ytimg.com/vi/71mGe1xnIx4/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Túnel secreto de fuga de prisión con pistola y auto escondidos",
+   "resumen": "Un intento fallido de fuga lleva a un túnel subterráneo oculto donde están la pistola legendaria Convict Kalinga .50 y el auto secreto Classique Emancipator Stallion con óxido nitroso.",
+   "zona": "",
+   "como_conseguirlo": "Seguir el intento de fuga de la prisión para llegar al túnel subterráneo; el video muestra cómo encontrar ambas recompensas (detalles de los pasos no incluidos en el texto).",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=BCiVxuFSIg8",
+     "video_id": "BCiVxuFSIg8",
+     "author": "Vice Files",
+     "popularity": 3208,
+     "published_at": "2026-12-02T17:43:35Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4T_kwDEFYq0",
+     "video_id": "4T_kwDEFYq0",
+     "author": "DEX ON GTA",
+     "popularity": 2762,
+     "published_at": "2026-12-03T15:00:00Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Un intento fallido de fuga de prisión lleva a un túnel subterráneo oculto.\n\nAllí están la pistola legendaria Convict Kalinga .50 y el auto secreto Classique Emancipator Stallion, equipado con óxido nitroso. Los pasos de la búsqueda no están detallados en el texto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Túnel secreto de fuga da prisão com pistola e carro escondidos",
+    "resumen": "Uma tentativa de fuga fracassada leva a um túnel subterrâneo oculto onde estão a pistola lendária Convict Kalinga .50 e o carro secreto Classique Emancipator Stallion com óxido nitroso.",
+    "detalle": "Uma tentativa de fuga fracassada da prisão leva a um túnel subterrâneo oculto.\n\nLá estão a pistola lendária Convict Kalinga .50 e o carro secreto Classique Emancipator Stallion, equipado com óxido nitroso. Os passos da busca não estão detalhados no texto.",
+    "pasos": [],
+    "src": "05f491da74"
+   },
+   "en": {
+    "titulo": "Secret Prison Escape Tunnel with Hidden Gun and Car",
+    "resumen": "A failed prison escape attempt leads to a hidden underground tunnel where the legendary Convict Kalinga .50 pistol and the secret Classique Emancipator Stallion with nitrous oxide are located.",
+    "detalle": "A failed prison escape attempt leads to a hidden underground tunnel.\n\nInside are the legendary Convict Kalinga .50 pistol and the secret Classique Emancipator Stallion, equipped with nitrous oxide. The steps for the search are not detailed in the text.",
+    "pasos": [],
+    "src": "05f491da74"
+   },
+   "slug": "tunel-secreto-de-fuga-de-prision-con-pistola-y-auto-escondid-ef453"
+  },
+  {
+   "id": "yt:3UkPDLA9fmc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3UkPDLA9fmc",
+   "video_id": "3UkPDLA9fmc",
+   "author": "MrDalekJD",
+   "published_at": "2026-12-05T01:48:18Z",
+   "title_original": "20 CREEPY GTA 6 Easter Eggs & Secrets That ONLY HAPPEN AT NIGHT!",
+   "popularity": 52639,
+   "thumbnail": "https://i.ytimg.com/vi/3UkPDLA9fmc/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter eggs de GTA 6 que solo aparecen de noche",
+   "resumen": "Recopilación de easter eggs nocturnos como la Dama Fantasma, el payaso asesino del ascensor y la portal de Vice City de Tommy Vercetti, con horarios aproximados para cada uno. El texto está truncado y no detalla los pasos completos de todos.",
+   "zona": "",
+   "como_conseguirlo": "Ir a cada lugar en el horario indicado (por ejemplo, el payaso en el edificio Haymarket entre las 22 y las 3 h); la publicación no detalla todos los pasos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video reúne easter eggs que solo aparecen de noche, como la Dama Fantasma (en un auto, entre las 21 y las 5 h), la voz en el campo de maíz (entre las 23 y las 4 h) y el payaso asesino del ascensor del edificio Haymarket (entre las 22 y las 3 h).\n\nLa descripción también menciona la portal de Vice City de Tommy Vercetti (entre las 19 y las 6 h), pero no indica en qué zona del mapa está. Los horarios son los que da el texto, y la publicación no detalla todos los pasos de cada easter egg.",
+   "pasos": [
+    "Ir al edificio Haymarket entre las 22 y las 3 h para encontrar al payaso asesino del ascensor.",
+    "Para la Dama Fantasma, estar solo en tu propio auto entre las 21 y las 5 h."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter eggs de GTA 6 que só aparecem à noite",
+    "resumen": "Compilação de easter eggs noturnos como a Dama Fantasma, o palhaço assassino do elevador e o portal de Vice City de Tommy Vercetti, com horários aproximados para cada um. O texto está truncado e não detalha os passos completos de todos.",
+    "detalle": "O vídeo reúne easter eggs que só aparecem à noite, como a Dama Fantasma (em um carro, entre 21h e 5h), a voz no campo de milho (entre 23h e 4h) e o palhaço assassino do elevador do prédio Haymarket (entre 22h e 3h).\n\nA descrição também menciona o portal de Vice City de Tommy Vercetti (entre 19h e 6h), mas não indica em qual zona do mapa ele está. Os horários são os que o texto informa, e a publicação não detalha todos os passos de cada easter egg.",
+    "pasos": [
+     "Ir ao prédio Haymarket entre 22h e 3h para encontrar o palhaço assassino do elevador.",
+     "Para a Dama Fantasma, ficar sozinho no seu próprio carro entre 21h e 5h."
+    ],
+    "src": "49b166f1a9"
+   },
+   "en": {
+    "titulo": "GTA 6 Easter Eggs That Only Appear at Night",
+    "resumen": "A roundup of nighttime easter eggs such as the Ghost Lady, the killer clown in the elevator, and the Vice City portal of Tommy Vercetti, with approximate times for each. The text is cut off and does not detail the full steps for all of them.",
+    "detalle": "The video gathers easter eggs that only appear at night, such as the Ghost Lady (in a car, between 9 PM and 5 AM), the voice in the cornfield (between 11 PM and 4 AM), and the killer clown in the elevator of the Haymarket building (between 10 PM and 3 AM).\n\nThe description also mentions the Vice City portal of Tommy Vercetti (between 7 PM and 6 AM), but does not indicate where it is on the map. The times are the ones given in the text, and the post does not detail all the steps for each easter egg.",
+    "pasos": [
+     "Go to the Haymarket building between 10 PM and 3 AM to find the killer clown in the elevator.",
+     "For the Ghost Lady, be alone in your own car between 9 PM and 5 AM."
+    ],
+    "src": "49b166f1a9"
+   },
+   "slug": "easter-eggs-de-gta-6-que-solo-aparecen-de-noche-cd773"
+  },
+  {
    "id": "yt:dQtKQgQdOa0",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=dQtKQgQdOa0",
@@ -131,6 +762,163 @@
     "src": "c87684ade9"
    },
    "slug": "los-5-annis-elegy-tipo-skyline-gt-r-secretos-66067"
+  },
+  {
+   "id": "yt:yj0y4VBUu8M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=yj0y4VBUu8M",
+   "video_id": "yj0y4VBUu8M",
+   "author": "Nick The Iron Lyon",
+   "published_at": "2026-12-05T00:00:37Z",
+   "title_original": "GTA 6 | Standout Chevy Silverado Location",
+   "popularity": 10827,
+   "thumbnail": "https://i.ytimg.com/vi/yj0y4VBUu8M/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Ubicación del Chevy Silverado",
+   "resumen": "Muestra dónde encontrar la Declasse Yosemite 1500, conocida como Chevy Silverado, y el proceso de personalización del vehículo.",
+   "zona": "",
+   "como_conseguirlo": "Seguir la ubicación del mapa indicada en el video (detalles no incluidos en el texto).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra dónde encontrar la Declasse Yosemite 1500, conocida como Chevy Silverado, y un camión personalizado por el autor.\n\nTambién recorre el proceso de personalización del vehículo. La ubicación exacta se indica en el mapa del video, pero el texto no la detalla.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Localização do Chevy Silverado",
+    "resumen": "Mostra onde encontrar a Declasse Yosemite 1500, conhecida como Chevy Silverado, e o processo de personalização do veículo.",
+    "detalle": "O vídeo mostra onde encontrar a Declasse Yosemite 1500, conhecida como Chevy Silverado, e uma caminhonete personalizada pelo autor.\n\nTambém percorre o processo de personalização do veículo. A localização exata está indicada no mapa do vídeo, mas o texto não a detalha.",
+    "pasos": [],
+    "src": "91eac98651"
+   },
+   "en": {
+    "titulo": "Chevy Silverado Location",
+    "resumen": "Shows where to find the Declasse Yosemite 1500, known as the Chevy Silverado, and the vehicle customization process.",
+    "detalle": "The video shows where to find the Declasse Yosemite 1500, known as the Chevy Silverado, and a truck customized by the creator.\n\nIt also goes through the vehicle customization process. The exact location is indicated on the map in the video, but the text does not detail it.",
+    "pasos": [],
+    "src": "91eac98651"
+   },
+   "slug": "ubicacion-del-chevy-silverado-1c006"
+  },
+  {
+   "id": "yt:ymkKEeCalu0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ymkKEeCalu0",
+   "video_id": "ymkKEeCalu0",
+   "author": "Six Stars Club",
+   "published_at": "2026-12-05T00:00:23Z",
+   "title_original": "4 Secret Legendary Weapons You Can Get in GTA 6🤫",
+   "popularity": 6178,
+   "thumbnail": "https://i.ytimg.com/vi/ymkKEeCalu0/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "4 armas legendarias ocultas y dónde están",
+   "resumen": "Describe cuatro armas legendarias escondidas: un bate-dinosaurio en un minigolf, una escopeta en una mesa de pool de bowling, un rifle silenciado detrás de papel higiénico y un cangrejo gigante que guarda un subfusil y $10.000. No detalla pasos exactos.",
+   "zona": "Minigolf, bowling y otras ubicaciones no especificadas",
+   "como_conseguirlo": "Buscar las ubicaciones mencionadas (minigolf, bowling, detrás de papel higiénico, cangrejo gigante); la publicación no da pasos exactos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Describe cuatro armas legendarias escondidas: un bate-dinosaurio en un minigolf, una escopeta en una mesa de pool de un bowling, un rifle silenciado detrás de papel higiénico y un cangrejo gigante que guarda un subfusil y $10.000.\n\nEl texto no da pasos exactos para llegar a cada una.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "4 armas lendárias escondidas e onde estão",
+    "resumen": "Descreve quatro armas lendárias escondidas: um taco-dinossauro em um minigolfe, uma espingarda em uma mesa de sinuca de um boliche, um rifle silenciado atrás de papel higiênico e um caranguejo gigante que guarda uma submetralhadora e $10.000. Não detalha passos exatos.",
+    "detalle": "Descreve quatro armas lendárias escondidas: um taco-dinossauro em um minigolfe, uma espingarda em uma mesa de sinuca de um boliche, um rifle silenciado atrás de papel higiênico e um caranguejo gigante que guarda uma submetralhadora e $10.000.\n\nO texto não dá passos exatos para chegar a cada uma.",
+    "pasos": [],
+    "src": "0409e750e4"
+   },
+   "en": {
+    "titulo": "4 Hidden Legendary Weapons and Where They Are",
+    "resumen": "Describes four hidden legendary weapons: a dinosaur bat in a mini golf course, a shotgun on a pool table in a bowling alley, a silenced rifle behind toilet paper, and a giant crab that guards a submachine gun and $10,000. It does not detail exact steps.",
+    "detalle": "It describes four hidden legendary weapons: a dinosaur bat in a mini golf course, a shotgun on a pool table in a bowling alley, a silenced rifle behind toilet paper, and a giant crab that guards a submachine gun and $10,000.\n\nThe text does not give exact steps to reach each one.",
+    "pasos": [],
+    "src": "0409e750e4"
+   },
+   "slug": "4-armas-legendarias-ocultas-y-donde-estan-f1d41"
+  },
+  {
+   "id": "yt:9fxf7Y-ERQs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9fxf7Y-ERQs",
+   "video_id": "9fxf7Y-ERQs",
+   "author": "Wreckage MG",
+   "published_at": "2026-12-04T22:45:22Z",
+   "title_original": "GTA 6: Where to Find the Rare Hardtop Comet S2!",
+   "popularity": 4716,
+   "thumbnail": "https://i.ytimg.com/vi/9fxf7Y-ERQs/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dónde encontrar el Comet S2 Hardtop",
+   "resumen": "Video que muestra dónde conseguir el raro Comet S2 Hardtop y recuperar el auto, la moto y el dinero de Jason después del capítulo 1.",
+   "zona": "",
+   "como_conseguirlo": "Después del capítulo 1, recuperar el vehículo, la moto y el dinero de Jason; ver el video para los detalles.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra dónde conseguir el raro Comet S2 Hardtop.\n\nDespués del capítulo 1 se puede recuperar el auto, la moto y el dinero de Jason. Los detalles concretos están en el video.",
+   "pasos": [
+    "Completar el capítulo 1",
+    "Recuperar el vehículo, la moto y el dinero de Jason"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Onde encontrar o Comet S2 Hardtop",
+    "resumen": "Vídeo que mostra onde conseguir o raro Comet S2 Hardtop e recuperar o carro, a moto e o dinheiro de Jason depois do capítulo 1.",
+    "detalle": "O vídeo mostra onde conseguir o raro Comet S2 Hardtop.\n\nDepois do capítulo 1 é possível recuperar o carro, a moto e o dinheiro de Jason. Os detalhes específicos estão no vídeo.",
+    "pasos": [
+     "Completar o capítulo 1",
+     "Recuperar o veículo, a moto e o dinheiro de Jason"
+    ],
+    "src": "8ddfc1feb2"
+   },
+   "en": {
+    "titulo": "Where to Find the Comet S2 Hardtop",
+    "resumen": "Video showing where to get the rare Comet S2 Hardtop and how to recover Jason's car, motorcycle, and money after chapter 1.",
+    "detalle": "The video shows where to get the rare Comet S2 Hardtop.\n\nAfter chapter 1, you can recover Jason's car, motorcycle, and money. The specific details are in the video.",
+    "pasos": [
+     "Complete chapter 1",
+     "Recover Jason's vehicle, motorcycle, and money"
+    ],
+    "src": "8ddfc1feb2"
+   },
+   "slug": "donde-encontrar-el-comet-s2-hardtop-1416e"
+  },
+  {
+   "id": "yt:KBjOPmhx-28",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KBjOPmhx-28",
+   "video_id": "KBjOPmhx-28",
+   "author": "Arktix",
+   "published_at": "2026-12-04T22:43:53Z",
+   "title_original": "40+ Secret Mechanics & Key Tips I Wish I Knew Sooner - GTA 6",
+   "popularity": 31601,
+   "thumbnail": "https://i.ytimg.com/vi/KBjOPmhx-28/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "40+ mecánicas secretas y tips clave de GTA 6",
+   "resumen": "Video con trucos como ataques sincronizados, robar cajeros sin disparar, abrir cajas fuertes usando el foco, y armas ocultas en tiendas. El texto menciona los temas pero no explica cómo hacerlos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "40+ mecânicas secretas e dicas essenciais de GTA 6",
+    "resumen": "Vídeo com truques como ataques sincronizados, roubar caixas eletrônicos sem atirar, abrir cofres usando o foco e armas escondidas em lojas. O texto menciona os temas, mas não explica como fazê-los.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d31c278f6a"
+   },
+   "en": {
+    "titulo": "40+ Secret Mechanics and Key Tips in GTA 6",
+    "resumen": "Video covering tricks like synced attacks, robbing ATMs without shooting, opening safes using the focus, and hidden weapons in shops. The text mentions the topics but does not explain how to do them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d31c278f6a"
+   },
+   "slug": "40-mecanicas-secretas-y-tips-clave-de-gta-6-c4482"
   },
   {
    "id": "yt:V8Bre5CAcsk",
@@ -316,6 +1104,93 @@
     "src": "567fb500b7"
    },
    "slug": "errores-que-te-hacen-caer-en-la-busqueda-policial-8dc6e"
+  },
+  {
+   "id": "yt:44xeDglOMcw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=44xeDglOMcw",
+   "video_id": "44xeDglOMcw",
+   "author": "GameLore",
+   "published_at": "2026-12-04T21:48:07Z",
+   "title_original": "4 RARE CAR LOCATIONS IN GTA 6 #gta6cars #gta6tutorial",
+   "popularity": 13551,
+   "thumbnail": "https://i.ytimg.com/vi/44xeDglOMcw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "4 ubicaciones de autos raros",
+   "resumen": "Video que presenta cuatro autos raros con sus ubicaciones exactas en el mapa.",
+   "zona": "",
+   "como_conseguirlo": "Ver el video para las ubicaciones exactas en el mapa.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "4 localizações de carros raros",
+    "resumen": "Vídeo que apresenta quatro carros raros com suas localizações exatas no mapa.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7a2079a035"
+   },
+   "en": {
+    "titulo": "4 Rare Car Locations",
+    "resumen": "Video showing four rare cars with their exact locations on the map.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7a2079a035"
+   },
+   "slug": "4-ubicaciones-de-autos-raros-043bc"
+  },
+  {
+   "id": "yt:FaUZjapLXXY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FaUZjapLXXY",
+   "video_id": "FaUZjapLXXY",
+   "author": "Gameplayrj",
+   "published_at": "2026-12-04T21:07:03Z",
+   "title_original": "GTA 6 - ENCONTREI o EASTER EGG MAIS SAFADO DE TODOS OS TEMPOS",
+   "popularity": 26824,
+   "thumbnail": "https://i.ytimg.com/vi/FaUZjapLXXY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Robots parlantes en la Vice Novelty",
+   "resumen": "En Vice City, dentro de la Vice Novelty, se pueden escuchar robots hablando y probar con un martelo cómo reaccionan; uno se cae torcido. Hay además una carta y más robots en la basura afuera.",
+   "zona": "Vice Novelty, Vice City",
+   "como_conseguirlo": "Mostrar el lugar en el mapa, entrar con Jason a la Vice Novelty y golpear los robots con un martillo.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Vice City, dentro de la Vice Novelty, se pueden escuchar robots hablando. Si los golpeás con un martillo, podés ver cómo reaccionan; uno de ellos cae todo torcido.\n\nAfuera del local también hay más robots tirados en la basura, y el video muestra una carta encontrada durante la exploración.",
+   "pasos": [
+    "Ubicar la Vice Novelty en el mapa.",
+    "Entrar con Jason al local y escuchar a los robots hablar.",
+    "Usar un martillo para golpear los robots y ver cómo reaccionan."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Robôs falantes na Vice Novelty",
+    "resumen": "Em Vice City, dentro da Vice Novelty, dá para ouvir robôs conversando e testar com um martelo como eles reagem; um deles cai torto. Há também uma carta e mais robôs no lixo do lado de fora.",
+    "detalle": "Em Vice City, dentro da Vice Novelty, dá para ouvir robôs conversando. Se você os golpear com um martelo, pode ver como eles reagem; um deles cai todo torto.\n\nDo lado de fora da loja também há mais robôs jogados no lixo, e o vídeo mostra uma carta encontrada durante a exploração.",
+    "pasos": [
+     "Localizar a Vice Novelty no mapa.",
+     "Entrar na loja com Jason e ouvir os robôs conversando.",
+     "Usar um martelo para bater nos robôs e ver como eles reagem."
+    ],
+    "src": "0a343984f5"
+   },
+   "en": {
+    "titulo": "Talking Robots at the Vice Novelty",
+    "resumen": "In Vice City, inside the Vice Novelty, you can hear robots talking and test with a hammer how they react; one falls over crooked. There is also a letter and more robots in the trash outside.",
+    "detalle": "In Vice City, inside the Vice Novelty, you can hear robots talking. If you hit them with a hammer, you can see how they react; one of them falls over crooked.\n\nOutside the shop there are also more robots dumped in the trash, and the video shows a letter found during exploration.",
+    "pasos": [
+     "Locate the Vice Novelty on the map.",
+     "Enter the shop with Jason and listen to the robots talk.",
+     "Use a hammer to hit the robots and see how they react."
+    ],
+    "src": "0a343984f5"
+   },
+   "slug": "robots-parlantes-en-la-vice-novelty-1255e"
   },
   {
    "id": "yt:Ntx318aFhSo",
@@ -2972,80 +3847,6 @@
     "src": "57bc46d079"
    },
    "slug": "camioneta-offroad-en-brooks-boatworks-0253a"
-  },
-  {
-   "id": "yt:BCiVxuFSIg8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=BCiVxuFSIg8",
-   "video_id": "BCiVxuFSIg8",
-   "author": "Vice Files",
-   "published_at": "2026-12-02T17:43:35Z",
-   "title_original": "GTA 6 Hid a Failed Prison Escape (Free Pistol + Secret Car)",
-   "popularity": 3208,
-   "thumbnail": "https://i.ytimg.com/vi/BCiVxuFSIg8/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Túnel de fuga de la prisión y auto secreto",
-   "resumen": "Un granero al norte de la prisión estatal de Leonida esconde un túnel de fuga que lleva a una pistola única (Convict Kalinga .50) y a un código de garaje para conseguir el Classique Emancipator Stallion.",
-   "zona": "Granero al norte de Leonida State Prison, cerca de Port Gellhorn (condado de Kelly); garaje al oeste de Ambrosia (Frogswater)",
-   "como_conseguirlo": "Romper la puerta lateral del granero, bajar por el agujero y seguir el túnel inundado hasta el cadáver para tomar la pistola y la tarjeta de Anthony's Auto Repair. Dar vuelta la tarjeta (código 120113), salir disparando las tablas de la escotilla y, en el garaje de Frogswater, ingresar el código en el teclado lateral.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En un granero al norte de la prisión estatal de Leonida hay un túnel de fuga que termina en un cadáver. Ahí se toman una pistola única, la Convict Kalinga .50, y una tarjeta de Anthony's Auto Repair.\n\nLa tarjeta tiene un código (120113) que abre un garage de madera al oeste de Ambrosia (Frogswater), donde está el Classique Emancipator Stallion, un muscle car sin rastreador. La alarma suena al subirse, así que conviene salir rápido y registrarlo si se quiere conservar.",
-   "pasos": [
-    "Romper la puerta lateral pequeña del granero al norte de Leonida State Prison, cerca de Port Gellhorn (condado de Kelly).",
-    "Bajar por el agujero del piso y seguir el túnel recto, que tiene una parte inundada (conviene llevar una luz).",
-    "Tomar la pistola Convict Kalinga .50 y la tarjeta de Anthony's Auto Repair junto al cadáver.",
-    "Dar vuelta la tarjeta: el código del garage es 120113.",
-    "En el camino de vuelta, disparar las tablas de la escotilla que cierran dos hombres y salir.",
-    "Manejar hasta el garage de madera viejo sobre la ruta circular al oeste de Ambrosia (Frogswater), con cuidado porque puede haber hombres armados en la granja.",
-    "Ingresar 120113 en el teclado lateral del garage.",
-    "Subirse al Classique Emancipator Stallion y salir rápido, porque la alarma suena; registrarlo si se quiere conservar."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Túnel de fuga da prisão e carro secreto",
-    "resumen": "Um celeiro ao norte da penitenciária estadual de Leonida esconde um túnel de fuga que leva a uma pistola única (Convict Kalinga .50) e a um código de garagem para conseguir o Classique Emancipator Stallion.",
-    "detalle": "Em um celeiro ao norte da penitenciária estadual de Leonida há um túnel de fuga que termina em um cadáver. Lá são pegos uma pistola única, a Convict Kalinga .50, e um cartão da Anthony's Auto Repair.\n\nO cartão tem um código (120113) que abre uma garagem de madeira a oeste de Ambrosia (Frogswater), onde está o Classique Emancipator Stallion, um muscle car sem rastreador. O alarme toca ao entrar no carro, então é bom sair rápido e registrá-lo se quiser mantê-lo.",
-    "pasos": [
-     "Arrombar a porta lateral pequena do celeiro ao norte da Leonida State Prison, perto de Port Gellhorn (condado de Kelly).",
-     "Descer pelo buraco no chão e seguir o túnel reto, que tem uma parte alagada (é bom levar uma lanterna).",
-     "Pegar a pistola Convict Kalinga .50 e o cartão da Anthony's Auto Repair ao lado do cadáver.",
-     "Virar o cartão: o código da garagem é 120113.",
-     "No caminho de volta, atirar nas tábuas da escotilha que fecham dois homens e sair.",
-     "Dirigir até a garagem de madeira velha na rota circular a oeste de Ambrosia (Frogswater), com cuidado porque pode haver homens armados na fazenda.",
-     "Digitar 120113 no teclado lateral da garagem.",
-     "Entrar no Classique Emancipator Stallion e sair rápido, porque o alarme toca; registrá-lo se quiser mantê-lo."
-    ],
-    "src": "cda74682a0"
-   },
-   "en": {
-    "titulo": "Prison Escape Tunnel and Secret Car",
-    "resumen": "A barn north of Leonida State Prison hides an escape tunnel that leads to a unique pistol (Convict Kalinga .50) and a garage code to get the Classique Emancipator Stallion.",
-    "detalle": "In a barn north of Leonida State Prison there is an escape tunnel that ends at a corpse. There you can take a unique pistol, the Convict Kalinga .50, and an Anthony's Auto Repair card.\n\nThe card has a code (120113) that opens a wooden garage west of Ambrosia (Frogswater), where the Classique Emancipator Stallion is, a muscle car without a tracker. The alarm sounds when you get in, so it's best to leave fast and register it if you want to keep it.",
-    "pasos": [
-     "Break the small side door of the barn north of Leonida State Prison, near Port Gellhorn (Kelly County).",
-     "Go down through the hole in the floor and follow the straight tunnel, which has a flooded section (it's a good idea to bring a light).",
-     "Take the Convict Kalinga .50 pistol and the Anthony's Auto Repair card next to the corpse.",
-     "Flip the card over: the garage code is 120113.",
-     "On the way back, shoot the hatch boards that two men are closing and get out.",
-     "Drive to the old wooden garage on the circular route west of Ambrosia (Frogswater), carefully, since there may be armed men on the farm.",
-     "Enter 120113 on the keypad beside the garage.",
-     "Get into the Classique Emancipator Stallion and leave quickly, because the alarm sounds; register it if you want to keep it."
-    ],
-    "src": "cda74682a0"
-   },
-   "slug": "tunel-de-fuga-de-la-prision-y-auto-secreto-82133",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4T_kwDEFYq0",
-     "video_id": "4T_kwDEFYq0",
-     "author": "DEX ON GTA",
-     "popularity": 2762,
-     "published_at": "2026-12-03T15:00:00Z"
-    }
-   ]
   },
   {
    "id": "yt:306ipC1VntU",
@@ -9259,6 +10060,22 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZzWfHzl4nVk",
+     "video_id": "ZzWfHzl4nVk",
+     "author": "GameSnooK",
+     "popularity": 8749,
+     "published_at": "2026-12-05T00:45:14Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Jz_7fmQLroA",
+     "video_id": "Jz_7fmQLroA",
+     "author": "Full GTA Bro",
+     "popularity": 2590,
+     "published_at": "2026-12-05T17:17:26Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=56kjqAQfoX8",
      "video_id": "56kjqAQfoX8",
      "author": "GTA 6 Radar",
@@ -10133,6 +10950,14 @@
      "author": "Dynasty",
      "popularity": 6683,
      "published_at": "2026-11-29T10:35:33Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=5-I1m7XBmGI",
+     "video_id": "5-I1m7XBmGI",
+     "author": "Off Radar Six",
+     "popularity": 6432,
+     "published_at": "2026-12-05T01:38:55Z"
     },
     {
      "source": "youtube",
