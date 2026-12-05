@@ -1,7 +1,569 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-05T00:57:16Z",
+ "updated_at": "2026-12-05T10:41:38Z",
  "entries": [
+  {
+   "id": "yt:w8BU1lr2ztw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=w8BU1lr2ztw",
+   "video_id": "w8BU1lr2ztw",
+   "author": "Rifle Gaming",
+   "published_at": "2026-12-05T04:01:43Z",
+   "title_original": "Here's Why You WANT TO GET ARRESTED HERE in GTA 6",
+   "popularity": 9295,
+   "thumbnail": "https://i.ytimg.com/vi/w8BU1lr2ztw/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Ser arrestado para activar una misión secreta",
+   "resumen": "Short que indica que dejarse arrestar en un lugar concreto activa una misión secreta que da un arma única.",
+   "zona": "",
+   "como_conseguirlo": "Dejarse arrestar en el lugar indicado en el video para activar la misión secreta (el texto no especifica el sitio).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Dejarse arrestar en el lugar indicado en el video para activar la misión secreta."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Ser preso para ativar uma missão secreta",
+    "resumen": "Short que indica que se deixar prender em um local específico ativa uma missão secreta que dá uma arma única.",
+    "detalle": "",
+    "pasos": [
+     "Deixar-se prender no local indicado no vídeo para ativar a missão secreta."
+    ],
+    "src": "400d028ffb"
+   },
+   "en": {
+    "titulo": "Get Arrested to Trigger a Secret Mission",
+    "resumen": "Short indicating that letting yourself get arrested in a specific place triggers a secret mission that gives a unique weapon.",
+    "detalle": "",
+    "pasos": [
+     "Let yourself get arrested at the location shown in the video to trigger the secret mission."
+    ],
+    "src": "400d028ffb"
+   },
+   "slug": "ser-arrestado-para-activar-una-mision-secreta-a9c81"
+  },
+  {
+   "id": "yt:y9xM4PA28QI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=y9xM4PA28QI",
+   "video_id": "y9xM4PA28QI",
+   "author": "Misleading",
+   "published_at": "2026-12-05T03:26:14Z",
+   "title_original": "How to get EJ’s SECRET weapon, bike & $10,000 in GTA 6",
+   "popularity": 4238,
+   "thumbnail": "https://i.ytimg.com/vi/y9xM4PA28QI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Moto Sanchez, pistola K17 y botín de EJ",
+   "resumen": "Guía para conseguir la moto Sanchez personalizada de EJ, la pistola K17 y una bolsa con 10.000 dólares tras completar las misiones de Billy.",
+   "zona": "North Kelly County, cerca de Manifest Canyon",
+   "como_conseguirlo": "Completar las misiones de Billy, ir a North Kelly County cerca de Manifest Canyon y revisar debajo de las vías del tren junto al túnel.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hallazgo: la moto Sanchez personalizada de EJ, la pistola K17 única y una bolsa con 10.000 dólares. Se consiguen después de completar las misiones de Billy.\n\nLa ubicación indicada es North Kelly County, cerca de Manifest Canyon. Según los datos, hay que revisar debajo de las vías del tren junto al túnel.",
+   "pasos": [
+    "Completar las misiones de Billy.",
+    "Ir a North Kelly County, cerca de Manifest Canyon.",
+    "Revisar debajo de las vías del tren junto al túnel."
+   ],
+   "region": "North Kelly County",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Moto Sanchez, pistola K17 e butim do EJ",
+    "resumen": "Guia para conseguir a moto Sanchez personalizada do EJ, a pistola K17 e uma bolsa com 10.000 dólares após completar as missões do Billy.",
+    "detalle": "Achado: a moto Sanchez personalizada do EJ, a pistola K17 única e uma bolsa com 10.000 dólares. Essas coisas são obtidas depois de completar as missões do Billy.\n\nA localização indicada é North Kelly County, perto de Manifest Canyon. Segundo os dados, é preciso revistar embaixo dos trilhos do trem ao lado do túnel.",
+    "pasos": [
+     "Completar as missões do Billy.",
+     "Ir a North Kelly County, perto de Manifest Canyon.",
+     "Revistar embaixo dos trilhos do trem ao lado do túnel."
+    ],
+    "src": "c600e0263d"
+   },
+   "en": {
+    "titulo": "EJ's Sanchez Bike, K17 Pistol and Cash Stash",
+    "resumen": "Guide to getting EJ's customized Sanchez bike, the K17 pistol and a bag with $10,000 after completing Billy's missions.",
+    "detalle": "Find: EJ's customized Sanchez bike, the unique K17 pistol and a bag with $10,000. They are obtained after completing Billy's missions.\n\nThe indicated location is North Kelly County, near Manifest Canyon. According to the data, you have to check under the train tracks next to the tunnel.",
+    "pasos": [
+     "Complete Billy's missions.",
+     "Go to North Kelly County, near Manifest Canyon.",
+     "Check under the train tracks next to the tunnel."
+    ],
+    "src": "c600e0263d"
+   },
+   "slug": "moto-sanchez-pistola-k17-y-botin-de-ej-278e4"
+  },
+  {
+   "id": "yt:dQtKQgQdOa0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=dQtKQgQdOa0",
+   "video_id": "dQtKQgQdOa0",
+   "author": "DPJ",
+   "published_at": "2026-12-05T00:42:22Z",
+   "title_original": "GTA 6 - How To Get ALL 5 SECRET SKYLINE GTRs! (All Elegy Locations)",
+   "popularity": 3682,
+   "thumbnail": "https://i.ytimg.com/vi/dQtKQgQdOa0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Los 5 Annis Elegy tipo Skyline GT-R secretos",
+   "resumen": "Video que muestra cómo conseguir cinco variantes raras del Annis Elegy inspiradas en el Skyline GT-R, como las versiones Chameleon, Drifter, Pixel, Yago's y de fibra de carbono. El texto no detalla los pasos para cada una.",
+   "zona": "",
+   "como_conseguirlo": "Seguir las ubicaciones indicadas en los capítulos del video (Chameleon, TORQ Drift, Full Body Carbon y Pixel Racecar); la descripción no incluye los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cómo conseguir cinco variantes raras del Annis Elegy inspiradas en el Skyline GT-R: Chameleon, Drifter, Pixel, Yago's y una versión de fibra de carbono completa.\n\nSegún el resumen, son autos JDM con pintura que cambia de color, builds de drift y diseños de carreras callejeras. La descripción no detalla los pasos para cada uno, así que para ubicarlos hay que seguir los capítulos del video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Os 5 Annis Elegy tipo Skyline GT-R secretos",
+    "resumen": "Vídeo que mostra como conseguir cinco variantes raras do Annis Elegy inspiradas no Skyline GT-R, como as versões Chameleon, Drifter, Pixel, Yago's e de fibra de carbono. O texto não detalha os passos para cada uma.",
+    "detalle": "O vídeo mostra como conseguir cinco variantes raras do Annis Elegy inspiradas no Skyline GT-R: Chameleon, Drifter, Pixel, Yago's e uma versão totalmente de fibra de carbono.\n\nSegundo o resumo, são carros JDM com pintura que muda de cor, builds de drift e designs de corrida de rua. A descrição não detalha os passos para cada um, então, para encontrá-los, é preciso seguir os capítulos do vídeo.",
+    "pasos": [],
+    "src": "c87684ade9"
+   },
+   "en": {
+    "titulo": "The 5 Secret Skyline GT-R-Style Annis Elegys",
+    "resumen": "Video showing how to get five rare Annis Elegy variants inspired by the Skyline GT-R, such as the Chameleon, Drifter, Pixel, Yago's and full carbon fiber versions. The text does not detail the steps for each one.",
+    "detalle": "The video shows how to get five rare Annis Elegy variants inspired by the Skyline GT-R: Chameleon, Drifter, Pixel, Yago's and a full carbon fiber version.\n\nAccording to the summary, they are JDM cars with color-changing paint, drift builds and street racing designs. The description does not detail the steps for each one, so to locate them you have to follow the video's chapters.",
+    "pasos": [],
+    "src": "c87684ade9"
+   },
+   "slug": "los-5-annis-elegy-tipo-skyline-gt-r-secretos-66067"
+  },
+  {
+   "id": "yt:V8Bre5CAcsk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=V8Bre5CAcsk",
+   "video_id": "V8Bre5CAcsk",
+   "author": "IGN",
+   "published_at": "2026-12-04T22:41:31Z",
+   "title_original": "GTA 6: How to Find (and Own) the Fastest Car (Truffade Thrax)",
+   "popularity": 53571,
+   "thumbnail": "https://i.ytimg.com/vi/V8Bre5CAcsk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Truffade Thrax de Andrew Node",
+   "resumen": "Video de IGN que explica cómo completar la misión secundaria No Flush, encontrar 10 dibujos de utilidad y acceder al garaje secreto para obtener el Thrax modificado de Andrew Node en Starfish Island. Según la publicación, se puede tener desde el Capítulo 2.",
+   "zona": "Starfish Island",
+   "como_conseguirlo": "Completar la misión No Flush, reunir los 10 dibujos de utilidad, acceder al garaje secreto de Starfish Island y registrar el vehículo (el texto no detalla los pasos exactos).",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=U8EkP_wrWdU",
+     "video_id": "U8EkP_wrWdU",
+     "author": "FunnyFoz",
+     "popularity": 5805,
+     "published_at": "2026-12-04T21:18:08Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=A9NaOdgMAac",
+     "video_id": "A9NaOdgMAac",
+     "author": "Player Two Club",
+     "popularity": 5376,
+     "published_at": "2026-11-30T21:09:26Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
+     "video_id": "4rO-olBEVw4",
+     "author": "Flasky_GTA_6",
+     "popularity": 2494,
+     "published_at": "2026-11-29T17:10:56Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El Truffade Thrax modificado de Andrew Node es, según el video, más rápido que la versión estándar, y en Starfish Island se puede tener como vehículo personal desde el Capítulo 2.\n\nPara conseguirlo hay que completar la misión secundaria No Flush, reunir 10 dibujos de utilidad y acceder al garaje secreto de la isla. El video también explica cuánto cuesta registrar el vehículo.",
+   "pasos": [
+    "Completar la misión secundaria No Flush.",
+    "Reunir los 10 dibujos de utilidad.",
+    "Acceder al garaje secreto de Starfish Island.",
+    "Registrar el vehículo en el garaje."
+   ],
+   "region": "Starfish Island",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Como conseguir o Truffade Thrax de Andrew Node",
+    "resumen": "Vídeo da IGN que explica como completar a missão secundária No Flush, encontrar 10 desenhos de utilidade e acessar a garagem secreta para obter o Thrax modificado de Andrew Node em Starfish Island. Segundo a publicação, dá para ter o carro desde o Capítulo 2.",
+    "detalle": "O Truffade Thrax modificado de Andrew Node é, segundo o vídeo, mais rápido que a versão padrão, e em Starfish Island dá para tê-lo como veículo pessoal desde o Capítulo 2.\n\nPara conseguir, é preciso completar a missão secundária No Flush, reunir 10 desenhos de utilidade e acessar a garagem secreta da ilha. O vídeo também explica quanto custa registrar o veículo.",
+    "pasos": [
+     "Completar a missão secundária No Flush.",
+     "Reunir os 10 desenhos de utilidade.",
+     "Acessar a garagem secreta de Starfish Island.",
+     "Registrar o veículo na garagem."
+    ],
+    "src": "68b261dd6e"
+   },
+   "en": {
+    "titulo": "How to Get Andrew Node's Truffade Thrax",
+    "resumen": "IGN video explaining how to complete the side mission No Flush, find 10 utility drawings and access the secret garage to get Andrew Node's modified Thrax on Starfish Island. According to the publication, it can be obtained from Chapter 2.",
+    "detalle": "Andrew Node's modified Truffade Thrax is, according to the video, faster than the standard version, and on Starfish Island it can be kept as a personal vehicle from Chapter 2.\n\nTo get it, you have to complete the side mission No Flush, collect 10 utility drawings and access the island's secret garage. The video also explains how much it costs to register the vehicle.",
+    "pasos": [
+     "Complete the side mission No Flush.",
+     "Collect all 10 utility drawings.",
+     "Access the secret garage on Starfish Island.",
+     "Register the vehicle in the garage."
+    ],
+    "src": "68b261dd6e"
+   },
+   "slug": "como-conseguir-el-truffade-thrax-de-andrew-node-18354"
+  },
+  {
+   "id": "yt:Z15_ZBt8uLs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Z15_ZBt8uLs",
+   "video_id": "Z15_ZBt8uLs",
+   "author": "Legacy Gaming",
+   "published_at": "2026-12-04T22:01:07Z",
+   "title_original": "GTA 6: Don’t Finish Chapter 3 Without Watching THIS Video",
+   "popularity": 64971,
+   "thumbnail": "https://i.ytimg.com/vi/Z15_ZBt8uLs/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Secretos del Capítulo 3: apartamento Bayside y coleccionables",
+   "resumen": "Guía de secretos del Capítulo 3, incluyendo un garaje gratis en el apartamento Bayside con un Pink Growler, un truco de gimnasio y misiones que se pueden perder. Los pasos detallados están en el video.",
+   "zona": "Bayside; Halifax; Ditch Dunk",
+   "como_conseguirlo": "Durante el Capítulo 3, ir al apartamento Bayside para el garaje gratis y el Pink Growler. Ver el video para los demás secretos.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=XVwiUeL0DHU",
+     "video_id": "XVwiUeL0DHU",
+     "author": "SlimeGamingX",
+     "popularity": 3846,
+     "published_at": "2026-11-26T03:58:42Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=NXcDSBTBUZ4",
+     "video_id": "NXcDSBTBUZ4",
+     "author": "Leonida Files",
+     "popularity": 2455,
+     "published_at": "2026-11-30T22:00:40Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=oqNPMGOxLrk",
+     "video_id": "oqNPMGOxLrk",
+     "author": "HELLOO",
+     "popularity": 2008,
+     "published_at": "2026-11-26T18:12:52Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Guía de secretos y coleccionables del Capítulo 3, con foco en el apartamento Bayside, donde hay un garaje gratis y un Pink Growler.\n\nEl video también menciona un truco del gimnasio con el dúo, misiones que se pueden perder por diálogos, una estatua robada en Halifax, una cadena de carreras callejeras de Yago (solo con Jason), y novedades en Ditch Dunk como nuevos fences, la snap gun y equipo para el golpe.",
+   "pasos": [
+    "Durante el Capítulo 3, ir al apartamento Bayside para conseguir el garaje gratis y el Pink Growler."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Segredos do Capítulo 3: apartamento Bayside e colecionáveis",
+    "resumen": "Guia de segredos do Capítulo 3, incluindo uma garagem grátis no apartamento Bayside com um Pink Growler, um truque da academia e missões que podem ser perdidas. Os passos detalhados estão no vídeo.",
+    "detalle": "Guia de segredos e colecionáveis do Capítulo 3, com foco no apartamento Bayside, onde há uma garagem grátis e um Pink Growler.\n\nO vídeo também menciona um truque da academia com a dupla, missões que podem ser perdidas por causa dos diálogos, uma estátua roubada em Halifax, uma série de corridas de rua de Yago (só com Jason) e novidades em Ditch Dunk, como novos fences, a snap gun e equipamento para o assalto.",
+    "pasos": [
+     "Durante o Capítulo 3, ir ao apartamento Bayside para conseguir a garagem grátis e o Pink Growler."
+    ],
+    "src": "8cea744830"
+   },
+   "en": {
+    "titulo": "Chapter 3 Secrets: Bayside Apartment and Collectibles",
+    "resumen": "Chapter 3 secrets guide, including a free garage in the Bayside apartment with a Pink Growler, a gym trick and missions that can be missed. Detailed steps are in the video.",
+    "detalle": "Guide to Chapter 3 secrets and collectibles, focusing on the Bayside apartment, where there is a free garage and a Pink Growler.\n\nThe video also mentions a gym trick with the duo, missions that can be missed due to dialogue, a stolen statue in Halifax, a Yago street racing chain (only with Jason), and updates to Ditch Dunk such as new fences, the snap gun and heist gear.",
+    "pasos": [
+     "During Chapter 3, go to the Bayside apartment to get the free garage and the Pink Growler."
+    ],
+    "src": "8cea744830"
+   },
+   "slug": "secretos-del-capitulo-3-apartamento-bayside-y-coleccionables-5771a"
+  },
+  {
+   "id": "yt:4sDGyJZG7TE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=4sDGyJZG7TE",
+   "video_id": "4sDGyJZG7TE",
+   "author": "Hazard",
+   "published_at": "2026-12-04T22:00:12Z",
+   "title_original": "10 HUGE Mistakes That Get You BUSTED in GTA 6",
+   "popularity": 20587,
+   "thumbnail": "https://i.ytimg.com/vi/4sDGyJZG7TE/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Errores que te hacen caer en la busqueda policial",
+   "resumen": "Guía que explica cómo funcionan las estrellas de búsqueda y los tipos de calor, y cómo perder a la policía. El texto es en gran parte promocional y no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Erros que fazem você cair na busca policial",
+    "resumen": "Guia que explica como funcionam as estrelas de procurado e os tipos de calor, e como despistar a polícia. O texto é em grande parte promocional e não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "567fb500b7"
+   },
+   "en": {
+    "titulo": "Mistakes That Get You Caught in a Police Search",
+    "resumen": "Guide explaining how wanted stars and heat types work, and how to lose the police. The text is largely promotional and does not detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "567fb500b7"
+   },
+   "slug": "errores-que-te-hacen-caer-en-la-busqueda-policial-8dc6e"
+  },
+  {
+   "id": "yt:Ntx318aFhSo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ntx318aFhSo",
+   "video_id": "Ntx318aFhSo",
+   "author": "MrBossFTW",
+   "published_at": "2026-12-04T20:00:48Z",
+   "title_original": "Lucia Goes On A Date With Vicki In GTA 6! (SECRET Encounter)",
+   "popularity": 13970,
+   "thumbnail": "https://i.ytimg.com/vi/Ntx318aFhSo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cita entre Lucia y Vicki en el Starlet Motel",
+   "resumen": "Un encuentro secreto raro en el que Lucia puede salir en cita con Vicki. El video muestra material de terceros y no explica los pasos exactos.",
+   "zona": "Starlet Motel, Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Encuentro secreto poco común en el que Lucia puede salir en una cita con Vicki en GTA 6. El video se ubica en el Starlet Motel, en Leonida.\n\nLa descripción menciona además otras interacciones entre Lucia y Vicki, eventos aleatorios ocultos y otros detalles del lugar, pero no explica los pasos exactos para activar la cita.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Encontro entre Lucia e Vicki no Starlet Motel",
+    "resumen": "Um encontro secreto raro em que Lucia pode sair em um encontro com Vicki. O vídeo mostra material de terceiros e não explica os passos exatos.",
+    "detalle": "Encontro secreto incomum em que Lucia pode sair em um encontro com Vicki em GTA 6. O vídeo se passa no Starlet Motel, em Leonida.\n\nA descrição também menciona outras interações entre Lucia e Vicki, eventos aleatórios escondidos e outros detalhes do local, mas não explica os passos exatos para ativar o encontro.",
+    "pasos": [],
+    "src": "edb30050f9"
+   },
+   "en": {
+    "titulo": "Lucia and Vicki's Date at the Starlet Motel",
+    "resumen": "A rare secret encounter in which Lucia can go on a date with Vicki. The video shows third-party material and does not explain the exact steps.",
+    "detalle": "A rare secret encounter in which Lucia can go on a date with Vicki in GTA 6. The video is set at the Starlet Motel, in Leonida.\n\nThe description also mentions other interactions between Lucia and Vicki, hidden random events and other details about the location, but does not explain the exact steps to trigger the date.",
+    "pasos": [],
+    "src": "edb30050f9"
+   },
+   "slug": "cita-entre-lucia-y-vicki-en-el-starlet-motel-34ad6"
+  },
+  {
+   "id": "yt:EreLumcRgBQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=EreLumcRgBQ",
+   "video_id": "EreLumcRgBQ",
+   "author": "Millzaa",
+   "published_at": "2026-12-04T19:51:56Z",
+   "title_original": "The BEST Way to Make EASY Money in GTA 6 (Early Game)",
+   "popularity": 11522,
+   "thumbnail": "https://i.ytimg.com/vi/EreLumcRgBQ/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Métodos de ganar dinero en el Capítulo 2",
+   "resumen": "Video que compara cuatro métodos para ganar dinero desde el Capítulo 2: cazar animales raros, robar casas de empeño, vender autos a Moses y saquear compuestos de pandillas. Evalúa rentabilidad, dificultad y riesgo.",
+   "zona": "",
+   "como_conseguirlo": "Cazar animales con rifle de francotirador o de precisión legendario, robar casas de empeño sin ser detectado, vender autos a Moses y asaltar compuestos de pandillas (esto último con alto riesgo).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Comparativa de cuatro métodos para ganar dinero desde el Capítulo 2 en adelante: cazar animales raros, robar casas de empeño sin ser detectado, vender autos a Moses y saquear compuestos de pandillas. El video evalúa la rentabilidad, la dificultad y el riesgo de cada uno.\n\nSegún los capítulos del video, la caza se desbloquea y se hace con un rifle de francotirador o de precisión legendario. La caza y los robos en casas de empeño son de bajo riesgo, mientras que los compuestos de pandillas son de alto riesgo.",
+   "pasos": [
+    "Cazar animales raros con un rifle de francotirador o de precisión legendario (bajo riesgo).",
+    "Robar casas de empeño sin ser detectado.",
+    "Vender autos a Moses.",
+    "Saquear compuestos de pandillas (alto riesgo)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Métodos para ganhar dinheiro no Capítulo 2",
+    "resumen": "Vídeo que compara quatro métodos para ganhar dinheiro a partir do Capítulo 2: caçar animais raros, roubar casas de penhores, vender carros para Moses e saquear bases de gangues. Avalia rentabilidade, dificuldade e risco.",
+    "detalle": "Comparativo de quatro métodos para ganhar dinheiro a partir do Capítulo 2: caçar animais raros, roubar casas de penhores sem ser detectado, vender carros para Moses e saquear bases de gangues. O vídeo avalia a rentabilidade, a dificuldade e o risco de cada um.\n\nSegundo os capítulos do vídeo, a caça é desbloqueada e feita com um rifle de precisão ou sniper lendário. A caça e os roubos em casas de penhores são de baixo risco, enquanto as bases de gangues são de alto risco.",
+    "pasos": [
+     "Caçar animais raros com um rifle de precisão ou sniper lendário (baixo risco).",
+     "Roubar casas de penhores sem ser detectado.",
+     "Vender carros para Moses.",
+     "Saquear bases de gangues (alto risco)."
+    ],
+    "src": "e7c23fc97b"
+   },
+   "en": {
+    "titulo": "Ways to Make Money in Chapter 2",
+    "resumen": "Video comparing four ways to make money from Chapter 2 onward: hunting rare animals, robbing pawn shops, selling cars to Moses and looting gang compounds. It evaluates profitability, difficulty and risk.",
+    "detalle": "Comparison of four ways to make money from Chapter 2 onward: hunting rare animals, robbing pawn shops undetected, selling cars to Moses and looting gang compounds. The video evaluates the profitability, difficulty and risk of each one.\n\nAccording to the video's chapters, hunting is unlocked and done with a legendary sniper or precision rifle. Hunting and pawn shop robberies are low risk, while gang compounds are high risk.",
+    "pasos": [
+     "Hunt rare animals with a legendary sniper or precision rifle (low risk).",
+     "Rob pawn shops undetected.",
+     "Sell cars to Moses.",
+     "Loot gang compounds (high risk)."
+    ],
+    "src": "e7c23fc97b"
+   },
+   "slug": "metodos-de-ganar-dinero-en-el-capitulo-2-92887"
+  },
+  {
+   "id": "yt:nFxaLkpZv0o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nFxaLkpZv0o",
+   "video_id": "nFxaLkpZv0o",
+   "author": "HELLOO",
+   "published_at": "2026-12-04T18:37:40Z",
+   "title_original": "How to Get the FREE Declasse Applesauce Bobcat in GTA 6",
+   "popularity": 3674,
+   "thumbnail": "https://i.ytimg.com/vi/nFxaLkpZv0o/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Declasse Applesauce Bobcat rojo",
+   "resumen": "Una camioneta Declasse Applesauce Bobcat roja rara que el autor dice haber encontrado y obtenido gratis. El video es un Short breve y no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Declasse Applesauce Bobcat vermelha",
+    "resumen": "Uma picape Declasse Applesauce Bobcat vermelha rara que o autor diz ter encontrado e conseguido de graça. O vídeo é um Short breve e não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "804322d6b0"
+   },
+   "en": {
+    "titulo": "Red Declasse Applesauce Bobcat",
+    "resumen": "A rare red Declasse Applesauce Bobcat truck that the creator says they found and obtained for free. The video is a brief Short and does not detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "804322d6b0"
+   },
+   "slug": "declasse-applesauce-bobcat-rojo-8df06"
+  },
+  {
+   "id": "yt:RtoQrvvDOLo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=RtoQrvvDOLo",
+   "video_id": "RtoQrvvDOLo",
+   "author": "BDZ",
+   "published_at": "2026-12-04T18:29:08Z",
+   "title_original": "15 SECRET Locations Hidden Underwater in GTA 6!",
+   "popularity": 85383,
+   "thumbnail": "https://i.ytimg.com/vi/RtoQrvvDOLo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "15 ubicaciones secretas bajo el agua",
+   "resumen": "Recopilación de 15 lugares submarinos ocultos, como una cápsula espacial, un hotel abandonado, pecios y un laboratorio sumergido. La descripción no explica cómo llegar a cada uno.",
+   "zona": "Leonida (aguas)",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Recopilación de 15 lugares submarinos ocultos en GTA 6, que incluye una cápsula espacial de mil millones de dólares, un hotel submarino abandonado, pecios, tiburones, autos de Red Dead bajo el mar, un submarino hundido y un laboratorio de investigación submarino.\n\nLa descripción no explica cómo llegar a cada uno de ellos, así que el video funciona más como un listado de lugares que como una guía paso a paso.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "15 localizações secretas debaixo d'água",
+    "resumen": "Compilação de 15 lugares submarinos escondidos, como uma cápsula espacial, um hotel abandonado, naufrágios e um laboratório submerso. A descrição não explica como chegar a cada um.",
+    "detalle": "Compilação de 15 lugares submarinos escondidos em GTA 6, que inclui uma cápsula espacial de um bilhão de dólares, um hotel submarino abandonado, naufrágios, tubarões, carros de Red Dead no fundo do mar, um submarino afundado e um laboratório de pesquisa submarino.\n\nA descrição não explica como chegar a cada um deles, então o vídeo funciona mais como uma lista de lugares do que como um guia passo a passo.",
+    "pasos": [],
+    "src": "dce5fad8bf"
+   },
+   "en": {
+    "titulo": "15 Secret Underwater Locations",
+    "resumen": "Compilation of 15 hidden underwater spots, including a space capsule, an abandoned hotel, shipwrecks and a sunken laboratory. The description does not explain how to reach each one.",
+    "detalle": "Compilation of 15 hidden underwater locations in GTA 6, including a billion-dollar space capsule, an abandoned underwater hotel, shipwrecks, sharks, Red Dead cars under the sea, a sunken submarine and an underwater research laboratory.\n\nThe description does not explain how to get to each of them, so the video works more as a list of locations than as a step-by-step guide.",
+    "pasos": [],
+    "src": "dce5fad8bf"
+   },
+   "slug": "15-ubicaciones-secretas-bajo-el-agua-ca4ea"
+  },
+  {
+   "id": "yt:obicN9NiXdw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=obicN9NiXdw",
+   "video_id": "obicN9NiXdw",
+   "author": "HELLOO",
+   "published_at": "2026-12-04T17:46:41Z",
+   "title_original": "How to Get a $1.6 Million Patek Philippe Watch in GTA 6",
+   "popularity": 3059,
+   "thumbnail": "https://i.ytimg.com/vi/obicN9NiXdw/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Reloj Patek Philippe de 1,6 millones y otros objetos",
+   "resumen": "Un Short que muestra cómo obtener un reloj Patek Philippe de 1,6 millones de dólares, un auto estilo Dodge Challenger de 1970 con nitro y un rifle suprimido legendario. El texto no detalla los pasos exactos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Relógio Patek Philippe de 1,6 milhão e outros itens",
+    "resumen": "Um Short que mostra como conseguir um relógio Patek Philippe de 1,6 milhão de dólares, um carro estilo Dodge Challenger de 1970 com nitro e um rifle suprimido lendário. O texto não detalha os passos exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "56d933005d"
+   },
+   "en": {
+    "titulo": "$1.6 Million Patek Philippe Watch and Other Items",
+    "resumen": "A Short showing how to obtain a $1.6 million Patek Philippe watch, a 1970 Dodge Challenger-style car with nitro, and a legendary suppressed rifle. The text does not detail the exact steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "56d933005d"
+   },
+   "slug": "reloj-patek-philippe-de-1-6-millones-y-otros-objetos-c1022"
+  },
+  {
+   "id": "yt:WyUiVTmSKZY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WyUiVTmSKZY",
+   "video_id": "WyUiVTmSKZY",
+   "author": "HELLOO",
+   "published_at": "2026-12-04T17:30:41Z",
+   "title_original": "How to Get the Armoured Military Hummer in GTA 6",
+   "popularity": 106529,
+   "thumbnail": "https://i.ytimg.com/vi/WyUiVTmSKZY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Hummer militar blindado",
+   "resumen": "Short que muestra dónde encontró el autor un Hummer militar blindado y cómo obtenerlo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=5lhB1LDu-Rw",
+     "video_id": "5lhB1LDu-Rw",
+     "author": "SPSR Gaming",
+     "popularity": 5003,
+     "published_at": "2026-11-28T23:38:22Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Hummer militar blindado",
+    "resumen": "Short que mostra onde o autor encontrou um Hummer militar blindado e como obtê-lo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "098395530b"
+   },
+   "en": {
+    "titulo": "How to Get the Armored Military Hummer",
+    "resumen": "Short showing where the creator found an armored military Hummer and how to get it.",
+    "detalle": "",
+    "pasos": [],
+    "src": "098395530b"
+   },
+   "slug": "como-conseguir-el-hummer-militar-blindado-3a310"
+  },
   {
    "id": "yt:n5ZBY6tgmsI",
    "source": "youtube",
@@ -2126,7 +2688,17 @@
     ],
     "src": "37175d4f48"
    },
-   "slug": "camioneta-dificil-de-conseguir-291e7"
+   "slug": "camioneta-dificil-de-conseguir-291e7",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=97TT8TdK2zY",
+     "video_id": "97TT8TdK2zY",
+     "author": "Incitable",
+     "popularity": 6957,
+     "published_at": "2026-12-05T01:51:35Z"
+    }
+   ]
   },
   {
    "id": "yt:ohsz2ZItuLw",
@@ -4412,65 +4984,6 @@
    "slug": "robo-de-cajeros-automaticos-6d724"
   },
   {
-   "id": "yt:A9NaOdgMAac",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=A9NaOdgMAac",
-   "video_id": "A9NaOdgMAac",
-   "author": "Player Two Club",
-   "published_at": "2026-11-30T21:09:26Z",
-   "title_original": "How to get the FREE Buggati in GTA 6 📍 #gta6 #bugatti",
-   "popularity": 5376,
-   "thumbnail": "https://i.ytimg.com/vi/A9NaOdgMAac/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Bugatti gratis en Vice Beach",
-   "resumen": "Según la publicación, diez tizas de dibujo en las veredas de Vice Beach llevan a un garaje en Starfish Island, donde se consigue un Bugatti sin glitches ni rastreadores.",
-   "zona": "Vice Beach / Starfish Island",
-   "como_conseguirlo": "Encontrar las diez marcas de tiza en las veredas de Vice Beach; siguen hasta un garaje en Starfish Island.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
-     "video_id": "4rO-olBEVw4",
-     "author": "Flasky_GTA_6",
-     "popularity": 2494,
-     "published_at": "2026-11-29T17:10:56Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Según la descripción, diez marcas de tiza en las veredas de Vice Beach llevan hasta un garaje en Starfish Island, donde se consigue un Bugatti. El video asegura que no requiere glitch ni rastreador.",
-   "pasos": [
-    "Encontrar las diez marcas de tiza en las veredas de Vice Beach",
-    "Seguir las marcas hasta el garaje en Starfish Island",
-    "Obtener el Bugatti"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Bugatti grátis em Vice Beach",
-    "resumen": "Segundo a publicação, dez marcas de giz nas calçadas de Vice Beach levam a uma garagem em Starfish Island, onde se consegue um Bugatti sem glitches nem rastreadores.",
-    "detalle": "Segundo a descrição, dez marcas de giz nas calçadas de Vice Beach levam até uma garagem em Starfish Island, onde se consegue um Bugatti. O vídeo garante que não é necessário glitch nem rastreador.",
-    "pasos": [
-     "Encontrar as dez marcas de giz nas calçadas de Vice Beach",
-     "Seguir as marcas até a garagem em Starfish Island",
-     "Obter o Bugatti"
-    ],
-    "src": "f7a28fe8f9"
-   },
-   "en": {
-    "titulo": "Free Bugatti in Vice Beach",
-    "resumen": "According to the post, ten chalk drawings on the sidewalks of Vice Beach lead to a garage on Starfish Island, where you can get a Bugatti with no glitches or trackers.",
-    "detalle": "According to the description, ten chalk marks on the sidewalks of Vice Beach lead to a garage on Starfish Island, where you can get a Bugatti. The video claims it requires no glitch or tracker.",
-    "pasos": [
-     "Find the ten chalk marks on the sidewalks of Vice Beach",
-     "Follow the marks to the garage on Starfish Island",
-     "Obtain the Bugatti"
-    ],
-    "src": "f7a28fe8f9"
-   },
-   "slug": "bugatti-gratis-en-vice-beach-434e5"
-  },
-  {
    "id": "yt:IE7lhsBdpdU",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=IE7lhsBdpdU",
@@ -4989,6 +5502,14 @@
      "author": "Caspahz",
      "popularity": 4483,
      "published_at": "2026-11-23T07:50:58Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=WKA7PMJRmnY",
+     "video_id": "WKA7PMJRmnY",
+     "author": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
+     "popularity": 3289,
+     "published_at": "2026-12-05T00:00:10Z"
     }
    ],
    "enriched": true,
@@ -6188,55 +6709,6 @@
     "src": "50f84cbbad"
    },
    "slug": "diez-secretos-y-easter-eggs-parte-3-9990e"
-  },
-  {
-   "id": "yt:5lhB1LDu-Rw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5lhB1LDu-Rw",
-   "video_id": "5lhB1LDu-Rw",
-   "author": "SPSR Gaming",
-   "published_at": "2026-11-28T23:38:22Z",
-   "title_original": "SECRET Military Hummer H1 Location in GTA 6! (Mammoth '92 Patriot) #gta6 #grandtheftauto6",
-   "popularity": 5003,
-   "thumbnail": "https://i.ytimg.com/vi/5lhB1LDu-Rw/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Hummer H1 militar secreta",
-   "resumen": "Un Mammoth '92 Patriot (Hummer H1 militar) que se puede robar en una ubicación específica. Se recomienda guardarlo en el garaje apenas se obtiene.",
-   "zona": "",
-   "como_conseguirlo": "Ir a la ubicación de aparición indicada en el video, robar el Mammoth '92 Patriot y guardarlo en el garaje de inmediato.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un Mammoth '92 Patriot, la versión militar del Hummer H1 (Humvee), que se puede robar en una ubicación de aparición específica.\n\nEl video recomienda guardarlo en el garaje apenas lo obtenés.",
-   "pasos": [
-    "Ir a la ubicación de aparición indicada en el video",
-    "Robar el Mammoth '92 Patriot",
-    "Guardarlo en el garaje de inmediato"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Hummer H1 militar secreta",
-    "resumen": "Um Mammoth '92 Patriot (Hummer H1 militar) que pode ser roubado em um local específico. Recomenda-se guardá-lo na garagem assim que for obtido.",
-    "detalle": "É um Mammoth '92 Patriot, a versão militar do Hummer H1 (Humvee), que pode ser roubado em um local de aparição específico.\n\nO vídeo recomenda guardá-lo na garagem assim que você o obtiver.",
-    "pasos": [
-     "Ir ao local de aparição indicado no vídeo",
-     "Roubar o Mammoth '92 Patriot",
-     "Guardá-lo na garagem imediatamente"
-    ],
-    "src": "27e46a3f2f"
-   },
-   "en": {
-    "titulo": "Secret military Hummer H1",
-    "resumen": "A Mammoth '92 Patriot (military Hummer H1) that can be stolen at a specific location. It is recommended to store it in the garage as soon as you get it.",
-    "detalle": "It is a Mammoth '92 Patriot, the military version of the Hummer H1 (Humvee), which can be stolen at a specific spawn location.\n\nThe video recommends storing it in the garage as soon as you get it.",
-    "pasos": [
-     "Go to the spawn location indicated in the video",
-     "Steal the Mammoth '92 Patriot",
-     "Store it in the garage right away"
-    ],
-    "src": "27e46a3f2f"
-   },
-   "slug": "hummer-h1-militar-secreta-49a65"
   },
   {
    "id": "yt:_t7h9K2dEhI",
@@ -10744,76 +11216,6 @@
     "src": "096155e240"
    },
    "slug": "contenedores-especiales-en-los-muelles-679fd"
-  },
-  {
-   "id": "yt:XVwiUeL0DHU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=XVwiUeL0DHU",
-   "video_id": "XVwiUeL0DHU",
-   "author": "SlimeGamingX",
-   "published_at": "2026-11-26T03:58:42Z",
-   "title_original": "How to Get the SECRET Pink Growler CAR FREE in GTA 6 #gta6 (Muffin's Laptop Puzzle)",
-   "popularity": 3846,
-   "thumbnail": "https://i.ytimg.com/vi/XVwiUeL0DHU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Pink Growler gratis",
-   "resumen": "Vanessa's Pink Growler, un deportivo de 15.000 dólares, se obtiene sin pagar resolviendo un puzzle de laptop en el departamento del Capítulo 3. Hay que descubrir la contraseña a partir de pistas y así se abre un garaje secreto.",
-   "zona": "Departamento del Capítulo 3",
-   "como_conseguirlo": "En el departamento del Capítulo 3, resolver el puzzle de la laptop descifrando la contraseña con las pistas de Muffins, Queen y 15; el garaje secreto con el Pink Growler aparece tras resolverlo.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=NXcDSBTBUZ4",
-     "video_id": "NXcDSBTBUZ4",
-     "author": "Leonida Files",
-     "popularity": 2455,
-     "published_at": "2026-11-30T22:00:40Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=oqNPMGOxLrk",
-     "video_id": "oqNPMGOxLrk",
-     "author": "HELLOO",
-     "popularity": 2008,
-     "published_at": "2026-11-26T18:12:52Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Vanessa's Pink Growler es un deportivo de 15.000 dólares que se puede conseguir sin pagar, resolviendo un puzzle de laptop en el departamento del Capítulo 3.\n\nPara abrir el garaje secreto hay que descubrir la contraseña a partir de pistas relacionadas con Muffins, Queen y 15. Al resolverlo, aparece el garaje donde está el Pink Growler.",
-   "pasos": [
-    "Ir al departamento del Capítulo 3.",
-    "Usar la laptop del departamento para abrir el puzzle.",
-    "Descifrar la contraseña combinando las pistas de Muffins, Queen y 15.",
-    "Ir al garaje secreto que se revela y tomar el Pink Growler."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir o Pink Growler de graça",
-    "resumen": "O Vanessa's Pink Growler, um esportivo de 15.000 dólares, pode ser obtido sem pagar resolvendo um quebra-cabeça de laptop no apartamento do Capítulo 3. É preciso descobrir a senha a partir de pistas e assim se abre uma garagem secreta.",
-    "detalle": "O Vanessa's Pink Growler é um esportivo de 15.000 dólares que pode ser conseguido sem pagar, resolvendo um quebra-cabeça de laptop no apartamento do Capítulo 3.\n\nPara abrir a garagem secreta é preciso descobrir a senha a partir de pistas relacionadas a Muffins, Queen e 15. Ao resolver o quebra-cabeça, aparece a garagem onde está o Pink Growler.",
-    "pasos": [
-     "Ir ao apartamento do Capítulo 3.",
-     "Usar o laptop do apartamento para abrir o quebra-cabeça.",
-     "Descobrir a senha combinando as pistas de Muffins, Queen e 15.",
-     "Ir à garagem secreta que se revela e pegar o Pink Growler."
-    ],
-    "src": "443a8ed33c"
-   },
-   "en": {
-    "titulo": "How to Get the Pink Growler for Free",
-    "resumen": "Vanessa's Pink Growler, a $15,000 sports car, can be obtained without paying by solving a laptop puzzle in the Chapter 3 apartment. You have to figure out the password from clues, which opens a secret garage.",
-    "detalle": "Vanessa's Pink Growler is a $15,000 sports car that can be obtained for free by solving a laptop puzzle in the Chapter 3 apartment.\n\nTo open the secret garage, you have to figure out the password from clues related to Muffins, Queen, and 15. Once solved, the garage containing the Pink Growler appears.",
-    "pasos": [
-     "Go to the Chapter 3 apartment.",
-     "Use the apartment's laptop to open the puzzle.",
-     "Decipher the password by combining the clues from Muffins, Queen, and 15.",
-     "Go to the secret garage that is revealed and take the Pink Growler."
-    ],
-    "src": "443a8ed33c"
-   },
-   "slug": "como-conseguir-el-pink-growler-gratis-7411c"
   },
   {
    "id": "yt:KL4uz9eRMs4",
