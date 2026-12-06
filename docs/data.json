@@ -1,7 +1,255 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-06T03:16:00Z",
+ "updated_at": "2026-12-06T13:28:52Z",
  "entries": [
+  {
+   "id": "yt:SzLyDD_eYTs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=SzLyDD_eYTs",
+   "video_id": "SzLyDD_eYTs",
+   "author": "ZacCoxTV",
+   "published_at": "2026-12-06T05:19:04Z",
+   "title_original": "GTA 6 LANCE VANCE EASTER EGG (RETURNING CHARACTERS IN GTA 6)",
+   "popularity": 25390,
+   "thumbnail": "https://i.ytimg.com/vi/SzLyDD_eYTs/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cameo de Lance Vance en el Malibu Club",
+   "resumen": "Lance Vance aparece en el Malibu Club de Vice City usando el uniforme de policía de GTA Vice City. El video también menciona que Ricardo Diaz tendría un modelo secreto aún no encontrado.",
+   "zona": "Malibu Club, Vice City",
+   "como_conseguirlo": "Entrar al Malibu Club en Vice City y observar a Lance Vance.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Entrar al Malibu Club en Vice City.",
+    "Observar a Lance Vance, que usa el uniforme de policía de GTA Vice City."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Cameo de Lance Vance no Malibu Club",
+    "resumen": "Lance Vance aparece no Malibu Club de Vice City usando o uniforme de policial de GTA Vice City. O vídeo também menciona que Ricardo Diaz teria um modelo secreto ainda não encontrado.",
+    "detalle": "",
+    "pasos": [
+     "Entrar no Malibu Club em Vice City.",
+     "Observar Lance Vance, que usa o uniforme de policial de GTA Vice City."
+    ],
+    "src": "47162e70e6"
+   },
+   "en": {
+    "titulo": "Lance Vance Cameo at the Malibu Club",
+    "resumen": "Lance Vance appears at the Malibu Club in Vice City wearing the police uniform from GTA Vice City. The video also mentions that Ricardo Diaz would have a secret model that has not yet been found.",
+    "detalle": "",
+    "pasos": [
+     "Enter the Malibu Club in Vice City.",
+     "Look for Lance Vance, who is wearing the police uniform from GTA Vice City."
+    ],
+    "src": "47162e70e6"
+   },
+   "slug": "cameo-de-lance-vance-en-el-malibu-club-86ff0"
+  },
+  {
+   "id": "yt:gO7R1VQnmE0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gO7R1VQnmE0",
+   "video_id": "gO7R1VQnmE0",
+   "author": "Hollow",
+   "published_at": "2026-12-06T03:45:27Z",
+   "title_original": "I Stole Every Rare Car in GTA 6 for THIS..",
+   "popularity": 73473,
+   "thumbnail": "https://i.ytimg.com/vi/gO7R1VQnmE0/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Colección de autos de Randy",
+   "resumen": "Recorrido por la misión de Randy que consiste en robar los autos de su lista de deseos en Vice City y Leonida, y completar las misiones finales de Supply & Demand con la recompensa al terminar la colección.",
+   "zona": "Vice City y Leonida",
+   "como_conseguirlo": "Robar todos los autos de lujo y superdeportivos de la lista de deseos de Randy y completar las misiones finales \"Supply & Demand\".",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Robar los autos de lujo y superdeportivos de la lista de deseos de Randy.",
+    "Completar las misiones finales \"Supply & Demand\"."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Coleção de carros de Randy",
+    "resumen": "Percurso pela missão de Randy, que consiste em roubar os carros da lista de desejos dele em Vice City e Leonida, e completar as missões finais de Supply & Demand, com a recompensa ao terminar a coleção.",
+    "detalle": "",
+    "pasos": [
+     "Roubar os carros de luxo e superesportivos da lista de desejos de Randy.",
+     "Completar as missões finais \"Supply & Demand\"."
+    ],
+    "src": "21e5203f1f"
+   },
+   "en": {
+    "titulo": "Randy's Car Collection",
+    "resumen": "A walkthrough of Randy's mission, which involves stealing the cars on his wish list in Vice City and Leonida, and completing the final Supply & Demand missions, with the reward unlocked upon finishing the collection.",
+    "detalle": "",
+    "pasos": [
+     "Steal the luxury cars and supercars on Randy's wish list.",
+     "Complete the final \"Supply & Demand\" missions."
+    ],
+    "src": "21e5203f1f"
+   },
+   "slug": "coleccion-de-autos-de-randy-8dc1a"
+  },
+  {
+   "id": "yt:bEuASq8tYUg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=bEuASq8tYUg",
+   "video_id": "bEuASq8tYUg",
+   "author": "kforkevo",
+   "published_at": "2026-12-06T02:01:53Z",
+   "title_original": "How to Get the Rarest G-Wagon in GTA 6",
+   "popularity": 8562,
+   "thumbnail": "https://i.ytimg.com/vi/bEuASq8tYUg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el G-Wagon más raro",
+   "resumen": "El Dubsta personal de Dre'Quan con kit widebody, que se obtiene robándolo durante la misión Mall Rats tras una secuencia específica con Billy.",
+   "zona": "Vice City (Atlantic Court Garage)",
+   "como_conseguirlo": "1) Desbloquear el Thrillbilly Mud Club hablando con Wyman y completar las 2 primeras misiones secundarias de Billy. 2) En el Capítulo 3, Billy propone la misión Mall Rats en Vice City. 3) Antes de empezarla, guardar manualmente y comprar el Atlantic Court Garage. 4) Tras el robo a la joyería, seguir a Billy en la moto de tierra y, después de cruzar el agua, robar el Dubsta negro que va delante. 5) Llevarlo al garaje y terminar la misión. 6) En el juego libre, sacarlo del garaje y registrarlo en un Pay 'n' Spray.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es el Dubsta personal de Dre'Quan, con kit widebody inspirado en el Brabus G63, defensas personalizadas, luces en el techo e interior estilo Louis Vuitton que, según el video, no se puede conseguir de forma normal. Se obtiene robándolo durante la misión Mall Rats, en Vice City.\n\nSegún el video, hay una sola forma de conseguirlo. Requiere desbloquear el Thrillbilly Mud Club, completar las dos primeras misiones secundarias de Billy y comprar el Atlantic Court Garage antes de empezar Mall Rats. El Dubsta negro aparece durante la misión, justo después de cruzar el agua siguiendo a Billy en la moto de tierra.",
+   "pasos": [
+    "Desbloquear el Thrillbilly Mud Club hablando con Wyman y completar las 2 primeras misiones secundarias de Billy.",
+    "En el Capítulo 3, Billy propone la misión Mall Rats en Vice City.",
+    "Antes de empezarla, guardar manualmente y comprar el Atlantic Court Garage.",
+    "Tras el robo a la joyería, seguir a Billy en la moto de tierra y, después de cruzar el agua, robar el Dubsta negro que va delante.",
+    "Llevarlo al garaje y terminar la misión.",
+    "En el juego libre, sacarlo del garaje y registrarlo en un Pay 'n' Spray."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Como conseguir o G-Wagon mais raro",
+    "resumen": "O Dubsta pessoal de Dre'Quan com kit widebody, que se obtém roubando-o durante a missão Mall Rats após uma sequência específica com Billy.",
+    "detalle": "É o Dubsta pessoal de Dre'Quan, com kit widebody inspirado no Brabus G63, para-choques personalizados, luzes no teto e interior estilo Louis Vuitton que, segundo o vídeo, não pode ser conseguido de forma normal. Obtém-se roubando-o durante a missão Mall Rats, em Vice City.\n\nSegundo o vídeo, há apenas uma forma de conseguí-lo. É preciso desbloquear o Thrillbilly Mud Club, completar as duas primeiras missões secundárias de Billy e comprar o Atlantic Court Garage antes de começar Mall Rats. O Dubsta preto aparece durante a missão, logo depois de atravessar a água seguindo Billy na moto de terra.",
+    "pasos": [
+     "Desbloquear o Thrillbilly Mud Club conversando com Wyman e completar as 2 primeiras missões secundárias de Billy.",
+     "No Capítulo 3, Billy propõe a missão Mall Rats em Vice City.",
+     "Antes de começá-la, salvar manualmente e comprar o Atlantic Court Garage.",
+     "Após o roubo à joalheria, seguir Billy na moto de terra e, depois de atravessar a água, roubar o Dubsta preto que vai à frente.",
+     "Levá-lo à garagem e terminar a missão.",
+     "No modo livre, tirá-lo da garagem e registrá-lo em um Pay 'n' Spray."
+    ],
+    "src": "94e66d65a7"
+   },
+   "en": {
+    "titulo": "How to Get the Rarest G-Wagon",
+    "resumen": "Dre'Quan's personal Dubsta with widebody kit, obtained by stealing it during the Mall Rats mission after a specific sequence with Billy.",
+    "detalle": "This is Dre'Quan's personal Dubsta, with a widebody kit inspired by the Brabus G63, custom bumpers, roof lights and a Louis Vuitton-style interior that, according to the video, cannot be obtained normally. It is acquired by stealing it during the Mall Rats mission in Vice City.\n\nAccording to the video, there is only one way to get it. It requires unlocking Thrillbilly Mud Club, completing Billy's first two side missions and buying the Atlantic Court Garage before starting Mall Rats. The black Dubsta appears during the mission, right after crossing the water while following Billy on the dirt bike.",
+    "pasos": [
+     "Unlock Thrillbilly Mud Club by talking to Wyman and complete Billy's first 2 side missions.",
+     "In Chapter 3, Billy proposes the Mall Rats mission in Vice City.",
+     "Before starting it, save manually and buy the Atlantic Court Garage.",
+     "After the jewelry store robbery, follow Billy on the dirt bike and, after crossing the water, steal the black Dubsta driving ahead.",
+     "Take it to the garage and finish the mission.",
+     "In free roam, take it out of the garage and register it at a Pay 'n' Spray."
+    ],
+    "src": "94e66d65a7"
+   },
+   "slug": "como-conseguir-el-g-wagon-mas-raro-76378"
+  },
+  {
+   "id": "yt:kpESrRzs2so",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kpESrRzs2so",
+   "video_id": "kpESrRzs2so",
+   "author": "Raf",
+   "published_at": "2026-12-05T23:53:13Z",
+   "title_original": "A Hidden Lever in GTA 6 Drains a Lake 😳 #gta6 #gaming #viral #secret  #lake #vicecity #eastereggs",
+   "popularity": 19744,
+   "thumbnail": "https://i.ytimg.com/vi/kpESrRzs2so/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Palanca oculta que vacía un lago",
+   "resumen": "Hay una palanca escondida dentro de la casa de control de la presa Dawson que drena un lago.",
+   "zona": "Presa Dawson (Vice City)",
+   "como_conseguirlo": "Ubicar la casa de control de la presa Dawson y accionar la palanca oculta dentro de ella.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ubicar la casa de control de la presa Dawson.",
+    "Accionar la palanca oculta dentro de la casa de control para vaciar el lago."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Alavanca oculta que esvazia um lago",
+    "resumen": "Há uma alavanca escondida dentro da casa de controle da barragem Dawson que drena um lago.",
+    "detalle": "",
+    "pasos": [
+     "Localizar a casa de controle da barragem Dawson.",
+     "Acionar a alavanca oculta dentro da casa de controle para esvaziar o lago."
+    ],
+    "src": "a8831e2c38"
+   },
+   "en": {
+    "titulo": "Hidden Lever That Drains a Lake",
+    "resumen": "There is a hidden lever inside the control house of the Dawson Dam that drains a lake.",
+    "detalle": "",
+    "pasos": [
+     "Locate the control house of the Dawson Dam.",
+     "Pull the hidden lever inside the control house to drain the lake."
+    ],
+    "src": "a8831e2c38"
+   },
+   "slug": "palanca-oculta-que-vacia-un-lago-968b7"
+  },
+  {
+   "id": "yt:WcLUn7XTvJA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WcLUn7XTvJA",
+   "video_id": "WcLUn7XTvJA",
+   "author": "Camodo Gaming",
+   "published_at": "2026-12-05T23:30:26Z",
+   "title_original": "I Found an Abandoned Hot Rod & Customized It in GTA 6!",
+   "popularity": 88311,
+   "thumbnail": "https://i.ytimg.com/vi/WcLUn7XTvJA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Hot rod abandonado en Leonida",
+   "resumen": "Un hot rod clásico abandonado en Leonida que se puede recuperar y personalizar en el taller.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Encontrar el hot rod abandonado en Leonida, recuperarlo y llevarlo al taller de personalización.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Encontrar el hot rod clásico abandonado en Leonida.",
+    "Recuperar el vehículo.",
+    "Llevarlo al taller de personalización para armarlo."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Hot rod abandonado em Leonida",
+    "resumen": "Um hot rod clássico abandonado em Leonida que pode ser recuperado e personalizado na oficina.",
+    "detalle": "",
+    "pasos": [
+     "Encontrar o hot rod clássico abandonado em Leonida.",
+     "Recuperar o veículo.",
+     "Levá-lo à oficina de personalização para montá-lo."
+    ],
+    "src": "b076f42fb5"
+   },
+   "en": {
+    "titulo": "Abandoned Hot Rod in Leonida",
+    "resumen": "A classic hot rod abandoned in Leonida that can be recovered and customized at the garage.",
+    "detalle": "",
+    "pasos": [
+     "Find the abandoned classic hot rod in Leonida.",
+     "Recover the vehicle.",
+     "Take it to the customization shop to build it."
+    ],
+    "src": "b076f42fb5"
+   },
+   "slug": "hot-rod-abandonado-en-leonida-23120"
+  },
   {
    "id": "yt:_oh38qzfjBg",
    "source": "youtube",
@@ -124,6 +372,43 @@
    "slug": "auto-muscle-car-oculto-27015"
   },
   {
+   "id": "yt:cBxyUqInGmM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=cBxyUqInGmM",
+   "video_id": "cBxyUqInGmM",
+   "author": "SpideySB",
+   "published_at": "2026-12-05T21:53:54Z",
+   "title_original": "Try this SECRET LOOT SPOT in GTA 6!",
+   "popularity": 3787,
+   "thumbnail": "https://i.ytimg.com/vi/cBxyUqInGmM/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Punto de botín con Corvette rojo clásico",
+   "resumen": "Un punto de botín secreto con un Corvette rojo vintage valuado en 15.000 dólares, un reloj de lujo y una carta coleccionable.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un punto de botín secreto que contiene un Corvette rojo clásico vintage valuado en 15.000 dólares, un reloj de lujo y una carta coleccionable.\n\nLos datos no indican dónde está el punto ni cómo llegar a él.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Ponto de saque com Corvette vermelho clássico",
+    "resumen": "Um ponto de saque secreto com um Corvette vermelho vintage avaliado em 15.000 dólares, um relógio de luxo e uma carta colecionável.",
+    "detalle": "Um ponto de saque secreto que contém um Corvette vermelho clássico vintage avaliado em 15.000 dólares, um relógio de luxo e uma carta colecionável.\n\nOs dados não indicam onde fica o ponto nem como chegar até ele.",
+    "pasos": [],
+    "src": "117b34d8fe"
+   },
+   "en": {
+    "titulo": "Red Classic Corvette Loot Spot",
+    "resumen": "A secret loot spot containing a vintage red Corvette valued at $15,000, a luxury watch, and a collectible card.",
+    "detalle": "A secret loot spot that contains a vintage classic red Corvette valued at $15,000, a luxury watch, and a collectible card.\n\nThe data does not indicate where the spot is or how to reach it.",
+    "pasos": [],
+    "src": "117b34d8fe"
+   },
+   "slug": "punto-de-botin-con-corvette-rojo-clasico-24856"
+  },
+  {
    "id": "yt:jUkemUjH-08",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=jUkemUjH-08",
@@ -180,6 +465,154 @@
     "src": "423bcc8030"
    },
    "slug": "armas-legendarias-silenciadas-gratis-fefa6"
+  },
+  {
+   "id": "yt:1AOmGnBZFQI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1AOmGnBZFQI",
+   "video_id": "1AOmGnBZFQI",
+   "author": "FunWithGuru",
+   "published_at": "2026-12-05T20:32:36Z",
+   "title_original": "The Best Easter Eggs in Grand Theft Auto VI",
+   "popularity": 141549,
+   "thumbnail": "https://i.ytimg.com/vi/1AOmGnBZFQI/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Recopilación de easter eggs de GTA 6",
+   "resumen": "Compilado de varios easter eggs del juego, como la camiseta de Tommy Vercetti, un NPC inmortal, una carretera embrujada, un faro embrujado y un portal a Vice City. Incluye guías enlazadas para algunos de ellos.",
+   "zona": "",
+   "como_conseguirlo": "Ver los timestamps del video: la guía de la camiseta de Tommy y la de Alien Dream están enlazadas en la descripción.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video recorre varios easter eggs del juego con marcas de tiempo, entre ellos la camiseta de Tommy Vercetti, un NPC inmortal, una carretera embrujada, un faro embrujado y un portal a Vice City.\n\nLas guías de la camiseta de Tommy y de Alien Dream están enlazadas en la descripción del video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Compilação de easter eggs de GTA 6",
+    "resumen": "Compilado de vários easter eggs do jogo, como a camiseta de Tommy Vercetti, um NPC imortal, uma estrada assombrada, um farol assombrado e um portal para Vice City. Inclui guias linkadas para alguns deles.",
+    "detalle": "O vídeo percorre vários easter eggs do jogo com marcações de tempo, entre eles a camiseta de Tommy Vercetti, um NPC imortal, uma estrada assombrada, um farol assombrado e um portal para Vice City.\n\nAs guias da camiseta de Tommy e de Alien Dream estão linkadas na descrição do vídeo.",
+    "pasos": [],
+    "src": "0fd26bdff5"
+   },
+   "en": {
+    "titulo": "GTA 6 Easter Egg Compilation",
+    "resumen": "A compilation of several of the game's easter eggs, including Tommy Vercetti's t-shirt, an immortal NPC, a haunted road, a haunted lighthouse and a portal to Vice City. Guides are linked for some of them.",
+    "detalle": "The video goes through several of the game's easter eggs with timestamps, including Tommy Vercetti's t-shirt, an immortal NPC, a haunted road, a haunted lighthouse and a portal to Vice City.\n\nGuides for Tommy's t-shirt and Alien Dream are linked in the video description.",
+    "pasos": [],
+    "src": "0fd26bdff5"
+   },
+   "slug": "recopilacion-de-easter-eggs-de-gta-6-fffbb"
+  },
+  {
+   "id": "yt:TQYysYl_LwE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=TQYysYl_LwE",
+   "video_id": "TQYysYl_LwE",
+   "author": "Game Record",
+   "published_at": "2026-12-05T19:57:45Z",
+   "title_original": "This Hidden Bunker Has Rare Weapons in GTA 6!",
+   "popularity": 167351,
+   "thumbnail": "https://i.ytimg.com/vi/TQYysYl_LwE/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Búnker secreto con armas raras",
+   "resumen": "Un búnker escondido donde se consiguen un SMG legendario y una bazuca.",
+   "zona": "",
+   "como_conseguirlo": "Según el título, el video muestra cómo encontrar el búnker; el texto no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bunker secreto com armas raras",
+    "resumen": "Um bunker escondido onde se conseguem uma SMG lendária e uma bazuca.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5868e67993"
+   },
+   "en": {
+    "titulo": "Secret Bunker with Rare Weapons",
+    "resumen": "A hidden bunker where you can get a legendary SMG and a bazooka.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5868e67993"
+   },
+   "slug": "bunker-secreto-con-armas-raras-7630e"
+  },
+  {
+   "id": "yt:Z68RANQjVzA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Z68RANQjVzA",
+   "video_id": "Z68RANQjVzA",
+   "author": "HELLOO",
+   "published_at": "2026-12-05T19:11:46Z",
+   "title_original": "How to Get the Custom Classic Mercedes E300 in GTA 6",
+   "popularity": 5356,
+   "thumbnail": "https://i.ytimg.com/vi/Z68RANQjVzA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Mercedes E300 clásico personalizado",
+   "resumen": "Un Short muestra dónde encontrar el Mercedes E300 clásico personalizado en GTA 6 y cómo obtenerlo. El texto de la publicación no detalla los pasos exactos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Short que muestra dónde encontrar el Mercedes E300 clásico personalizado en GTA 6 y cómo obtenerlo.\n\nLa publicación no detalla los pasos exactos ni la ubicación.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Mercedes E300 clássico personalizado",
+    "resumen": "Um Short mostra onde encontrar o Mercedes E300 clássico personalizado no GTA 6 e como obtê-lo. O texto da publicação não detalha os passos exatos.",
+    "detalle": "Um Short que mostra onde encontrar o Mercedes E300 clássico personalizado no GTA 6 e como obtê-lo.\n\nA publicação não detalha os passos exatos nem a localização.",
+    "pasos": [],
+    "src": "6e35c47242"
+   },
+   "en": {
+    "titulo": "How to Get the Custom Classic Mercedes E300",
+    "resumen": "A Short shows where to find the custom classic Mercedes E300 in GTA 6 and how to get it. The post text does not detail the exact steps.",
+    "detalle": "A Short showing where to find the custom classic Mercedes E300 in GTA 6 and how to get it.\n\nThe post does not detail the exact steps or the location.",
+    "pasos": [],
+    "src": "6e35c47242"
+   },
+   "slug": "como-conseguir-el-mercedes-e300-clasico-personalizado-eba4d"
+  },
+  {
+   "id": "yt:PUMb_dDjsjI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PUMb_dDjsjI",
+   "video_id": "PUMb_dDjsjI",
+   "author": "CTG Clips",
+   "published_at": "2026-12-05T19:05:42Z",
+   "title_original": "FOUND THE ONLY  SECRET GOLD LEXUS RC F SUPERCAR IN GTA 6! 🤯",
+   "popularity": 8913,
+   "thumbnail": "https://i.ytimg.com/vi/PUMb_dDjsjI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Superdeportivo dorado tipo Lexus RC F",
+   "resumen": "Un superdeportivo dorado secreto que se parece a un Lexus RC F, descrito como uno de los autos más raros encontrados.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un superdeportivo dorado secreto que se parece a un Lexus RC F, según el video considerado uno de los autos más raros encontrados en el juego.\n\nLos datos no indican dónde se encuentra ni cómo conseguirlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Superesportivo dourado tipo Lexus RC F",
+    "resumen": "Um superesportivo dourado secreto que lembra um Lexus RC F, descrito como um dos carros mais raros encontrados.",
+    "detalle": "Um superesportivo dourado secreto que lembra um Lexus RC F, segundo o vídeo considerado um dos carros mais raros encontrados no jogo.\n\nOs dados não indicam onde ele está nem como consegui-lo.",
+    "pasos": [],
+    "src": "ebf363e993"
+   },
+   "en": {
+    "titulo": "Golden Supercar Resembling a Lexus RC F",
+    "resumen": "A secret golden supercar that resembles a Lexus RC F, described as one of the rarest cars found.",
+    "detalle": "A secret golden supercar that resembles a Lexus RC F, which according to the video is one of the rarest cars found in the game.\n\nThe data does not indicate where it is located or how to get it.",
+    "pasos": [],
+    "src": "ebf363e993"
+   },
+   "slug": "superdeportivo-dorado-tipo-lexus-rc-f-0fe70"
   },
   {
    "id": "yt:92TIX1kLbjY",
@@ -397,6 +830,80 @@
    "slug": "vaciar-el-lago-del-embalse-mount-kalaga-81a3e"
   },
   {
+   "id": "yt:5f7lM6IdYmI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5f7lM6IdYmI",
+   "video_id": "5f7lM6IdYmI",
+   "author": "Renato Rosk",
+   "published_at": "2026-12-05T15:30:03Z",
+   "title_original": "O CARRO MAIS RARO DO GTA 6! Porsche 911 GT3 Exclusiva (Como Pegar)  #gta6 #gtavi #gtavicecity",
+   "popularity": 16820,
+   "thumbnail": "https://i.ytimg.com/vi/5f7lM6IdYmI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Porsche 911 GT3 exclusiva del autódromo",
+   "resumen": "Un Porsche 911 GT3 exclusivo que no aparece rodando por el mapa, según el video corto.",
+   "zona": "Autódromo",
+   "como_conseguirlo": "Video corto que muestra cómo obtenerlo en el autódromo; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Porsche 911 GT3 exclusivo del autódromo que, según el video corto, no aparece circulando por el mapa.\n\nLa descripción no detalla los pasos para conseguirlo, solo indica que el video muestra cómo obtenerlo en el autódromo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Porsche 911 GT3 exclusiva do autódromo",
+    "resumen": "Um Porsche 911 GT3 exclusivo que não aparece circulando pelo mapa, segundo o vídeo curto.",
+    "detalle": "Um Porsche 911 GT3 exclusivo do autódromo que, segundo o vídeo curto, não aparece circulando pelo mapa.\n\nA descrição não detalha os passos para conseguí-lo, apenas indica que o vídeo mostra como obtê-lo no autódromo.",
+    "pasos": [],
+    "src": "d49b52e8ae"
+   },
+   "en": {
+    "titulo": "Exclusive Porsche 911 GT3 at the Racetrack",
+    "resumen": "An exclusive Porsche 911 GT3 that does not appear driving around the map, according to the short video.",
+    "detalle": "An exclusive Porsche 911 GT3 from the racetrack that, according to the short video, does not appear driving around the map.\n\nThe description does not detail the steps to get it; it only indicates that the video shows how to obtain it at the racetrack.",
+    "pasos": [],
+    "src": "d49b52e8ae"
+   },
+   "slug": "porsche-911-gt3-exclusiva-del-autodromo-d7030"
+  },
+  {
+   "id": "yt:euy_yfLSWDc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=euy_yfLSWDc",
+   "video_id": "euy_yfLSWDc",
+   "author": "Hakiii",
+   "published_at": "2026-12-05T15:15:37Z",
+   "title_original": "HIDDEN Clothing Items You Didn't Know Existed in GTA 6!",
+   "popularity": 17577,
+   "thumbnail": "https://i.ytimg.com/vi/euy_yfLSWDc/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Prendas de ropa ocultas",
+   "resumen": "Video que promete ubicar prendas raras y atuendos secretos de Jason y Lucia, repartidos por Vice City y Leonida, que no se compran en tiendas. No detalla ninguna ubicación en la descripción.",
+   "zona": "Vice City y Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video que promete ubicar prendas de ropa raras y atuendos secretos de Jason y Lucía que no se compran en tiendas. Según la descripción, incluye desbloqueos secretos y equipamiento especial para los personajes, además de objetos escondidos repartidos por Vice City y Leonida.\n\nLos datos no indican ubicaciones exactas ni cómo conseguir cada prenda, así que no se pueden dar pasos concretos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Roupas ocultas",
+    "resumen": "Vídeo que promete mostrar peças de roupa raras e trajes secretos de Jason e Lucia, espalhados por Vice City e Leonida, que não são vendidos em lojas. Não detalha nenhuma localização na descrição.",
+    "detalle": "Vídeo que promete mostrar peças de roupa raras e trajes secretos de Jason e Lucia que não são comprados em lojas. Segundo a descrição, inclui desbloqueios secretos e equipamentos especiais para os personagens, além de objetos escondidos espalhados por Vice City e Leonida.\n\nOs dados não indicam localizações exatas nem como conseguir cada peça, então não é possível dar passos concretos.",
+    "pasos": [],
+    "src": "efe3c2a58c"
+   },
+   "en": {
+    "titulo": "Hidden Clothing Items",
+    "resumen": "A video that promises to show the location of rare clothing items and secret outfits for Jason and Lucia, spread across Vice City and Leonida, which cannot be bought in stores. The description does not detail any locations.",
+    "detalle": "A video that promises to show the location of rare clothing items and secret outfits for Jason and Lucia that cannot be bought in stores. According to the description, it includes secret unlocks and special equipment for the characters, as well as hidden items spread across Vice City and Leonida.\n\nThe data does not indicate exact locations or how to obtain each item, so no concrete steps can be given.",
+    "pasos": [],
+    "src": "efe3c2a58c"
+   },
+   "slug": "prendas-de-ropa-ocultas-9b7e3"
+  },
+  {
    "id": "yt:PgNQdCA6OLc",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=PgNQdCA6OLc",
@@ -433,6 +940,68 @@
     "src": "6d031d7b12"
    },
    "slug": "autos-raros-en-port-gellhorn-177fa"
+  },
+  {
+   "id": "yt:Ch46Yb3xWkQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ch46Yb3xWkQ",
+   "video_id": "Ch46Yb3xWkQ",
+   "author": "CONE 11",
+   "published_at": "2026-12-05T15:00:15Z",
+   "title_original": "GTA 6 - How To Get All Of Wyman’s Car Collection (All 5 Classic Cars)",
+   "popularity": 4202,
+   "thumbnail": "https://i.ytimg.com/vi/Ch46Yb3xWkQ/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Colección de autos clásicos de Wyman",
+   "resumen": "Guía de los cinco autos clásicos de la colección de Wyman, buscando restos de autos abandonados por Leonida y restaurándolos.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Completar la misión secundaria \"Find Cars for Wyman\" buscando los autos abandonados en Leonida: Transgressor (3 ubicaciones), Riata (3), Mamba GT (4), Reynolds Kit Car (5) y el Schyster Born Free Deviant. Según la descripción, la colección es parte de la Ultimate Edition.",
+   "spoiler": false,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=aUXo2Ik29xM",
+     "video_id": "aUXo2Ik29xM",
+     "author": "Vice City Culture",
+     "popularity": 2611,
+     "published_at": "2026-11-28T08:30:00Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Son los cinco autos clásicos de la colección de Wyman, que se consiguen recuperando restos de autos abandonados repartidos por Leonida. La descripción indica que la colección forma parte de la Ultimate Edition.",
+   "pasos": [
+    "Completar la misión secundaria \"Find Cars for Wyman\".",
+    "Buscar los restos de autos abandonados en Leonida: Transgressor (3 ubicaciones), Riata (3), Mamba GT (4) y Reynolds Kit Car (5).",
+    "Encontrar el Schyster Born Free Deviant.",
+    "Restaurar los autos y reunirlos en la colección."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Coleção de carros clássicos de Wyman",
+    "resumen": "Guia dos cinco carros clássicos da coleção de Wyman, procurando restos de carros abandonados por Leonida e restaurando-os.",
+    "detalle": "São os cinco carros clássicos da coleção de Wyman, que são obtidos recuperando restos de carros abandonados espalhados por Leonida. A descrição indica que a coleção faz parte da Ultimate Edition.",
+    "pasos": [
+     "Completar a missão secundária \"Find Cars for Wyman\".",
+     "Procurar os restos de carros abandonados em Leonida: Transgressor (3 locais), Riata (3), Mamba GT (4) e Reynolds Kit Car (5).",
+     "Encontrar o Schyster Born Free Deviant.",
+     "Restaurar os carros e reuni-los na coleção."
+    ],
+    "src": "35de280928"
+   },
+   "en": {
+    "titulo": "Wyman's Classic Car Collection",
+    "resumen": "A guide to the five classic cars in Wyman's collection, found by searching for abandoned car wrecks around Leonida and restoring them.",
+    "detalle": "These are the five classic cars in Wyman's collection, which are obtained by recovering abandoned car wrecks scattered around Leonida. The description indicates that the collection is part of the Ultimate Edition.",
+    "pasos": [
+     "Complete the side mission \"Find Cars for Wyman\".",
+     "Search for the abandoned car wrecks in Leonida: Transgressor (3 locations), Riata (3), Mamba GT (4) and Reynolds Kit Car (5).",
+     "Find the Schyster Born Free Deviant.",
+     "Restore the cars and gather them in the collection."
+    ],
+    "src": "35de280928"
+   },
+   "slug": "coleccion-de-autos-clasicos-de-wyman-30e2f"
   },
   {
    "id": "yt:SWSKy5pqp5E",
@@ -1215,7 +1784,7 @@
     "Revisar debajo de las vías del tren junto al túnel."
    ],
    "region": "North Kelly County",
-   "macro": "",
+   "macro": "Port Gellhorn",
    "pt": {
     "titulo": "Moto Sanchez, pistola K17 e butim do EJ",
     "resumen": "Guia para conseguir a moto Sanchez personalizada do EJ, a pistola K17 e uma bolsa com 10.000 dólares após completar as missões do Billy.",
@@ -9195,55 +9764,6 @@
     "src": "38a5ac83d9"
    },
    "slug": "todos-los-autos-contenedor-y-donde-encontrarlos-8eb86"
-  },
-  {
-   "id": "yt:aUXo2Ik29xM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=aUXo2Ik29xM",
-   "video_id": "aUXo2Ik29xM",
-   "author": "Vice City Culture",
-   "published_at": "2026-11-28T08:30:00Z",
-   "title_original": "The GTA 6 Ultimate Edition Has 5 Secret Classic Cars 😳🔧 #gta #gta6 #gtavi #gta6cars #gtasecrets",
-   "popularity": 2611,
-   "thumbnail": "https://i.ytimg.com/vi/aUXo2Ik29xM/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Colección de autos clásicos de Wyman",
-   "resumen": "Wyman, en el capítulo 2, tiene una colección de autos clásicos: escaneando 15 autos oxidados con la app WAiNK se desbloquean 4 clásicos restaurados y un '72 Deviant gratis. Solo se menciona para la Ultimate Edition.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Encontrar a Wyman en el capítulo 2, escanear 15 autos oxidados con la app WAiNK y desbloquear los 4 clásicos restaurados y el '72 Deviant.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el capítulo 2, Wyman tiene una colección de autos clásicos. Según el video, solo se menciona para la Ultimate Edition del juego.\n\nAl escanear 15 autos oxidados con la app WAiNK se desbloquean 4 clásicos restaurados y un '72 Deviant gratis.",
-   "pasos": [
-    "Encontrar a Wyman en el capítulo 2.",
-    "Escanear 15 autos oxidados con la app WAiNK.",
-    "Desbloquear los 4 clásicos restaurados y el '72 Deviant."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Coleção de carros clássicos do Wyman",
-    "resumen": "O Wyman, no capítulo 2, tem uma coleção de carros clássicos: escaneando 15 carros enferrujados com o app WAiNK, você desbloqueia 4 clássicos restaurados e um '72 Deviant grátis. Isso só é mencionado na Ultimate Edition.",
-    "detalle": "No capítulo 2, o Wyman tem uma coleção de carros clássicos. De acordo com o vídeo, isso só é mencionado na Ultimate Edition do jogo.\n\nAo escanear 15 carros enferrujados com o app WAiNK, você desbloqueia 4 clássicos restaurados e um '72 Deviant grátis.",
-    "pasos": [
-     "Encontrar o Wyman no capítulo 2.",
-     "Escanear 15 carros enferrujados com o app WAiNK.",
-     "Desbloquear os 4 clássicos restaurados e o '72 Deviant."
-    ],
-    "src": "691ca52fce"
-   },
-   "en": {
-    "titulo": "Wyman's Classic Car Collection",
-    "resumen": "In Chapter 2, Wyman has a collection of classic cars: scanning 15 rusted cars with the WAiNK app unlocks 4 restored classics and a free '72 Deviant. It is only mentioned for the Ultimate Edition.",
-    "detalle": "In Chapter 2, Wyman has a collection of classic cars. According to the video, it is only mentioned for the Ultimate Edition of the game.\n\nScanning 15 rusted cars with the WAiNK app unlocks 4 restored classics and a free '72 Deviant.",
-    "pasos": [
-     "Find Wyman in Chapter 2.",
-     "Scan 15 rusted cars with the WAiNK app.",
-     "Unlock the 4 restored classics and the '72 Deviant."
-    ],
-    "src": "691ca52fce"
-   },
-   "slug": "coleccion-de-autos-clasicos-de-wyman-2700c"
   },
   {
    "id": "yt:snX_EBsofQU",
