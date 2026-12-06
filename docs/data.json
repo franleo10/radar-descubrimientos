@@ -1,7 +1,325 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-06T13:28:52Z",
+ "updated_at": "2026-12-06T21:52:48Z",
  "entries": [
+  {
+   "id": "yt:biWBWSYNZEg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=biWBWSYNZEg",
+   "video_id": "biWBWSYNZEg",
+   "author": "Champs Network",
+   "published_at": "2026-12-06T19:28:51Z",
+   "title_original": "GTA 6 – The Military LET ME IN With a SECRET TANK! Then I DESTROYED EVERYTHING!",
+   "popularity": 2448,
+   "thumbnail": "https://i.ytimg.com/vi/biWBWSYNZEg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tanque secreto en una base militar",
+   "resumen": "Video que muestra un tanque cold war secreto con el que el jugador entra a una base militar restringida sin ser atacado.",
+   "zona": "Base militar",
+   "como_conseguirlo": "El video muestra la secuencia, pero el texto no explica cómo conseguir el tanque.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el video se ve un tanque secreto de estilo Guerra Fría con el que el jugador entra a una base militar restringida. En lugar de atacarlo, los militares lo dejan pasar.\n\nLos datos no explican cómo conseguir el tanque ni dónde está exactamente la base.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Tanque secreto em uma base militar",
+    "resumen": "Vídeo que mostra um tanque secreto da Guerra Fria com o qual o jogador entra em uma base militar restrita sem ser atacado.",
+    "detalle": "No vídeo, aparece um tanque secreto de estilo Guerra Fria com o qual o jogador entra em uma base militar restrita. Em vez de atacá-lo, os militares deixam que ele passe.\n\nOs dados não explicam como conseguir o tanque nem onde fica exatamente a base.",
+    "pasos": [],
+    "src": "e6ff6a5831"
+   },
+   "en": {
+    "titulo": "Secret Tank at a Military Base",
+    "resumen": "Video showing a secret Cold War-style tank that the player uses to enter a restricted military base without being attacked.",
+    "detalle": "The video shows a secret Cold War-style tank that the player uses to enter a restricted military base. Instead of attacking it, the military lets it through.\n\nThe details do not explain how to get the tank or exactly where the base is.",
+    "pasos": [],
+    "src": "e6ff6a5831"
+   },
+   "slug": "tanque-secreto-en-una-base-militar-77133"
+  },
+  {
+   "id": "yt:LYYxBnXd9hM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=LYYxBnXd9hM",
+   "video_id": "LYYxBnXd9hM",
+   "author": "dimfected",
+   "published_at": "2026-12-06T18:45:32Z",
+   "title_original": "This Hidden GTA 6 Control Keeps Your Vehicle Running! #gta6 #gaming",
+   "popularity": 12314,
+   "thumbnail": "https://i.ytimg.com/vi/LYYxBnXd9hM/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Salir del auto sin apagar el motor",
+   "resumen": "En PS5, presionando Triángulo dos veces se puede bajar del vehículo sin apagar el motor. El mismo control funciona en botes, permitiendo caminar por la cubierta mientras la embarcación sigue avanzando.",
+   "zona": "",
+   "como_conseguirlo": "En PS5, presionar Triángulo dos veces al estar en un vehículo o bote para bajar sin apagar el motor.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es un control de vehículos que permite bajar del auto sin apagar el motor. Según el video en PS5, hay que presionar Triángulo dos veces.\n\nEl mismo control funciona en botes: el personaje puede caminar por la cubierta mientras la embarcación sigue avanzando.",
+   "pasos": [
+    "En PS5, presionar Triángulo dos veces estando en un vehículo o bote para bajar sin apagar el motor."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sair do carro sem desligar o motor",
+    "resumen": "No PS5, pressionando Triângulo duas vezes é possível descer do veículo sem desligar o motor. O mesmo comando funciona em barcos, permitindo andar pelo convés enquanto a embarcação continua avançando.",
+    "detalle": "É um comando de veículos que permite descer do carro sem desligar o motor. Segundo o vídeo no PS5, é preciso pressionar Triângulo duas vezes.\n\nO mesmo comando funciona em barcos: o personagem pode andar pelo convés enquanto a embarcação continua avançando.",
+    "pasos": [
+     "No PS5, pressionar Triângulo duas vezes estando em um veículo ou barco para descer sem desligar o motor."
+    ],
+    "src": "a7ba89a1f7"
+   },
+   "en": {
+    "titulo": "Exit a Vehicle Without Turning Off the Engine",
+    "resumen": "On PS5, pressing Triangle twice lets you get out of a vehicle without turning off the engine. The same control works on boats, allowing you to walk across the deck while the boat keeps moving.",
+    "detalle": "It is a vehicle control that lets you get out of a car without turning off the engine. According to the video on PS5, you need to press Triangle twice.\n\nThe same control works on boats: the character can walk across the deck while the boat keeps moving.",
+    "pasos": [
+     "On PS5, press Triangle twice while in a vehicle or boat to get out without turning off the engine."
+    ],
+    "src": "a7ba89a1f7"
+   },
+   "slug": "salir-del-auto-sin-apagar-el-motor-c402a"
+  },
+  {
+   "id": "yt:J5xuqdKTXUk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=J5xuqdKTXUk",
+   "video_id": "J5xuqdKTXUk",
+   "author": "Typical Gamer",
+   "published_at": "2026-12-06T16:07:46Z",
+   "title_original": "How to Find Aliens in GTA 6! (Easter Egg)",
+   "popularity": 31164,
+   "thumbnail": "https://i.ytimg.com/vi/J5xuqdKTXUk/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cómo encontrar aliens en GTA 6",
+   "resumen": "Video que muestra cómo encontrar aliens en el modo de juego libre como easter egg.",
+   "zona": "Modo libre",
+   "como_conseguirlo": "Según el título, se obtiene en el mundo abierto; el texto no da pasos concretos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como encontrar alienígenas no GTA 6",
+    "resumen": "Vídeo que mostra como encontrar alienígenas no modo de jogo livre como easter egg.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30c0d001c0"
+   },
+   "en": {
+    "titulo": "How to Find Aliens in GTA 6",
+    "resumen": "Video showing how to find aliens in free roam mode as an Easter egg.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30c0d001c0"
+   },
+   "slug": "como-encontrar-aliens-en-gta-6-f1a8e"
+  },
+  {
+   "id": "yt:whAaf-OPJ9o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=whAaf-OPJ9o",
+   "video_id": "whAaf-OPJ9o",
+   "author": "NiktonikH20",
+   "published_at": "2026-12-06T15:00:15Z",
+   "title_original": "Devs perfectly put THIS Terminator easter egg in a GTA 6 story mission #gta6",
+   "popularity": 26822,
+   "thumbnail": "https://i.ytimg.com/vi/whAaf-OPJ9o/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencia de Terminator en una misión",
+   "resumen": "Short que muestra un easter egg de Terminator dentro de una misión de historia, según el título.",
+   "zona": "Misión de historia",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referência de Terminator em uma missão",
+    "resumen": "Short que mostra um easter egg de Terminator dentro de uma missão da história, segundo o título.",
+    "detalle": "",
+    "pasos": [],
+    "src": "37652519d2"
+   },
+   "en": {
+    "titulo": "Terminator Reference in a Mission",
+    "resumen": "Short showing a Terminator Easter egg within a story mission, according to the title.",
+    "detalle": "",
+    "pasos": [],
+    "src": "37652519d2"
+   },
+   "slug": "referencia-de-terminator-en-una-mision-ee51e"
+  },
+  {
+   "id": "yt:XEojich68zM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=XEojich68zM",
+   "video_id": "XEojich68zM",
+   "author": "CONE 11",
+   "published_at": "2026-12-06T14:00:32Z",
+   "title_original": "GTA 6 - How To Get The RARE Hardtop Comet S2 (Porsche 911 Turbo S)",
+   "popularity": 11959,
+   "thumbnail": "https://i.ytimg.com/vi/XEojich68zM/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Comet S2 versión hardtop",
+   "resumen": "Versión rara del Comet S2 con techo rígido, inspirada en el Porsche 911 Turbo S. El Comet S2 convertible está en Leonida, pero la versión hardtop es mucho más difícil de encontrar.",
+   "zona": "Leonida",
+   "como_conseguirlo": "El video muestra cómo obtenerlo; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una versión rara del Pfister Comet S2 con techo rígido, inspirada en el Porsche 911 Turbo S. El Comet S2 convertible se encuentra en Leonida, pero la versión hardtop es mucho más difícil de conseguir.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Comet S2 versão hardtop",
+    "resumen": "Versão rara do Comet S2 com teto rígido, inspirada no Porsche 911 Turbo S. O Comet S2 conversível está em Leonida, mas a versão hardtop é muito mais difícil de encontrar.",
+    "detalle": "É uma versão rara do Pfister Comet S2 com teto rígido, inspirada no Porsche 911 Turbo S. O Comet S2 conversível fica em Leonida, mas a versão hardtop é muito mais difícil de conseguir.",
+    "pasos": [],
+    "src": "a86b1d51fc"
+   },
+   "en": {
+    "titulo": "Comet S2 Hardtop Version",
+    "resumen": "A rare hardtop version of the Comet S2, inspired by the Porsche 911 Turbo S. The convertible Comet S2 can be found in Leonida, but the hardtop version is much harder to find.",
+    "detalle": "It is a rare version of the Pfister Comet S2 with a hardtop, inspired by the Porsche 911 Turbo S. The convertible Comet S2 is found in Leonida, but the hardtop version is much harder to get.",
+    "pasos": [],
+    "src": "a86b1d51fc"
+   },
+   "slug": "comet-s2-version-hardtop-b198b"
+  },
+  {
+   "id": "yt:uziU6uX5iCs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=uziU6uX5iCs",
+   "video_id": "uziU6uX5iCs",
+   "author": "CtrlZ Gaming",
+   "published_at": "2026-12-06T12:30:24Z",
+   "title_original": "GTA 6 Has a SECRET Red Hulk Easter Egg! 🤯",
+   "popularity": 19531,
+   "thumbnail": "https://i.ytimg.com/vi/uziU6uX5iCs/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de Red Hulk",
+   "resumen": "Video que muestra un easter egg de Red Hulk que aparece al interactuar con Kyle, según la descripción.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según la descripción, Jason descubre un easter egg de Red Hulk. Aparece al interactuar con Kyle: el video muestra qué pasa cuando Jason finalmente lo abraza.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg do Red Hulk",
+    "resumen": "Vídeo que mostra um easter egg do Red Hulk que aparece ao interagir com Kyle, segundo a descrição.",
+    "detalle": "Segundo a descrição, Jason descobre um easter egg do Red Hulk. Ele aparece ao interagir com Kyle: o vídeo mostra o que acontece quando Jason finalmente o abraça.",
+    "pasos": [],
+    "src": "567ca4b45d"
+   },
+   "en": {
+    "titulo": "Red Hulk Easter Egg",
+    "resumen": "Video showing a Red Hulk Easter egg that appears when interacting with Kyle, according to the description.",
+    "detalle": "According to the description, Jason discovers a Red Hulk Easter egg. It appears when interacting with Kyle: the video shows what happens when Jason finally hugs him.",
+    "pasos": [],
+    "src": "567ca4b45d"
+   },
+   "slug": "easter-egg-de-red-hulk-70af6"
+  },
+  {
+   "id": "yt:JEqjzbXlDiA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=JEqjzbXlDiA",
+   "video_id": "JEqjzbXlDiA",
+   "author": "Fateh2r Gaming",
+   "published_at": "2026-12-06T11:25:22Z",
+   "title_original": "3 Hidden Mechanics You Must Know in GTA 6 😳 #gta6 #gtavi #shorts",
+   "popularity": 4687,
+   "thumbnail": "https://i.ytimg.com/vi/JEqjzbXlDiA/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Tres mecánicas poco conocidas",
+   "resumen": "Se pueden enganchar rocas con el gancho y arrastrarlas a la calle para causar caos, mantener Triángulo para saquear más rápido y disparar a las vitrinas en lugar de romperlas. También, si el auto queda trabado en agua poca profundidad, insistir en encender el motor desde el menú de la cruceta lo puede volver a mover.",
+   "zona": "",
+   "como_conseguirlo": "Enganchar una roca con el gancho y arrastrarla al camino; mantener Triángulo para saquear; disparar a las vitrinas; para salir del agua poco profunda, intentar encender el motor repetidamente desde el menú del D-pad.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Son tres mecánicas poco conocidas que se pueden usar en Vice City. Permiten causar caos con rocas, saquear más rápido y romper vitrinas de otra forma.\n\nTambién hay un truco para salir del agua poco profunda: si el auto queda trabado, insistir en encender el motor desde el menú de la cruceta puede volver a moverlo.",
+   "pasos": [
+    "Enganchar una roca con el gancho y arrastrarla al camino para causar caos.",
+    "Mantener Triángulo para saquear más rápido.",
+    "Disparar a las vitrinas en lugar de romperlas.",
+    "Si el auto queda trabado en agua poco profunda, intentar encender el motor repetidamente desde el menú de la cruceta."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Três mecânicas pouco conhecidas",
+    "resumen": "É possível prender pedras com o gancho e arrastá-las até a rua para causar caos, segurar Triângulo para saquear mais rápido e atirar nas vitrines em vez de quebrá-las. Também, se o carro ficar preso em água rasa, insistir em ligar o motor pelo menu do direcional pode fazê-lo voltar a se mover.",
+    "detalle": "São três mecânicas pouco conhecidas que podem ser usadas em Vice City. Permitem causar caos com pedras, saquear mais rápido e quebrar vitrines de outra forma.\n\nHá também um truque para sair da água rasa: se o carro ficar preso, insistir em ligar o motor pelo menu do direcional pode fazê-lo se mover novamente.",
+    "pasos": [
+     "Prender uma pedra com o gancho e arrastá-la até o caminho para causar caos.",
+     "Segurar Triângulo para saquear mais rápido.",
+     "Atirar nas vitrines em vez de quebrá-las.",
+     "Se o carro ficar preso em água rasa, tentar ligar o motor repetidamente pelo menu do direcional."
+    ],
+    "src": "cd1e4ba3ed"
+   },
+   "en": {
+    "titulo": "Three Little-Known Mechanics",
+    "resumen": "You can hook rocks with the grapple and drag them into the street to cause chaos, hold Triangle to loot faster, and shoot storefront windows instead of breaking them. Also, if the car gets stuck in shallow water, repeatedly trying to start the engine from the D-pad menu can get it moving again.",
+    "detalle": "These are three little-known mechanics that can be used in Vice City. They allow you to cause chaos with rocks, loot faster, and break storefronts in a different way.\n\nThere is also a trick for getting out of shallow water: if the car gets stuck, repeatedly trying to start the engine from the D-pad menu can get it moving again.",
+    "pasos": [
+     "Hook a rock with the grapple and drag it onto the road to cause chaos.",
+     "Hold Triangle to loot faster.",
+     "Shoot the storefront windows instead of breaking them.",
+     "If the car gets stuck in shallow water, try starting the engine repeatedly from the D-pad menu."
+    ],
+    "src": "cd1e4ba3ed"
+   },
+   "slug": "tres-mecanicas-poco-conocidas-da64e"
+  },
+  {
+   "id": "yt:TQ1b4aw-HoM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=TQ1b4aw-HoM",
+   "video_id": "TQ1b4aw-HoM",
+   "author": "MrRoflWaffles",
+   "published_at": "2026-12-06T06:50:13Z",
+   "title_original": "37 *ADVANCED* SECRET VEHICLE MECHANICS I Wish I Knew Sooner in GTA 6",
+   "popularity": 329935,
+   "thumbnail": "https://i.ytimg.com/vi/TQ1b4aw-HoM/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "37 mecánicas avanzadas de vehículos",
+   "resumen": "Video con consejos de vehículos: bases militares, huidas, autos anfibios, supercarros, motos y un jet, entre otros.",
+   "zona": "Varias",
+   "como_conseguirlo": "El video desarrolla cada truco en su capítulo; la descripción solo lista los temas.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "37 mecânicas avançadas de veículos",
+    "resumen": "Vídeo com dicas sobre veículos: bases militares, fugas, carros anfíbios, superesportivos, motos e um jato, entre outros.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30ab416540"
+   },
+   "en": {
+    "titulo": "37 Advanced Vehicle Mechanics",
+    "resumen": "Video with vehicle tips: military bases, escapes, amphibious cars, supercars, motorcycles and a jet, among others.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30ab416540"
+   },
+   "slug": "37-mecanicas-avanzadas-de-vehiculos-6641e"
+  },
   {
    "id": "yt:SzLyDD_eYTs",
    "source": "youtube",
@@ -94,6 +412,62 @@
     "src": "21e5203f1f"
    },
    "slug": "coleccion-de-autos-de-randy-8dc1a"
+  },
+  {
+   "id": "yt:FxCfXnThgIU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FxCfXnThgIU",
+   "video_id": "FxCfXnThgIU",
+   "author": "IslaTozToz ",
+   "published_at": "2026-12-06T02:19:43Z",
+   "title_original": "Rarest Car in GTA 6 Hidden in a Container #GTA6 #GTAVI #Shorts #popular #RareCars #ViceCity #GTA #yt",
+   "popularity": 2843,
+   "thumbnail": "https://i.ytimg.com/vi/FxCfXnThgIU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto raro escondido en un contenedor",
+   "resumen": "Un auto raro (Invetero Oubliette Coquette) estaría escondido dentro de un contenedor y se restaura en Capri Classic. Hay que completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte y tener un espacio libre en el garaje para registrarlo en Pay 'N' Spray.",
+   "zona": "Capri Classic",
+   "como_conseguirlo": "Completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte; encontrar el auto dentro de un contenedor; restaurarlo en Capri Classic; tener un espacio libre en el garaje y registrarlo en Pay 'N' Spray.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un auto raro, el Invetero Oubliette Coquette, estaría escondido dentro de un contenedor. Para restaurarlo hay que llevarlo a Capri Classic.\n\nEl hallazgo depende de la misión principal \"Meet the Heders\", que desbloquea la herramienta de corte necesaria para abrir el contenedor. Además, hace falta tener un espacio libre en el garaje para poder registrar el auto en Pay 'N' Spray.",
+   "pasos": [
+    "Completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte.",
+    "Encontrar el auto dentro de un contenedor.",
+    "Restaurar el auto en Capri Classic.",
+    "Tener un espacio libre en el garaje.",
+    "Registrar el auto en Pay 'N' Spray."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Carro raro escondido em um contêiner",
+    "resumen": "Um carro raro (Invetero Oubliette Coquette) estaria escondido dentro de um contêiner e é restaurado na Capri Classic. É preciso completar a missão principal \"Meet the Heders\" para desbloquear a ferramenta de corte e ter uma vaga livre na garagem para registrá-lo na Pay 'N' Spray.",
+    "detalle": "Um carro raro, o Invetero Oubliette Coquette, estaria escondido dentro de um contêiner. Para restaurá-lo, é preciso levá-lo até a Capri Classic.\n\nA descoberta depende da missão principal \"Meet the Heders\", que desbloqueia a ferramenta de corte necessária para abrir o contêiner. Além disso, é preciso ter uma vaga livre na garagem para poder registrar o carro na Pay 'N' Spray.",
+    "pasos": [
+     "Completar a missão principal \"Meet the Heders\" para desbloquear a ferramenta de corte.",
+     "Encontrar o carro dentro de um contêiner.",
+     "Restaurar o carro na Capri Classic.",
+     "Ter uma vaga livre na garagem.",
+     "Registrar o carro na Pay 'N' Spray."
+    ],
+    "src": "23068d4944"
+   },
+   "en": {
+    "titulo": "Rare Car Hidden in a Container",
+    "resumen": "A rare car (Invetero Oubliette Coquette) is reportedly hidden inside a container and is restored at Capri Classic. You need to complete the main mission \"Meet the Heders\" to unlock the cutting tool and have a free garage slot to register it at Pay 'N' Spray.",
+    "detalle": "A rare car, the Invetero Oubliette Coquette, is reportedly hidden inside a container. To restore it, you need to take it to Capri Classic.\n\nThe find depends on the main mission \"Meet the Heders\", which unlocks the cutting tool needed to open the container. You also need a free garage slot to register the car at Pay 'N' Spray.",
+    "pasos": [
+     "Complete the main mission \"Meet the Heders\" to unlock the cutting tool.",
+     "Find the car inside a container.",
+     "Restore the car at Capri Classic.",
+     "Have a free slot in the garage.",
+     "Register the car at Pay 'N' Spray."
+    ],
+    "src": "23068d4944"
+   },
+   "slug": "auto-raro-escondido-en-un-contenedor-f3890"
   },
   {
    "id": "yt:bEuASq8tYUg",
@@ -370,6 +744,43 @@
     "src": "54c65153ba"
    },
    "slug": "auto-muscle-car-oculto-27015"
+  },
+  {
+   "id": "yt:HcACodVPB1Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HcACodVPB1Y",
+   "video_id": "HcACodVPB1Y",
+   "author": "Jpup",
+   "published_at": "2026-12-05T22:00:08Z",
+   "title_original": "GTA 6 SECRET COUCH POTATO EASTER EGG #gta6 #eastereggs #gta6news #secrets #guide",
+   "popularity": 43335,
+   "thumbnail": "https://i.ytimg.com/vi/HcACodVPB1Y/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Revólver Couch Potato en el Mustang",
+   "resumen": "Guía en Short para obtener el Mustang Couch Potato Revolver, uno de varios objetos secretos de easter egg en Leonida.",
+   "zona": "Leonida",
+   "como_conseguirlo": "El video muestra un tutorial para obtenerlo, pero el texto no detalla los pasos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es uno de varios objetos secretos de easter egg que se pueden encontrar en Leonida. El video es un Short con un tutorial para obtener el revólver Couch Potato del Mustang, pero la descripción no detalla los pasos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Revólver Couch Potato no Mustang",
+    "resumen": "Guia em Short para obter o Mustang Couch Potato Revolver, um dos vários objetos secretos de easter egg em Leonida.",
+    "detalle": "É um dos vários objetos secretos de easter egg que podem ser encontrados em Leonida. O vídeo é um Short com um tutorial para obter o revólver Couch Potato do Mustang, mas a descrição não detalha os passos.",
+    "pasos": [],
+    "src": "6763b7ce2e"
+   },
+   "en": {
+    "titulo": "Couch Potato Revolver on the Mustang",
+    "resumen": "Short guide to getting the Mustang Couch Potato Revolver, one of several secret Easter egg items in Leonida.",
+    "detalle": "It is one of several secret Easter egg items that can be found in Leonida. The video is a Short with a tutorial for getting the Couch Potato revolver from the Mustang, but the description does not detail the steps.",
+    "pasos": [],
+    "src": "6763b7ce2e"
+   },
+   "slug": "revolver-couch-potato-en-el-mustang-486c4"
   },
   {
    "id": "yt:cBxyUqInGmM",
@@ -649,7 +1060,17 @@
     "pasos": [],
     "src": "aadd7d38c0"
    },
-   "slug": "vehiculo-militar-raro-bda6a"
+   "slug": "vehiculo-militar-raro-bda6a",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=rBetedFduYg",
+     "video_id": "rBetedFduYg",
+     "author": "CONE 11",
+     "popularity": 5292,
+     "published_at": "2026-12-06T12:00:31Z"
+    }
+   ]
   },
   {
    "id": "yt:rbUbVctpR9M",
