@@ -1,7 +1,693 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-08T18:22:01Z",
+ "updated_at": "2026-12-09T04:48:27Z",
  "entries": [
+  {
+   "id": "yt:Jh2_iqEkIZI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Jh2_iqEkIZI",
+   "video_id": "Jh2_iqEkIZI",
+   "author": "ZacCoxTV",
+   "published_at": "2026-12-09T01:04:03Z",
+   "title_original": "GTA 6 CRASHED SPACE SHUTTLE EASTER EGG",
+   "popularity": 2475,
+   "thumbnail": "https://i.ytimg.com/vi/Jh2_iqEkIZI/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Restos de cohete y cápsula submarina",
+   "resumen": "Restos de un cohete estrellados en varios puntos de Leonida, incluida una cápsula espacial bajo el océano. Según el video, tres de estos hallazgos son curiosidades oficiales del juego.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Buscar los restos del cohete en la montaña, en dos islas y bajo el océano; el video muestra la cápsula usando un mod que quita el agua, por lo que no se describe un método dentro del juego para llegar a la cápsula.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Leonida hay restos de un cohete estrellados en una montaña, en dos islas separadas y, además, una cápsula espacial bajo el océano. Según el video, tres de estos hallazgos son curiosidades oficiales del juego, y el cuarto es un lugar submarino fácil de pasar por alto.\n\nLa cápsula se muestra usando un mod que quita el agua, por lo que el texto no describe un método dentro del juego para llegar a ella.",
+   "pasos": [
+    "Buscar los restos del cohete en la cima de una montaña",
+    "Buscar los restos del cohete en una isla remota",
+    "Buscar los restos del cohete en otra isla separada"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Destroços de foguete e cápsula submarina",
+    "resumen": "Destroços de um foguete espalhados em vários pontos de Leonida, incluindo uma cápsula espacial no fundo do oceano. Segundo o vídeo, três desses achados são curiosidades oficiais do jogo.",
+    "detalle": "Em Leonida há destroços de um foguete caídos em uma montanha, em duas ilhas separadas e, além disso, uma cápsula espacial no fundo do oceano. Segundo o vídeo, três desses achados são curiosidades oficiais do jogo, e o quarto é um local submarino fácil de passar despercebido.\n\nA cápsula é mostrada usando um mod que remove a água, por isso o texto não descreve um método dentro do jogo para chegar até ela.",
+    "pasos": [
+     "Procurar os destroços do foguete no topo de uma montanha",
+     "Procurar os destroços do foguete em uma ilha remota",
+     "Procurar os destroços do foguete em outra ilha separada"
+    ],
+    "src": "ccf898a30a"
+   },
+   "en": {
+    "titulo": "Rocket Wreckage and Underwater Capsule",
+    "resumen": "Rocket wreckage crashed at several spots in Leonida, including a space capsule under the ocean. According to the video, three of these finds are official in-game easter eggs.",
+    "detalle": "In Leonida there is rocket wreckage crashed on a mountain, on two separate islands, and also a space capsule under the ocean. According to the video, three of these finds are official in-game easter eggs, and the fourth is an underwater location that is easy to miss.\n\nThe capsule is shown using a mod that removes the water, so the text does not describe an in-game method to reach it.",
+    "pasos": [
+     "Search for the rocket wreckage on a mountaintop",
+     "Search for the rocket wreckage on a remote island",
+     "Search for the rocket wreckage on another separate island"
+    ],
+    "src": "ccf898a30a"
+   },
+   "slug": "restos-de-cohete-y-capsula-submarina-6bae1"
+  },
+  {
+   "id": "yt:rQXZTBrOzRk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=rQXZTBrOzRk",
+   "video_id": "rQXZTBrOzRk",
+   "author": "THE Patman Studios",
+   "published_at": "2026-12-08T22:43:24Z",
+   "title_original": "3 RARE Hidden Cars You Can’t Buy in GTA 6!",
+   "popularity": 2114,
+   "thumbnail": "https://i.ytimg.com/vi/rQXZTBrOzRk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres autos raros que no se pueden comprar",
+   "resumen": "Muestra cómo encontrar tres vehículos ocultos: un Coquette con telaraña, un Penumbra azul personalizado y un Emerus Black Widow. Según la descripción, se conservan para el jugador.",
+   "zona": "",
+   "como_conseguirlo": "Buscar cada vehículo en su ubicación indicada en el video; no se pueden comprar.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cómo encontrar tres vehículos ocultos en GTA 6 que no se pueden comprar: un Coquette con telaraña, un Penumbra azul personalizado y un Emerus Black Widow. Según la descripción, una vez encontrados, se conservan para el jugador.\n\nLos datos disponibles no indican en qué zona exacta del mapa está cada uno, así que no se puede precisar más allá de lo que dice el resumen.",
+   "pasos": [
+    "Buscar el Coquette con telaraña en su ubicación indicada en el video.",
+    "Buscar el Penumbra azul personalizado en su ubicación indicada en el video.",
+    "Buscar el Emerus Black Widow en su ubicación indicada en el video."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três carros raros que não podem ser comprados",
+    "resumen": "Mostra como encontrar três veículos escondidos: um Coquette com teia de aranha, um Penumbra azul personalizado e um Emerus Black Widow. Segundo a descrição, eles ficam guardados para o jogador.",
+    "detalle": "O vídeo mostra como encontrar três veículos escondidos em GTA 6 que não podem ser comprados: um Coquette com teia de aranha, um Penumbra azul personalizado e um Emerus Black Widow. Segundo a descrição, depois de encontrados, eles ficam guardados para o jogador.\n\nAs informações disponíveis não indicam em qual zona exata do mapa está cada um, então não é possível precisar além do que diz o resumo.",
+    "pasos": [
+     "Procurar o Coquette com teia de aranha no local indicado no vídeo.",
+     "Procurar o Penumbra azul personalizado no local indicado no vídeo.",
+     "Procurar o Emerus Black Widow no local indicado no vídeo."
+    ],
+    "src": "3488d1427c"
+   },
+   "en": {
+    "titulo": "Three Rare Cars You Can't Buy",
+    "resumen": "Shows how to find three hidden vehicles: a cobwebbed Coquette, a customized blue Penumbra, and an Emerus Black Widow. According to the description, they are kept for the player once found.",
+    "detalle": "The video shows how to find three hidden vehicles in GTA 6 that cannot be bought: a cobwebbed Coquette, a customized blue Penumbra, and an Emerus Black Widow. According to the description, once found, they are kept for the player.\n\nThe available data does not indicate the exact area of the map where each one is, so nothing more precise can be stated beyond what the summary says.",
+    "pasos": [
+     "Find the cobwebbed Coquette at the location shown in the video.",
+     "Find the customized blue Penumbra at the location shown in the video.",
+     "Find the Emerus Black Widow at the location shown in the video."
+    ],
+    "src": "3488d1427c"
+   },
+   "slug": "tres-autos-raros-que-no-se-pueden-comprar-a5890"
+  },
+  {
+   "id": "yt:Ta3Bhzwgfuk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ta3Bhzwgfuk",
+   "video_id": "Ta3Bhzwgfuk",
+   "author": "VEGETTA777",
+   "published_at": "2026-12-08T20:00:27Z",
+   "title_original": "GTA 6 ¡CONSIGO UN TANQUE GRATIS EN UN BÚNKER SECRETO!",
+   "popularity": 89583,
+   "thumbnail": "https://i.ytimg.com/vi/Ta3Bhzwgfuk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tanque gratis en un búnker secreto",
+   "resumen": "En el búnker secreto del presidente se puede conseguir un tanque militar gratis. El video no explica los pasos exactos.",
+   "zona": "Búnker secreto del presidente",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8",
+     "video_id": "7vJqftMQDZ8",
+     "author": "SubscribeForTacos",
+     "popularity": 33857,
+     "published_at": "2026-11-27T14:00:20Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=R1ExQjVjUJQ",
+     "video_id": "R1ExQjVjUJQ",
+     "author": "Putther",
+     "popularity": 26323,
+     "published_at": "2026-11-28T17:14:28Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=jXLfzbNjIaQ",
+     "video_id": "jXLfzbNjIaQ",
+     "author": "Ten'O'Clock",
+     "popularity": 5838,
+     "published_at": "2026-11-29T09:19:26Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Tanque grátis em um bunker secreto",
+    "resumen": "No bunker secreto do presidente é possível conseguir um tanque militar grátis. O vídeo não explica os passos exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c7ec638636"
+   },
+   "en": {
+    "titulo": "Free tank in a secret bunker",
+    "resumen": "In the president's secret bunker you can get a free military tank. The video does not explain the exact steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c7ec638636"
+   },
+   "slug": "tanque-gratis-en-un-bunker-secreto-a8103"
+  },
+  {
+   "id": "yt:duZvUMBqtdo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=duZvUMBqtdo",
+   "video_id": "duZvUMBqtdo",
+   "author": "GTA 6 Facts",
+   "published_at": "2026-12-08T19:00:39Z",
+   "title_original": "Franklin's Bike From GTA 5 Is HIDDEN In GTA 6 😱🏍️ #gta6",
+   "popularity": 4136,
+   "thumbnail": "https://i.ytimg.com/vi/duZvUMBqtdo/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Moto de Franklin oculta en Key Lento",
+   "resumen": "Una moto Western Bagger, la misma que usaba Franklin en GTA 5, está escondida detrás de una tienda de canoas y kayaks. Adentro también hay dinero y una carta coleccionable.",
+   "zona": "Key Lento",
+   "como_conseguirlo": "Ir a Key Lento Canoes and Kayaks, rodear el local hasta la persiana marcada como Loading Area y forzar la cerradura.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una moto Western Bagger, la misma que usaba Franklin en GTA 5, escondida detrás de la tienda Key Lento Canoes and Kayaks. Según la descripción, está cerca de la casa de Jason.\n\nAdentro del local también hay dinero y una carta coleccionable rara.",
+   "pasos": [
+    "Ir a Key Lento Canoes and Kayaks",
+    "Rodear el local hasta la persiana marcada como Loading Area",
+    "Forzar la cerradura de la persiana"
+   ],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Moto do Franklin escondida em Key Lento",
+    "resumen": "Uma moto Western Bagger, a mesma que o Franklin usava em GTA 5, está escondida atrás de uma loja de canoas e caiaques. Dentro também há dinheiro e uma carta colecionável.",
+    "detalle": "É uma moto Western Bagger, a mesma que o Franklin usava em GTA 5, escondida atrás da loja Key Lento Canoes and Kayaks. Segundo a descrição, ela fica perto da casa do Jason.\n\nDentro do local também há dinheiro e uma carta colecionável rara.",
+    "pasos": [
+     "Ir até a Key Lento Canoes and Kayaks",
+     "Contornar o local até a porta de enrolar marcada como Loading Area",
+     "Arrombar a fechadura da porta de enrolar"
+    ],
+    "src": "3cf2946539"
+   },
+   "en": {
+    "titulo": "Franklin's Hidden Bike in Key Lento",
+    "resumen": "A Western Bagger motorcycle, the same one Franklin used in GTA 5, is hidden behind a canoe and kayak shop. Inside there is also cash and a rare collectible letter.",
+    "detalle": "It is a Western Bagger motorcycle, the same one Franklin used in GTA 5, hidden behind the Key Lento Canoes and Kayaks shop. According to the description, it is near Jason's house.\n\nInside the shop there is also cash and a rare collectible letter.",
+    "pasos": [
+     "Go to Key Lento Canoes and Kayaks",
+     "Walk around the shop to the shutter marked Loading Area",
+     "Pick the lock on the shutter"
+    ],
+    "src": "3cf2946539"
+   },
+   "slug": "moto-de-franklin-oculta-en-key-lento-72961"
+  },
+  {
+   "id": "yt:uNrNiCgGG7w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=uNrNiCgGG7w",
+   "video_id": "uNrNiCgGG7w",
+   "author": "Alex2x",
+   "published_at": "2026-12-08T19:00:10Z",
+   "title_original": "Don't Miss This Secret Loot Spot in GTA 6!",
+   "popularity": 3436,
+   "thumbnail": "https://i.ytimg.com/vi/uNrNiCgGG7w/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Botín escondido en un yate hundido",
+   "resumen": "Un yate naufragado tiene objetos valiosos: un reloj de lujo raro, más de 10.000 dólares, un Bobcat raro y una pistola legendaria Red Dot.",
+   "zona": "Yate hundido",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Butim escondido em um iate afundado",
+    "resumen": "Um iate naufragado tem objetos valiosos: um relógio de luxo raro, mais de 10.000 dólares, um Bobcat raro e uma pistola lendária Red Dot.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7faaf74748"
+   },
+   "en": {
+    "titulo": "Loot Hidden in a Sunken Yacht",
+    "resumen": "A shipwrecked yacht holds valuable items: a rare luxury watch, over $10,000, a rare Bobcat, and a legendary Red Dot pistol.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7faaf74748"
+   },
+   "slug": "botin-escondido-en-un-yate-hundido-a7d78"
+  },
+  {
+   "id": "yt:kVBKQAXDZI4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kVBKQAXDZI4",
+   "video_id": "kVBKQAXDZI4",
+   "author": "SNIR",
+   "published_at": "2026-12-08T18:35:01Z",
+   "title_original": "GTA 6 : les 50 Véhicules les plus RARES et Uniques du Jeu",
+   "popularity": 21340,
+   "thumbnail": "https://i.ytimg.com/vi/kVBKQAXDZI4/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "50 vehículos raros y únicos",
+   "resumen": "Compilación en francés de 50 vehículos raros con su ubicación, como supercars, autos de lujo y vehículos especiales. El texto del video no detalla cada ubicación, solo el índice de modelos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "50 veículos raros e únicos",
+    "resumen": "Compilação em francês de 50 veículos raros com suas localizações, como supercarros, carros de luxo e veículos especiais. O texto do vídeo não detalha cada localização, apenas o índice de modelos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "52c50064c7"
+   },
+   "en": {
+    "titulo": "50 rare and unique vehicles",
+    "resumen": "A compilation in French of 50 rare vehicles with their locations, such as supercars, luxury cars and special vehicles. The video text does not detail each location, only the index of models.",
+    "detalle": "",
+    "pasos": [],
+    "src": "52c50064c7"
+   },
+   "slug": "50-vehiculos-raros-y-unicos-ae78f"
+  },
+  {
+   "id": "yt:tN7mAb5qxYE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tN7mAb5qxYE",
+   "video_id": "tN7mAb5qxYE",
+   "author": "ItsJaruba",
+   "published_at": "2026-12-08T18:00:25Z",
+   "title_original": "TU PROPIO JET PRIVADO secreto de GTA 6",
+   "popularity": 14371,
+   "thumbnail": "https://i.ytimg.com/vi/tN7mAb5qxYE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Jet privado secreto",
+   "resumen": "Existe un jet privado que se puede volar con Lucia o Jason sin que la policía los persiga. Se relaciona con misiones de Cellerica.",
+   "zona": "",
+   "como_conseguirlo": "Completar misiones de Cellerica; el video no detalla los pasos exactos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Jato particular secreto",
+    "resumen": "Existe um jato particular que pode ser pilotado com Lucia ou Jason sem que a polícia os persiga. Está relacionado às missões de Cellerica.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4ffeafbdf0"
+   },
+   "en": {
+    "titulo": "Secret private jet",
+    "resumen": "There is a private jet that you can fly with Lucia or Jason without the police chasing them. It is related to Cellerica missions.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4ffeafbdf0"
+   },
+   "slug": "jet-privado-secreto-37581"
+  },
+  {
+   "id": "yt:H88q4svV6b8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=H88q4svV6b8",
+   "video_id": "H88q4svV6b8",
+   "author": "cryotalks",
+   "published_at": "2026-12-08T16:33:17Z",
+   "title_original": "GTA 6 Most Romantic Detail ❤️",
+   "popularity": 18328,
+   "thumbnail": "https://i.ytimg.com/vi/H88q4svV6b8/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Iniciales grabadas en un árbol de Ambrosia",
+   "resumen": "En Ambrosia se pueden grabar las iniciales de Jason y Lucia en un árbol, lo que da un gran aumento en su relación.",
+   "zona": "Ambrosia",
+   "como_conseguirlo": "Acercarse al árbol indicado en Ambrosia e interactuar con él para grabar las iniciales de Jason y Lucia.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=KG1ugI8ksYs",
+     "video_id": "KG1ugI8ksYs",
+     "author": "Rockstar World",
+     "popularity": 5011,
+     "published_at": "2026-12-03T16:52:53Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Según el video, en un árbol de Ambrosia se pueden grabar las iniciales de Jason y Lucia. Esto da un gran aumento en su relación.",
+   "pasos": [
+    "Acercarte al árbol indicado en Ambrosia.",
+    "Interactuar con el árbol para grabar las iniciales de Jason y Lucia."
+   ],
+   "region": "Ambrosia",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Iniciais gravadas em uma árvore de Ambrosia",
+    "resumen": "Em Ambrosia é possível gravar as iniciais de Jason e Lucia em uma árvore, o que dá um grande aumento no relacionamento deles.",
+    "detalle": "Segundo o vídeo, em uma árvore de Ambrosia é possível gravar as iniciais de Jason e Lucia. Isso dá um grande aumento no relacionamento deles.",
+    "pasos": [
+     "Aproximar-se da árvore indicada em Ambrosia.",
+     "Interagir com a árvore para gravar as iniciais de Jason e Lucia."
+    ],
+    "src": "c86fd859b9"
+   },
+   "en": {
+    "titulo": "Initials carved into a tree in Ambrosia",
+    "resumen": "In Ambrosia you can carve the initials of Jason and Lucia into a tree, which gives a big boost to their relationship.",
+    "detalle": "According to the video, in a tree in Ambrosia you can carve the initials of Jason and Lucia. This gives a big boost to their relationship.",
+    "pasos": [
+     "Approach the indicated tree in Ambrosia.",
+     "Interact with the tree to carve the initials of Jason and Lucia."
+    ],
+    "src": "c86fd859b9"
+   },
+   "slug": "iniciales-grabadas-en-un-arbol-de-ambrosia-5ae50"
+  },
+  {
+   "id": "yt:u8BoPZq8XaU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=u8BoPZq8XaU",
+   "video_id": "u8BoPZq8XaU",
+   "author": "The Easter Egg Hunter",
+   "published_at": "2026-12-08T16:00:32Z",
+   "title_original": "This Highway in GTA 6 Plays the GTA 3 Pager Music Easter Egg",
+   "popularity": 7977,
+   "thumbnail": "https://i.ytimg.com/vi/u8BoPZq8XaU/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Bandas sonoras del buscapersonas de GTA 3 en la autopista",
+   "resumen": "Las bandas rugosas de la autopista cerca de la salida a Millport reproducen el efecto de sonido del buscapersonas de GTA 3.",
+   "zona": "Interestatal 297, cerca de la salida a Millport",
+   "como_conseguirlo": "Manejar sobre las bandas sonoras (rumble strips) cerca de la salida a Millport en la Interestatal 297.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Manejar sobre las bandas sonoras (rumble strips) cerca de la salida a Millport en la Interestatal 297."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sons do pager de GTA 3 na rodovia",
+    "resumen": "As faixas sonoras da rodovia perto da saída para Millport reproduzem o efeito sonoro do pager de GTA 3.",
+    "detalle": "",
+    "pasos": [
+     "Dirigir sobre as faixas sonoras (rumble strips) perto da saída para Millport na Interestadual 297."
+    ],
+    "src": "de578a5d55"
+   },
+   "en": {
+    "titulo": "GTA 3 pager sounds on the highway",
+    "resumen": "The rumble strips on the highway near the Millport exit play the GTA 3 pager sound effect.",
+    "detalle": "",
+    "pasos": [
+     "Drive over the rumble strips near the Millport exit on Interstate 297."
+    ],
+    "src": "de578a5d55"
+   },
+   "slug": "bandas-sonoras-del-buscapersonas-de-gta-3-en-la-autopista-94eda"
+  },
+  {
+   "id": "yt:pcKR9mCC3j0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=pcKR9mCC3j0",
+   "video_id": "pcKR9mCC3j0",
+   "author": "Yankeeunit91",
+   "published_at": "2026-12-08T15:15:20Z",
+   "title_original": "GTA 6 Easter Egg : Geheimer JFK Bunker & Panzer freischalten - GTA VI Guide",
+   "popularity": 2168,
+   "thumbnail": "https://i.ytimg.com/vi/pcKR9mCC3j0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg del bunker JFK y tanque secreto",
+   "resumen": "Según la descripción, existe un easter egg del JFK con códigos de bunker que desbloquea un tanque secreto, y permitiría entrar sin estrellas a la base militar por una entrada lateral. Los códigos aparecen en el texto pero la publicación no muestra el procedimiento completo.",
+   "zona": "Bunker presidencial JFK y base militar",
+   "como_conseguirlo": "Ingresar los códigos del bunker (010317, 2975, 085355) en el bunker secreto del JFK para desbloquear el tanque; usar el vehículo blindado para entrar a la base por el acceso lateral sin estrellas.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según la descripción, existe un easter egg relacionado con JFK: al ingresar los códigos de los bunkers (010317, 2975 y 085355) se desbloquea un tanque secreto.\n\nLa descripción también indica que, con el vehículo blindado, se puede entrar a la base militar (Army Base) por la entrada lateral sin acumular estrellas, para robar tanques y cazas modernos.",
+   "pasos": [
+    "Ingresar los códigos del bunker (010317, 2975, 085355) en el bunker secreto del JFK para desbloquear el tanque",
+    "Usar el vehículo blindado para entrar a la base por el acceso lateral sin estrellas"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg do bunker do JFK e tanque secreto",
+    "resumen": "Segundo a descrição, existe um easter egg do JFK com códigos de bunker que desbloqueia um tanque secreto, e permitiria entrar sem estrelas na base militar por uma entrada lateral. Os códigos aparecem no texto, mas a publicação não mostra o procedimento completo.",
+    "detalle": "Segundo a descrição, existe um easter egg relacionado ao JFK: ao inserir os códigos dos bunkers (010317, 2975 e 085355) desbloqueia-se um tanque secreto.\n\nA descrição também indica que, com o veículo blindado, é possível entrar na base militar (Army Base) pela entrada lateral sem acumular estrelas, para roubar tanques e caças modernos.",
+    "pasos": [
+     "Inserir os códigos do bunker (010317, 2975, 085355) no bunker secreto do JFK para desbloquear o tanque",
+     "Usar o veículo blindado para entrar na base pelo acesso lateral sem estrelas"
+    ],
+    "src": "b8ec99f2cc"
+   },
+   "en": {
+    "titulo": "JFK Bunker Easter Egg and Secret Tank",
+    "resumen": "According to the description, there is a JFK easter egg with bunker codes that unlocks a secret tank, and it would allow entering the military base without stars through a side entrance. The codes appear in the text but the post does not show the full procedure.",
+    "detalle": "According to the description, there is an easter egg related to JFK: entering the bunker codes (010317, 2975 and 085355) unlocks a secret tank.\n\nThe description also states that, with the armored vehicle, you can enter the military base (Army Base) through the side entrance without accumulating stars, to steal modern tanks and fighter jets.",
+    "pasos": [
+     "Enter the bunker codes (010317, 2975, 085355) in the secret JFK bunker to unlock the tank",
+     "Use the armored vehicle to enter the base through the side access without stars"
+    ],
+    "src": "b8ec99f2cc"
+   },
+   "slug": "easter-egg-del-bunker-jfk-y-tanque-secreto-61446"
+  },
+  {
+   "id": "yt:gMRQrWZUIcE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gMRQrWZUIcE",
+   "video_id": "gMRQrWZUIcE",
+   "author": "WISMA",
+   "published_at": "2026-12-08T14:28:10Z",
+   "title_original": "¿Es INVENCIBLE este DEPORTIVO SECRETO de GTA 6?",
+   "popularity": 6948,
+   "thumbnail": "https://i.ytimg.com/vi/gMRQrWZUIcE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Deportivo secreto: ¿es invencible?",
+   "resumen": "Hay un deportivo secreto que el video evalúa para ver si es muy resistente. La publicación no explica cómo conseguirlo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Esportivo secreto: é invencível?",
+    "resumen": "Há um esportivo secreto que o vídeo avalia para ver se é muito resistente. A publicação não explica como consegui-lo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30d28fdfeb"
+   },
+   "en": {
+    "titulo": "Secret sports car: is it invincible?",
+    "resumen": "There is a secret sports car that the video evaluates to see if it is very durable. The post does not explain how to get it.",
+    "detalle": "",
+    "pasos": [],
+    "src": "30d28fdfeb"
+   },
+   "slug": "deportivo-secreto-es-invencible-0e767"
+  },
+  {
+   "id": "yt:Nl4MZxB6i1U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Nl4MZxB6i1U",
+   "video_id": "Nl4MZxB6i1U",
+   "author": "Millzaa",
+   "published_at": "2026-12-08T14:00:32Z",
+   "title_original": "Get GTA 6's RAREST Cars & 2 FULLY BULLETPROOF Vehicles EARLY With This SECRET Trick",
+   "popularity": 29857,
+   "thumbnail": "https://i.ytimg.com/vi/Nl4MZxB6i1U/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Autos raros antes con truco del clonador de llaves",
+   "resumen": "Truco para saltear la mecánica del clonador de llaves y conseguir autos de late game desde el Capítulo 2, incluidos dos autos blindados con llantas antibalas, uno con nitro.",
+   "zona": "",
+   "como_conseguirlo": "Usar el truco mostrado en el video para evitar el clonador de llaves; el texto no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, se puede saltear la mecánica del clonador de llaves para conseguir autos de late game desde el Capítulo 2.\n\nEntre los autos mencionados hay dos totalmente blindados, con llantas antibalas, y uno de ellos tiene nitro, lo que lo hace útil como auto de escape para robos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carros raros antes com truque do clonador de chaves",
+    "resumen": "Truque para pular a mecânica do clonador de chaves e conseguir carros de late game desde o Capítulo 2, incluindo dois carros totalmente blindados com pneus à prova de balas, um deles com nitro.",
+    "detalle": "Segundo o vídeo, é possível pular a mecânica do clonador de chaves e conseguir carros de late game desde o Capítulo 2.\n\nEntre os carros mencionados há dois totalmente blindados, com pneus à prova de balas, e um deles tem nitro, o que o torna útil como carro de fuga para roubos.",
+    "pasos": [],
+    "src": "23e4f99797"
+   },
+   "en": {
+    "titulo": "Rare cars early with the key cloner trick",
+    "resumen": "A trick to skip the key cloner mechanic and get late-game cars from Chapter 2, including two fully armored cars with bulletproof tires, one with nitro.",
+    "detalle": "According to the video, you can skip the key cloner mechanic to get late-game cars from Chapter 2.\n\nAmong the cars mentioned, there are two fully armored ones with bulletproof tires, and one of them has nitro, which makes it useful as a getaway car for heists.",
+    "pasos": [],
+    "src": "23e4f99797"
+   },
+   "slug": "autos-raros-antes-con-truco-del-clonador-de-llaves-3db64"
+  },
+  {
+   "id": "yt:R_UXdRhDJSo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=R_UXdRhDJSo",
+   "video_id": "R_UXdRhDJSo",
+   "author": "SlurpTech",
+   "published_at": "2026-12-08T14:00:02Z",
+   "title_original": "How to Find The TMNT Easter Egg in GTA 6",
+   "popularity": 25223,
+   "thumbnail": "https://i.ytimg.com/vi/R_UXdRhDJSo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de las Tortugas Ninja",
+   "resumen": "A las 19 hs, en el puente cerca de Millport, hay un caño con agua y, al lado, una caja de pizza con cuatro tortugas y una rata que huye al acercarte. El video también menciona una curiosidad y dos cartas coleccionables cercanas.",
+   "zona": "Puente cerca de Millport",
+   "como_conseguirlo": "Esperar a las 19 hs, bajar por el acantilado del puente cerca de Millport, encontrar el caño con agua y acercarse a la caja de pizza. Escanear la baba de la pared para una curiosidad y buscar cartas coleccionables subiendo las escaleras y al norte de la estación de servicio del Diner.",
+   "spoiler": false,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=xe3eTC4QVN8",
+     "video_id": "xe3eTC4QVN8",
+     "author": "Raf",
+     "popularity": 20839,
+     "published_at": "2026-11-27T16:00:18Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZzWfHzl4nVk",
+     "video_id": "ZzWfHzl4nVk",
+     "author": "GameSnooK",
+     "popularity": 8749,
+     "published_at": "2026-12-05T00:45:14Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Jz_7fmQLroA",
+     "video_id": "Jz_7fmQLroA",
+     "author": "Full GTA Bro",
+     "popularity": 2590,
+     "published_at": "2026-12-05T17:17:26Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=56kjqAQfoX8",
+     "video_id": "56kjqAQfoX8",
+     "author": "GTA 6 Radar",
+     "popularity": 2258,
+     "published_at": "2026-11-28T02:02:12Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "En el puente cerca de Millport hay un easter egg de las Tortugas Ninja que aparece a las 19 hs. Al bajar por el acantilado del puente encontrás un caño con agua y, al lado, una caja de pizza con cuatro tortugas y una rata. La rata huye al acercarte.\n\nEn la misma zona hay otros objetivos: podés escanear la baba de la pared para completar una curiosidad, y encontrar dos cartas coleccionables, una subiendo las escaleras y otra al norte de la estación de servicio del Diner.",
+   "pasos": [
+    "Esperar a las 19 hs.",
+    "Bajar por el acantilado del puente cerca de Millport y encontrar el caño con agua.",
+    "Acercarte a la caja de pizza con las cuatro tortugas y la rata.",
+    "Escanear la baba de la pared para completar una curiosidad.",
+    "Buscar una carta coleccionable subiendo las escaleras.",
+    "Buscar otra carta coleccionable al norte de la estación de servicio del Diner."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg das Tartarugas Ninja",
+    "resumen": "Às 19h, na ponte perto de Millport, há um cano com água e, ao lado, uma caixa de pizza com quatro tartarugas e um rato que foge quando você se aproxima. O vídeo também menciona uma curiosidade e duas cartas colecionáveis próximas.",
+    "detalle": "Na ponte perto de Millport há um easter egg das Tartarugas Ninja que aparece às 19h. Ao descer pelo penhasco da ponte, você encontra um cano com água e, ao lado, uma caixa de pizza com quatro tartarugas e um rato. O rato foge quando você se aproxima.\n\nNa mesma área há outros objetivos: você pode escanear a gosma da parede para completar uma curiosidade, e encontrar duas cartas colecionáveis, uma subindo as escadas e outra ao norte do posto de gasolina do Diner.",
+    "pasos": [
+     "Esperar até as 19h.",
+     "Descer pelo penhasco da ponte perto de Millport e encontrar o cano com água.",
+     "Aproximar-se da caixa de pizza com as quatro tartarugas e o rato.",
+     "Escanear a gosma da parede para completar uma curiosidade.",
+     "Procurar uma carta colecionável subindo as escadas.",
+     "Procurar outra carta colecionável ao norte do posto de gasolina do Diner."
+    ],
+    "src": "c7af02643e"
+   },
+   "en": {
+    "titulo": "Teenage Mutant Ninja Turtles easter egg",
+    "resumen": "At 7 PM, on the bridge near Millport, there is a drainpipe with water and, next to it, a pizza box with four turtles and a rat that runs away when you get close. The video also mentions a quirk and two nearby collectible cards.",
+    "detalle": "On the bridge near Millport there is a Teenage Mutant Ninja Turtles easter egg that appears at 7 PM. When you head down the cliff under the bridge, you'll find a drainpipe with water and, next to it, a pizza box with four turtles and a rat. The rat runs away when you get close.\n\nIn the same area there are other objectives: you can scan the slime on the wall to complete a quirk, and find two collectible cards, one going up the stairs and another north of the Diner's gas station.",
+    "pasos": [
+     "Wait until 7 PM.",
+     "Go down the cliff under the bridge near Millport and find the drainpipe with water.",
+     "Approach the pizza box with the four turtles and the rat.",
+     "Scan the slime on the wall to complete a quirk.",
+     "Look for a collectible card going up the stairs.",
+     "Look for another collectible card north of the Diner's gas station."
+    ],
+    "src": "c7af02643e"
+   },
+   "slug": "easter-egg-de-las-tortugas-ninja-cc6c4"
+  },
+  {
+   "id": "yt:6gWoxKeJdDY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6gWoxKeJdDY",
+   "video_id": "6gWoxKeJdDY",
+   "author": "Rele Productions",
+   "published_at": "2026-12-08T12:58:16Z",
+   "title_original": "GTA 6 Best Cars and Where to Find Them (Bulletproof) #gta6 #gta #gtarobbery",
+   "popularity": 3503,
+   "thumbnail": "https://i.ytimg.com/vi/6gWoxKeJdDY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cinco vehículos legendarios y dónde encontrarlos",
+   "resumen": "Guía con cinco vehículos legendarios: un Hellcat blindado en el garaje de los motoqueros de Ambrosia, un supercar con llantas antibalas en una mansión al sur de Vice City, una pickup en el garaje de Marina County, una moto colgada de un árbol cerca del lago Leonida y una van Vapid Shifter en Little Cuba.",
+   "zona": "Ambrosia; Vice City; Marina County; Lago Leonida; Little Cuba",
+   "como_conseguirlo": "Ambrosia: eliminar a la banda de motoqueros del garaje y abrir la caja fuerte (hay $10,000 y una escopeta legendaria). Marina County: en el garaje, agregar un snorkel para atravesar agua profunda. Lago Leonida: disparar a las cadenas del árbol para bajar la moto. Little Cuba: la van Vapid Shifter.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La guía reúne cinco vehículos legendarios: un Hellcat blindado en el garaje de los motoqueros de Ambrosia, un supercar con llantas antibalas en una mansión al sur de Vice City, una pickup en el garaje de Marina County, una moto colgada de un árbol cerca del lago Leonida y una van Vapid Shifter en Little Cuba.\n\nEn Ambrosia, al eliminar a la banda, se puede abrir una caja fuerte con $10,000 y una escopeta legendaria. La van, según la descripción, tiene espacio para 10 bolsas de botín y es la más rápida del juego.",
+   "pasos": [
+    "Ambrosia: eliminar a la banda de motoqueros del garaje y abrir la caja fuerte",
+    "Marina County: en el garaje, agregar un snorkel para atravesar agua profunda",
+    "Lago Leonida: disparar a las cadenas del árbol para bajar la moto",
+    "Little Cuba: buscar la van Vapid Shifter"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco veículos lendários e onde encontrá-los",
+    "resumen": "Guia com cinco veículos lendários: um Hellcat blindado na garagem dos motoqueiros de Ambrosia, um supercarro com rodas à prova de balas em uma mansão ao sul de Vice City, uma pickup na garagem de Marina County, uma moto pendurada em uma árvore perto do lago Leonida e uma van Vapid Shifter em Little Cuba.",
+    "detalle": "O guia reúne cinco veículos lendários: um Hellcat blindado na garagem dos motoqueiros de Ambrosia, um supercarro com rodas à prova de balas em uma mansão ao sul de Vice City, uma pickup na garagem de Marina County, uma moto pendurada em uma árvore perto do lago Leonida e uma van Vapid Shifter em Little Cuba.\n\nEm Ambrosia, ao eliminar a gangue, é possível abrir um cofre com $10.000 e uma espingarda lendária. A van, segundo a descrição, tem espaço para 10 sacolas de butim e é a mais rápida do jogo.",
+    "pasos": [
+     "Ambrosia: eliminar a gangue de motoqueiros da garagem e abrir o cofre",
+     "Marina County: na garagem, adicionar um snorkel para atravessar água funda",
+     "Lago Leonida: atirar nas correntes da árvore para derrubar a moto",
+     "Little Cuba: procurar a van Vapid Shifter"
+    ],
+    "src": "476de1501c"
+   },
+   "en": {
+    "titulo": "Five Legendary Vehicles and Where to Find Them",
+    "resumen": "A guide to five legendary vehicles: an armored Hellcat in the Ambrosia biker garage, a supercar with bulletproof tires in a mansion south of Vice City, a pickup in the Marina County garage, a bike hanging from a tree near Leonida Lake, and a Vapid Shifter van in Little Cuba.",
+    "detalle": "The guide covers five legendary vehicles: an armored Hellcat in the Ambrosia biker garage, a supercar with bulletproof tires in a mansion south of Vice City, a pickup in the Marina County garage, a bike hanging from a tree near Leonida Lake, and a Vapid Shifter van in Little Cuba.\n\nIn Ambrosia, after eliminating the gang, you can open a safe containing $10,000 and a legendary shotgun. According to the description, the van has room for 10 loot bags and is the fastest in the game.",
+    "pasos": [
+     "Ambrosia: eliminate the biker gang in the garage and open the safe",
+     "Marina County: in the garage, add a snorkel to cross deep water",
+     "Leonida Lake: shoot the chains on the tree to lower the bike",
+     "Little Cuba: look for the Vapid Shifter van"
+    ],
+    "src": "476de1501c"
+   },
+   "slug": "cinco-vehiculos-legendarios-y-donde-encontrarlos-04b26"
+  },
   {
    "id": "yt:XbqPmHaZPow",
    "source": "youtube",
@@ -38,6 +724,132 @@
     "src": "585c4d375e"
    },
    "slug": "los-5-vehiculos-blindados-de-gta-6-9e79e"
+  },
+  {
+   "id": "yt:X7Dh7LY-Vc0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=X7Dh7LY-Vc0",
+   "video_id": "X7Dh7LY-Vc0",
+   "author": "Schlayer",
+   "published_at": "2026-12-08T09:13:39Z",
+   "title_original": "Every Player MISSED this EASTER EGG with the BEST Rewards in GTA 6!",
+   "popularity": 46314,
+   "thumbnail": "https://i.ytimg.com/vi/X7Dh7LY-Vc0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Evento secreto con bebidas y peleas en Leonida",
+   "resumen": "Un easter egg en Leonida que se activa tomando bebidas y peleando con NPCs, con una secuencia de animación especial. La publicación no detalla los pasos exactos.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Tomar bebidas y pelear con NPCs específicos; el texto no detalla los pasos exactos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Evento secreto com bebidas e brigas em Leonida",
+    "resumen": "Um easter egg em Leonida que é ativado tomando bebidas e brigando com NPCs, com uma sequência de animação especial. A publicação não detalha os passos exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c8627548f0"
+   },
+   "en": {
+    "titulo": "Secret event with drinks and fights in Leonida",
+    "resumen": "An easter egg in Leonida that is triggered by drinking and fighting with NPCs, with a special animation sequence. The post does not detail the exact steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c8627548f0"
+   },
+   "slug": "evento-secreto-con-bebidas-y-peleas-en-leonida-17978"
+  },
+  {
+   "id": "yt:sFlPiJihqlY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sFlPiJihqlY",
+   "video_id": "sFlPiJihqlY",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-08T06:28:25Z",
+   "title_original": "GTA 6 SECRET SINGING MUSICAL ROAD EASTER EGG! (GTA 6 Easter Eggs & Secrets)",
+   "popularity": 4884,
+   "thumbnail": "https://i.ytimg.com/vi/sFlPiJihqlY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Carretera musical en Leonida",
+   "resumen": "Una carretera en Leonida que canta una canción cuando se la recorre a la velocidad correcta. El texto no indica la velocidad exacta ni la canción.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Manejar sobre la carretera a la velocidad adecuada; la publicación no detalla la ubicación exacta ni la velocidad.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una carretera en Leonida que canta una canción si se la recorre a la velocidad correcta. Según la descripción, la mayoría de los jugadores pasa de largo sin notarla.\n\nEl texto no indica la ubicación exacta, la velocidad necesaria ni cuál es la canción.",
+   "pasos": [
+    "Manejar sobre la carretera a la velocidad adecuada para que empiece a cantar"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Estrada musical em Leonida",
+    "resumen": "Uma estrada em Leonida que canta uma música quando é percorrida na velocidade certa. O texto não informa a velocidade exata nem a música.",
+    "detalle": "É uma estrada em Leonida que canta uma música se for percorrida na velocidade certa. Segundo a descrição, a maioria dos jogadores passa por ela sem perceber.\n\nO texto não informa a localização exata, a velocidade necessária nem qual é a música.",
+    "pasos": [
+     "Dirigir pela estrada na velocidade adequada para que ela comece a cantar"
+    ],
+    "src": "5343353672"
+   },
+   "en": {
+    "titulo": "Musical Road in Leonida",
+    "resumen": "A road in Leonida that sings a song when driven at the right speed. The text does not specify the exact speed or the song.",
+    "detalle": "It is a road in Leonida that sings a song if driven at the right speed. According to the description, most players drive past it without noticing.\n\nThe text does not specify the exact location, the required speed, or which song it is.",
+    "pasos": [
+     "Drive along the road at the right speed for it to start singing"
+    ],
+    "src": "5343353672"
+   },
+   "slug": "carretera-musical-en-leonida-894d3"
+  },
+  {
+   "id": "yt:vmmF9CDp51I",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vmmF9CDp51I",
+   "video_id": "vmmF9CDp51I",
+   "author": "Mediant",
+   "published_at": "2026-12-08T06:00:34Z",
+   "title_original": "2 редкие тачки без трекера в GTA 6 — забирай 🚗",
+   "popularity": 19414,
+   "thumbnail": "https://i.ytimg.com/vi/vmmF9CDp51I/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dos autos raros sin rastreador en Ambrosia y Vice Beach",
+   "resumen": "En Ambrosia, en una casa con bandera estadounidense, hay un Muscle car pintado como Manatis y una tarjeta de futbolista firmada. En Vice Beach, un contenedor amarillo Scrap se abre con un cortador y contiene un Benefactor turquesa con nitro, ambos sin alarma ni rastreador.",
+   "zona": "Ambrosia; Vice Beach",
+   "como_conseguirlo": "Ambrosia: abrir en silencio el garaje de la casa con bandera estadounidense para el muscle car. Vice Beach: abrir el contenedor amarillo Scrap con un cortador para obtener el Benefactor.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Ambrosia, en una casa con bandera estadounidense, hay un muscle car pintado como Manatis. En la misma casa, sobre una estantería, hay una tarjeta de futbolista con autógrafo.\n\nEn Vice Beach, un contenedor amarillo Scrap se abre con un cortador y contiene un Benefactor turquesa con nitro. Ambos autos están sin alarma ni rastreador.",
+   "pasos": [
+    "Ambrosia: abrir en silencio el garaje de la casa con bandera estadounidense para obtener el muscle car.",
+    "Vice Beach: abrir con un cortador el contenedor amarillo Scrap para obtener el Benefactor turquesa con nitro."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Dois carros raros sem rastreador em Ambrosia e Vice Beach",
+    "resumen": "Em Ambrosia, em uma casa com bandeira americana, há um muscle car pintado como Manatis e um cartão de jogador de futebol autografado. Em Vice Beach, um contêiner amarelo Scrap é aberto com um cortador e contém um Benefactor turquesa com nitro, ambos sem alarme nem rastreador.",
+    "detalle": "Em Ambrosia, em uma casa com bandeira americana, há um muscle car pintado como Manatis. Na mesma casa, em uma estante, há um cartão de jogador de futebol com autógrafo.\n\nEm Vice Beach, um contêiner amarelo Scrap é aberto com um cortador e contém um Benefactor turquesa com nitro. Os dois carros estão sem alarme nem rastreador.",
+    "pasos": [
+     "Ambrosia: abrir em silêncio a garagem da casa com bandeira americana para obter o muscle car.",
+     "Vice Beach: abrir com um cortador o contêiner amarelo Scrap para obter o Benefactor turquesa com nitro."
+    ],
+    "src": "81acab7083"
+   },
+   "en": {
+    "titulo": "Two rare cars without a tracker in Ambrosia and Vice Beach",
+    "resumen": "In Ambrosia, in a house with an American flag, there is a Muscle car painted as Manatis and a signed football card. In Vice Beach, a yellow Scrap container is opened with a cutter and contains a turquoise Benefactor with nitro, both without an alarm or tracker.",
+    "detalle": "In Ambrosia, in a house with an American flag, there is a muscle car painted as Manatis. In the same house, on a shelf, there is a signed football card.\n\nIn Vice Beach, a yellow Scrap container is opened with a cutter and contains a turquoise Benefactor with nitro. Both cars have no alarm or tracker.",
+    "pasos": [
+     "Ambrosia: quietly open the garage of the house with an American flag to get the muscle car.",
+     "Vice Beach: open the yellow Scrap container with a cutter to get the turquoise Benefactor with nitro."
+    ],
+    "src": "81acab7083"
+   },
+   "slug": "dos-autos-raros-sin-rastreador-en-ambrosia-y-vice-beach-971a0"
   },
   {
    "id": "yt:RIWT_RcgegQ",
@@ -160,7 +972,8 @@
     ],
     "src": "28e0a9275a"
    },
-   "slug": "fusil-silenciado-legendario-gratis-en-el-sunrise-motel-efe0d"
+   "slug": "fusil-silenciado-legendario-gratis-en-el-sunrise-motel-efe0d",
+   "macro": "Vice City"
   },
   {
    "id": "yt:VrMtzdPspjQ",
@@ -469,6 +1282,14 @@
    "spoiler": false,
    "confianza": "alta",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=1osFTIqIXaM",
+     "video_id": "1osFTIqIXaM",
+     "author": "Xeon Adventures",
+     "popularity": 8078,
+     "published_at": "2026-12-08T10:11:33Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=EiSOpX3On5U",
@@ -7084,52 +7905,6 @@
    "slug": "mision-secreta-de-saw-d069a"
   },
   {
-   "id": "yt:KG1ugI8ksYs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=KG1ugI8ksYs",
-   "video_id": "KG1ugI8ksYs",
-   "author": "Rockstar World",
-   "published_at": "2026-12-03T16:52:53Z",
-   "title_original": "GTA 6's secret love tree almost nobody knows about #gta6 #gtavi #gaming #games",
-   "popularity": 5011,
-   "thumbnail": "https://i.ytimg.com/vi/KG1ugI8ksYs/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Árbol del amor en Ambrosia",
-   "resumen": "En Ambrosia hay un árbol donde Jason y Lucia pueden tallar sus nombres, lo que mejora la relación entre ambos.",
-   "zona": "Ambrosia",
-   "como_conseguirlo": "Acercarse al árbol de Ambrosia y tallar los nombres de Jason y Lucia.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En Ambrosia hay un árbol donde Jason y Lucia pueden tallar sus nombres, y eso mejora la relación entre ambos.",
-   "pasos": [
-    "Acercarse al árbol de Ambrosia.",
-    "Tallar los nombres de Jason y Lucia."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Árvore do amor em Ambrosia",
-    "resumen": "Em Ambrosia há uma árvore onde Jason e Lucia podem entalhar seus nomes, o que melhora o relacionamento entre os dois.",
-    "detalle": "Em Ambrosia há uma árvore onde Jason e Lucia podem entalhar seus nomes, e isso melhora o relacionamento entre os dois.",
-    "pasos": [
-     "Ir até a árvore de Ambrosia.",
-     "Entalhar os nomes de Jason e Lucia."
-    ],
-    "src": "0c026ef9d0"
-   },
-   "en": {
-    "titulo": "Love tree in Ambrosia",
-    "resumen": "In Ambrosia there is a tree where Jason and Lucia can carve their names, which improves their relationship.",
-    "detalle": "In Ambrosia there is a tree where Jason and Lucia can carve their names, and doing so improves their relationship.",
-    "pasos": [
-     "Approach the tree in Ambrosia.",
-     "Carve the names of Jason and Lucia."
-    ],
-    "src": "0c026ef9d0"
-   },
-   "slug": "arbol-del-amor-en-ambrosia-c3db2"
-  },
-  {
    "id": "yt:UJPtvLzc-3E",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=UJPtvLzc-3E",
@@ -9669,7 +10444,7 @@
     "src": "fca34fa494"
    },
    "slug": "fusil-cucaracha-extremista-en-vicedale-f7157",
-   "macro": ""
+   "macro": "Vice City"
   },
   {
    "id": "yt:EtNdzSVdmv4",
@@ -14044,75 +14819,6 @@
    "slug": "diez-motos-secretas-para-robar-6f95e"
   },
   {
-   "id": "yt:xe3eTC4QVN8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=xe3eTC4QVN8",
-   "video_id": "xe3eTC4QVN8",
-   "author": "Raf",
-   "published_at": "2026-11-27T16:00:18Z",
-   "title_original": "GTA 6 Hid a Ninja Turtles Easter Egg in This Canal 🐢#gta6  #gta  #ninjaturtles  #easteregg #shorts",
-   "popularity": 20839,
-   "thumbnail": "https://i.ytimg.com/vi/xe3eTC4QVN8/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de las Tortugas Ninja en un canal",
-   "resumen": "Un short muestra un easter egg de las Tortugas Ninja en un canal, con ooze verde, cajas de pizza y tortugas. Hay que volver de noche.",
-   "zona": "Canal (no especificado)",
-   "como_conseguirlo": "Visitar el canal de noche.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ZzWfHzl4nVk",
-     "video_id": "ZzWfHzl4nVk",
-     "author": "GameSnooK",
-     "popularity": 8749,
-     "published_at": "2026-12-05T00:45:14Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=Jz_7fmQLroA",
-     "video_id": "Jz_7fmQLroA",
-     "author": "Full GTA Bro",
-     "popularity": 2590,
-     "published_at": "2026-12-05T17:17:26Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=56kjqAQfoX8",
-     "video_id": "56kjqAQfoX8",
-     "author": "GTA 6 Radar",
-     "popularity": 2258,
-     "published_at": "2026-11-28T02:02:12Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Un short muestra un easter egg de las Tortugas Ninja en un canal, con ooze verde, cajas de pizza y tortugas. Según la descripción, hay que volver de noche para verlo. El canal no está identificado con más precisión en los datos.",
-   "pasos": [
-    "Visitar el canal de noche."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg das Tartarugas Ninja em um canal",
-    "resumen": "Um short mostra um easter egg das Tartarugas Ninja em um canal, com gosma verde, caixas de pizza e tartarugas. É preciso voltar à noite.",
-    "detalle": "Um short mostra um easter egg das Tartarugas Ninja em um canal, com gosma verde, caixas de pizza e tartarugas. Segundo a descrição, é preciso voltar à noite para vê-lo. O canal não está identificado com mais precisão nos dados.",
-    "pasos": [
-     "Visitar o canal à noite."
-    ],
-    "src": "0c17cdf7e3"
-   },
-   "en": {
-    "titulo": "Teenage Mutant Ninja Turtles easter egg in a canal",
-    "resumen": "A short shows a Teenage Mutant Ninja Turtles easter egg in a canal, with green ooze, pizza boxes and turtles. You need to come back at night.",
-    "detalle": "A short shows a Teenage Mutant Ninja Turtles easter egg in a canal, with green ooze, pizza boxes and turtles. According to the description, you need to come back at night to see it. The canal is not identified more precisely in the data.",
-    "pasos": [
-     "Visit the canal at night."
-    ],
-    "src": "0c17cdf7e3"
-   },
-   "slug": "easter-egg-de-las-tortugas-ninja-en-un-canal-fbca4"
-  },
-  {
    "id": "yt:O9iNZT3DrWM",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=O9iNZT3DrWM",
@@ -14148,61 +14854,6 @@
     "src": "361cc23b0c"
    },
    "slug": "como-conseguir-el-ferrari-sf90-de-carrera-e304e"
-  },
-  {
-   "id": "yt:7vJqftMQDZ8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=7vJqftMQDZ8",
-   "video_id": "7vJqftMQDZ8",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-11-27T14:00:20Z",
-   "title_original": "How to Unlock the Hidden Military Bunker in GTA 6 (Free Tank + Legendary Weapons)",
-   "popularity": 33857,
-   "thumbnail": "https://i.ytimg.com/vi/7vJqftMQDZ8/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Búnker militar oculto con tanque gratis",
-   "resumen": "Guía de un búnker presidencial oculto que requiere completar varios pasos antes de entrar al búnker final. Según el video, dentro hay un tanque gratis y armas legendarias.",
-   "zona": "Búnker presidencial (no especificado)",
-   "como_conseguirlo": "Completar los pasos 1, 2 y 3 indicados en el video, encontrar el búnker final y entrar. Los pasos detallados están en los timestamps.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Bunker militar oculto com tanque grátis",
-    "resumen": "Guia de um bunker presidencial oculto que exige completar vários passos antes de entrar no bunker final. Segundo o vídeo, lá dentro há um tanque grátis e armas lendárias.",
-    "detalle": "",
-    "pasos": [],
-    "src": "64d675ee36"
-   },
-   "en": {
-    "titulo": "Hidden military bunker with free tank",
-    "resumen": "A guide to a hidden presidential bunker that requires completing several steps before entering the final bunker. According to the video, inside there is a free tank and legendary weapons.",
-    "detalle": "",
-    "pasos": [],
-    "src": "64d675ee36"
-   },
-   "slug": "bunker-militar-oculto-con-tanque-gratis-17b8c",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=R1ExQjVjUJQ",
-     "video_id": "R1ExQjVjUJQ",
-     "author": "Putther",
-     "popularity": 26323,
-     "published_at": "2026-11-28T17:14:28Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=jXLfzbNjIaQ",
-     "video_id": "jXLfzbNjIaQ",
-     "author": "Ten'O'Clock",
-     "popularity": 5838,
-     "published_at": "2026-11-29T09:19:26Z"
-    }
-   ]
   },
   {
    "id": "yt:dFStBhWRHBA",
