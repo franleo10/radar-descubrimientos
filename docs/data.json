@@ -1,7 +1,709 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-10T10:24:54Z",
+ "updated_at": "2026-12-11T05:54:03Z",
  "entries": [
+  {
+   "id": "yt:gaEgWTznRp4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gaEgWTznRp4",
+   "video_id": "gaEgWTznRp4",
+   "author": "dimfected",
+   "published_at": "2026-12-10T23:00:23Z",
+   "title_original": "GTA 6 Has 2 Hidden Combat Shortcuts You Should Know About! #gta6 #gaming",
+   "popularity": 39358,
+   "thumbnail": "https://i.ytimg.com/vi/gaEgWTznRp4/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Dos atajos de combate poco conocidos",
+   "resumen": "Con L2 apuntando, Triángulo cambia de arma rápido y R1 lanza el último explosivo equipado sin abrir la rueda de armas. El video lo muestra en PS5.",
+   "zona": "",
+   "como_conseguirlo": "Mantener L2 para apuntar, presionar Triángulo para cambiar de arma, o mantener R1 para lanzar el último explosivo equipado (granada o cóctel molotov).",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Son dos atajos de combate poco conocidos, mostrados en PS5. Permiten cambiar de arma y lanzar explosivos sin abrir la rueda de armas, lo que hace el combate más fluido.",
+   "pasos": [
+    "Mantener L2 para apuntar.",
+    "Presionar Triángulo para cambiar de arma rápido mientras apuntás.",
+    "Mantener R1 para lanzar el último explosivo equipado (granada o cóctel molotov)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Dois atalhos de combate pouco conhecidos",
+    "resumen": "Com L2 mirando, Triângulo troca de arma rapidamente e R1 arremessa o último explosivo equipado sem abrir a roda de armas. O vídeo mostra isso no PS5.",
+    "detalle": "São dois atalhos de combate pouco conhecidos, mostrados no PS5. Eles permitem trocar de arma e arremessar explosivos sem abrir a roda de armas, o que deixa o combate mais fluido.",
+    "pasos": [
+     "Segurar L2 para mirar.",
+     "Pressionar Triângulo para trocar de arma rapidamente enquanto mira.",
+     "Segurar R1 para arremessar o último explosivo equipado (granada ou coquetel molotov)."
+    ],
+    "src": "373b205ba6"
+   },
+   "en": {
+    "titulo": "Two Little-Known Combat Shortcuts",
+    "resumen": "While aiming with L2, Triangle quickly switches weapons and R1 throws the last equipped explosive without opening the weapon wheel. The video shows it on PS5.",
+    "detalle": "These are two little-known combat shortcuts, shown on PS5. They allow you to switch weapons and throw explosives without opening the weapon wheel, making combat smoother.",
+    "pasos": [
+     "Hold L2 to aim.",
+     "Press Triangle to quickly switch weapons while aiming.",
+     "Hold R1 to throw the last equipped explosive (grenade or Molotov cocktail)."
+    ],
+    "src": "373b205ba6"
+   },
+   "slug": "dos-atajos-de-combate-poco-conocidos-86aa1"
+  },
+  {
+   "id": "yt:va6UREd1WWA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=va6UREd1WWA",
+   "video_id": "va6UREd1WWA",
+   "author": "GTA Series Videos",
+   "published_at": "2026-12-10T21:34:33Z",
+   "title_original": "GTA 6 Easter Egg - The Shadow Creature in the Lighthouse [Tenebrae Lux \"Break the Fourth Wall\"]",
+   "popularity": 7800,
+   "thumbnail": "https://i.ytimg.com/vi/va6UREd1WWA/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Criatura de sombra en el faro de Leonida Bay",
+   "resumen": "En Tenebrae Lux, el juego de consola dentro de GTA 6, el faro de Leonida Bay esconde una escena secreta que desbloquea el desafío \"Break the Fourth Wall\". Solo se activa de noche con lluvia.",
+   "zona": "Faro de Leonida Bay, Leonida",
+   "como_conseguirlo": "Terminar Tenebrae Lux y ver los créditos hasta el final. Entre las 0:00 y las 4:00, con lluvia, subir la escalera del faro hasta arriba para desbloquear el desafío. Después bajar y alejarse de la torre para ver la criatura encerrada.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En Tenebrae Lux, el juego de consola dentro de GTA 6, el faro de Leonida Bay esconde una escena secreta de criatura de sombra. Según la descripción, la escena solo se activa de noche y con lluvia, y al completarla se desbloquea el desafío \"Break the Fourth Wall\".\n\nLa criatura queda encerrada dentro de la torre y se ve al alejarse después de bajar.",
+   "pasos": [
+    "Terminar Tenebrae Lux y ver los créditos hasta el final (cuenta cualquiera de los dos finales).",
+    "Entre las 0:00 y las 4:00, ir al faro de Leonida Bay con lluvia (no funciona con clima soleado).",
+    "Subir la escalera del faro hasta arriba para desbloquear el desafío \"Break the Fourth Wall\".",
+    "Bajar y alejarse de la torre para ver la criatura de sombra encerrada."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Criatura de sombra no farol de Leonida Bay",
+    "resumen": "Em Tenebrae Lux, o jogo de console dentro do GTA 6, o farol de Leonida Bay esconde uma cena secreta que desbloqueia o desafio \"Break the Fourth Wall\". Só é ativada à noite com chuva.",
+    "detalle": "Em Tenebrae Lux, o jogo de console dentro do GTA 6, o farol de Leonida Bay esconde uma cena secreta de criatura de sombra. Segundo a descrição, a cena só é ativada à noite e com chuva, e ao completá-la desbloqueia o desafio \"Break the Fourth Wall\".\n\nA criatura fica presa dentro da torre e aparece ao se afastar depois de descer.",
+    "pasos": [
+     "Terminar Tenebrae Lux e assistir aos créditos até o fim (conta qualquer um dos dois finais).",
+     "Entre 0:00 e 4:00, ir ao farol de Leonida Bay com chuva (não funciona com clima ensolarado).",
+     "Subir a escada do farol até o topo para desbloquear o desafio \"Break the Fourth Wall\".",
+     "Descer e se afastar da torre para ver a criatura de sombra presa."
+    ],
+    "src": "a59b9b9eb1"
+   },
+   "en": {
+    "titulo": "Shadow Creature in the Leonida Bay Lighthouse",
+    "resumen": "In Tenebrae Lux, the console game within GTA 6, the Leonida Bay lighthouse hides a secret scene that unlocks the \"Break the Fourth Wall\" challenge. It only triggers at night in the rain.",
+    "detalle": "In Tenebrae Lux, the console game within GTA 6, the Leonida Bay lighthouse hides a secret shadow creature scene. According to the description, the scene only triggers at night and in the rain, and completing it unlocks the \"Break the Fourth Wall\" challenge.\n\nThe creature is trapped inside the tower and can be seen when you walk away after coming back down.",
+    "pasos": [
+     "Finish Tenebrae Lux and watch the credits all the way through (either of the two endings counts).",
+     "Between 0:00 and 4:00, go to the Leonida Bay lighthouse in the rain (it doesn't work in sunny weather).",
+     "Climb the lighthouse stairs all the way to the top to unlock the \"Break the Fourth Wall\" challenge.",
+     "Come back down and walk away from the tower to see the shadow creature trapped inside."
+    ],
+    "src": "a59b9b9eb1"
+   },
+   "slug": "criatura-de-sombra-en-el-faro-de-leonida-bay-66dff"
+  },
+  {
+   "id": "yt:K-FS_laCuAo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=K-FS_laCuAo",
+   "video_id": "K-FS_laCuAo",
+   "author": "Camodo Gaming",
+   "published_at": "2026-12-10T20:30:13Z",
+   "title_original": "I Found & Restored an Abandoned Corvette in GTA 6!",
+   "popularity": 116890,
+   "thumbnail": "https://i.ytimg.com/vi/K-FS_laCuAo/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Corvette abandonado encontrado y restaurado",
+   "resumen": "Un Corvette clásico oculto dentro de un contenedor de almacenamiento que se puede rescatar y llevar al taller de personalización para restaurarlo. El video muestra el proceso.",
+   "zona": "",
+   "como_conseguirlo": "Buscar autos abandonados escondidos, encontrar el Corvette dentro de un contenedor de almacenamiento, llevarlo al taller de personalización y restaurarlo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=uhIiOxWyxfk",
+     "video_id": "uhIiOxWyxfk",
+     "author": "HELLOO",
+     "popularity": 13479,
+     "published_at": "2026-12-06T19:25:07Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Un Corvette clásico oculto dentro de un contenedor de almacenamiento se puede rescatar y llevar al taller de personalización para restaurarlo. El video muestra el proceso completo, desde que se encuentra el auto hasta que queda convertido en un auto deportivo.",
+   "pasos": [
+    "Buscar autos abandonados escondidos en el mapa.",
+    "Encontrar el Corvette dentro de un contenedor de almacenamiento.",
+    "Llevarlo al taller de personalización.",
+    "Restaurarlo en el taller."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Corvette abandonado encontrado e restaurado",
+    "resumen": "Um Corvette clássico escondido dentro de um contêiner de armazenamento pode ser resgatado e levado à oficina de personalização para ser restaurado. O vídeo mostra o processo.",
+    "detalle": "Um Corvette clássico escondido dentro de um contêiner de armazenamento pode ser resgatado e levado à oficina de personalização para ser restaurado. O vídeo mostra o processo completo, desde encontrar o carro até ele ser transformado em um carro esportivo.",
+    "pasos": [
+     "Procurar carros abandonados escondidos no mapa.",
+     "Encontrar o Corvette dentro de um contêiner de armazenamento.",
+     "Levá-lo para a oficina de personalização.",
+     "Restaurá-lo na oficina."
+    ],
+    "src": "e3ffd756ad"
+   },
+   "en": {
+    "titulo": "Abandoned Corvette Found and Restored",
+    "resumen": "A hidden classic Corvette inside a storage container can be rescued and taken to the customization shop to be restored. The video shows the process.",
+    "detalle": "A classic Corvette hidden inside a storage container can be rescued and taken to the customization shop to be restored. The full video shows the process, from finding the car to turning it into a sports car.",
+    "pasos": [
+     "Look for abandoned cars hidden around the map.",
+     "Find the Corvette inside a storage container.",
+     "Take it to the customization shop.",
+     "Restore it at the shop."
+    ],
+    "src": "e3ffd756ad"
+   },
+   "slug": "corvette-abandonado-encontrado-y-restaurado-351a1"
+  },
+  {
+   "id": "yt:qkhDQQXr8JE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qkhDQQXr8JE",
+   "video_id": "qkhDQQXr8JE",
+   "author": "MrBossFTW",
+   "published_at": "2026-12-10T20:20:51Z",
+   "title_original": "Here's Why You SHOULD Actually Save The Ghost Girl In GTA 6! (SECRET Outcome)",
+   "popularity": 17260,
+   "thumbnail": "https://i.ytimg.com/vi/qkhDQQXr8JE/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cómo salvar a la chica fantasma",
+   "resumen": "Una chica fantasma puede acosar el vehículo hasta incendiarlo, pero según el video hay una forma secreta de salvarla que evita ese final.",
+   "zona": "",
+   "como_conseguirlo": "Encontrar a la chica fantasma y provocar el encuentro; el video explica el método para salvarla, pero el texto no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Una chica fantasma puede acosar el vehículo hasta incendiarlo. Según el video, existe una forma secreta de salvarla que evita ese final.\n\nEl texto no detalla cómo encontrarla ni cómo provocar el encuentro. Para los pasos habría que ver el video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como salvar a garota fantasma",
+    "resumen": "Uma garota fantasma pode perseguir o veículo até incendiá-lo, mas, segundo o vídeo, existe um jeito secreto de salvá-la que evita esse final.",
+    "detalle": "Uma garota fantasma pode perseguir o veículo até incendiá-lo. Segundo o vídeo, existe um jeito secreto de salvá-la que evita esse final.\n\nO texto não detalha como encontrá-la nem como provocar o encontro. Para os passos, seria preciso assistir ao vídeo.",
+    "pasos": [],
+    "src": "d83ef172df"
+   },
+   "en": {
+    "titulo": "How to Save the Ghost Girl",
+    "resumen": "A ghost girl can harass the vehicle until it catches fire, but according to the video there is a secret way to save her that avoids that ending.",
+    "detalle": "A ghost girl can harass the vehicle until it catches fire. According to the video, there is a secret way to save her that avoids that ending.\n\nThe text does not detail how to find her or how to trigger the encounter. You would need to watch the video for the steps.",
+    "pasos": [],
+    "src": "d83ef172df"
+   },
+   "slug": "como-salvar-a-la-chica-fantasma-d5f33"
+  },
+  {
+   "id": "yt:O1KfAhT8ZU0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=O1KfAhT8ZU0",
+   "video_id": "O1KfAhT8ZU0",
+   "author": "SXVXN",
+   "published_at": "2026-12-10T18:08:50Z",
+   "title_original": "Don't Miss This Hidden Secret in GTA 6!",
+   "popularity": 4763,
+   "thumbnail": "https://i.ytimg.com/vi/O1KfAhT8ZU0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de Mario en la papelera de Lawton",
+   "resumen": "En la papelera Lawton Core, en Lummox County, interactuar con una mesa específica activa un viaje psicodélico con un elemento oculto. El video no detalla qué mesa ni qué aparece.",
+   "zona": "Lawton Core Paper Mill, Lummox County",
+   "como_conseguirlo": "Viajar a la papelera Lawton Core en Lummox County e interactuar con la mesa específica indicada en el video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En la papelera Lawton Core Paper Mill, en Lummox County, interactuar con una mesa específica activa un viaje psicodélico que revela un elemento oculto.\n\nEl video no indica qué mesa es ni qué aparece.",
+   "pasos": [
+    "Viajar a la papelera Lawton Core Paper Mill en Lummox County.",
+    "Interactuar con la mesa específica que indica el video."
+   ],
+   "region": "Lummox County",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Easter egg do Mario na fábrica de papel da Lawton",
+    "resumen": "Na fábrica de papel Lawton Core, em Lummox County, interagir com uma mesa específica ativa uma viagem psicodélica com um elemento escondido. O vídeo não detalha qual mesa nem o que aparece.",
+    "detalle": "Na fábrica de papel Lawton Core Paper Mill, em Lummox County, interagir com uma mesa específica ativa uma viagem psicodélica que revela um elemento escondido.\n\nO vídeo não indica qual mesa é nem o que aparece.",
+    "pasos": [
+     "Viajar até a fábrica de papel Lawton Core Paper Mill em Lummox County.",
+     "Interagir com a mesa específica indicada no vídeo."
+    ],
+    "src": "c2eb33b3e9"
+   },
+   "en": {
+    "titulo": "Mario Easter Egg in the Lawton Paper Mill",
+    "resumen": "At the Lawton Core paper mill in Lummox County, interacting with a specific table triggers a psychedelic trip with a hidden element. The video doesn't say which table or what appears.",
+    "detalle": "At the Lawton Core Paper Mill in Lummox County, interacting with a specific table triggers a psychedelic trip that reveals a hidden element.\n\nThe video doesn't indicate which table it is or what appears.",
+    "pasos": [
+     "Travel to the Lawton Core Paper Mill in Lummox County.",
+     "Interact with the specific table indicated in the video."
+    ],
+    "src": "c2eb33b3e9"
+   },
+   "slug": "easter-egg-de-mario-en-la-papelera-de-lawton-c813a"
+  },
+  {
+   "id": "yt:Zuq_l1sspXM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Zuq_l1sspXM",
+   "video_id": "Zuq_l1sspXM",
+   "author": "SNIR",
+   "published_at": "2026-12-10T17:57:14Z",
+   "title_original": "GTA 6 : 25 Choses que Tu ne Savais PAS Possibles (Jouer au Foot, Monster Truck Perso...)",
+   "popularity": 66700,
+   "thumbnail": "https://i.ytimg.com/vi/Zuq_l1sspXM/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Mecánicas secretas y trucos de GTA 6",
+   "resumen": "El video en francés muestra varias mecánicas ocultas: registrar un monster truck u otro vehículo grande como personal, conseguir un jet privado gratis con misiones, concentración ilimitada, arrancar un cajero sin alarma y vaciar lagos. También menciona un glitch de la misión de Moses para registrar vehículos.",
+   "zona": "",
+   "como_conseguirlo": "Cada mecánica tiene su marca de tiempo en el video. Por ejemplo, el jet privado sale de las misiones de Andy y Celerica.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video en francés muestra varias mecánicas ocultas de GTA 6, como registrar un monster truck, un camión o un bulldozer como vehículo personal, conseguir un jet privado gratis con misiones, mantener la concentración ilimitada, arrancar un cajero sin activar la alarma y vaciar lagos.\n\nTambién menciona un glitch de la misión de Moses para registrar cualquier vehículo y otras interacciones como jugar al fútbol americano con Lucia.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mecânicas secretas e truques de GTA 6",
+    "resumen": "O vídeo em francês mostra várias mecânicas ocultas: registrar um monster truck ou outro veículo grande como pessoal, conseguir um jato particular grátis com missões, concentração ilimitada, arrombar um caixa eletrônico sem alarme e esvaziar lagos. Também menciona um glitch da missão de Moses para registrar veículos.",
+    "detalle": "O vídeo em francês mostra várias mecânicas ocultas de GTA 6, como registrar um monster truck, um caminhão ou um bulldozer como veículo pessoal, conseguir um jato particular grátis com missões, manter a concentração ilimitada, arrombar um caixa eletrônico sem acionar o alarme e esvaziar lagos.\n\nTambém menciona um glitch da missão de Moses para registrar qualquer veículo e outras interações, como jogar futebol americano com Lucia.",
+    "pasos": [],
+    "src": "b1b74de6ee"
+   },
+   "en": {
+    "titulo": "Secret Mechanics and Tricks in GTA 6",
+    "resumen": "The French-language video shows several hidden mechanics: registering a monster truck or other large vehicle as a personal car, getting a free private jet through missions, unlimited focus, robbing an ATM without triggering the alarm, and draining lakes. It also mentions a Moses mission glitch for registering vehicles.",
+    "detalle": "The French-language video shows several hidden GTA 6 mechanics, such as registering a monster truck, a truck or a bulldozer as a personal vehicle, getting a free private jet through missions, keeping unlimited focus, robbing an ATM without triggering the alarm, and draining lakes.\n\nIt also mentions a Moses mission glitch for registering any vehicle and other interactions, such as playing American football with Lucia.",
+    "pasos": [],
+    "src": "b1b74de6ee"
+   },
+   "slug": "mecanicas-secretas-y-trucos-de-gta-6-f70b1"
+  },
+  {
+   "id": "yt:o54iPFl8IAw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=o54iPFl8IAw",
+   "video_id": "o54iPFl8IAw",
+   "author": "Easter GamersTv",
+   "published_at": "2026-12-10T17:41:38Z",
+   "title_original": "GTA 6'DAKİ TÜM GÖNDERMELER! FİLMLER, DİZİLER, OYUNLAR VE GİZLİ EASTER EGG'LER",
+   "popularity": 21390,
+   "thumbnail": "https://i.ytimg.com/vi/o54iPFl8IAw/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias ocultas a películas y series",
+   "resumen": "Video en turco que repasa referencias a películas, series, canciones y juegos escondidas en GTA 6, como el motel de Scarface y el garaje de Dexter. Trata de explicar en qué parte del juego aparece cada una.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video en turco repasa referencias a películas, series, canciones y juegos escondidas en GTA 6, como el motel de Scarface y el garaje de Dexter. Según su índice, cada referencia se explica junto con la parte del juego donde aparece.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referências ocultas a filmes e séries",
+    "resumen": "Vídeo em turco que repassa referências a filmes, séries, músicas e jogos escondidas em GTA 6, como o motel de Scarface e a garagem de Dexter. Tenta explicar em que parte do jogo cada uma aparece.",
+    "detalle": "O vídeo em turco repassa referências a filmes, séries, músicas e jogos escondidas em GTA 6, como o motel de Scarface e a garagem de Dexter. Segundo o índice, cada referência é explicada junto com a parte do jogo onde aparece.",
+    "pasos": [],
+    "src": "f1a840e785"
+   },
+   "en": {
+    "titulo": "Hidden Movie and TV References",
+    "resumen": "Turkish-language video that reviews references to movies, series, songs and games hidden in GTA 6, such as the Scarface motel and Dexter's garage. It tries to explain where in the game each one appears.",
+    "detalle": "The Turkish-language video reviews references to movies, series, songs and games hidden in GTA 6, such as the Scarface motel and Dexter's garage. According to its index, each reference is explained along with the part of the game where it appears.",
+    "pasos": [],
+    "src": "f1a840e785"
+   },
+   "slug": "referencias-ocultas-a-peliculas-y-series-2bbca"
+  },
+  {
+   "id": "yt:eUS4kcde8ig",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=eUS4kcde8ig",
+   "video_id": "eUS4kcde8ig",
+   "author": "Shattered0_0",
+   "published_at": "2026-12-10T17:07:15Z",
+   "title_original": "GTA 6 This Lawyer Lives In a Dumpster And Removes Your Wanted Leavel 😳 #gta6 #gtavi  #gta6secrets",
+   "popularity": 28814,
+   "thumbnail": "https://i.ytimg.com/vi/eUS4kcde8ig/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Abogado escondido en un contenedor de Vice City",
+   "resumen": "Según el video, hay un abogado dentro de un contenedor en Vice City que puede borrar la búsqueda policial, incluso con 6 estrellas. La publicación no explica los pasos para conseguirlo.",
+   "zona": "Vice City, contenedor de basura",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=WJ511SNxo3s",
+     "video_id": "WJ511SNxo3s",
+     "author": "Robbin Rams",
+     "popularity": 6642,
+     "published_at": "2026-12-02T07:17:35Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Según el video, hay un abogado escondido en un contenedor de basura en Vice City que puede borrar la búsqueda policial, incluso con 6 estrellas. La descripción lo compara con Lester, pero no explica cómo conseguirlo.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Advogado escondido em um contêiner de Vice City",
+    "resumen": "Segundo o vídeo, há um advogado dentro de um contêiner em Vice City que pode apagar a busca policial, mesmo com 6 estrelas. A publicação não explica os passos para conseguir isso.",
+    "detalle": "Segundo o vídeo, há um advogado escondido em um contêiner de lixo em Vice City que pode apagar a busca policial, mesmo com 6 estrelas. A descrição o compara com Lester, mas não explica como conseguir.",
+    "pasos": [],
+    "src": "cc51621956"
+   },
+   "en": {
+    "titulo": "Lawyer Hidden in a Vice City Dumpster",
+    "resumen": "According to the video, there is a lawyer inside a dumpster in Vice City who can clear the police wanted level, even at 6 stars. The post does not explain the steps to get him.",
+    "detalle": "According to the video, there is a lawyer hidden in a trash container in Vice City who can clear the police wanted level, even at 6 stars. The description compares him to Lester, but does not explain how to get him.",
+    "pasos": [],
+    "src": "cc51621956"
+   },
+   "slug": "abogado-escondido-en-un-contenedor-de-vice-city-1f4fa"
+  },
+  {
+   "id": "yt:mVp8PnUlFSw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=mVp8PnUlFSw",
+   "video_id": "mVp8PnUlFSw",
+   "author": "Gameplayrj",
+   "published_at": "2026-12-10T17:00:21Z",
+   "title_original": "GTA 6 - O ovo CHOCOU e o que estava DENTRO?",
+   "popularity": 26158,
+   "thumbnail": "https://i.ytimg.com/vi/mVp8PnUlFSw/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Huevo que nace un dodo",
+   "resumen": "Davy Jones roba un huevo misterioso durante una misión de ambientalistas y, al nacer, aparece un dodo que luego provoca una persecución. El video muestra el recorrido de la misión.",
+   "zona": "Instalación de extracción de petróleo y parque con rutas de la Sprunk",
+   "como_conseguirlo": "Completar la misión de los ambientalistas, seguir las señales de la Sprunk por el parque hasta encontrar el huevo y esperar a que nazca.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Durante la misión de los ambientalistas, que empieza en una instalación de extracción de petróleo, Davy Jones roba un huevo misterioso. Al nacer, aparece un dodo que crece rápido, tira la banana y luego la misión termina en una persecución.",
+   "pasos": [
+    "Completar la misión de los ambientalistas, que empieza en una instalación de extracción de petróleo.",
+    "Seguir las señales de la Sprunk por el parque hasta encontrar el huevo.",
+    "Esperar a que el huevo nazca."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Ovo que choca um dodô",
+    "resumen": "Davy Jones rouba um ovo misterioso durante uma missão dos ambientalistas e, ao chocar, surge um dodô que depois provoca uma perseguição. O vídeo mostra o percurso da missão.",
+    "detalle": "Durante a missão dos ambientalistas, que começa em uma instalação de extração de petróleo, Davy Jones rouba um ovo misterioso. Ao nascer, aparece um dodô que cresce rápido, derruba a banana e, em seguida, a missão termina em uma perseguição.",
+    "pasos": [
+     "Completar a missão dos ambientalistas, que começa em uma instalação de extração de petróleo.",
+     "Seguir os sinais da Sprunk pelo parque até encontrar o ovo.",
+     "Esperar o ovo chocar."
+    ],
+    "src": "f09cc7f9d9"
+   },
+   "en": {
+    "titulo": "Egg That Hatches a Dodo",
+    "resumen": "Davy Jones steals a mysterious egg during an environmentalist mission and, when it hatches, a dodo appears and later sparks a chase. The video shows the mission's route.",
+    "detalle": "During the environmentalist mission, which starts at an oil extraction facility, Davy Jones steals a mysterious egg. When it hatches, a dodo appears that grows quickly, throws the banana, and then the mission ends in a chase.",
+    "pasos": [
+     "Complete the environmentalist mission, which starts at an oil extraction facility.",
+     "Follow the Sprunk signals through the park until you find the egg.",
+     "Wait for the egg to hatch."
+    ],
+    "src": "f09cc7f9d9"
+   },
+   "slug": "huevo-que-nace-un-dodo-9c750"
+  },
+  {
+   "id": "yt:PRlQ9xAjiHU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PRlQ9xAjiHU",
+   "video_id": "PRlQ9xAjiHU",
+   "author": "Hazard",
+   "published_at": "2026-12-10T16:45:01Z",
+   "title_original": "GTA 6 - Top 10 Best Sports Cars and Where to Find Them",
+   "popularity": 7092,
+   "thumbnail": "https://i.ytimg.com/vi/PRlQ9xAjiHU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Top 10 autos deportivos y dónde encontrarlos",
+   "resumen": "Ranking de los 10 mejores autos deportivos, incluyendo deportivos japoneses y clásicos Pfister, con indicación de dónde conseguirlos. La descripción no detalla las ubicaciones.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Ranking de los 10 mejores autos deportivos de GTA 6, con deportivos japoneses callejeros y clásicos Pfister.\n\nPese al título, la descripción no detalla dónde conseguir cada auto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Top 10 carros esportivos e onde encontrá-los",
+    "resumen": "Ranking dos 10 melhores carros esportivos, incluindo esportivos japoneses e clássicos Pfister, com indicação de onde consegui-los. A descrição não detalha as localizações.",
+    "detalle": "Ranking dos 10 melhores carros esportivos de GTA 6, com esportivos japoneses de rua e clássicos Pfister.\n\nApesar do título, a descrição não detalha onde conseguir cada carro.",
+    "pasos": [],
+    "src": "b69db16c1e"
+   },
+   "en": {
+    "titulo": "Top 10 Sports Cars and Where to Find Them",
+    "resumen": "A ranking of the 10 best sports cars, including Japanese sports cars and Pfister classics, with info on where to get them. The description doesn't detail the locations.",
+    "detalle": "A ranking of the 10 best sports cars in GTA 6, featuring street-style Japanese sports cars and Pfister classics.\n\nDespite the title, the description doesn't detail where to get each car.",
+    "pasos": [],
+    "src": "b69db16c1e"
+   },
+   "slug": "top-10-autos-deportivos-y-donde-encontrarlos-aab95"
+  },
+  {
+   "id": "yt:pBIcQNsHBDI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=pBIcQNsHBDI",
+   "video_id": "pBIcQNsHBDI",
+   "author": "Raylo",
+   "published_at": "2026-12-10T16:33:24Z",
+   "title_original": "HIDDEN Video Game Easter Eggs in GTA 6",
+   "popularity": 4489,
+   "thumbnail": "https://i.ytimg.com/vi/pBIcQNsHBDI/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Portal a Vice City",
+   "resumen": "Según la publicación, al accionar los doce interruptores de energía de Leonida sin viajes rápidos se abre un portal a la versión de 2002 de Vice City. El texto también menciona otros easter eggs, pero sin detalles.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Activar los 12 interruptores de energía repartidos por Leonida sin usar viaje rápido.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según la publicación, al activar los 12 interruptores de energía repartidos por Leonida sin usar viaje rápido se abre un portal a la versión de 2002 de Vice City.\n\nEl texto también menciona otros easter eggs, como sombreros de Mario y Luigi para Lucia y Jason, una parodia de Dark Souls y referencias a The Last of Us y Silent Hill, pero sin detalles.",
+   "pasos": [
+    "Activar los 12 interruptores de energía repartidos por Leonida.",
+    "No usar viaje rápido durante el proceso."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Portal para Vice City",
+    "resumen": "Segundo a publicação, ao acionar os doze interruptores de energia de Leonida sem viagens rápidas, abre-se um portal para a versão de 2002 de Vice City. O texto também menciona outros easter eggs, mas sem detalhes.",
+    "detalle": "Segundo a publicação, ao ativar os 12 interruptores de energia espalhados por Leonida sem usar viagem rápida, abre-se um portal para a versão de 2002 de Vice City.\n\nO texto também menciona outros easter eggs, como chapéus de Mario e Luigi para Lucia e Jason, uma paródia de Dark Souls e referências a The Last of Us e Silent Hill, mas sem detalhes.",
+    "pasos": [
+     "Ativar os 12 interruptores de energia espalhados por Leonida.",
+     "Não usar viagem rápida durante o processo."
+    ],
+    "src": "9a0c1c89e2"
+   },
+   "en": {
+    "titulo": "Portal to Vice City",
+    "resumen": "According to the post, flipping the twelve power switches across Leonida without using fast travel opens a portal to the 2002 version of Vice City. The text also mentions other easter eggs, but without details.",
+    "detalle": "According to the post, activating the 12 power switches spread across Leonida without using fast travel opens a portal to the 2002 version of Vice City.\n\nThe text also mentions other easter eggs, such as Mario and Luigi hats for Lucia and Jason, a Dark Souls parody, and references to The Last of Us and Silent Hill, but without details.",
+    "pasos": [
+     "Activate the 12 power switches spread across Leonida.",
+     "Don't use fast travel during the process."
+    ],
+    "src": "9a0c1c89e2"
+   },
+   "slug": "portal-a-vice-city-e3c14"
+  },
+  {
+   "id": "yt:HVWye4IdjEc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HVWye4IdjEc",
+   "video_id": "HVWye4IdjEc",
+   "author": "Digo Lemos",
+   "published_at": "2026-12-10T15:00:08Z",
+   "title_original": "O item secreto que só esse cachorro encontra no GTA 6 🤫 #gta6 #gtavi",
+   "popularity": 8378,
+   "thumbnail": "https://i.ytimg.com/vi/HVWye4IdjEc/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Objeto secreto en la costa siguiendo a un perro",
+   "resumen": "Según la descripción, seguir a un perro en la arena lleva a un objeto oculto cerca del agua en Leonida. El texto es vago y no da el recorrido exacto.",
+   "zona": "Leonida, costa",
+   "como_conseguirlo": "Seguir el movimiento del perro por la arena y atravesar la vegetación hasta un punto cercano al agua; el texto no detalla el recorrido exacto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según la descripción, siguiendo los movimientos de un perro por la arena se llega a un objeto oculto cerca del agua en Leonida. El recorrido atraviesa la vegetación hasta un punto próximo a la costa.\n\nEl texto es vago y no da el recorrido exacto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Objeto secreto na costa seguindo um cachorro",
+    "resumen": "Segundo a descrição, seguir um cachorro na areia leva a um objeto escondido perto da água em Leonida. O texto é vago e não dá o percurso exato.",
+    "detalle": "Segundo a descrição, seguindo os movimentos de um cachorro pela areia, chega-se a um objeto escondido perto da água em Leonida. O percurso atravessa a vegetação até um ponto próximo à costa.\n\nO texto é vago e não dá o percurso exato.",
+    "pasos": [],
+    "src": "4cf27f509d"
+   },
+   "en": {
+    "titulo": "Secret Object on the Coast Following a Dog",
+    "resumen": "According to the description, following a dog across the sand leads to a hidden object near the water in Leonida. The text is vague and does not give the exact route.",
+    "detalle": "According to the description, following a dog's movements across the sand leads to a hidden object near the water in Leonida. The route goes through the vegetation to a point close to the coast.\n\nThe text is vague and does not give the exact route.",
+    "pasos": [],
+    "src": "4cf27f509d"
+   },
+   "slug": "objeto-secreto-en-la-costa-siguiendo-a-un-perro-e9209"
+  },
+  {
+   "id": "yt:PuWj5beOlSw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PuWj5beOlSw",
+   "video_id": "PuWj5beOlSw",
+   "author": "GTA Madd Lucia",
+   "published_at": "2026-12-10T14:00:13Z",
+   "title_original": "GTA 6 Classic Car Hunt: Wyman Rebuilds Them All",
+   "popularity": 3571,
+   "thumbnail": "https://i.ytimg.com/vi/PuWj5beOlSw/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Wyman restaura autos clásicos abandonados",
+   "resumen": "Wyman restaura 15 autos clásicos oxidados mediante escaneo con la app WAiNK, sin remolcarlos. Cada restauración tiene un costo en dinero, por ejemplo una solicitud BuckMe de 1.500 dólares para el Transgressor.",
+   "zona": "Paradise Garage en Watson Bay; Port Gellhorn (Tanglewood Lane)",
+   "como_conseguirlo": "Recoger el Dominator Buggy en Paradise Garage, Watson Bay. Escanear cada chatarra con la app WAiNK sin remolcarla. Hay 15 chatarras: Transgressor 3, Riata 3, Mamba GT 4, Reynolds Kit Car 5. Empezar en Port Gellhorn, en el parque de casas rodantes de Tanglewood Lane.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Wyman restaura 15 autos clásicos oxidados que se escanean con la app WAiNK, sin remolcarlos. Las chatarras son 3 Transgressor, 3 Riata, 4 Mamba GT y 5 Reynolds Kit Car.\n\nCada restauración tiene un costo. Por ejemplo, la solicitud BuckMe para el Transgressor cuesta 1.500 dólares.",
+   "pasos": [
+    "Recoger el Dominator Buggy en Paradise Garage, en Watson Bay.",
+    "Empezar en Port Gellhorn, en el parque de casas rodantes de Tanglewood Lane.",
+    "Escanear cada chatarra con la app WAiNK sin remolcarla.",
+    "Pagar la solicitud BuckMe correspondiente, por ejemplo 1.500 dólares para el Transgressor."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Wyman restaura carros clássicos abandonados",
+    "resumen": "Wyman restaura 15 carros clássicos enferrujados por meio de escaneamento com o app WAiNK, sem reboque. Cada restauração tem um custo em dinheiro, por exemplo uma solicitação BuckMe de 1.500 dólares para o Transgressor.",
+    "detalle": "Wyman restaura 15 carros clássicos enferrujados que são escaneados com o app WAiNK, sem reboque. As sucatas são 3 Transgressor, 3 Riata, 4 Mamba GT e 5 Reynolds Kit Car.\n\nCada restauração tem um custo. Por exemplo, a solicitação BuckMe para o Transgressor custa 1.500 dólares.",
+    "pasos": [
+     "Pegar o Dominator Buggy na Paradise Garage, em Watson Bay.",
+     "Começar em Port Gellhorn, no parque de trailers da Tanglewood Lane.",
+     "Escanear cada sucata com o app WAiNK sem rebocá-la.",
+     "Pagar a solicitação BuckMe correspondente, por exemplo 1.500 dólares para o Transgressor."
+    ],
+    "src": "96b9e002a0"
+   },
+   "en": {
+    "titulo": "Wyman Restores Abandoned Classic Cars",
+    "resumen": "Wyman restores 15 rusted classic cars by scanning them with the WAiNK app, without towing them. Each restoration has a cost in money, for example a BuckMe request of $1,500 for the Transgressor.",
+    "detalle": "Wyman restores 15 rusted classic cars that are scanned with the WAiNK app, without towing them. The wrecks are 3 Transgressors, 3 Riatas, 4 Mamba GTs and 5 Reynolds Kit Cars.\n\nEach restoration has a cost. For example, the BuckMe request for the Transgressor costs $1,500.",
+    "pasos": [
+     "Pick up the Dominator Buggy at Paradise Garage in Watson Bay.",
+     "Start in Port Gellhorn, at the Tanglewood Lane trailer park.",
+     "Scan each wreck with the WAiNK app without towing it.",
+     "Pay the corresponding BuckMe request, for example $1,500 for the Transgressor."
+    ],
+    "src": "96b9e002a0"
+   },
+   "slug": "wyman-restaura-autos-clasicos-abandonados-25b1e"
+  },
+  {
+   "id": "yt:M-DrBxpMS3w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=M-DrBxpMS3w",
+   "video_id": "M-DrBxpMS3w",
+   "author": "BLA 1420",
+   "published_at": "2026-12-10T13:15:17Z",
+   "title_original": "GTA 6 - 14 CHOSES FOLLES que Vous POUVEZ Faire Sans Même le Savoir ! Secret, Easter Egg & Plus",
+   "popularity": 15994,
+   "thumbnail": "https://i.ytimg.com/vi/M-DrBxpMS3w/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "14 cosas poco conocidas en GTA 6",
+   "resumen": "Lista en francés de 14 secretos y funciones, como un robot doméstico, especialista en armas, un paracaídas y mensajes de PNJ. La descripción no explica cómo activar cada uno.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video en francés con una lista de 14 cosas poco conocidas de GTA 6, como un robot doméstico, un especialista en armas, un paracaídas y mensajes de PNJ. Entre los capítulos figuran también la prisión de Capri, Rocket League, Martha y Lyle, y referencias a RDR2.\n\nLa descripción no explica cómo activar cada uno de los secretos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "14 coisas pouco conhecidas em GTA 6",
+    "resumen": "Lista em francês com 14 segredos e funções, como um robô doméstico, especialista em armas, um paraquedas e mensagens de NPCs. A descrição não explica como ativar cada um.",
+    "detalle": "Vídeo em francês com uma lista de 14 coisas pouco conhecidas de GTA 6, como um robô doméstico, um especialista em armas, um paraquedas e mensagens de NPCs. Entre os capítulos também aparecem a prisão de Capri, Rocket League, Martha e Lyle, e referências a RDR2.\n\nA descrição não explica como ativar cada um dos segredos.",
+    "pasos": [],
+    "src": "bcca79fe3c"
+   },
+   "en": {
+    "titulo": "14 Little-Known Things in GTA 6",
+    "resumen": "French-language list of 14 secrets and features, such as a household robot, a weapons specialist, a parachute and NPC messages. The description does not explain how to activate each one.",
+    "detalle": "French-language video with a list of 14 little-known things in GTA 6, such as a household robot, a weapons specialist, a parachute and NPC messages. The chapters also include the Capri prison, Rocket League, Martha and Lyle, and RDR2 references.\n\nThe description does not explain how to activate each of the secrets.",
+    "pasos": [],
+    "src": "bcca79fe3c"
+   },
+   "slug": "14-cosas-poco-conocidas-en-gta-6-2e8ca"
+  },
+  {
+   "id": "yt:bKUjPX46Pb8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=bKUjPX46Pb8",
+   "video_id": "bKUjPX46Pb8",
+   "author": "GAMINGwithTZ",
+   "published_at": "2026-12-10T11:13:19Z",
+   "title_original": "GTA 6 - 250 SECRETS & Easter Eggs (Sea Creatures, Swamp Witch, Pet Tiger & More)",
+   "popularity": 8663,
+   "thumbnail": "https://i.ytimg.com/vi/bKUjPX46Pb8/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Lista de 250 secretos y easter eggs",
+   "resumen": "Compilado de secretos como una tigresa suelta, la Bruja del Pantano, ballenas fuera del mapa y referencias a películas y GTA anteriores. Es un índice con capítulos, sin pasos detallados para cada uno.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Compilado de 250 secretos, easter eggs y eventos aleatorios de GTA 6. Incluye una tigresa suelta, la Bruja del Pantano, ballenas gigantes fuera del mapa, el Skunk Ape y referencias a películas y a GTA anteriores.\n\nEs un índice con capítulos y no da pasos detallados para cada secreto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Lista de 250 segredos e easter eggs",
+    "resumen": "Compilado de segredos como uma tigresa solta, a Bruxa do Pântano, baleias fora do mapa e referências a filmes e GTAs anteriores. É um índice com capítulos, sem passos detalhados para cada um.",
+    "detalle": "Compilado de 250 segredos, easter eggs e eventos aleatórios de GTA 6. Inclui uma tigresa solta, a Bruxa do Pântano, baleias gigantes fora do mapa, o Skunk Ape e referências a filmes e a GTAs anteriores.\n\nÉ um índice com capítulos e não dá passos detalhados para cada segredo.",
+    "pasos": [],
+    "src": "d8c5366ead"
+   },
+   "en": {
+    "titulo": "List of 250 Secrets and Easter Eggs",
+    "resumen": "Compilation of secrets such as a loose tiger, the Swamp Witch, whales outside the map, and references to movies and earlier GTA games. It is an index with chapters, without detailed steps for each one.",
+    "detalle": "Compilation of 250 secrets, easter eggs and random events in GTA 6. It includes a loose tiger, the Swamp Witch, giant whales outside the map, the Skunk Ape, and references to movies and earlier GTA games.\n\nIt is an index with chapters and does not give detailed steps for each secret.",
+    "pasos": [],
+    "src": "d8c5366ead"
+   },
+   "slug": "lista-de-250-secretos-y-easter-eggs-bca7d"
+  },
+  {
+   "id": "yt:QpzVjRRkg7E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QpzVjRRkg7E",
+   "video_id": "QpzVjRRkg7E",
+   "author": "Walking in Games",
+   "published_at": "2026-12-10T11:00:07Z",
+   "title_original": "I Found a Cave with Loot & a Collectible – GTA 6 #shorts #gta6",
+   "popularity": 25707,
+   "thumbnail": "https://i.ytimg.com/vi/QpzVjRRkg7E/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Cueva oculta con botín y carta coleccionable",
+   "resumen": "Una cueva escondida con botín y una carta coleccionable. La descripción es breve y no detalla el camino para llegar.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Caverna escondida com saque e carta colecionável",
+    "resumen": "Uma caverna escondida com saque e uma carta colecionável. A descrição é breve e não detalha o caminho para chegar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "39f06fcbe5"
+   },
+   "en": {
+    "titulo": "Hidden Cave with Loot and Collectible Card",
+    "resumen": "A hidden cave with loot and a collectible card. The description is brief and doesn't detail how to get there.",
+    "detalle": "",
+    "pasos": [],
+    "src": "39f06fcbe5"
+   },
+   "slug": "cueva-oculta-con-botin-y-carta-coleccionable-0102a"
+  },
   {
    "id": "yt:2mWBCVDS0ng",
    "source": "youtube",
@@ -3647,49 +4349,6 @@
     "src": "e6ff6a5831"
    },
    "slug": "tanque-secreto-en-una-base-militar-77133"
-  },
-  {
-   "id": "yt:uhIiOxWyxfk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=uhIiOxWyxfk",
-   "video_id": "uhIiOxWyxfk",
-   "author": "HELLOO",
-   "published_at": "2026-12-06T19:25:07Z",
-   "title_original": "How to Get a FREE 1970 Corvette in GTA 6",
-   "popularity": 13479,
-   "thumbnail": "https://i.ytimg.com/vi/uhIiOxWyxfk/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Corvette 1970 gratis en un contenedor",
-   "resumen": "Muestra un Corvette 1970 hallado en un contenedor que se puede obtener gratis. Aparece oxidado y luego se restaura.",
-   "zona": "",
-   "como_conseguirlo": "Ver el video: buscar el contenedor donde aparece el auto y tomarlo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Buscar el contenedor donde aparece el auto y tomarlo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Corvette 1970 grátis em um contêiner",
-    "resumen": "Mostra um Corvette 1970 encontrado em um contêiner que pode ser obtido de graça. Aparece enferrujado e depois é restaurado.",
-    "detalle": "",
-    "pasos": [
-     "Procurar o contêiner onde aparece o carro e pegá-lo."
-    ],
-    "src": "b2ddb022d4"
-   },
-   "en": {
-    "titulo": "Free 1970 Corvette in a Container",
-    "resumen": "Shows a 1970 Corvette found in a container that can be obtained for free. It appears rusted and is then restored.",
-    "detalle": "",
-    "pasos": [
-     "Find the container where the car appears and take it."
-    ],
-    "src": "b2ddb022d4"
-   },
-   "slug": "corvette-1970-gratis-en-un-contenedor-90724"
   },
   {
    "id": "yt:La5DetPK0uU",
@@ -10162,55 +10821,6 @@
    "slug": "trucos-para-asaltar-bancos-mas-facil-94239"
   },
   {
-   "id": "yt:WJ511SNxo3s",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=WJ511SNxo3s",
-   "video_id": "WJ511SNxo3s",
-   "author": "Robbin Rams",
-   "published_at": "2026-12-02T07:17:35Z",
-   "title_original": "How To Get Inside The Dumpster Lawyer Office in GTA 6",
-   "popularity": 6642,
-   "thumbnail": "https://i.ytimg.com/vi/WJ511SNxo3s/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Oficina del Dumpster Lawyer en Little Cuba",
-   "resumen": "El Dumpster Lawyer tiene una oficina oculta en un contenedor de basura. Solo aparece con nivel de búsqueda y borra el nivel de búsqueda; en un encuentro regaló una pistola ametralladora única.",
-   "zona": "Little Cuba, Vice City",
-   "como_conseguirlo": "Tener nivel de búsqueda activo en Little Cuba, encontrar al Dumpster Lawyer y entrar a su oficina.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El Dumpster Lawyer tiene una oficina escondida dentro de un contenedor de basura en Little Cuba. Solo se puede entrar cuando la policía te está persiguiendo, es decir, con nivel de búsqueda activo.\n\nSegún el video, al entrar te borra el nivel de búsqueda. En su segundo encuentro, el creador recibió de regalo una pistola ametralladora única, que muchos jugadores no saben que existe.",
-   "pasos": [
-    "Tener un nivel de búsqueda activo",
-    "Ir a la zona de Little Cuba en Vice City",
-    "Encontrar al Dumpster Lawyer y entrar a su oficina para que te borre el nivel de búsqueda"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Escritório do Dumpster Lawyer em Little Cuba",
-    "resumen": "O Dumpster Lawyer tem um escritório oculto dentro de uma caçamba de lixo. Só aparece com nível de procurado e apaga o nível de procurado; em um encontro, presenteou com uma submetralhadora única.",
-    "detalle": "O Dumpster Lawyer tem um escritório escondido dentro de uma caçamba de lixo em Little Cuba. Só é possível entrar quando a polícia está te perseguindo, ou seja, com nível de procurado ativo.\n\nSegundo o vídeo, ao entrar ele apaga o nível de procurado. No segundo encontro, o criador ganhou de presente uma submetralhadora única, que muitos jogadores não sabem que existe.",
-    "pasos": [
-     "Ter um nível de procurado ativo",
-     "Ir à região de Little Cuba em Vice City",
-     "Encontrar o Dumpster Lawyer e entrar no escritório dele para que apague o nível de procurado"
-    ],
-    "src": "a8f5e0d52f"
-   },
-   "en": {
-    "titulo": "Dumpster Lawyer's office in Little Cuba",
-    "resumen": "The Dumpster Lawyer has a hidden office inside a dumpster. It only appears with a wanted level, and entering it clears your wanted level; in one encounter he gave away a unique submachine gun.",
-    "detalle": "The Dumpster Lawyer has a hidden office inside a dumpster in Little Cuba. You can only enter it when the police are chasing you, that is, with an active wanted level.\n\nAccording to the video, entering it clears your wanted level. On his second encounter, the creator received a unique submachine gun as a gift, which many players don't know exists.",
-    "pasos": [
-     "Have an active wanted level",
-     "Go to the Little Cuba area in Vice City",
-     "Find the Dumpster Lawyer and enter his office so he clears your wanted level"
-    ],
-    "src": "a8f5e0d52f"
-   },
-   "slug": "oficina-del-dumpster-lawyer-en-little-cuba-18477"
-  },
-  {
    "id": "yt:hNclGSMjyOo",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=hNclGSMjyOo",
@@ -11534,7 +12144,25 @@
     ],
     "src": "c47af66e60"
    },
-   "slug": "robo-de-cajeros-automaticos-6d724"
+   "slug": "robo-de-cajeros-automaticos-6d724",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=DmJic-Nlf2Y",
+     "video_id": "DmJic-Nlf2Y",
+     "author": "LunarGaming",
+     "popularity": 13518,
+     "published_at": "2026-11-26T05:00:39Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=iCbJZh9bwtQ",
+     "video_id": "iCbJZh9bwtQ",
+     "author": "Anubis_RD",
+     "popularity": 3580,
+     "published_at": "2026-11-30T07:30:23Z"
+    }
+   ]
   },
   {
    "id": "yt:IE7lhsBdpdU",
@@ -12055,6 +12683,14 @@
      "author": "Jay Dunna ",
      "popularity": 9476,
      "published_at": "2026-12-08T05:11:42Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=tFrvuW1DB4I",
+     "video_id": "tFrvuW1DB4I",
+     "author": "DarnellBros",
+     "popularity": 5911,
+     "published_at": "2026-12-10T13:00:08Z"
     },
     {
      "source": "youtube",
@@ -15630,6 +16266,14 @@
     },
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=MpS_e1ohD-4",
+     "video_id": "MpS_e1ohD-4",
+     "author": "Rockit14",
+     "popularity": 21340,
+     "published_at": "2026-12-10T14:29:09Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=QrmP9TbJkDM",
      "video_id": "QrmP9TbJkDM",
      "author": "OutplayMode",
@@ -17571,77 +18215,6 @@
     "src": "60b7dfdf3d"
    },
    "slug": "guia-de-los-34-relojes-de-lujo-79cfb"
-  },
-  {
-   "id": "yt:DmJic-Nlf2Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=DmJic-Nlf2Y",
-   "video_id": "DmJic-Nlf2Y",
-   "author": "LunarGaming",
-   "published_at": "2026-11-26T05:00:39Z",
-   "title_original": "GTA 6 – How To Make 140K An Hour From ATM Robberies (Complete Guide)",
-   "popularity": 13518,
-   "thumbnail": "https://i.ytimg.com/vi/DmJic-Nlf2Y/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Robo de cajeros automáticos para ganar dinero",
-   "resumen": "Guía para ganar dinero robando cajeros automáticos en el capítulo 3, con un vehículo de remolque gratis y el Gunrunner Kamacho. Explica el uso del inhibidor de tinta (Dye Pack Jammer) y dónde vender el dinero sucio.",
-   "zona": "Capítulo 3",
-   "como_conseguirlo": "Desbloquear los robos de cajeros en el capítulo 3, usar un vehículo de remolque, robar cajeros con bombas pegajosas y vender el dinero sucio en el lugar indicado en el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Robar cajeros automáticos es un método para ganar dinero en el capítulo 3. El creador afirma haber ganado $140.000 en una hora con este método.\n\nLa guía explica cómo desbloquear los robos de cajeros, dónde conseguir un vehículo de remolque gratis y dónde está el Gunrunner Kamacho. También muestra el uso de bombas pegajosas para robar cajeros y el uso del inhibidor de tinta (Dye Pack Jammer) para que no se pierda el dinero. Por último, indica dónde vender el dinero sucio para obtener mejor retorno.",
-   "pasos": [
-    "Desbloquear los robos de cajeros en el capítulo 3",
-    "Conseguir un vehículo de remolque gratis",
-    "Usar el Gunrunner Kamacho para el robo",
-    "Robar cajeros con bombas pegajosas",
-    "Usar el Dye Pack Jammer para evitar perder el dinero",
-    "Recoger las bolsas de dinero",
-    "Vender el dinero sucio en el lugar indicado en el video"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubo de caixas eletrônicos para ganhar dinheiro",
-    "resumen": "Guia para ganhar dinheiro roubando caixas eletrônicos no capítulo 3, com um veículo de reboque grátis e o Gunrunner Kamacho. Explica o uso do inibidor de tinta (Dye Pack Jammer) e onde vender o dinheiro sujo.",
-    "detalle": "Roubar caixas eletrônicos é um método para ganhar dinheiro no capítulo 3. O criador afirma ter ganhado $140.000 em uma hora com esse método.\n\nO guia explica como desbloquear os roubos de caixas eletrônicos, onde conseguir um veículo de reboque grátis e onde fica o Gunrunner Kamacho. Também mostra o uso de bombas grudentas para roubar caixas eletrônicos e o uso do inibidor de tinta (Dye Pack Jammer) para não perder o dinheiro. Por fim, indica onde vender o dinheiro sujo para obter um retorno melhor.",
-    "pasos": [
-     "Desbloquear os roubos de caixas eletrônicos no capítulo 3",
-     "Conseguir um veículo de reboque grátis",
-     "Usar o Gunrunner Kamacho para o roubo",
-     "Roubar caixas eletrônicos com bombas grudentas",
-     "Usar o Dye Pack Jammer para evitar perder o dinheiro",
-     "Recolher as sacolas de dinheiro",
-     "Vender o dinheiro sujo no lugar indicado no vídeo"
-    ],
-    "src": "d823393168"
-   },
-   "en": {
-    "titulo": "ATM Robbery for Easy Money",
-    "resumen": "Guide to making money by robbing ATMs in Chapter 3, with a free tow truck and the Gunrunner Kamacho. Explains how to use the Dye Pack Jammer and where to launder the dirty money.",
-    "detalle": "Robbing ATMs is a method for making money in Chapter 3. The creator claims to have earned $140,000 in one hour with this method.\n\nThe guide explains how to unlock ATM robberies, where to get a free tow truck, and where to find the Gunrunner Kamacho. It also shows the use of sticky bombs to rob ATMs and the Dye Pack Jammer (ink inhibitor) so the money isn't lost. Finally, it indicates where to sell the dirty money for a better return.",
-    "pasos": [
-     "Unlock ATM robberies in Chapter 3",
-     "Get a free tow truck",
-     "Use the Gunrunner Kamacho for the robbery",
-     "Rob ATMs with sticky bombs",
-     "Use the Dye Pack Jammer to avoid losing the money",
-     "Collect the money bags",
-     "Sell the dirty money at the location shown in the video"
-    ],
-    "src": "d823393168"
-   },
-   "slug": "robo-de-cajeros-automaticos-para-ganar-dinero-2976b",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=iCbJZh9bwtQ",
-     "video_id": "iCbJZh9bwtQ",
-     "author": "Anubis_RD",
-     "popularity": 3580,
-     "published_at": "2026-11-30T07:30:23Z"
-    }
-   ]
   },
   {
    "id": "yt:nQHwbGcymFg",
@@ -26438,585 +27011,6 @@
     "detalle": "",
     "pasos": [],
     "src": "c08a4c4741"
-   }
-  },
-  {
-   "id": "yt:5yW4B4PnVc8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5yW4B4PnVc8",
-   "video_id": "5yW4B4PnVc8",
-   "author": "TOAD STYLE",
-   "published_at": "2026-11-22T21:04:36Z",
-   "title_original": "GTA 6 Melee Combat Guide – ALL Secret Fighting Moves & Techniques!",
-   "popularity": 48078,
-   "thumbnail": "https://i.ytimg.com/vi/5yW4B4PnVc8/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Guía de combate cuerpo a cuerpo con movimientos secretos",
-   "resumen": "Guía completa de pelea para Jason y Lucia: bloqueos, esquives, contraataques, llaves, suplex, dropkick, estrangulaciones y técnicas exclusivas de Lucia.",
-   "zona": "",
-   "como_conseguirlo": "Usar los cinco modificadores de combate (controles de PS5), correr para ataques en carrera y aprovechar paredes y autos para golpes ambientales.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "guia-de-combate-cuerpo-a-cuerpo-con-movimientos-secretos-8be81",
-   "enriched": true,
-   "detalle": "Guía de combate cuerpo a cuerpo para Jason y Lucia, con bloqueos, esquives, contraataques, llaves, suplex, dropkick, estrangulaciones y técnicas exclusivas de Lucia.\n\nLa mayoría de las técnicas se activan con los cinco modificadores de combate (controles de PS5), y el entorno también sirve para hacer ataques.",
-   "pasos": [
-    "Usar los cinco modificadores de combate (controles de PS5).",
-    "Correr para ejecutar ataques en carrera.",
-    "Aprovechar paredes y autos para golpes ambientales."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de combate corpo a corpo com movimentos secretos",
-    "resumen": "Guia completo de luta para Jason e Lucia: bloqueios, esquivas, contra-ataques, chaves, suplex, dropkick, estrangulamentos e técnicas exclusivas da Lucia.",
-    "detalle": "Guia de combate corpo a corpo para Jason e Lucia, com bloqueios, esquivas, contra-ataques, chaves, suplex, dropkick, estrangulamentos e técnicas exclusivas da Lucia.\n\nA maioria das técnicas é ativada com os cinco modificadores de combate (controles do PS5), e o ambiente também serve para fazer ataques.",
-    "pasos": [
-     "Usar os cinco modificadores de combate (controles do PS5).",
-     "Correr para executar ataques em corrida.",
-     "Aproveitar paredes e carros para golpes ambientais."
-    ],
-    "src": "086ac8afcc"
-   },
-   "en": {
-    "titulo": "Hand-to-Hand Combat Guide with Secret Moves",
-    "resumen": "A complete fighting guide for Jason and Lucia: blocks, dodges, counterattacks, holds, suplexes, dropkicks, chokeholds and Lucia-exclusive techniques.",
-    "detalle": "A hand-to-hand combat guide for Jason and Lucia, covering blocks, dodges, counterattacks, holds, suplexes, dropkicks, chokeholds and Lucia-exclusive techniques.\n\nMost techniques are activated with the five combat modifiers (PS5 controls), and the environment can also be used for attacks.",
-    "pasos": [
-     "Use the five combat modifiers (PS5 controls).",
-     "Run to perform sprinting attacks.",
-     "Use walls and cars for environmental strikes."
-    ],
-    "src": "086ac8afcc"
-   }
-  },
-  {
-   "id": "yt:f_tiqbq2qp8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=f_tiqbq2qp8",
-   "video_id": "f_tiqbq2qp8",
-   "author": "Arekkz Gaming",
-   "published_at": "2026-11-22T21:00:38Z",
-   "title_original": "GTA 6 - 5 Easter Eggs That Give PERMANENT Stat Boosts! (All Locations Walkthrough)",
-   "popularity": 235964,
-   "thumbnail": "https://i.ytimg.com/vi/f_tiqbq2qp8/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "5 easter eggs que dan mejoras permanentes de estadísticas",
-   "resumen": "Guía de cinco secretos que mejoran stats de forma permanente: abducción alienígena (todas las stats), Doom/Stranger Things (salud máxima), Red Hulk, desafío de parkour secreto y The Final Flush (resistencia máxima).",
-   "zona": "Leonida",
-   "como_conseguirlo": "El video recorre la ubicación y los pasos de cada uno.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "5-easter-eggs-que-dan-mejoras-permanentes-de-estadisticas-b8087",
-   "enriched": true,
-   "detalle": "Guía de cinco secretos en Leonida que dan mejoras permanentes de estadísticas: la abducción alienígena (todas las stats), el easter egg de Doom/Stranger Things (salud máxima), el de Red Hulk (resistencia máxima), un desafío de parkour secreto (resistencia máxima) y The Final Flush (resistencia máxima).\n\nEl video recorre la ubicación y los pasos de cada uno, y explica cómo reclamar las recompensas para no perdérselas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "5 easter eggs que dan mejoras permanentes de estatísticas",
-    "resumen": "Guia de cinco segredos que melhoram stats de forma permanente: abdução alienígena (todas as stats), Doom/Stranger Things (saúde máxima), Red Hulk, desafio de parkour secreto e The Final Flush (resistência máxima).",
-    "detalle": "Guia de cinco segredos em Leonida que dão melhorias permanentes de estatísticas: a abdução alienígena (todas as stats), o easter egg de Doom/Stranger Things (saúde máxima), o de Red Hulk (resistência máxima), um desafio de parkour secreto (resistência máxima) e The Final Flush (resistência máxima).\n\nO vídeo percorre a localização e os passos de cada um, e explica como resgatar as recompensas para não perdê-las.",
-    "pasos": [],
-    "src": "54d4ffca1f"
-   },
-   "en": {
-    "titulo": "5 Easter Eggs That Give Permanent Stat Boosts",
-    "resumen": "A guide to five secrets that permanently boost stats: the alien abduction (all stats), Doom/Stranger Things (max health), Red Hulk, a secret parkour challenge, and The Final Flush (max stamina).",
-    "detalle": "A guide to five secrets in Leonida that give permanent stat boosts: the alien abduction (all stats), the Doom/Stranger Things easter egg (max health), the Red Hulk one (max stamina), a secret parkour challenge (max stamina), and The Final Flush (max stamina).\n\nThe video goes through the location and steps for each one, and explains how to claim the rewards so you don't miss them.",
-    "pasos": [],
-    "src": "54d4ffca1f"
-   }
-  },
-  {
-   "id": "yt:rDpLhLnFLwk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=rDpLhLnFLwk",
-   "video_id": "rDpLhLnFLwk",
-   "author": "GameBroo",
-   "published_at": "2026-11-22T21:00:33Z",
-   "title_original": "How to Make MILLIONS in GTA 6 by Robbing THESE Places!",
-   "popularity": 15688,
-   "thumbnail": "https://i.ytimg.com/vi/rDpLhLnFLwk/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Los robos que más pagan",
-   "resumen": "Guía de robos rentables: autos de alta gama para Randy, trabajos de joyería de Yasmani y bóvedas de bancos de final de juego que pagan hasta $205.000.",
-   "zona": "",
-   "como_conseguirlo": "Avanzar al Capítulo 3 para desbloquear los encargos de Randy y Yasmani, vender lo robado al reducidor correcto y luego encarar las bóvedas de bancos.",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "los-robos-que-mas-pagan-e54d9",
-   "enriched": true,
-   "detalle": "Para ganar mucho dinero, el video recomienda priorizar robos rentables en lugar de tiendas de bajo pago. Menciona autos de alta gama de Randy, trabajos de joyería de Yasmani, botín escondido y bóvedas de bancos de final de juego, que pagan hasta $205.000.\n\nTambién indica que hay que vender lo robado al reducidor correcto. La guía se centra en el orden de progreso de la historia.",
-   "pasos": [
-    "Avanzar en la historia hasta el Capítulo 3 para desbloquear los encargos de Randy y Yasmani.",
-    "Robar autos de alta gama para Randy y joyerías para Yasmani.",
-    "Vender lo robado al reducidor correcto.",
-    "Encarar los robos de bóvedas de bancos de final de juego, que pagan hasta $205.000."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Os roubos que mais pagam",
-    "resumen": "Guia de roubos lucrativos: carros de alto padrão para o Randy, trabalhos de joalheria da Yasmani e cofres de bancos do fim do jogo que pagam até $205.000.",
-    "detalle": "Para ganhar muito dinheiro, o vídeo recomenda priorizar roubos lucrativos em vez de lojas de pouco retorno. Menciona carros de alto padrão do Randy, trabalhos de joalheria da Yasmani, loot escondido e cofres de bancos do fim do jogo, que pagam até $205.000.\n\nTambém indica que é preciso vender o que foi roubado para o receptador certo. O guia se concentra na ordem de progresso da história.",
-    "pasos": [
-     "Avançar na história até o Capítulo 3 para desbloquear os trabalhos do Randy e da Yasmani.",
-     "Roubar carros de alto padrão para o Randy e joalherias para a Yasmani.",
-     "Vender o que foi roubado para o receptador certo.",
-     "Encarar os roubos de cofres de bancos do fim do jogo, que pagam até $205.000."
-    ],
-    "src": "c5ab67fa56"
-   },
-   "en": {
-    "titulo": "The Most Profitable Robberies",
-    "resumen": "Guide to profitable robberies: high-end cars for Randy, Yasmani's jewelry jobs, and end-game bank vaults that pay up to $205,000.",
-    "detalle": "To make a lot of money, the video recommends prioritizing profitable robberies over low-paying stores. It mentions high-end cars for Randy, Yasmani's jewelry jobs, hidden loot, and end-game bank vaults, which pay up to $205,000.\n\nIt also advises selling what you steal to the right fence. The guide focuses on the order of story progression.",
-    "pasos": [
-     "Progress the story to Chapter 3 to unlock Randy's and Yasmani's jobs.",
-     "Steal high-end cars for Randy and jewelry stores for Yasmani.",
-     "Sell what you stole to the right fence.",
-     "Tackle the end-game bank vault robberies, which pay up to $205,000."
-    ],
-    "src": "c5ab67fa56"
-   }
-  },
-  {
-   "id": "yt:xvncn7HS9Mg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=xvncn7HS9Mg",
-   "video_id": "xvncn7HS9Mg",
-   "author": "Leonida Daily",
-   "published_at": "2026-11-22T21:00:30Z",
-   "title_original": "How to Get the SOLID GOLD Urus in GTA 6 (Rare Car Location)",
-   "popularity": 14414,
-   "thumbnail": "https://i.ytimg.com/vi/xvncn7HS9Mg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Urus dorado",
-   "resumen": "El Lamborghini Urus dorado (Pegassi Lustrous Toros) está en una casa de Casanova Island y requiere la llave clonadora, que se desbloquea en el capítulo 3.",
-   "zona": "Casanova Island, Rialto Islands, entre Vice City y Vice Beach",
-   "como_conseguirlo": "Ir a la casa del medio de la carretera sur, entrar por el garaje (no por la puerta principal) y usar la Key Cloner para arrancarlo. La Key Cloner se desbloquea en el capítulo 3, misión 'Clonin' Keys, Makin' GS'.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El Lamborghini Urus dorado (Pegassi Lustrous Toros) está en una casa de Casanova Island, la más oriental de las Rialto Islands, entre Vice City y Vice Beach.\n\nPara arrancarlo necesitás la llave clonadora, que se desbloquea en el capítulo 3 con la misión 'Clonin' Keys, Makin' GS'.",
-   "pasos": [
-    "Ir a la casa del medio de la carretera sur de Casanova Island.",
-    "Entrar por el garaje, no por la puerta principal.",
-    "Usar la Key Cloner para arrancar el Urus dorado."
-   ],
-   "region": "",
-   "slug": "como-conseguir-el-urus-dorado-e437c",
-   "pt": {
-    "titulo": "Como conseguir o Urus dourado",
-    "resumen": "O Lamborghini Urus dourado (Pegassi Lustrous Toros) fica em uma casa da Casanova Island e exige a chave clonadora, que é desbloqueada no capítulo 3.",
-    "detalle": "O Lamborghini Urus dourado (Pegassi Lustrous Toros) fica em uma casa da Casanova Island, a mais a leste das Rialto Islands, entre Vice City e Vice Beach.\n\nPara dar partida nele você precisa da chave clonadora, que é desbloqueada no capítulo 3 com a missão 'Clonin' Keys, Makin' GS'.",
-    "pasos": [
-     "Ir até a casa do meio da estrada sul da Casanova Island.",
-     "Entrar pela garagem, não pela porta principal.",
-     "Usar a Key Cloner para dar partida no Urus dourado."
-    ],
-    "src": "457f2b6e44"
-   },
-   "en": {
-    "titulo": "How to Get the Gold Urus",
-    "resumen": "The gold Lamborghini Urus (Pegassi Lustrous Toros) is in a house on Casanova Island and requires the Key Cloner, which is unlocked in Chapter 3.",
-    "detalle": "The gold Lamborghini Urus (Pegassi Lustrous Toros) is in a house on Casanova Island, the easternmost of the Rialto Islands, between Vice City and Vice Beach.\n\nTo start it, you need the Key Cloner, which is unlocked in Chapter 3 with the mission 'Clonin' Keys, Makin' GS'.",
-    "pasos": [
-     "Go to the middle house on the south road of Casanova Island.",
-     "Enter through the garage, not the front door.",
-     "Use the Key Cloner to start the gold Urus."
-    ],
-    "src": "457f2b6e44"
-   }
-  },
-  {
-   "id": "yt:_xE_OI6_rt0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_xE_OI6_rt0",
-   "video_id": "_xE_OI6_rt0",
-   "author": "El Gallagher",
-   "published_at": "2026-11-22T20:59:24Z",
-   "title_original": "todos los EASTER EGGS y MISTERIOS de TERROR de GTA 6 | ALIENS, FANTASMAS, DIABLOS (ICEBERG GTA 6)",
-   "popularity": 28007,
-   "thumbnail": "https://i.ytimg.com/vi/_xE_OI6_rt0/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Iceberg de easter eggs y misterios de terror",
-   "resumen": "Recopilación en formato iceberg de easter eggs de terror: aliens, fantasmas y diablos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "iceberg-de-easter-eggs-y-misterios-de-terror-5f4e4",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Iceberg de easter eggs e mistérios de terror",
-    "resumen": "Compilação em formato iceberg de easter eggs de terror: alienígenas, fantasmas e demônios.",
-    "detalle": "",
-    "pasos": [],
-    "src": "2766ff6c8e"
-   },
-   "en": {
-    "titulo": "Iceberg of Easter Eggs and Horror Mysteries",
-    "resumen": "An iceberg-style compilation of horror easter eggs: aliens, ghosts and devils.",
-    "detalle": "",
-    "pasos": [],
-    "src": "2766ff6c8e"
-   }
-  },
-  {
-   "id": "yt:dnSryvUd2zQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=dnSryvUd2zQ",
-   "video_id": "dnSryvUd2zQ",
-   "author": "Nexxuz World",
-   "published_at": "2026-11-22T20:58:46Z",
-   "title_original": "GTA VI - LOS 10 VEHICULOS mas SECRETOS... de GTA 6 - coches ocultos",
-   "popularity": 159140,
-   "thumbnail": "https://i.ytimg.com/vi/dnSryvUd2zQ/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Los 10 vehículos más secretos de GTA 6",
-   "resumen": "Video que recopila diez vehículos ocultos del juego; la descripción no detalla cuáles son ni dónde están.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "los-10-vehiculos-mas-secretos-de-gta-6-f68f9",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Os 10 veículos mais secretos de GTA 6",
-    "resumen": "Vídeo que reúne dez veículos ocultos do jogo; a descrição não detalha quais são nem onde estão.",
-    "detalle": "",
-    "pasos": [],
-    "src": "df0db7ef36"
-   },
-   "en": {
-    "titulo": "The 10 Most Secret Vehicles in GTA 6",
-    "resumen": "A video compiling ten hidden vehicles in the game; the description does not detail which ones they are or where they are located.",
-    "detalle": "",
-    "pasos": [],
-    "src": "df0db7ef36"
-   }
-  },
-  {
-   "id": "yt:QVT66Ule-qs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=QVT66Ule-qs",
-   "video_id": "QVT66Ule-qs",
-   "author": "GameCraft",
-   "published_at": "2026-11-22T20:52:36Z",
-   "title_original": "11 Legendary Silenced Weapons You NEED to Get in GTA 6",
-   "popularity": 61867,
-   "thumbnail": "https://i.ytimg.com/vi/QVT66Ule-qs/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "11 armas con silenciador recomendadas",
-   "resumen": "Repaso de 11 armas silenciadas para evitar el nivel de búsqueda, como la Assassin Nipper .38, la La Polilla Negra VF-G1 y la Black Eagle Import M306 TMR.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "11-armas-con-silenciador-recomendadas-13890",
-   "enriched": true,
-   "detalle": "Repaso de 11 armas silenciadas que sirven para evitar el nivel de búsqueda, como la Assassin Nipper .38, la La Polilla Negra VF-G1 y la Black Eagle Import M306 TMR. La idea es hacer menos ruido para que la policía no aparezca.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "11 armas com silenciador recomendadas",
-    "resumen": "Resumo de 11 armas silenciadas para evitar o nível de procurado, como a Assassin Nipper .38, a La Polilla Negra VF-G1 e a Black Eagle Import M306 TMR.",
-    "detalle": "Resumo de 11 armas silenciadas que servem para evitar o nível de procurado, como a Assassin Nipper .38, a La Polilla Negra VF-G1 e a Black Eagle Import M306 TMR. A ideia é fazer menos barulho para que a polícia não apareça.",
-    "pasos": [],
-    "src": "191f962ce7"
-   },
-   "en": {
-    "titulo": "11 Recommended Suppressed Weapons",
-    "resumen": "A review of 11 suppressed weapons for avoiding the wanted level, such as the Assassin Nipper .38, the La Polilla Negra VF-G1 and the Black Eagle Import M306 TMR.",
-    "detalle": "A review of 11 suppressed weapons that help avoid the wanted level, such as the Assassin Nipper .38, the La Polilla Negra VF-G1 and the Black Eagle Import M306 TMR. The idea is to make less noise so the police don't show up.",
-    "pasos": [],
-    "src": "191f962ce7"
-   }
-  },
-  {
-   "id": "yt:cF-75dgztG0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=cF-75dgztG0",
-   "video_id": "cF-75dgztG0",
-   "author": "Nbrisky",
-   "published_at": "2026-11-22T20:47:13Z",
-   "title_original": "GTA 6 Easy Money: Icegem Diamonds Jewelry Store Robbery Guide",
-   "popularity": 11211,
-   "thumbnail": "https://i.ytimg.com/vi/cF-75dgztG0/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robo a la joyería Icegem Diamonds",
-   "resumen": "Cómo robar la joyería Icegem Diamonds & Watches, que paga hasta 25.000 dólares por golpe, escapar de la policía y vender el botín.",
-   "zona": "Vice-Dale",
-   "como_conseguirlo": "Completá los trabajos de joyería de Yasmani en el capítulo 3 para desbloquear los robos. Después robá la tienda, perdé el nivel de búsqueda y vendé las joyas a un reducidor.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "robo-a-la-joyeria-icegem-diamonds-bafb3",
-   "enriched": true,
-   "detalle": "La joyería Icegem Diamonds & Watches, en Vice-Dale, paga hasta 25.000 dólares por robo según el video. Los robos de joyerías se desbloquean al completar los trabajos de joyería de Yasmani en el capítulo 3.\n\nLa guía explica cómo robar la tienda, cómo perder el nivel de búsqueda después y cómo vender las joyas a un reducidor para obtener el máximo dinero.",
-   "pasos": [
-    "Completar los trabajos de joyería de Yasmani en el capítulo 3 para desbloquear los robos.",
-    "Robar la tienda Icegem Diamonds & Watches.",
-    "Perder el nivel de búsqueda.",
-    "Vender las joyas a un reducidor."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubo na joalheria Icegem Diamonds",
-    "resumen": "Como roubar a joalheria Icegem Diamonds & Watches, que paga até 25.000 dólares por assalto, escapar da polícia e vender o butim.",
-    "detalle": "A joalheria Icegem Diamonds & Watches, em Vice-Dale, paga até 25.000 dólares por roubo segundo o vídeo. Os roubos de joalherias são desbloqueados ao completar os trabalhos de joalheria da Yasmani no capítulo 3.\n\nO guia explica como roubar a loja, como perder o nível de procurado depois e como vender as joias para um receptador para obter o máximo de dinheiro.",
-    "pasos": [
-     "Completar os trabalhos de joalheria da Yasmani no capítulo 3 para desbloquear os roubos.",
-     "Roubar a loja Icegem Diamonds & Watches.",
-     "Perder o nível de procurado.",
-     "Vender as joias para um receptador."
-    ],
-    "src": "0382df6d80"
-   },
-   "en": {
-    "titulo": "Icegem Diamonds Jewelry Heist",
-    "resumen": "How to rob the Icegem Diamonds & Watches jewelry store, which pays up to $25,000 per hit, escape the police, and sell the loot.",
-    "detalle": "The Icegem Diamonds & Watches jewelry store, in Vice-Dale, pays up to $25,000 per robbery according to the video. Jewelry store robberies are unlocked by completing Yasmani's jewelry jobs in chapter 3.\n\nThe guide explains how to rob the store, how to lose the wanted level afterward, and how to sell the jewels to a fence for maximum money.",
-    "pasos": [
-     "Complete Yasmani's jewelry jobs in chapter 3 to unlock the robberies.",
-     "Rob the Icegem Diamonds & Watches store.",
-     "Lose the wanted level.",
-     "Sell the jewels to a fence."
-    ],
-    "src": "0382df6d80"
-   }
-  },
-  {
-   "id": "yt:gFjtQseu7Os",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=gFjtQseu7Os",
-   "video_id": "gFjtQseu7Os",
-   "author": "LOOKY",
-   "published_at": "2026-11-22T20:44:06Z",
-   "title_original": "J'ai trouvé une BASE SECRÈTE sous l'océan de GTA 6",
-   "popularity": 96334,
-   "thumbnail": "https://i.ytimg.com/vi/gFjtQseu7Os/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Base secreta bajo el océano",
-   "resumen": "Exploración de un complejo oculto bajo el océano, con un tesoro escondido y easter eggs adentro.",
-   "zona": "Bajo el océano",
-   "como_conseguirlo": "Llevá equipo de buceo y explorá el fondo marino hasta la base.",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "base-secreta-bajo-el-oceano-0e79c",
-   "enriched": true,
-   "detalle": "Se trata de un complejo oculto bajo el océano que tiene un tesoro escondido y easter eggs adentro.",
-   "pasos": [
-    "Llevá equipo de buceo.",
-    "Explorá el fondo marino hasta llegar a la base."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Base secreta debaixo do oceano",
-    "resumen": "Exploração de um complexo oculto debaixo do oceano, com um tesouro escondido e easter eggs lá dentro.",
-    "detalle": "Trata-se de um complexo oculto debaixo do oceano que tem um tesouro escondido e easter eggs lá dentro.",
-    "pasos": [
-     "Leve equipamento de mergulho.",
-     "Explore o fundo do mar até chegar à base."
-    ],
-    "src": "bcb8c50b26"
-   },
-   "en": {
-    "titulo": "Secret Base Under the Ocean",
-    "resumen": "Exploration of a hidden complex under the ocean, with a hidden treasure and easter eggs inside.",
-    "detalle": "It is a hidden complex under the ocean that has a hidden treasure and easter eggs inside.",
-    "pasos": [
-     "Bring diving gear.",
-     "Explore the seabed until you reach the base."
-    ],
-    "src": "bcb8c50b26"
-   }
-  },
-  {
-   "id": "yt:evWlZieBkV8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=evWlZieBkV8",
-   "video_id": "evWlZieBkV8",
-   "author": "Hollow",
-   "published_at": "2026-11-22T20:28:37Z",
-   "title_original": "I Found Paul Walker’s HIDDEN Fast & Furious Car in GTA 6..",
-   "popularity": 134289,
-   "thumbnail": "https://i.ytimg.com/vi/evWlZieBkV8/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Eclipse de Paul Walker: Maibatsu Penumbra FF",
-   "resumen": "Ubicación y desbloqueo del Maibatsu Penumbra FF, homenaje al auto de Rápido y Furioso, y cómo conservar su diseño personalizado.",
-   "zona": "",
-   "como_conseguirlo": "Andá a la ubicación del video y reclamá el auto. Para conservar el diseño, usá el truco con Moses o Vice Vinyl.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=omOUm4wxGRs",
-     "video_id": "omOUm4wxGRs",
-     "author": "Maxqub",
-     "popularity": 49195,
-     "published_at": "2026-11-22T19:00:56Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=rF2HHqay6jE",
-     "video_id": "rF2HHqay6jE",
-     "author": "eliaas",
-     "popularity": 41303,
-     "published_at": "2026-11-23T00:58:30Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ZiQPoSx7LbE",
-     "video_id": "ZiQPoSx7LbE",
-     "author": "GTA6News",
-     "popularity": 2989,
-     "published_at": "2026-11-23T14:27:44Z"
-    }
-   ],
-   "slug": "eclipse-de-paul-walker-maibatsu-penumbra-ff-51965",
-   "enriched": true,
-   "detalle": "Ubicación y desbloqueo del Maibatsu Penumbra FF, un homenaje al auto de Rápido y Furioso. Para conservar su diseño personalizado de forma permanente se usa el truco con Moses o Vice Vinyl.",
-   "pasos": [
-    "Ir a la ubicación indicada en el video y reclamar el auto.",
-    "Para conservar el diseño personalizado, usar el truco con Moses o Vice Vinyl."
-   ],
-   "region": "",
-   "en": {
-    "titulo": "Paul Walker Eclipse: Maibatsu Penumbra FF",
-    "resumen": "Location and unlock details for the Maibatsu Penumbra FF, a tribute to the Fast & Furious car, and how to keep its custom design.",
-    "detalle": "Location and unlock details for the Maibatsu Penumbra FF, a tribute to the Fast & Furious car. To keep its custom design permanently, use the trick with Moses or Vice Vinyl.",
-    "pasos": [
-     "Go to the location shown in the video and claim the car.",
-     "To keep the custom design, use the trick with Moses or Vice Vinyl."
-    ],
-    "src": "d389f8d500"
-   },
-   "pt": {
-    "titulo": "Eclipse de Paul Walker: Maibatsu Penumbra FF",
-    "resumen": "Localização e desbloqueio do Maibatsu Penumbra FF, homenagem ao carro de Velozes e Furiosos, e como manter seu visual personalizado.",
-    "detalle": "Localização e desbloqueio do Maibatsu Penumbra FF, uma homenagem ao carro de Velozes e Furiosos. Para manter o visual personalizado de forma permanente, use o truque com Moses ou Vice Vinyl.",
-    "pasos": [
-     "Ir até o local indicado no vídeo e resgatar o carro.",
-     "Para manter o visual personalizado, usar o truque com Moses ou Vice Vinyl."
-    ],
-    "src": "d389f8d500"
-   }
-  },
-  {
-   "id": "yt:VddZCEpCL8Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VddZCEpCL8Y",
-   "video_id": "VddZCEpCL8Y",
-   "author": "KogarHD",
-   "published_at": "2026-11-22T20:17:31Z",
-   "title_original": "¡El MAPA de GTA 6 ESCONDE este SECRETO!",
-   "popularity": 17174,
-   "thumbnail": "https://i.ytimg.com/vi/VddZCEpCL8Y/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Cómo saber qué edificios se pueden visitar",
-   "resumen": "Truco del mapa para identificar fácilmente qué edificios son accesibles y cuáles no.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "como-saber-que-edificios-se-pueden-visitar-8d117",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como saber quais prédios podem ser visitados",
-    "resumen": "Truque do mapa para identificar facilmente quais edifícios são acessíveis e quais não são.",
-    "detalle": "",
-    "pasos": [],
-    "src": "cc0572f1d8"
-   },
-   "en": {
-    "titulo": "How to Tell Which Buildings Can Be Entered",
-    "resumen": "A map trick to easily identify which buildings are accessible and which are not.",
-    "detalle": "",
-    "pasos": [],
-    "src": "cc0572f1d8"
-   }
-  },
-  {
-   "id": "yt:rjOQ_72JwJQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=rjOQ_72JwJQ",
-   "video_id": "rjOQ_72JwJQ",
-   "author": "SkybFly",
-   "published_at": "2026-11-22T20:16:15Z",
-   "title_original": "Michael’s ringtone from GTA 5 EASTER EGG in GTA 6📱❤️‍🔥#gaming #gta6 #gta5 #grandtheftauto6",
-   "popularity": 8812,
-   "thumbnail": "https://i.ytimg.com/vi/rjOQ_72JwJQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Tono de llamada de Michael",
-   "resumen": "Short que muestra un easter egg con el tono de llamada de Michael de GTA 5 dentro de GTA 6. No hay texto con detalles.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "tono-de-llamada-de-michael-21281",
-   "pt": {
-    "titulo": "Tom de chamada do Michael",
-    "resumen": "Short que mostra um easter egg com o tom de chamada do Michael de GTA 5 dentro de GTA 6. Não há texto com detalhes.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a81e832c39"
-   },
-   "en": {
-    "titulo": "Michael's Ringtone",
-    "resumen": "Short showing an easter egg with Michael's ringtone from GTA 5 inside GTA 6. There is no text with details.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a81e832c39"
-   }
-  },
-  {
-   "id": "yt:45B_EjE6IlY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=45B_EjE6IlY",
-   "video_id": "45B_EjE6IlY",
-   "author": "SNIR",
-   "published_at": "2026-11-22T20:15:34Z",
-   "title_original": "2 Voitures LOW RIDER uniques et RARES à obtenir dès le Début de GTA 6 ! Albany Manana en OR",
-   "popularity": 8098,
-   "thumbnail": "https://i.ytimg.com/vi/45B_EjE6IlY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Dos lowriders raros desde el inicio, incluido el Albany Manana dorado",
-   "resumen": "Muestra la ubicación de dos lowriders únicos que se pueden conseguir desde el comienzo del juego, entre ellos un Albany Manana dorado.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "dos-lowriders-raros-desde-el-inicio-incluido-el-albany-manan-d02e1",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Dois lowriders raros desde o início, incluindo o Albany Manana dourado",
-    "resumen": "Mostra a localização de dois lowriders únicos que podem ser conseguidos desde o começo do jogo, entre eles um Albany Manana dourado.",
-    "detalle": "",
-    "pasos": [],
-    "src": "0dc2fcc512"
-   },
-   "en": {
-    "titulo": "Two Rare Lowriders from the Start, Including the Gold Albany Manana",
-    "resumen": "Shows the location of two unique lowriders that can be obtained from the start of the game, including a gold Albany Manana.",
-    "detalle": "",
-    "pasos": [],
-    "src": "0dc2fcc512"
    }
   }
  ]
