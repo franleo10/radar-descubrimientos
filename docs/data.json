@@ -1,7 +1,431 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-11T05:54:03Z",
+ "updated_at": "2026-12-11T23:27:32Z",
  "entries": [
+  {
+   "id": "yt:LjAm__FWPug",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=LjAm__FWPug",
+   "video_id": "LjAm__FWPug",
+   "author": "PlayStationGrenade",
+   "published_at": "2026-12-11T18:05:02Z",
+   "title_original": "20 CRAZY Easter Eggs in GTA 6 - Episode 2",
+   "popularity": 17062,
+   "thumbnail": "https://i.ytimg.com/vi/LjAm__FWPug/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Huevos de pascua del episodio 2",
+   "resumen": "Recopilación de huevos de pascua y secretos del mapa, como la casa de Red Dead 2, la carretera que canta y un OVNI. Solo lista los nombres sin explicar cómo activarlos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Easter eggs do episódio 2",
+    "resumen": "Compilação de easter eggs e segredos do mapa, como a casa de Red Dead 2, a estrada que canta e um OVNI. Apenas lista os nomes, sem explicar como ativá-los.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d916d0159f"
+   },
+   "en": {
+    "titulo": "Episode 2 Easter Eggs",
+    "resumen": "Compilation of easter eggs and map secrets, such as the Red Dead 2 house, the singing road and a UFO. It only lists the names without explaining how to trigger them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d916d0159f"
+   },
+   "slug": "huevos-de-pascua-del-episodio-2-b4182"
+  },
+  {
+   "id": "yt:ADVRqcFTwdQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ADVRqcFTwdQ",
+   "video_id": "ADVRqcFTwdQ",
+   "author": "TJRH",
+   "published_at": "2026-12-11T17:27:50Z",
+   "title_original": "10 Hidden Masks & Accessories in GTA 6!",
+   "popularity": 14467,
+   "thumbnail": "https://i.ytimg.com/vi/ADVRqcFTwdQ/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "10 máscaras y accesorios ocultos",
+   "resumen": "Video que muestra 10 máscaras y accesorios de ropa ocultos para Jason y Lucia, obtenidos por encuentros secretos y huevos de pascua. El texto no detalla los pasos concretos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "10 máscaras e acessórios ocultos",
+    "resumen": "Vídeo que mostra 10 máscaras e acessórios de roupa ocultos para Jason e Lucia, obtidos por encontros secretos e easter eggs. O texto não detalha os passos concretos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c0145db0ba"
+   },
+   "en": {
+    "titulo": "10 Hidden Masks and Accessories",
+    "resumen": "Video showing 10 hidden masks and clothing accessories for Jason and Lucia, obtained through secret encounters and easter eggs. The text does not detail the specific steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c0145db0ba"
+   },
+   "slug": "10-mascaras-y-accesorios-ocultos-ab2e5"
+  },
+  {
+   "id": "yt:qMP73q0rCOU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qMP73q0rCOU",
+   "video_id": "qMP73q0rCOU",
+   "author": "GioDrives",
+   "published_at": "2026-12-11T16:00:36Z",
+   "title_original": "3 SECRET MOVIE REFERENCE CAR LOCATIONS ✅ #gta6 #gtavi #gta6clips",
+   "popularity": 4627,
+   "thumbnail": "https://i.ytimg.com/vi/qMP73q0rCOU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "3 ubicaciones secretas de autos de películas",
+   "resumen": "Video sobre tres ubicaciones secretas para conseguir autos de referencias a películas. El texto no indica dónde están.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra tres ubicaciones secretas para conseguir autos de referencias a películas en GTA 6. Los datos disponibles no indican dónde están ni cómo llegar a ellas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "3 localizações secretas de carros de filmes",
+    "resumen": "Vídeo sobre três localizações secretas para conseguir carros com referências a filmes. O texto não indica onde estão.",
+    "detalle": "O vídeo mostra três localizações secretas para conseguir carros com referências a filmes em GTA 6. Os dados disponíveis não indicam onde estão nem como chegar até elas.",
+    "pasos": [],
+    "src": "cf9841d388"
+   },
+   "en": {
+    "titulo": "3 Secret Movie Car Locations",
+    "resumen": "Video about three secret locations to get cars referencing movies. The text does not say where they are.",
+    "detalle": "The video shows three secret locations to get cars referencing movies in GTA 6. The available data does not indicate where they are or how to get to them.",
+    "pasos": [],
+    "src": "cf9841d388"
+   },
+   "slug": "3-ubicaciones-secretas-de-autos-de-peliculas-94dec"
+  },
+  {
+   "id": "yt:FVlhDUrdqcw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FVlhDUrdqcw",
+   "video_id": "FVlhDUrdqcw",
+   "author": "Termite Gamer",
+   "published_at": "2026-12-11T11:20:28Z",
+   "title_original": "Hidden $800K Treasure Inside GTA 6! 🤯🪎",
+   "popularity": 42567,
+   "thumbnail": "https://i.ytimg.com/vi/FVlhDUrdqcw/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Búnker oculto con 800 mil dólares",
+   "resumen": "Video que muestra un búnker subterráneo secreto con un botín de 800 mil dólares. La publicación no indica cómo llegar.",
+   "zona": "Búnker subterráneo (sin ubicación precisa)",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bunker oculto com 800 mil dólares",
+    "resumen": "Vídeo que mostra um bunker subterrâneo secreto com um butim de 800 mil dólares. A publicação não indica como chegar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "def85d58cc"
+   },
+   "en": {
+    "titulo": "Hidden Bunker with $800K",
+    "resumen": "Video showing a secret underground bunker with $800,000 in loot. The post does not say how to get there.",
+    "detalle": "",
+    "pasos": [],
+    "src": "def85d58cc"
+   },
+   "slug": "bunker-oculto-con-800-mil-dolares-60a1b"
+  },
+  {
+   "id": "yt:F_legKsabME",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=F_legKsabME",
+   "video_id": "F_legKsabME",
+   "author": "Walking in Games",
+   "published_at": "2026-12-11T11:00:09Z",
+   "title_original": "Get Free Weapons & a Collectible Here – GTA 6 #shorts #gta",
+   "popularity": 7965,
+   "thumbnail": "https://i.ytimg.com/vi/F_legKsabME/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Armas gratis y un coleccionable en un punto secreto",
+   "resumen": "Según el video, hay un punto secreto con armas gratis y una carta coleccionable escondida. La descripción no indica la ubicación exacta.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, hay un punto secreto en GTA 6 con armas gratis y una carta coleccionable escondida. Los datos disponibles no indican la ubicación exacta ni cómo llegar.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Armas grátis e um colecionável em um ponto secreto",
+    "resumen": "Segundo o vídeo, há um ponto secreto com armas grátis e uma carta colecionável escondida. A descrição não indica a localização exata.",
+    "detalle": "Segundo o vídeo, há um ponto secreto em GTA 6 com armas grátis e uma carta colecionável escondida. Os dados disponíveis não indicam a localização exata nem como chegar lá.",
+    "pasos": [],
+    "src": "ab4afed857"
+   },
+   "en": {
+    "titulo": "Free Weapons and a Collectible at a Secret Spot",
+    "resumen": "According to the video, there is a secret spot with free weapons and a hidden collectible card. The description does not give the exact location.",
+    "detalle": "According to the video, there is a secret spot in GTA 6 with free weapons and a hidden collectible card. The available data does not indicate the exact location or how to get there.",
+    "pasos": [],
+    "src": "ab4afed857"
+   },
+   "slug": "armas-gratis-y-un-coleccionable-en-un-punto-secreto-e8d02"
+  },
+  {
+   "id": "yt:0wwDHMAaxiw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0wwDHMAaxiw",
+   "video_id": "0wwDHMAaxiw",
+   "author": "Anubis_RD",
+   "published_at": "2026-12-11T09:30:05Z",
+   "title_original": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6 #gta6 #viralshrotvideo #shortsvideo",
+   "popularity": 3324,
+   "thumbnail": "https://i.ytimg.com/vi/0wwDHMAaxiw/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Atraco perfecto al banco del cártel",
+   "resumen": "Guía del atraco al banco del cártel con pasos para conseguir las pistolas exclusivas Gills Kalling .50 y Monty's 1922 Gold-Plated, además de dinero y un final mejor. Es una guía extensa con capítulos.",
+   "zona": "",
+   "como_conseguirlo": "Completar las misiones de preparación, recolectar las cajas de explosivos, desbloquear la pistola .50 con la combinación del caja fuerte, encontrar la pistola dorada de Monty, responder los tres interrogatorios y preparar las tres torres de celular.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video es una guía del atraco perfecto al banco del cártel en GTA 6, con el objetivo de escapar con unos 10,5 millones de dólares, salvar a todos los personajes y conseguir armas que se pueden perder.\n\nLa guía cubre las misiones de preparación, la ubicación de armas exclusivas como la Gills Kalling .50 y la Monty's 1922 Gold-Plated, y la configuración de explosivos y torres de celular.",
+   "pasos": [
+    "Completar las misiones de preparación.",
+    "Recolectar todas las cajas de explosivos.",
+    "Desbloquear la pistola .50 con la combinación del caja fuerte.",
+    "Encontrar la pistola dorada de Monty.",
+    "Responder los tres interrogatorios.",
+    "Preparar las tres torres de celular."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Assalto perfeito ao banco do cartel",
+    "resumen": "Guia do assalto ao banco do cartel com passos para conseguir as pistolas exclusivas Gills Kalling .50 e Monty's 1922 Gold-Plated, além de dinheiro e um final melhor. É um guia extenso com capítulos.",
+    "detalle": "O vídeo é um guia do assalto perfeito ao banco do cartel em GTA 6, com o objetivo de fugir com cerca de 10,5 milhões de dólares, salvar todos os personagens e conseguir armas que podem ser perdidas.\n\nO guia cobre as missões de preparação, a localização de armas exclusivas como a Gills Kalling .50 e a Monty's 1922 Gold-Plated, e a configuração de explosivos e torres de celular.",
+    "pasos": [
+     "Completar as missões de preparação.",
+     "Coletar todas as caixas de explosivos.",
+     "Desbloquear a pistola .50 com a combinação do cofre.",
+     "Encontrar a pistola dourada do Monty.",
+     "Responder aos três interrogatórios.",
+     "Preparar as três torres de celular."
+    ],
+    "src": "3203ace91e"
+   },
+   "en": {
+    "titulo": "Perfect Cartel Bank Heist",
+    "resumen": "Guide to the cartel bank heist with steps to get the exclusive Gills Kalling .50 and Monty's 1922 Gold-Plated pistols, plus money and a better ending. It is a long guide with chapters.",
+    "detalle": "The video is a guide to the perfect cartel bank heist in GTA 6, with the goal of escaping with about $10.5 million, saving all the characters and getting weapons that can be lost.\n\nThe guide covers the preparation missions, the location of exclusive weapons such as the Gills Kalling .50 and the Monty's 1922 Gold-Plated, and the setup of explosives and cell towers.",
+    "pasos": [
+     "Complete the preparation missions.",
+     "Collect all the explosive crates.",
+     "Unlock the .50 pistol with the safe combination.",
+     "Find Monty's golden pistol.",
+     "Answer the three interrogations.",
+     "Prepare the three cell towers."
+    ],
+    "src": "3203ace91e"
+   },
+   "slug": "atraco-perfecto-al-banco-del-cartel-814c6"
+  },
+  {
+   "id": "yt:ztdbe1mmJEY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ztdbe1mmJEY",
+   "video_id": "ztdbe1mmJEY",
+   "author": "LunarGaming",
+   "published_at": "2026-12-11T06:00:24Z",
+   "title_original": "GTA 6 - 25 Secret Unmarked Vehicle Locations (Free Cars, Bikes & More)",
+   "popularity": 4021,
+   "thumbnail": "https://i.ytimg.com/vi/ztdbe1mmJEY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "25 vehículos secretos sin marcar",
+   "resumen": "Guía de 25 vehículos ocultos que se pueden obtener gratis, como autos, motos, aviones y botes raros. Lista nombres y marcas, pero el texto no explica las ubicaciones completas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "25 veículos secretos sem marcação",
+    "resumen": "Guia de 25 veículos ocultos que podem ser obtidos de graça, como carros, motos, aviões e barcos raros. Lista nomes e marcas, mas o texto não explica as localizações completas.",
+    "detalle": "",
+    "pasos": [],
+    "src": "60102e8d2a"
+   },
+   "en": {
+    "titulo": "25 Unmarked Secret Vehicles",
+    "resumen": "Guide to 25 hidden vehicles that can be obtained for free, including cars, motorcycles, planes and unusual boats. It lists names and makes, but the text does not explain the full locations.",
+    "detalle": "",
+    "pasos": [],
+    "src": "60102e8d2a"
+   },
+   "slug": "25-vehiculos-secretos-sin-marcar-e3756"
+  },
+  {
+   "id": "yt:w6mmfhVrlLk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=w6mmfhVrlLk",
+   "video_id": "w6mmfhVrlLk",
+   "author": "MayhemRocker",
+   "published_at": "2026-12-11T04:10:19Z",
+   "title_original": "4 Mansions You NEED To Rob in GTA 6 #gta6",
+   "popularity": 11643,
+   "thumbnail": "https://i.ytimg.com/vi/w6mmfhVrlLk/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "4 mansiones para robar",
+   "resumen": "Guía que recomienda cuatro mansiones con objetos de valor como autos, relojes y cartas coleccionables para robar y ganar dinero. El texto no detalla las ubicaciones.",
+   "zona": "Mansiones del mapa",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "4 mansões para roubar",
+    "resumen": "Guia que recomenda quatro mansões com itens de valor, como carros, relógios e cartas colecionáveis, para roubar e ganhar dinheiro. O texto não detalha as localizações.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f8e9a7f0fa"
+   },
+   "en": {
+    "titulo": "4 Mansions to Rob",
+    "resumen": "Guide recommending four mansions with valuables such as cars, watches and collectible cards to rob for money. The text does not detail the locations.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f8e9a7f0fa"
+   },
+   "slug": "4-mansiones-para-robar-ed6c2"
+  },
+  {
+   "id": "yt:cfu2561_qrg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=cfu2561_qrg",
+   "video_id": "cfu2561_qrg",
+   "author": "GTA GAMER 7",
+   "published_at": "2026-12-11T02:33:47Z",
+   "title_original": "GTA 6 Hidden Location: Don't Go Here at Night! 🗺️😨 #GTA6Gameplay #HiddenSecrets",
+   "popularity": 32954,
+   "thumbnail": "https://i.ytimg.com/vi/cfu2561_qrg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Ubicación oculta en Washington Island",
+   "resumen": "Huevo de pascua en Washington Island con apariciones extrañas y un Lamborghini dorado raro. La publicación promete un mapa pero no lo describe en el texto.",
+   "zona": "Washington Island",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hallazgo oculto en Washington Island, descrito como un huevo de pascua con apariciones extrañas, teléfonos fantasma con fallas y un Lamborghini dorado raro. La publicación promete un mapa, pero el texto no lo describe.",
+   "pasos": [],
+   "region": "Washington Island",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Localização oculta em Washington Island",
+    "resumen": "Easter egg em Washington Island com aparições estranhas e um Lamborghini dourado raro. A publicação promete um mapa, mas não o descreve no texto.",
+    "detalle": "Achado oculto em Washington Island, descrito como um easter egg com aparições estranhas, telefones fantasma com falhas e um Lamborghini dourado raro. A publicação promete um mapa, mas o texto não o descreve.",
+    "pasos": [],
+    "src": "edb7e42a46"
+   },
+   "en": {
+    "titulo": "Hidden Location on Washington Island",
+    "resumen": "Easter egg on Washington Island with strange sightings and a rare golden Lamborghini. The post promises a map but does not describe it in the text.",
+    "detalle": "Hidden find on Washington Island, described as an easter egg with strange sightings, glitchy ghost phones and a rare golden Lamborghini. The post promises a map, but the text does not describe it.",
+    "pasos": [],
+    "src": "edb7e42a46"
+   },
+   "slug": "ubicacion-oculta-en-washington-island-dd587"
+  },
+  {
+   "id": "yt:-QBNphOlvhk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-QBNphOlvhk",
+   "video_id": "-QBNphOlvhk",
+   "author": "Cdjx",
+   "published_at": "2026-12-11T00:27:56Z",
+   "title_original": "La misión secreta de Capri en GTA VI: cómo salvar a la prisionera y quedarte la escopeta",
+   "popularity": 4125,
+   "thumbnail": "https://i.ytimg.com/vi/-QBNphOlvhk/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión secreta By Invitation Only en Capri",
+   "resumen": "Misión oculta de Capri, activada en el capítulo 3, para rescatar a una prisionera y quedarse con la escopeta CPD Moreland 850. Describe el inicio en Beacon Circle, cómo evitar el arresto y el rescate con el tiempo justo.",
+   "zona": "Capri, Beacon Circle",
+   "como_conseguirlo": "Activar desde el capítulo 3 y empezar en Beacon Circle frente a Bean Machine. Ir con ropa barata o en traje de baño, no pelear, golpear la puerta de la jaula con cuadrado o X hasta que ceda al sacar la estatua dorada, salir por la puerta blanca y correr al campo de los faros antes del disparo. Tomar la escopeta de la camioneta junto al bolso antes de irse.",
+   "spoiler": true,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=5m4k2XeQ3AI",
+     "video_id": "5m4k2XeQ3AI",
+     "author": "Maxemilio Gaming",
+     "popularity": 3364,
+     "published_at": "2026-12-06T22:59:44Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Es una misión oculta de Capri llamada By Invitation Only, que se activa desde el capítulo 3 y no aparece en el mapa. Si la policía te arresta en Capri, no vas a la cárcel sino a una jaula.\n\nEl punto de inicio es Beacon Circle, frente a Bean Machine y Hair by Claire. Con ropa barata o en traje de baño, la primera vez te anotan en su lista; la segunda, te arrestan. No conviene pelear, porque activa el Busted.\n\nEl rescate consiste en golpear la puerta de la jaula hasta que ceda y llegar al campo de los faros antes del disparo. Al salir, la escopeta CPD Moreland 850 está en la camioneta junto a tu bolso; si te vas sin ella, no vuelve.",
+   "pasos": [
+    "Activar la misión desde el capítulo 3.",
+    "Empezar en Beacon Circle, frente a Bean Machine.",
+    "Ir con ropa barata o en traje de baño y no pelear.",
+    "Cuando sacan a la estatua dorada, golpear la puerta de la jaula con cuadrado o X hasta que ceda.",
+    "Salir por la puerta blanca y correr al campo de los faros antes del disparo.",
+    "Tomar la escopeta CPD Moreland 850 de la camioneta junto al bolso antes de irte."
+   ],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Missão secreta By Invitation Only em Capri",
+    "resumen": "Missão oculta de Capri, ativada no capítulo 3, para resgatar uma prisioneira e ficar com a espingarda CPD Moreland 850. Descreve o início em Beacon Circle, como evitar a prisão e o resgate no tempo certo.",
+    "detalle": "É uma missão oculta de Capri chamada By Invitation Only, que é ativada a partir do capítulo 3 e não aparece no mapa. Se a polícia te prender em Capri, você não vai para a cadeia, e sim para uma gaiola.\n\nO ponto de início é Beacon Circle, em frente à Bean Machine e à Hair by Claire. Com roupa barata ou de traje de banho, na primeira vez eles te colocam na lista; na segunda, te prendem. Não vale a pena brigar, porque isso ativa o Busted.\n\nO resgate consiste em bater na porta da gaiola até ela ceder e chegar ao campo dos faróis antes do tiro. Ao sair, a espingarda CPD Moreland 850 está na caminhonete, junto da sua bolsa; se você for embora sem ela, ela não volta.",
+    "pasos": [
+     "Ativar a missão a partir do capítulo 3.",
+     "Começar em Beacon Circle, em frente à Bean Machine.",
+     "Ir com roupa barata ou de traje de banho e não brigar.",
+     "Quando tirarem a estátua dourada, bater na porta da gaiola com quadrado ou X até ela ceder.",
+     "Sair pela porta branca e correr até o campo dos faróis antes do tiro.",
+     "Pegar a espingarda CPD Moreland 850 na caminhonete, junto da bolsa, antes de ir embora."
+    ],
+    "src": "df5c082f54"
+   },
+   "en": {
+    "titulo": "By Invitation Only Secret Mission in Capri",
+    "resumen": "Hidden Capri mission, triggered in Chapter 3, to rescue a prisoner and take the CPD Moreland 850 shotgun. It covers the start at Beacon Circle, how to avoid arrest, and the rescue with perfect timing.",
+    "detalle": "This is a hidden Capri mission called By Invitation Only, which is triggered from Chapter 3 and does not appear on the map. If the police arrest you in Capri, you don't go to jail but into a cage.\n\nThe starting point is Beacon Circle, in front of Bean Machine and Hair by Claire. Wearing cheap clothes or a swimsuit, the first time they put you on their list; the second time, they arrest you. It's best not to fight, because that triggers Busted.\n\nThe rescue consists of hitting the cage door until it gives way and reaching the field of lights before the shot. When you leave, the CPD Moreland 850 shotgun is in the van next to your bag; if you leave without it, it won't come back.",
+    "pasos": [
+     "Trigger the mission from Chapter 3.",
+     "Start at Beacon Circle, in front of Bean Machine.",
+     "Go in cheap clothes or a swimsuit and don't fight.",
+     "When they bring out the golden statue, hit the cage door with square or X until it gives way.",
+     "Exit through the white door and run to the field of lights before the shot.",
+     "Take the CPD Moreland 850 shotgun from the van next to the bag before you leave."
+    ],
+    "src": "df5c082f54"
+   },
+   "slug": "mision-secreta-by-invitation-only-en-capri-db897"
+  },
   {
    "id": "yt:gaEgWTznRp4",
    "source": "youtube",
@@ -4086,71 +4510,6 @@
     "src": "6dc178873f"
    },
    "slug": "22-autos-secretos-con-caracteristicas-ocultas-e0584"
-  },
-  {
-   "id": "yt:5m4k2XeQ3AI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5m4k2XeQ3AI",
-   "video_id": "5m4k2XeQ3AI",
-   "author": "Maxemilio Gaming",
-   "published_at": "2026-12-06T22:59:44Z",
-   "title_original": "GTA 6 – Save ALL 3 Victims from the CROOKED CAPRI COPS | Statue Rescue Guide & ALL Valuables",
-   "popularity": 3364,
-   "thumbnail": "https://i.ytimg.com/vi/5m4k2XeQ3AI/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Rescatar a las tres víctimas de Capri",
-   "resumen": "Guía para rescatar a los tres rehenes de la comisaría corrupta de Capri y conseguir la escopeta CPD Moreland 850. Incluye la estatua dorada.",
-   "zona": "Comisaría corrupta de Capri",
-   "como_conseguirlo": "Activar el evento en Capri, escapar de la comisaría, neutralizar a los policías corruptos, obtener las llaves de las jaulas, liberar a los prisioneros, recuperar la CPD Moreland 850 y rescatar a la artista de la estatua dorada en la costanera.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Guía para rescatar a los tres rehenes de la comisaría corrupta de Capri: el baterista, la mujer arrestada por un faro roto y la artista de la estatua dorada. Según el video, también se puede conseguir la escopeta CPD Moreland 850 y otras armas y equipo de los vehículos policiales.\n\nLa artista de la estatua dorada se encuentra en la costanera, después de escapar de la comisaría.",
-   "pasos": [
-    "Activar el evento en Capri.",
-    "Escapar del complejo policial y recuperar tu equipo.",
-    "Neutralizar a los policías corruptos.",
-    "Obtener las llaves de las jaulas.",
-    "Liberar a los prisioneros restantes.",
-    "Recuperar la escopeta CPD Moreland 850 y el botín.",
-    "Revisar el mapa de la comisaría y buscar a la artista de la estatua dorada en la costanera.",
-    "Rescatar a la artista y escapar."
-   ],
-   "region": "Capri",
-   "macro": "Capri",
-   "pt": {
-    "titulo": "Resgatar as três vítimas de Capri",
-    "resumen": "Guia para resgatar os três reféns da delegacia corrupta de Capri e conseguir a escopeta CPD Moreland 850. Inclui a estátua dourada.",
-    "detalle": "Guia para resgatar os três reféns da delegacia corrupta de Capri: o baterista, a mulher presa por um farol quebrado e a artista da estátua dourada. Segundo o vídeo, também dá para conseguir a escopeta CPD Moreland 850 e outras armas e equipamentos dos carros da polícia.\n\nA artista da estátua dourada fica na orla, depois de escapar da delegacia.",
-    "pasos": [
-     "Ativar o evento em Capri.",
-     "Escapar do complexo policial e recuperar seu equipamento.",
-     "Neutralizar os policiais corruptos.",
-     "Pegar as chaves das jaulas.",
-     "Libertar os prisioneiros restantes.",
-     "Recuperar a escopeta CPD Moreland 850 e o butim.",
-     "Revisar o mapa da delegacia e procurar a artista da estátua dourada na orla.",
-     "Resgatar a artista e escapar."
-    ],
-    "src": "c53b049c5d"
-   },
-   "en": {
-    "titulo": "Rescue the Three Capri Victims",
-    "resumen": "Guide to rescuing the three hostages at the corrupt Capri police station and getting the CPD Moreland 850 shotgun. Includes the golden statue.",
-    "detalle": "Guide to rescuing the three hostages at the corrupt Capri police station: the drummer, the woman arrested for a broken taillight, and the artist of the golden statue. According to the video, you can also get the CPD Moreland 850 shotgun and other weapons and gear from the police vehicles.\n\nThe artist of the golden statue is found on the waterfront, after escaping the police station.",
-    "pasos": [
-     "Trigger the event in Capri.",
-     "Escape the police complex and recover your gear.",
-     "Neutralize the corrupt police officers.",
-     "Get the cell keys.",
-     "Free the remaining prisoners.",
-     "Recover the CPD Moreland 850 shotgun and the loot.",
-     "Check the police station map and look for the golden statue artist on the waterfront.",
-     "Rescue the artist and escape."
-    ],
-    "src": "c53b049c5d"
-   },
-   "slug": "rescatar-a-las-tres-victimas-de-capri-813d1"
   },
   {
    "id": "yt:1Mq0UhOm8Yk",
@@ -11142,6 +11501,14 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=68iQw5qnxHI",
+     "video_id": "68iQw5qnxHI",
+     "author": "SubscribeForTacos",
+     "popularity": 8448,
+     "published_at": "2026-12-11T14:00:20Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
      "video_id": "zd85kLl6ar0",
      "author": "GosuNoob",
@@ -11993,7 +12360,17 @@
     ],
     "src": "5a23db3a4d"
    },
-   "slug": "trampa-tipo-saw-en-hyde-island-13bae"
+   "slug": "trampa-tipo-saw-en-hyde-island-13bae",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=2JVS0FH1uLI",
+     "video_id": "2JVS0FH1uLI",
+     "author": "LunarGaming",
+     "popularity": 7467,
+     "published_at": "2026-12-11T00:00:13Z"
+    }
+   ]
   },
   {
    "id": "yt:sH1ySs2n0io",
@@ -26631,386 +27008,6 @@
     "detalle": "",
     "pasos": [],
     "src": "89ecc2734f"
-   }
-  },
-  {
-   "id": "yt:A3q0ip2sg2U",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=A3q0ip2sg2U",
-   "video_id": "A3q0ip2sg2U",
-   "author": "Nerpah",
-   "published_at": "2026-11-22T22:04:35Z",
-   "title_original": "GTA 6 - 10 FASTEST CARS & HOW TO GET THEM! (Free Car Locations)",
-   "popularity": 40595,
-   "thumbnail": "https://i.ytimg.com/vi/A3q0ip2sg2U/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Los 10 autos más rápidos y dónde encontrarlos",
-   "resumen": "Guía con los diez autos más rápidos y cómo conseguirlos gratis. La descripción no detalla modelos ni ubicaciones.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "los-10-autos-mas-rapidos-y-donde-encontrarlos-f0a4e",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Os 10 carros mais rápidos e onde encontrá-los",
-    "resumen": "Guia com os dez carros mais rápidos e como conseguir todos de graça. A descrição não detalha modelos nem localizações.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e71130f377"
-   },
-   "en": {
-    "titulo": "The 10 fastest cars and where to find them",
-    "resumen": "Guide to the ten fastest cars and how to get them for free. The description does not detail models or locations.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e71130f377"
-   },
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=hKrleeQfMhg",
-     "video_id": "hKrleeQfMhg",
-     "author": "Espresso",
-     "popularity": 11013,
-     "published_at": "2026-11-26T02:25:55Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:HB386XvCkVg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=HB386XvCkVg",
-   "video_id": "HB386XvCkVg",
-   "author": "Espresso",
-   "published_at": "2026-11-22T22:03:05Z",
-   "title_original": "GTA 6: 7 MUST HAVE Items That Completely Change the Game...",
-   "popularity": 40472,
-   "thumbnail": "https://i.ytimg.com/vi/HB386XvCkVg/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Herramientas clave para robos y autos",
-   "resumen": "Guía de herramientas como el Slim Jim (se desbloquea en el capítulo 2), rastreadores de vehículos, clonador de llaves, Snap Gun y bloqueador de tinta para robar bancos. También explica cómo registrar autos y venderlos en Pay 'N' Spray.",
-   "zona": "Pay 'N' Spray",
-   "como_conseguirlo": "Avanzá en la historia: el Slim Jim se desbloquea en el capítulo 2; el video explica cómo obtener el resto.",
-   "spoiler": true,
-   "confianza": "alta",
-   "slug": "herramientas-clave-para-robos-y-autos-ae27f",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Ferramentas essenciais para roubos e carros",
-    "resumen": "Guia de ferramentas como o Slim Jim (desbloqueado no capítulo 2), rastreadores de veículos, clonador de chaves, Snap Gun e bloqueador de tinta para roubar bancos. Também explica como registrar carros e vendê-los na Pay 'N' Spray.",
-    "detalle": "",
-    "pasos": [],
-    "src": "85bbdb7513"
-   },
-   "en": {
-    "titulo": "Key tools for heists and cars",
-    "resumen": "A guide to tools such as the Slim Jim (unlocked in Chapter 2), vehicle trackers, key cloner, Snap Gun and ink blocker for robbing banks. It also explains how to register cars and sell them at Pay 'N' Spray.",
-    "detalle": "",
-    "pasos": [],
-    "src": "85bbdb7513"
-   }
-  },
-  {
-   "id": "yt:KtpbogUnmGs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=KtpbogUnmGs",
-   "video_id": "KtpbogUnmGs",
-   "author": "Jpup",
-   "published_at": "2026-11-22T22:00:31Z",
-   "title_original": "GTA 6 SECRET EARLY GAME STASH HOUSE",
-   "popularity": 13827,
-   "thumbnail": "https://i.ytimg.com/vi/KtpbogUnmGs/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Escondite temprano con dinero",
-   "resumen": "Un short muestra un escondite secreto con mucho dinero y una carta coleccionable al inicio del juego, en Leonida.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Ver el short para encontrar el escondite; se describe como accesible temprano en la partida.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un escondite secreto al inicio del juego, en Leonida, con mucho dinero y una carta coleccionable para recoger.\n\nSegún la descripción, es una forma de conseguir dinero rápido temprano en la partida.",
-   "pasos": [],
-   "region": "",
-   "slug": "escondite-temprano-con-dinero-c4f21",
-   "pt": {
-    "titulo": "Esconderijo inicial com dinheiro",
-    "resumen": "Um short mostra um esconderijo secreto com muito dinheiro e uma carta colecionável no início do jogo, em Leonida.",
-    "detalle": "É um esconderijo secreto no início do jogo, em Leonida, com muito dinheiro e uma carta colecionável para pegar.\n\nSegundo a descrição, é uma forma de conseguir dinheiro rápido no começo da partida.",
-    "pasos": [],
-    "src": "e51a94bd89"
-   },
-   "en": {
-    "titulo": "Early Cash Stash",
-    "resumen": "A short shows a secret stash with a lot of money and a collectible card at the start of the game, in Leonida.",
-    "detalle": "It's a secret stash at the start of the game, in Leonida, with a lot of money and a collectible card to pick up.\n\nAccording to the description, it's a way to get quick cash early in the game.",
-    "pasos": [],
-    "src": "e51a94bd89"
-   }
-  },
-  {
-   "id": "yt:XQHeX6MrRG8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=XQHeX6MrRG8",
-   "video_id": "XQHeX6MrRG8",
-   "author": "Abex",
-   "published_at": "2026-11-22T22:00:21Z",
-   "title_original": "Consigue $10,000 y un subfusil legendario en GTA 6 (Ubicación secreta)",
-   "popularity": 3711,
-   "thumbnail": "https://i.ytimg.com/vi/XQHeX6MrRG8/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Ubicación secreta con 10.000 dólares y un subfusil legendario",
-   "resumen": "Short que muestra un lugar donde se consiguen 10.000 dólares y un subfusil legendario; no se indica dónde queda.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "ubicacion-secreta-con-10-000-dolares-y-un-subfusil-legendari-ea242",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Local secreto com US$ 10.000 e uma submetralhadora lendária",
-    "resumen": "Short que mostra um lugar onde se conseguem US$ 10.000 e uma submetralhadora lendária; não se indica onde fica.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a92291385b"
-   },
-   "en": {
-    "titulo": "Secret Spot with $10,000 and a Legendary SMG",
-    "resumen": "Short showing a spot where you can get $10,000 and a legendary submachine gun; it does not say where it is.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a92291385b"
-   }
-  },
-  {
-   "id": "yt:W1zKJHp9WPo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=W1zKJHp9WPo",
-   "video_id": "W1zKJHp9WPo",
-   "author": "Hazard",
-   "published_at": "2026-11-22T22:00:01Z",
-   "title_original": "GTA 6: 12 Things You MUST Do in Chapter 2 to Get RICH FAST! (Complete Money Guide)",
-   "popularity": 78142,
-   "thumbnail": "https://i.ytimg.com/vi/W1zKJHp9WPo/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Guía de dinero para el capítulo 2",
-   "resumen": "Consejos para ganar plata en el capítulo 2: mejores robos, autos y oportunidades ocultas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "guia-de-dinero-para-el-capitulo-2-8b518",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de dinheiro para o capítulo 2",
-    "resumen": "Dicas para ganhar dinheiro no capítulo 2: melhores roubos, carros e oportunidades ocultas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f1571697f4"
-   },
-   "en": {
-    "titulo": "Chapter 2 money guide",
-    "resumen": "Tips for making money in Chapter 2: best heists, cars, and hidden opportunities.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f1571697f4"
-   }
-  },
-  {
-   "id": "yt:k7UaLqTKFlI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=k7UaLqTKFlI",
-   "video_id": "k7UaLqTKFlI",
-   "author": "PowerPyx",
-   "published_at": "2026-11-22T21:59:10Z",
-   "title_original": "GTA 6 - Hidden Charges Walkthrough - All Cell Tower Locations (East Cell, West Cell, South Tower)",
-   "popularity": 17948,
-   "thumbnail": "https://i.ytimg.com/vi/k7UaLqTKFlI/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Guía de Hidden Charges: las tres antenas",
-   "resumen": "Walkthrough de la misión principal Hidden Charges del capítulo 3, que pide encontrar las antenas Este, Oeste y Sur.",
-   "zona": "Azoteas de edificios",
-   "como_conseguirlo": "Subí por el ascensor del lobby de cada edificio hasta la azotea o llegá en helicóptero a las antenas Este, Oeste y Sur.",
-   "spoiler": true,
-   "confianza": "alta",
-   "slug": "guia-de-hidden-charges-las-tres-antenas-66620",
-   "enriched": true,
-   "detalle": "La misión principal Hidden Charges, del capítulo 3, pide encontrar tres torres de celular: la Este, la Oeste y la Sur. Están en azoteas de edificios.\n\nPodés subir por el ascensor del lobby de cada edificio o llegar en helicóptero.",
-   "pasos": [
-    "Subir por el ascensor del lobby de cada edificio hasta la azotea, o llegar en helicóptero.",
-    "Encontrar la antena Este, la antena Oeste y la antena Sur."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de Hidden Charges: as três antenas",
-    "resumen": "Walkthrough da missão principal Hidden Charges do capítulo 3, que pede para encontrar as antenas Leste, Oeste e Sul.",
-    "detalle": "A missão principal Hidden Charges, do capítulo 3, pede para encontrar três torres de celular: a Leste, a Oeste e a Sul. Elas ficam em telhados de prédios.\n\nVocê pode subir pelo elevador do lobby de cada prédio ou chegar de helicóptero.",
-    "pasos": [
-     "Subir pelo elevador do lobby de cada prédio até o telhado, ou chegar de helicóptero.",
-     "Encontrar a antena Leste, a antena Oeste e a antena Sul."
-    ],
-    "src": "209dde5097"
-   },
-   "en": {
-    "titulo": "Hidden Charges Guide: The Three Antennas",
-    "resumen": "Walkthrough of the Chapter 3 main mission Hidden Charges, which asks you to find the East, West, and South antennas.",
-    "detalle": "The Chapter 3 main mission Hidden Charges asks you to find three cell towers: the East, the West, and the South. They are on building rooftops.\n\nYou can go up by the elevator in each building's lobby or get there by helicopter.",
-    "pasos": [
-     "Take the elevator from each building's lobby to the rooftop, or get there by helicopter.",
-     "Find the East antenna, the West antenna, and the South antenna."
-    ],
-    "src": "209dde5097"
-   },
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=0y2DNa6hnxM",
-     "video_id": "0y2DNa6hnxM",
-     "author": "HarryNinetyFour",
-     "popularity": 2999,
-     "published_at": "2026-11-29T00:23:12Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:b2iIu_WEb4s",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=b2iIu_WEb4s",
-   "video_id": "b2iIu_WEb4s",
-   "author": "ChizPlays",
-   "published_at": "2026-11-22T21:52:01Z",
-   "title_original": "Visiting 24 Secret Locations in GTA 6 in 24 Hours",
-   "popularity": 17566,
-   "thumbnail": "https://i.ytimg.com/vi/b2iIu_WEb4s/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "24 lugares secretos visitados",
-   "resumen": "Video que recorre 24 ubicaciones secretas del mapa.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "24-lugares-secretos-visitados-ae263",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "24 lugares secretos visitados",
-    "resumen": "Vídeo que percorre 24 locais secretos do mapa.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d22f2fd21f"
-   },
-   "en": {
-    "titulo": "24 Secret Locations Visited",
-    "resumen": "Video that tours 24 secret locations on the map.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d22f2fd21f"
-   }
-  },
-  {
-   "id": "yt:REfc5kkhLA8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=REfc5kkhLA8",
-   "video_id": "REfc5kkhLA8",
-   "author": "2 PLAYER MX",
-   "published_at": "2026-11-22T21:15:07Z",
-   "title_original": "¡HULK ROJO existe en GTA 6 y tiene 2 FINALES SECRETOS! 🔥",
-   "popularity": 4121,
-   "thumbnail": "https://i.ytimg.com/vi/REfc5kkhLA8/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Easter egg de Red Hulk y finales alternativos",
-   "resumen": "Misiones secundarias de Kyle McKittrick, iniciadas con un cartel de Pilot Wanted fuera del Starlet Motel en el Capítulo 2, que llevan a un final bueno y uno malo. La recompensa del final malo es de $5,000.",
-   "zona": "Starlet Motel, granja McKittrick",
-   "como_conseguirlo": "Capítulo 2: encontrar el cartel Pilot Wanted afuera del Starlet Motel y completar las tres misiones de Kyle (fumigar cultivos, conseguir químicos de Final Chapter y revisar a Kyle en la granja). En la última, no atacarlo para el final bueno, o ayudar a la policía para el final malo. Guardar manualmente antes de la tercera misión.",
-   "spoiler": true,
-   "confianza": "media",
-   "slug": "easter-egg-de-red-hulk-y-finales-alternativos-54346",
-   "enriched": true,
-   "detalle": "Es un easter egg relacionado con Red Hulk, que se inicia con las misiones secundarias de Kyle McKittrick, parte de Strangers & Freaks.\n\nLas tres misiones llevan a dos finales. El final bueno se consigue sin atacar a Kyle y el malo ayudando a la policía a eliminarlo, con una recompensa de $5,000. El video recomienda guardar manualmente antes de la tercera misión para poder probar ambos finales.",
-   "pasos": [
-    "En el Capítulo 2, encontrar el cartel de Pilot Wanted afuera del Starlet Motel.",
-    "Completar \"Check Out McKittrick Farm\" ayudando a Kyle a fumigar sus cultivos.",
-    "Completar \"Collect Chemicals for Kyle\" consiguiendo los químicos de los Final Chapter.",
-    "Guardar manualmente antes de la misión \"Buddy? (Check on Kyle)\".",
-    "En la última misión, no atacar a Kyle para el final bueno, o ayudar a la policía para el final malo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg do Red Hulk e finais alternativos",
-    "resumen": "Missões secundárias do Kyle McKittrick, iniciadas com um cartaz de Pilot Wanted em frente ao Starlet Motel no Capítulo 2, que levam a um final bom e um ruim. A recompensa do final ruim é de US$ 5.000.",
-    "detalle": "É um easter egg relacionado ao Red Hulk, que começa com as missões secundárias do Kyle McKittrick, parte de Strangers & Freaks.\n\nAs três missões levam a dois finais. O final bom é conseguido sem atacar o Kyle, e o ruim ajudando a polícia a eliminá-lo, com recompensa de US$ 5.000. O vídeo recomenda salvar manualmente antes da terceira missão para poder testar os dois finais.",
-    "pasos": [
-     "No Capítulo 2, encontrar o cartaz de Pilot Wanted em frente ao Starlet Motel.",
-     "Completar \"Check Out McKittrick Farm\" ajudando o Kyle a pulverizar as plantações.",
-     "Completar \"Collect Chemicals for Kyle\" pegando os químicos dos Final Chapter.",
-     "Salvar manualmente antes da missão \"Buddy? (Check on Kyle)\".",
-     "Na última missão, não atacar o Kyle para o final bom, ou ajudar a polícia para o final ruim."
-    ],
-    "src": "bd6e65b2f8"
-   },
-   "en": {
-    "titulo": "Red Hulk easter egg and alternate endings",
-    "resumen": "Side missions with Kyle McKittrick, started by a Pilot Wanted poster outside the Starlet Motel in Chapter 2, which lead to a good ending and a bad ending. The reward for the bad ending is $5,000.",
-    "detalle": "This is an easter egg related to Red Hulk, started through Kyle McKittrick's side missions, part of Strangers & Freaks.\n\nThe three missions lead to two endings. The good ending is achieved by not attacking Kyle, and the bad one by helping the police eliminate him, with a reward of $5,000. The video recommends saving manually before the third mission so you can try both endings.",
-    "pasos": [
-     "In Chapter 2, find the Pilot Wanted poster outside the Starlet Motel.",
-     "Complete \"Check Out McKittrick Farm\" by helping Kyle spray his crops.",
-     "Complete \"Collect Chemicals for Kyle\" by getting the chemicals from the Final Chapter.",
-     "Save manually before the \"Buddy? (Check on Kyle)\" mission.",
-     "In the final mission, don't attack Kyle for the good ending, or help the police for the bad ending."
-    ],
-    "src": "bd6e65b2f8"
-   }
-  },
-  {
-   "id": "yt:0CJSsFqwtOs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0CJSsFqwtOs",
-   "video_id": "0CJSsFqwtOs",
-   "author": "Obverse",
-   "published_at": "2026-11-22T21:11:47Z",
-   "title_original": "GTA 6 Secret Haunted Hotel 🤫",
-   "popularity": 18772,
-   "thumbnail": "https://i.ytimg.com/vi/0CJSsFqwtOs/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Hotel embrujado secreto",
-   "resumen": "Un short muestra un hotel oculto con aire embrujado. El texto no detalla la ubicación ni cómo llegar.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "slug": "hotel-embrujado-secreto-2963c",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Hotel assombrado secreto",
-    "resumen": "Um short mostra um hotel oculto com ar assombrado. O texto não detalha a localização nem como chegar lá.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c08a4c4741"
-   },
-   "en": {
-    "titulo": "Secret Haunted Hotel",
-    "resumen": "A short showing a hidden hotel with a haunted atmosphere. The text does not detail the location or how to get there.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c08a4c4741"
    }
   }
  ]
