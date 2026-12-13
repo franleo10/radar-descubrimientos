@@ -1,7 +1,624 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-12T14:48:04Z",
+ "updated_at": "2026-12-13T06:26:55Z",
  "entries": [
+  {
+   "id": "yt:WhNZBLk2bvQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WhNZBLk2bvQ",
+   "video_id": "WhNZBLk2bvQ",
+   "author": "Caspahz",
+   "published_at": "2026-12-13T00:46:54Z",
+   "title_original": "39 Best Things I Learned in GTA 6 (328 Hours)",
+   "popularity": 53664,
+   "thumbnail": "https://i.ytimg.com/vi/WhNZBLk2bvQ/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Consejos y secretos acumulados",
+   "resumen": "Recopilación de trucos: robo de bóvedas sin cargos, escape de la policía, suspensión de aire, armería oculta y pagos altos de receptadores. Algunos puntos pueden ser duplicación de dinero o trampas.",
+   "zona": "Varias (bancos, Tyrone, Yasmani, estaciones de bomberos)",
+   "como_conseguirlo": "Ver los timestamps del video: robo de bóvedas sin calor, venta a receptadores Tyrone y Yasmani, adrenalina gratis en estaciones de bomberos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Recopilación de trucos y secretos después de 328 horas de juego. Incluye robo de bóvedas sin nivel de búsqueda, un bypass del clonador de llaves, suspensión de aire en autos, un arsenal oculto y los pagos más altos de los receptadores Tyrone y Yasmani.\n\nTambién se mencionan adrenalina gratis en estaciones de bomberos y formas de escapar de la policía. El propio video aclara que algunos métodos pueden cambiar con parches futuros.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Dicas e segredos acumulados",
+    "resumen": "Compilação de truques: roubo de cofres sem procurados, fuga da polícia, suspensão de ar, armaria escondida e pagamentos altos dos receptadores. Alguns pontos podem ser duplicação de dinheiro ou trapaças.",
+    "detalle": "Compilação de truques e segredos depois de 328 horas de jogo. Inclui roubo de cofres sem nível de busca, um bypass do clonador de chaves, suspensão de ar em carros, um arsenal escondido e os pagamentos mais altos dos receptadores Tyrone e Yasmani.\n\nTambém são mencionadas adrenalina grátis em quartéis de bombeiros e formas de escapar da polícia. O próprio vídeo esclarece que alguns métodos podem mudar com atualizações futuras.",
+    "pasos": [],
+    "src": "04ad43d28b"
+   },
+   "en": {
+    "titulo": "Accumulated tips and secrets",
+    "resumen": "A roundup of tricks: vault robbery without wanted level, escaping the police, air suspension, hidden armory, and high fences payouts. Some points may be money duplication or glitches.",
+    "detalle": "A roundup of tricks and secrets after 328 hours of play. It includes robbing vaults without a wanted level, a key cloner bypass, air suspension on cars, a hidden arsenal, and the highest payouts from the fences Tyrone and Yasmani.\n\nIt also mentions free adrenaline at fire stations and ways to escape the police. The video itself clarifies that some methods may change with future patches.",
+    "pasos": [],
+    "src": "04ad43d28b"
+   },
+   "slug": "consejos-y-secretos-acumulados-831b2"
+  },
+  {
+   "id": "yt:QKXd4HDxhmg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QKXd4HDxhmg",
+   "video_id": "QKXd4HDxhmg",
+   "author": "TheGamingRevolution",
+   "published_at": "2026-12-13T00:00:34Z",
+   "title_original": "GTA 6 FREE Garage & Jason's '70 Ganado Original Car Back & Free 1922 Pistol #GTA6 #grandtheftauto6",
+   "popularity": 3575,
+   "thumbnail": "https://i.ytimg.com/vi/QKXd4HDxhmg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Recuperar el Ganado '70 de Jason y garaje gratis",
+   "resumen": "Después de la historia principal, se puede recuperar el Vapid Ganado '70 de Jason, obtener un garaje gratis y la pistola 1922 de Brian.",
+   "zona": "Hamlet, detrás de Big Shots Ammu-Nation",
+   "como_conseguirlo": "Terminar la historia principal y entrar al free roam posterior al capítulo 5; ir detrás de Big Shots Ammu-Nation en Hamlet y abrir el antiguo depósito de Brian (McClane Garage); ahí se obtiene el garaje y se toma la pistola del escritorio de la oficina trasera.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Después de la historia principal se puede recuperar el Vapid Ganado '70 de Jason, que se pierde al final del capítulo 1. También se obtiene un garaje gratis y la pistola 1922 de Brian.\n\nEl depósito antiguo de Brian (McClane Garage) está en Hamlet, detrás de Big Shots Ammu-Nation. Al abrirlo se consigue el garaje y se toma la pistola del escritorio de la oficina trasera.",
+   "pasos": [
+    "Terminar la historia principal y entrar al free roam posterior al capítulo 5.",
+    "Ir detrás de Big Shots Ammu-Nation en Hamlet y abrir el antiguo depósito de Brian (McClane Garage).",
+    "Tomar la pistola 1922 del escritorio de la oficina trasera."
+   ],
+   "region": "Hamlet",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Recuperar o Ganado '70 de Jason e garagem grátis",
+    "resumen": "Depois da história principal, dá para recuperar o Vapid Ganado '70 de Jason, conseguir uma garagem grátis e a pistola 1922 de Brian.",
+    "detalle": "Depois da história principal dá para recuperar o Vapid Ganado '70 de Jason, que se perde no final do capítulo 1. Também é possível conseguir uma garagem grátis e a pistola 1922 de Brian.\n\nO depósito antigo de Brian (McClane Garage) fica em Hamlet, atrás da Big Shots Ammu-Nation. Ao abri-lo, você consegue a garagem e pega a pistola da mesa do escritório dos fundos.",
+    "pasos": [
+     "Terminar a história principal e entrar no free roam após o capítulo 5.",
+     "Ir atrás da Big Shots Ammu-Nation em Hamlet e abrir o antigo depósito de Brian (McClane Garage).",
+     "Pegar a pistola 1922 da mesa do escritório dos fundos."
+    ],
+    "src": "365dbdb1d0"
+   },
+   "en": {
+    "titulo": "Recover Jason's Vapid Ganado '70 and Free Garage",
+    "resumen": "After the main story, you can recover Jason's Vapid Ganado '70, get a free garage, and Brian's 1922 pistol.",
+    "detalle": "After the main story, you can recover Jason's Vapid Ganado '70, which is lost at the end of Chapter 1. You also get a free garage and Brian's 1922 pistol.\n\nBrian's old depot (McClane Garage) is in Hamlet, behind Big Shots Ammu-Nation. Opening it gets you the garage, and you take the pistol from the desk in the back office.",
+    "pasos": [
+     "Finish the main story and enter free roam after Chapter 5.",
+     "Go behind Big Shots Ammu-Nation in Hamlet and open Brian's old depot (McClane Garage).",
+     "Take the 1922 pistol from the desk in the back office."
+    ],
+    "src": "365dbdb1d0"
+   },
+   "slug": "recuperar-el-ganado-70-de-jason-y-garaje-gratis-2a122"
+  },
+  {
+   "id": "yt:tthst5IAobk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tthst5IAobk",
+   "video_id": "tthst5IAobk",
+   "author": "CtrlAltPlay",
+   "published_at": "2026-12-12T22:15:22Z",
+   "title_original": "Secret FREE Race Car You NEED to Find in GTA 6!",
+   "popularity": 7606,
+   "thumbnail": "https://i.ytimg.com/vi/tthst5IAobk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto de carrera gratis escondido en un contenedor",
+   "resumen": "Video que muestra un auto de carrera modificado con nitro escondido dentro de un contenedor de carga. Según el texto, hay que rodear el edificio, cortar el contenedor y manejarse el auto.",
+   "zona": "Vice City",
+   "como_conseguirlo": "Ir a la ubicación indicada en el video, rodear por atrás el edificio, cortar el contenedor y llevarse el auto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un auto de carrera modificado con nitro escondido dentro de un contenedor de carga. Según el texto, el auto se puede llevar sin costo.",
+   "pasos": [
+    "Ir a la ubicación indicada en el video.",
+    "Rodear el edificio por atrás.",
+    "Cortar el contenedor.",
+    "Llevarse el auto."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Carro de corrida grátis escondido em um contêiner",
+    "resumen": "Vídeo que mostra um carro de corrida modificado com nitro escondido dentro de um contêiner de carga. Segundo o texto, é preciso contornar o prédio, cortar o contêiner e dirigir o carro.",
+    "detalle": "Um carro de corrida modificado com nitro escondido dentro de um contêiner de carga. Segundo o texto, o carro pode ser levado sem custo.",
+    "pasos": [
+     "Ir até a localização indicada no vídeo.",
+     "Contornar o prédio por trás.",
+     "Cortar o contêiner.",
+     "Levar o carro."
+    ],
+    "src": "906dc49f1a"
+   },
+   "en": {
+    "titulo": "Free race car hidden in a container",
+    "resumen": "Video showing a modified race car with nitro hidden inside a cargo container. According to the text, you have to go around the building, cut the container open, and drive the car out.",
+    "detalle": "A modified race car with nitro hidden inside a cargo container. According to the text, the car can be taken at no cost.",
+    "pasos": [
+     "Go to the location shown in the video.",
+     "Go around the building from behind.",
+     "Cut the container open.",
+     "Take the car."
+    ],
+    "src": "906dc49f1a"
+   },
+   "slug": "auto-de-carrera-gratis-escondido-en-un-contenedor-88377"
+  },
+  {
+   "id": "yt:xkC9dgRPHQQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xkC9dgRPHQQ",
+   "video_id": "xkC9dgRPHQQ",
+   "author": "Jpup",
+   "published_at": "2026-12-12T22:00:27Z",
+   "title_original": "GTA 6 SECRET GOLD CAR LOCATION #gta6 #eastereggs #gta6news #secrets #guide",
+   "popularity": 3172,
+   "thumbnail": "https://i.ytimg.com/vi/xkC9dgRPHQQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Auto dorado secreto en Vice City",
+   "resumen": "Short que muestra cómo encontrar un auto dorado secreto y una pistola legendaria en Vice City, como parte de los easter eggs de Leonida. El video tiene contenido no relacionado al final.",
+   "zona": "Vice City",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un auto dorado secreto y una pistola legendaria, parte de los easter eggs del juego. Según los datos, es uno de varios secretos escondidos en Leonida.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Carro dourado secreto em Vice City",
+    "resumen": "Short que mostra como encontrar um carro dourado secreto e uma pistola lendária em Vice City, como parte dos easter eggs de Leonida. O vídeo tem conteúdo não relacionado no final.",
+    "detalle": "Um carro dourado secreto e uma pistola lendária, parte dos easter eggs do jogo. Segundo os dados, é um dos vários segredos escondidos em Leonida.",
+    "pasos": [],
+    "src": "f9d1560bb6"
+   },
+   "en": {
+    "titulo": "Secret Gold Car in Vice City",
+    "resumen": "Short showing how to find a secret gold car and a legendary pistol in Vice City, as part of Leonida's easter eggs. The video has unrelated content at the end.",
+    "detalle": "A secret gold car and a legendary pistol, part of the game's easter eggs. According to the data, it is one of several secrets hidden in Leonida.",
+    "pasos": [],
+    "src": "f9d1560bb6"
+   },
+   "slug": "auto-dorado-secreto-en-vice-city-836ef"
+  },
+  {
+   "id": "yt:U8G88WeLCr8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=U8G88WeLCr8",
+   "video_id": "U8G88WeLCr8",
+   "author": "VEGETTA777",
+   "published_at": "2026-12-12T21:30:13Z",
+   "title_original": "GTA 6! ¡CONSIGUIENDO los COCHES SECRETOS ANTIBALAS!",
+   "popularity": 99175,
+   "thumbnail": "https://i.ytimg.com/vi/U8G88WeLCr8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Coches blindados en GTA 6",
+   "resumen": "El video busca los autos blindados del juego, muestra cómo conseguirlos y prueba su resistencia a las balas. El texto no detalla los modelos ni los pasos concretos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carros blindados em GTA 6",
+    "resumen": "O vídeo procura os carros blindados do jogo, mostra como consegui-los e testa a resistência deles a balas. O texto não detalha os modelos nem os passos específicos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "742411ace9"
+   },
+   "en": {
+    "titulo": "Armored Cars in GTA 6",
+    "resumen": "The video looks for the game's armored cars, shows how to get them, and tests their bullet resistance. The text does not detail the models or the specific steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "742411ace9"
+   },
+   "slug": "coches-blindados-en-gta-6-1d8c3"
+  },
+  {
+   "id": "yt:5zThThEO1JY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5zThThEO1JY",
+   "video_id": "5zThThEO1JY",
+   "author": "IGN",
+   "published_at": "2026-12-12T17:30:06Z",
+   "title_original": "GTA 6: The 8 Best Banks to Rob (Ranked Worst to Best)",
+   "popularity": 45266,
+   "thumbnail": "https://i.ytimg.com/vi/5zThThEO1JY/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Mejores bancos para robar",
+   "resumen": "Ranking de los ocho bancos grandes de Leonida según seguridad, acceso a la bóveda y facilidad de escape. Incluye un extra en el Ocean Beach Mall.",
+   "zona": "Leonida (Fleeca, Lombank, Shorefront Ocean Beach)",
+   "como_conseguirlo": "Robar bóvedas de bancos a partir del capítulo 5.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Ranking de los ocho bancos grandes de Leonida según seguridad, acceso a la bóveda, pagos potenciales y facilidad de escape. Va desde Fleeca y Lombank hasta Shorefront Bank en Ocean Beach.\n\nLas bóvedas de los bancos se pueden robar a partir del capítulo 5. El video también muestra un extra en el Ocean Beach Mall para ganar dinero entre los robos de camiones blindados.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Melhores bancos para roubar",
+    "resumen": "Ranking dos oito grandes bancos de Leonida segundo segurança, acesso ao cofre e facilidade de fuga. Inclui um extra no Ocean Beach Mall.",
+    "detalle": "Ranking dos oito grandes bancos de Leonida segundo segurança, acesso ao cofre, pagamentos potenciais e facilidade de fuga. Vai desde Fleeca e Lombank até Shorefront Bank em Ocean Beach.\n\nOs cofres dos bancos podem ser roubados a partir do capítulo 5. O vídeo também mostra um extra no Ocean Beach Mall para ganhar dinheiro entre os roubos de carros-fortes.",
+    "pasos": [],
+    "src": "d556660ba7"
+   },
+   "en": {
+    "titulo": "Best banks to rob",
+    "resumen": "Ranking of the eight large banks in Leonida by security, vault access, and ease of escape. Includes a bonus at Ocean Beach Mall.",
+    "detalle": "A ranking of the eight large banks in Leonida by security, vault access, potential payouts, and ease of escape. It goes from Fleeca and Lombank to Shorefront Bank in Ocean Beach.\n\nBank vaults can be robbed starting from chapter 5. The video also shows a bonus at Ocean Beach Mall for earning money between armored truck robberies.",
+    "pasos": [],
+    "src": "d556660ba7"
+   },
+   "slug": "mejores-bancos-para-robar-0f4c0"
+  },
+  {
+   "id": "yt:OxClDrgMf_0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=OxClDrgMf_0",
+   "video_id": "OxClDrgMf_0",
+   "author": "HELLOO",
+   "published_at": "2026-12-12T15:17:08Z",
+   "title_original": "This Secret Warehouse Is Full of FREE Weapons in GTA 6",
+   "popularity": 39727,
+   "thumbnail": "https://i.ytimg.com/vi/OxClDrgMf_0/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Depósito secreto con armas gratis",
+   "resumen": "Short que muestra un depósito con una pared llena de armas gratis, incluidas SMG, pistolas, cuchillos, bombas pegajosas y armadura. Hace falta usar a Jason y a Lucia para juntar el botín.",
+   "zona": "",
+   "como_conseguirlo": "Llevar a Jason y a Lucia al depósito y recoger el botín de la pared.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un depósito con una pared llena de armas gratis, entre ellas SMG, pistolas, cuchillos, bombas pegajosas y armadura. Para juntar todo el botín hace falta usar a Jason y a Lucia.",
+   "pasos": [
+    "Llevar a Jason y a Lucia al depósito.",
+    "Recoger el botín de la pared."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Depósito secreto com armas grátis",
+    "resumen": "Short que mostra um depósito com uma parede cheia de armas grátis, incluindo SMG, pistolas, facas, bombas grudentas e colete. É preciso usar Jason e Lucia para pegar todo o butim.",
+    "detalle": "Um depósito com uma parede cheia de armas grátis, entre elas SMG, pistolas, facas, bombas grudentas e colete. Para pegar todo o butim é necessário usar Jason e Lucia.",
+    "pasos": [
+     "Levar Jason e Lucia ao depósito.",
+     "Pegar o butim da parede."
+    ],
+    "src": "3f238fe1cd"
+   },
+   "en": {
+    "titulo": "Secret Stash with Free Weapons",
+    "resumen": "Short showing a stash with a wall full of free weapons, including SMGs, pistols, knives, sticky bombs, and armor. You need to use Jason and Lucia to collect the loot.",
+    "detalle": "A stash with a wall full of free weapons, including SMGs, pistols, knives, sticky bombs, and armor. To collect all the loot, you need to use Jason and Lucia.",
+    "pasos": [
+     "Take Jason and Lucia to the stash.",
+     "Collect the loot from the wall."
+    ],
+    "src": "3f238fe1cd"
+   },
+   "slug": "deposito-secreto-con-armas-gratis-3f3d8"
+  },
+  {
+   "id": "yt:FaGh27Rls6o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FaGh27Rls6o",
+   "video_id": "FaGh27Rls6o",
+   "author": "freqotv",
+   "published_at": "2026-12-12T15:00:01Z",
+   "title_original": "No acabes ningún capítulo de GTA 6 sin hacer esto 😳",
+   "popularity": 77020,
+   "thumbnail": "https://i.ytimg.com/vi/FaGh27Rls6o/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Objetos que se pierden al avanzar de capítulo",
+   "resumen": "Lista de cuatro cosas que se pueden perder si se pasa de capítulo: el revólver de Donnie, un cromo, un deportivo rosa gratis y una ametralladora. Incluye una pista sobre otra copia del cromo en el campo de béisbol de Ambrosia.",
+   "zona": "Campo de béisbol de Ambrosia",
+   "como_conseguirlo": "Completar las misiones antes de avanzar de capítulo; para el cromo, revisar el campo de béisbol de Ambrosia según algunas guías.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Lista de cuatro cosas que se pueden perder si se pasa de capítulo: el revólver de Donnie, el cromo de Víctor Maravilla, un deportivo rosa gratis y la ametralladora de Francisco.\n\nAlgunas guías indican que hay otra copia del cromo en el campo de béisbol de Ambrosia.",
+   "pasos": [
+    "Completar las misiones antes de avanzar de capítulo.",
+    "Para el cromo, revisar el campo de béisbol de Ambrosia según algunas guías."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Itens que se perdem ao avançar de capítulo",
+    "resumen": "Lista de quatro coisas que podem ser perdidas ao avançar de capítulo: o revólver do Donnie, uma figurinha, um esportivo rosa grátis e uma metralhadora. Inclui uma dica sobre outra cópia da figurinha no campo de beisebol de Ambrosia.",
+    "detalle": "Lista de quatro coisas que podem ser perdidas ao avançar de capítulo: o revólver do Donnie, a figurinha de Víctor Maravilla, um esportivo rosa grátis e a metralhadora do Francisco.\n\nAlguns guias indicam que há outra cópia da figurinha no campo de beisebol de Ambrosia.",
+    "pasos": [
+     "Completar as missões antes de avançar de capítulo.",
+     "Para a figurinha, verificar o campo de beisebol de Ambrosia segundo alguns guias."
+    ],
+    "src": "408ad3049e"
+   },
+   "en": {
+    "titulo": "Items you can lose when advancing chapters",
+    "resumen": "A list of four things you can lose by moving on to the next chapter: Donnie's revolver, a trading card, a free pink sports car, and a machine gun. It also includes a tip about another copy of the card at the Ambrosia baseball field.",
+    "detalle": "A list of four things you can lose by moving on to the next chapter: Donnie's revolver, Victor Maravilla's trading card, a free pink sports car, and Francisco's machine gun.\n\nSome guides indicate there is another copy of the card at the Ambrosia baseball field.",
+    "pasos": [
+     "Complete the missions before advancing to the next chapter.",
+     "For the card, check the Ambrosia baseball field according to some guides."
+    ],
+    "src": "408ad3049e"
+   },
+   "slug": "objetos-que-se-pierden-al-avanzar-de-capitulo-50e70"
+  },
+  {
+   "id": "yt:gZ0qLusUkOU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gZ0qLusUkOU",
+   "video_id": "gZ0qLusUkOU",
+   "author": "IGN",
+   "published_at": "2026-12-12T15:00:00Z",
+   "title_original": "GTA 6: How to Perform a Perfect Cartel Heist | How to Save Nicole (Chapter 3)",
+   "popularity": 69787,
+   "thumbnail": "https://i.ytimg.com/vi/gZ0qLusUkOU/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Cómo hacer el golpe perfecto al cártel y salvar a Nicole",
+   "resumen": "Guía del Capítulo 3 que explica las misiones previas (Company Property, The Missing Link, Safe Word, Hidden Charges) necesarias para ejecutar el golpe perfecto al banco Sinfrontera, recolectar los diez fajos de dinero, salvar a Nicole y subir el botín de 100.000 a 150.000 dólares. Contiene spoilers de la historia.",
+   "zona": "Banco Sinfrontera",
+   "como_conseguirlo": "Completar las misiones previas del Capítulo 3 (Company Property, The Missing Link, Safe Word, Hidden Charges), luego ejecutar el Golpe al Cártel tomando las decisiones correctas: desactivar la alarma, superar el tiroteo en la azotea, abrir la bóveda y salvar a Nicole.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía del capítulo 3 con spoilers de la historia para completar el golpe perfecto al banco Sinfrontera y salvar a Nicole. Antes hay que completar las misiones previas Company Property, The Missing Link, Safe Word y Hidden Charges.\n\nCon el golpe perfecto se recolectan los diez fajos de dinero, se salva a Nicole y el botín sube de 100.000 a 150.000 dólares. El video también menciona misiones opcionales del capítulo 4 que se podrían perder.",
+   "pasos": [
+    "Completar las misiones previas del Capítulo 3: Company Property, The Missing Link, Safe Word y Hidden Charges.",
+    "Ejecutar el Golpe al Cártel en el banco Sinfrontera.",
+    "Desactivar la alarma de seguridad.",
+    "Superar el tiroteo en la azotea.",
+    "Abrir la bóveda y recolectar los diez fajos de dinero.",
+    "Salvar a Nicole.",
+    "Escapar del banco para completar el golpe perfecto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como fazer o golpe perfeito no cartel e salvar a Nicole",
+    "resumen": "Guia do Capítulo 3 que explica as missões anteriores (Company Property, The Missing Link, Safe Word, Hidden Charges) necessárias para executar o golpe perfeito no banco Sinfrontera, coletar os dez maços de dinheiro, salvar a Nicole e aumentar o butim de 100.000 para 150.000 dólares. Contém spoilers da história.",
+    "detalle": "Guia do capítulo 3 com spoilers da história para completar o golpe perfeito no banco Sinfrontera e salvar a Nicole. Antes, é preciso completar as missões anteriores Company Property, The Missing Link, Safe Word e Hidden Charges.\n\nCom o golpe perfeito, são coletados os dez maços de dinheiro, a Nicole é salva e o butim sobe de 100.000 para 150.000 dólares. O vídeo também menciona missões opcionais do capítulo 4 que podem ser perdidas.",
+    "pasos": [
+     "Completar as missões anteriores do Capítulo 3: Company Property, The Missing Link, Safe Word e Hidden Charges.",
+     "Executar o Golpe ao Cartel no banco Sinfrontera.",
+     "Desativar o alarme de segurança.",
+     "Vencer o tiroteio no terraço.",
+     "Abrir o cofre e coletar os dez maços de dinheiro.",
+     "Salvar a Nicole.",
+     "Escapar do banco para completar o golpe perfeito."
+    ],
+    "src": "99e48919e5"
+   },
+   "en": {
+    "titulo": "How to pull off the perfect cartel heist and save Nicole",
+    "resumen": "Chapter 3 guide explaining the prerequisite missions (Company Property, The Missing Link, Safe Word, Hidden Charges) needed to pull off the perfect heist on the Sinfrontera bank, collect the ten stacks of cash, save Nicole, and raise the take from $100,000 to $150,000. Contains story spoilers.",
+    "detalle": "Chapter 3 guide with story spoilers for completing the perfect heist on the Sinfrontera bank and saving Nicole. First you must complete the prerequisite missions Company Property, The Missing Link, Safe Word, and Hidden Charges.\n\nWith the perfect heist you collect the ten stacks of cash, save Nicole, and the take rises from $100,000 to $150,000. The video also mentions optional chapter 4 missions that could be missed.",
+    "pasos": [
+     "Complete the Chapter 3 prerequisite missions: Company Property, The Missing Link, Safe Word, and Hidden Charges.",
+     "Carry out the Cartel Heist at the Sinfrontera bank.",
+     "Disable the security alarm.",
+     "Survive the rooftop shootout.",
+     "Open the vault and collect the ten stacks of cash.",
+     "Save Nicole.",
+     "Escape the bank to complete the perfect heist."
+    ],
+    "src": "99e48919e5"
+   },
+   "slug": "como-hacer-el-golpe-perfecto-al-cartel-y-salvar-a-nicole-c59e7"
+  },
+  {
+   "id": "yt:2KPEy6LA8Qc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2KPEy6LA8Qc",
+   "video_id": "2KPEy6LA8Qc",
+   "author": "SubscribeForTacos",
+   "published_at": "2026-12-12T14:00:39Z",
+   "title_original": "GTA 6 – All 7 Hidden Stock Cars (Locations + Cost to Register & Sell)",
+   "popularity": 15217,
+   "thumbnail": "https://i.ytimg.com/vi/2KPEy6LA8Qc/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Los 7 autos ocultos de stock en GTA 6",
+   "resumen": "Video que muestra las 7 ubicaciones de autos de stock escondidos, con su precio de venta y costo de registro. Los Progen Emerus y Grotti Status RSX necesitan el Key Cloner por tener rastreador avanzado.",
+   "zona": "",
+   "como_conseguirlo": "Seguir las ubicaciones mostradas en el video; para los Emerus y Status RSX hace falta conseguir antes el Key Cloner.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Siete autos de stock escondidos, cada uno con su precio de venta y costo de registro según el video. El Progen Emerus y el Grotti Status RSX tienen rastreador avanzado, por lo que hace falta el Key Cloner para llevárselos.",
+   "pasos": [
+    "Seguir las ubicaciones mostradas en el video.",
+    "Conseguir el Key Cloner antes de intentar llevarse el Progen Emerus o el Grotti Status RSX."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Os 7 carros ocultos de stock em GTA 6",
+    "resumen": "Vídeo que mostra as 7 localizações de carros de stock escondidos, com seu preço de venda e custo de registro. O Progen Emerus e o Grotti Status RSX precisam do Key Cloner por terem rastreador avançado.",
+    "detalle": "Sete carros de stock escondidos, cada um com seu preço de venda e custo de registro segundo o vídeo. O Progen Emerus e o Grotti Status RSX têm rastreador avançado, por isso é necessário o Key Cloner para levá-los.",
+    "pasos": [
+     "Seguir as localizações mostradas no vídeo.",
+     "Conseguir o Key Cloner antes de tentar levar o Progen Emerus ou o Grotti Status RSX."
+    ],
+    "src": "57a33856af"
+   },
+   "en": {
+    "titulo": "The 7 hidden stock cars in GTA 6",
+    "resumen": "Video showing the 7 hidden stock car locations, with their sale price and registration cost. The Progen Emerus and Grotti Status RSX need the Key Cloner because they have advanced tracking.",
+    "detalle": "Seven hidden stock cars, each with its sale price and registration cost according to the video. The Progen Emerus and Grotti Status RSX have advanced tracking, so you need the Key Cloner to take them.",
+    "pasos": [
+     "Follow the locations shown in the video.",
+     "Get the Key Cloner before trying to take the Progen Emerus or the Grotti Status RSX."
+    ],
+    "src": "57a33856af"
+   },
+   "slug": "los-7-autos-ocultos-de-stock-en-gta-6-a486e"
+  },
+  {
+   "id": "yt:_y1RbEIHZH0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_y1RbEIHZH0",
+   "video_id": "_y1RbEIHZH0",
+   "author": "TJRH",
+   "published_at": "2026-12-12T13:34:08Z",
+   "title_original": "How to Get the SKULL MASK in GTA 6! (Skull Face Bandana)",
+   "popularity": 22647,
+   "thumbnail": "https://i.ytimg.com/vi/_y1RbEIHZH0/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Máscara calavera en atuendos",
+   "resumen": "Truco para guardar la bandana calavera de Jason y Lucía y mantenerla tras el atraco del Cartel. Tiene el mismo contenido que otra publicación sobre el tema.",
+   "zona": "Misión del Cartel",
+   "como_conseguirlo": "Preparar la misión antes del atraco del Cartel, guardar la bandana en los atuendos y ponérsela a ambos personajes.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=rCskrccxYuY",
+     "video_id": "rCskrccxYuY",
+     "author": "Mr Lawrence",
+     "popularity": 5191,
+     "published_at": "2026-12-12T20:47:45Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Truco para guardar la bandana calavera de Jason y Lucía y seguir usándola después del atraco del Cartel. Según los datos, el video tiene el mismo contenido que otra publicación sobre el tema.\n\nLa bandana se puede aplicar a distintos atuendos y ponérsela a ambos personajes a la vez.",
+   "pasos": [
+    "Preparar la misión antes de empezar el atraco del Cartel.",
+    "Guardar la bandana calavera en los atuendos.",
+    "Transferir la bandana a distintos atuendos.",
+    "Ponerle la bandana a Jason y a Lucia."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Máscara de caveira em roupas",
+    "resumen": "Truque para guardar a bandana de caveira de Jason e Lucia e mantê-la após o assalto do Cartel. Tem o mesmo conteúdo de outra publicação sobre o tema.",
+    "detalle": "Truque para guardar a bandana de caveira de Jason e Lucia e continuar usando-a depois do assalto do Cartel. Segundo os dados, o vídeo tem o mesmo conteúdo de outra publicação sobre o tema.\n\nA bandana pode ser aplicada a diferentes roupas e colocada nos dois personagens ao mesmo tempo.",
+    "pasos": [
+     "Preparar a missão antes de começar o assalto do Cartel.",
+     "Guardar a bandana de caveira nas roupas.",
+     "Transferir a bandana para diferentes roupas.",
+     "Colocar a bandana em Jason e em Lucia."
+    ],
+    "src": "1e05f0a7b7"
+   },
+   "en": {
+    "titulo": "Skull mask in outfits",
+    "resumen": "A trick to save Jason and Lucia's skull bandana and keep it after the Cartel heist. It has the same content as another post on the topic.",
+    "detalle": "A trick to save Jason and Lucia's skull bandana and keep using it after the Cartel heist. According to the data, the video has the same content as another post on the topic.\n\nThe bandana can be applied to different outfits and put on both characters at once.",
+    "pasos": [
+     "Prepare the mission before starting the Cartel heist.",
+     "Save the skull bandana to outfits.",
+     "Transfer the bandana to different outfits.",
+     "Put the bandana on Jason and Lucia."
+    ],
+    "src": "1e05f0a7b7"
+   },
+   "slug": "mascara-calavera-en-atuendos-b1c0d"
+  },
+  {
+   "id": "yt:mnhlj3AT1Fc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=mnhlj3AT1Fc",
+   "video_id": "mnhlj3AT1Fc",
+   "author": "RUSH PLAY",
+   "published_at": "2026-12-12T13:00:34Z",
+   "title_original": "I Followed a Random NPC for 24 Hours in GTA 6… She Gave Me a Secret Quest",
+   "popularity": 14666,
+   "thumbnail": "https://i.ytimg.com/vi/mnhlj3AT1Fc/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión oculta con una NPC de la playa",
+   "resumen": "Seguir a una NPC aleatoria de la playa durante 24 horas en el juego lleva a una misión de robo con tiempo límite. Termina en la habitación 811 del hotel con un botín en efectivo.",
+   "zona": "Playa de Vice Beach, hotel de Vice City",
+   "como_conseguirlo": "Elegir una NPC en Vice Beach y seguirla; de noche pide un cigarrillo, luego aparece un marcador de misión y se sube al octavo piso hasta la habitación 811.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Seguir a una NPC aleatoria de la playa durante 24 horas en el juego lleva a una misión de robo con tiempo límite. La misión termina en la habitación 811 del hotel, con un botín en efectivo.\n\nSegún el video, la NPC pide un cigarrillo a medianoche y después aparece el marcador de la misión.",
+   "pasos": [
+    "Elegir una NPC en Vice Beach y seguirla durante 24 horas.",
+    "A medianoche, darle un cigarrillo cuando lo pida.",
+    "Esperar a que aparezca el marcador de misión en el mapa.",
+    "Subir al octavo piso del hotel.",
+    "Entrar en la habitación 811 y buscar el botín."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Missão oculta com um NPC da praia",
+    "resumen": "Seguir um NPC aleatório da praia durante 24 horas no jogo leva a uma missão de roubo com tempo limite. Termina no quarto 811 do hotel com um butim em dinheiro.",
+    "detalle": "Seguir um NPC aleatório da praia durante 24 horas no jogo leva a uma missão de roubo com tempo limite. A missão termina no quarto 811 do hotel, com um butim em dinheiro.\n\nSegundo o vídeo, o NPC pede um cigarro à meia-noite e depois aparece o marcador da missão.",
+    "pasos": [
+     "Escolher um NPC em Vice Beach e segui-lo durante 24 horas.",
+     "À meia-noite, dar-lhe um cigarro quando ele pedir.",
+     "Esperar o marcador da missão aparecer no mapa.",
+     "Subir até o oitavo andar do hotel.",
+     "Entrar no quarto 811 e procurar o butim."
+    ],
+    "src": "7f40f68814"
+   },
+   "en": {
+    "titulo": "Hidden mission with a beach NPC",
+    "resumen": "Following a random beach NPC for 24 hours in the game leads to a timed robbery mission. It ends in room 811 of the hotel with a cash haul.",
+    "detalle": "Following a random beach NPC for 24 hours in the game leads to a timed robbery mission. The mission ends in room 811 of the hotel, with a cash haul.\n\nAccording to the video, the NPC asks for a cigarette at midnight, and then the mission marker appears.",
+    "pasos": [
+     "Choose an NPC in Vice Beach and follow them for 24 hours.",
+     "At midnight, give them a cigarette when they ask for one.",
+     "Wait for the mission marker to appear on the map.",
+     "Go up to the eighth floor of the hotel.",
+     "Enter room 811 and look for the loot."
+    ],
+    "src": "7f40f68814"
+   },
+   "slug": "mision-oculta-con-una-npc-de-la-playa-b307d"
+  },
+  {
+   "id": "yt:npFWmKxgqXI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=npFWmKxgqXI",
+   "video_id": "npFWmKxgqXI",
+   "author": "GTA 6 Easter eggs ",
+   "published_at": "2026-12-12T11:00:55Z",
+   "title_original": "GTA 6 Legendary Weapons Location: Secret Room Behind a Locked Door #shorts",
+   "popularity": 3921,
+   "thumbnail": "https://i.ytimg.com/vi/npFWmKxgqXI/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Sala secreta con armas legendarias en Mariana County",
+   "resumen": "Short que muestra una sala secreta detrás de una puerta cerrada con armas legendarias, un Zombix, adrenalina, armadura gratis y un cuatriciclo rápido. Ubicada al este de Grassrivers, encima de Hamlet, junto a la pista oval.",
+   "zona": "Mariana County, al este de Grassrivers, sobre Hamlet, junto a la pista oval",
+   "como_conseguirlo": "1) Usar la excavadora junto a los contenedores azules para mover el contenedor que bloquea la puerta del depósito y tomar el rifle legendario de la mesa. 2) En el edificio grande, usar a Jason y a Lucia: correr a las puertas con uno, cambiar de personaje, correr con el otro y alejarse para que se abran.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Sala secreta detrás de una puerta cerrada que contiene armas legendarias, un Zombix, adrenalina, armadura gratis y un cuatriciclo rápido. Está al este de Grassrivers, encima de Hamlet, junto a la pista oval.\n\nPara entrar hay que mover un contenedor con la excavadora y usar a Jason y a Lucia en las puertas del edificio grande.",
+   "pasos": [
+    "Usar la excavadora junto a los contenedores azules para mover el contenedor que bloquea la puerta del depósito y tomar el rifle legendario de la mesa.",
+    "En el edificio grande, usar a Jason y a Lucia: correr a las puertas con uno, cambiar de personaje, correr con el otro y alejarse para que se abran."
+   ],
+   "region": "Mariana County",
+   "macro": "Grassrivers",
+   "pt": {
+    "titulo": "Sala secreta com armas lendárias em Mariana County",
+    "resumen": "Short que mostra uma sala secreta atrás de uma porta fechada com armas lendárias, um Zombix, adrenalina, colete grátis e um quadriciclo rápido. Localizada a leste de Grassrivers, em cima de Hamlet, ao lado da pista oval.",
+    "detalle": "Sala secreta atrás de uma porta fechada que contém armas lendárias, um Zombix, adrenalina, colete grátis e um quadriciclo rápido. Fica a leste de Grassrivers, em cima de Hamlet, ao lado da pista oval.\n\nPara entrar, é preciso mover um contêiner com a escavadeira e usar Jason e Lucia nas portas do prédio grande.",
+    "pasos": [
+     "Usar a escavadeira ao lado dos contêineres azuis para mover o contêiner que bloqueia a porta do depósito e pegar o rifle lendário da mesa.",
+     "No prédio grande, usar Jason e Lucia: correr até as portas com um, trocar de personagem, correr com o outro e se afastar para que as portas se abram."
+    ],
+    "src": "84865ae88c"
+   },
+   "en": {
+    "titulo": "Secret room with legendary weapons in Mariana County",
+    "resumen": "Short showing a secret room behind a closed door with legendary weapons, a Zombix, adrenaline, free armor, and a fast quad bike. Located east of Grassrivers, above Hamlet, next to the oval track.",
+    "detalle": "A secret room behind a closed door containing legendary weapons, a Zombix, adrenaline, free armor, and a fast quad bike. It is east of Grassrivers, above Hamlet, next to the oval track.\n\nTo get in, you have to move a container with the excavator and use Jason and Lucia at the doors of the large building.",
+    "pasos": [
+     "Use the excavator next to the blue containers to move the container blocking the storage room door and take the legendary rifle from the table.",
+     "In the large building, use Jason and Lucia: run to the doors with one, switch characters, run with the other, and step away so they open."
+    ],
+    "src": "84865ae88c"
+   },
+   "slug": "sala-secreta-con-armas-legendarias-en-mariana-county-67cbf"
+  },
   {
    "id": "yt:8CyJf9NmNtw",
    "source": "youtube",
@@ -38,6 +655,52 @@
     "src": "ffcd5acb6e"
    },
    "slug": "entrar-al-estudio-de-fotos-secreto-2f877"
+  },
+  {
+   "id": "yt:k1glgbywfVM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=k1glgbywfVM",
+   "video_id": "k1glgbywfVM",
+   "author": "Vandal",
+   "published_at": "2026-12-12T09:00:04Z",
+   "title_original": "El MÉTODO SECRETO para conseguir una CÁMARA en GTA 6 📸🤫 #gta6 #secretosgta6 #curiosidades",
+   "popularity": 303886,
+   "thumbnail": "https://i.ytimg.com/vi/k1glgbywfVM/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Cámara oculta en los murales",
+   "resumen": "Se puede obtener una cámara apoyándose contra un mural y dejando pulsado círculo mientras la pareja toma una foto. Sirve para analizar vehículos aunque no saca fotos.",
+   "zona": "Zona de los murales",
+   "como_conseguirlo": "Ir a la zona de los murales, acercarse a un mural concreto y mantener círculo para apoyarse contra él; la pareja saca la cámara y queda en el inventario.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Truco para conseguir una cámara en la zona de los murales. Según el video, el método anterior de robarla a unos turistas fue parcheado y este es el único conocido.\n\nLa cámara no sirve para sacar fotos, pero sí para analizar vehículos, por lo que muchos jugadores creen que era un objeto descartado.",
+   "pasos": [
+    "Ir a la zona de los murales y acercarse a un mural concreto.",
+    "Mantener círculo para apoyarse contra el mural; la pareja saca la cámara y queda en el inventario."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Câmera escondida nos murais",
+    "resumen": "Dá para conseguir uma câmera encostando-se em um mural e segurando círculo enquanto o casal tira uma foto. Serve para analisar veículos, embora não tire fotos.",
+    "detalle": "Truque para conseguir uma câmera na região dos murais. Segundo o vídeo, o método anterior de roubar a câmera de turistas foi corrigido e este é o único conhecido.\n\nA câmera não serve para tirar fotos, mas serve para analisar veículos, por isso muitos jogadores acreditam que era um item descartado.",
+    "pasos": [
+     "Ir até a região dos murais e se aproximar de um mural específico.",
+     "Segurar círculo para encostar-se no mural; o casal pega a câmera e ela vai para o inventário."
+    ],
+    "src": "f2b166f622"
+   },
+   "en": {
+    "titulo": "Hidden camera in the murals",
+    "resumen": "You can get a camera by leaning against a mural and holding circle while the couple takes a photo. It's useful for analyzing vehicles, although it doesn't take pictures.",
+    "detalle": "A trick to get a camera in the murals area. According to the video, the previous method of stealing it from some tourists was patched, and this is the only known one.\n\nThe camera doesn't take photos, but it can analyze vehicles, so many players believe it was a discarded item.",
+    "pasos": [
+     "Go to the murals area and approach a specific mural.",
+     "Hold circle to lean against the mural; the couple takes out the camera and it goes into your inventory."
+    ],
+    "src": "f2b166f622"
+   },
+   "slug": "camara-oculta-en-los-murales-9ed95"
   },
   {
    "id": "yt:Kup512nKlFQ",
@@ -3373,6 +4036,14 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=kH66cptLOQA",
+     "video_id": "kH66cptLOQA",
+     "author": "Gustavo",
+     "popularity": 8372,
+     "published_at": "2026-12-12T16:12:07Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=KG1ugI8ksYs",
      "video_id": "KG1ugI8ksYs",
      "author": "Rockstar World",
@@ -3598,6 +4269,14 @@
      "author": "Raf",
      "popularity": 20839,
      "published_at": "2026-11-27T16:00:18Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=Q9UCdRGvcn0",
+     "video_id": "Q9UCdRGvcn0",
+     "author": "CtrlZ Gaming",
+     "popularity": 10131,
+     "published_at": "2026-12-12T16:38:26Z"
     },
     {
      "source": "youtube",
@@ -6738,6 +7417,14 @@
      "author": "CONE 11",
      "popularity": 6715,
      "published_at": "2026-12-06T15:00:26Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=1MkKBXR_H7c",
+     "video_id": "1MkKBXR_H7c",
+     "author": "LunarGaming",
+     "popularity": 6381,
+     "published_at": "2026-12-12T16:21:25Z"
     }
    ]
   },
@@ -26486,635 +27173,6 @@
     "detalle": "",
     "pasos": [],
     "src": "daae7642ab"
-   }
-  },
-  {
-   "id": "yt:5cdXnYDeitQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5cdXnYDeitQ",
-   "video_id": "5cdXnYDeitQ",
-   "author": "Misleading",
-   "published_at": "2026-11-23T01:20:21Z",
-   "title_original": "Get Moses’s SECRET Reward Car in GTA 6! All Vehicle Locations",
-   "popularity": 128607,
-   "thumbnail": "https://i.ytimg.com/vi/5cdXnYDeitQ/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Sultan secreto de recompensa de Moses",
-   "resumen": "Moses pide ciertos vehículos y, al entregarlos, te premia con un Sultan secreto. El video muestra dónde encontrar cada vehículo.",
-   "zona": "",
-   "como_conseguirlo": "Conseguí los vehículos que Moses pide por mensaje y entregáselos. Si alguno no aparece, esperá su próximo mensaje antes de ir.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "sultan-secreto-de-recompensa-de-moses-b3f60",
-   "enriched": true,
-   "detalle": "Moses pide ciertos vehículos por mensaje y, al entregarlos, recompensa con un Sultan secreto. El video muestra dónde encontrar cada vehículo.\n\nSi algún vehículo no aparece, hay que esperar el próximo mensaje de Moses antes de ir.",
-   "pasos": [
-    "Conseguir los vehículos que Moses pide por mensaje.",
-    "Entregárselos a Moses.",
-    "Si algún vehículo no aparece, esperar su próximo mensaje antes de ir."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Sultan secreto de recompensa do Moses",
-    "resumen": "Moses pede certos veículos e, ao entregá-los, te premia com um Sultan secreto. O vídeo mostra onde encontrar cada veículo.",
-    "detalle": "Moses pede certos veículos por mensagem e, ao entregá-los, recompensa com um Sultan secreto. O vídeo mostra onde encontrar cada veículo.\n\nSe algum veículo não aparecer, é preciso esperar a próxima mensagem do Moses antes de ir.",
-    "pasos": [
-     "Conseguir os veículos que o Moses pede por mensagem.",
-     "Entregá-los ao Moses.",
-     "Se algum veículo não aparecer, esperar a próxima mensagem dele antes de ir."
-    ],
-    "src": "a9b5d351b8"
-   },
-   "en": {
-    "titulo": "Moses' Secret Sultan Reward",
-    "resumen": "Moses asks for certain vehicles and, when you deliver them, rewards you with a secret Sultan. The video shows where to find each vehicle.",
-    "detalle": "Moses asks for certain vehicles by message and, when you deliver them, rewards you with a secret Sultan. The video shows where to find each vehicle.\n\nIf a vehicle doesn't show up, you need to wait for Moses' next message before going.",
-    "pasos": [
-     "Get the vehicles Moses requests by message.",
-     "Deliver them to Moses.",
-     "If a vehicle doesn't appear, wait for his next message before going."
-    ],
-    "src": "a9b5d351b8"
-   }
-  },
-  {
-   "id": "yt:mrN2Hvh5eBA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=mrN2Hvh5eBA",
-   "video_id": "mrN2Hvh5eBA",
-   "author": "TheProfessional",
-   "published_at": "2026-11-23T01:19:41Z",
-   "title_original": "GTA 6 How To Get The Good Ending In Kyle's Stranger Mission And  $10,000 Meth, Unique Gun And Bike",
-   "popularity": 12486,
-   "thumbnail": "https://i.ytimg.com/vi/mrN2Hvh5eBA/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Final bueno de la misión de Kyle y recompensas únicas",
-   "resumen": "Guía para completar la misión de extraño de Kyle con el final bueno. Al volver al laboratorio de metanfetamina después se consiguen 10.000 dólares en meta, un arma única y una moto única.",
-   "zona": "Laboratorio de metanfetamina",
-   "como_conseguirlo": "Conocer a Kyle, conseguir los químicos del MC Final Chapter, lidiar con el equipo hazmat, elegir el final bueno y después volver al laboratorio para buscar la meta, el arma y la moto.",
-   "spoiler": true,
-   "confianza": "alta",
-   "slug": "final-bueno-de-la-mision-de-kyle-y-recompensas-unicas-191e8",
-   "enriched": true,
-   "detalle": "Es la guía para completar la misión de extraño de Kyle con el final bueno. Según el video, al volver al laboratorio de metanfetamina después de la misión se consiguen 10.000 dólares en meta, un arma única y una moto única.\n\nLa guía recorre el proceso completo: cómo conocer a Kyle, cómo conseguir los químicos del MC Final Chapter, cómo lidiar con el equipo hazmat y cómo elegir el final bueno en lugar del malo.",
-   "pasos": [
-    "Conocer a Kyle.",
-    "Conseguir los químicos del MC Final Chapter.",
-    "Lidiar con el equipo hazmat.",
-    "Elegir el final bueno.",
-    "Volver al laboratorio de metanfetamina y buscar la meta, el arma única y la moto única."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Final bom da missão do Kyle e recompensas únicas",
-    "resumen": "Guia para completar a missão estranha do Kyle com o final bom. Ao voltar ao laboratório de metanfetamina depois, você consegue 10.000 dólares em meta, uma arma única e uma moto única.",
-    "detalle": "É o guia para completar a missão estranha do Kyle com o final bom. Segundo o vídeo, ao voltar ao laboratório de metanfetamina depois da missão, você consegue 10.000 dólares em meta, uma arma única e uma moto única.\n\nO guia percorre o processo completo: como conhecer o Kyle, como conseguir os químicos do MC Final Chapter, como lidar com o equipamento hazmat e como escolher o final bom em vez do ruim.",
-    "pasos": [
-     "Conhecer o Kyle.",
-     "Conseguir os químicos do MC Final Chapter.",
-     "Lidar com o equipamento hazmat.",
-     "Escolher o final bom.",
-     "Voltar ao laboratório de metanfetamina e procurar a meta, a arma única e a moto única."
-    ],
-    "src": "6f12ad0d2d"
-   },
-   "en": {
-    "titulo": "Kyle's Mission Good Ending and Unique Rewards",
-    "resumen": "Guide to completing Kyle's weird mission with the good ending. Going back to the meth lab afterward gets you $10,000 in weed, a unique weapon, and a unique bike.",
-    "detalle": "This is a guide to completing Kyle's weird mission with the good ending. According to the video, going back to the meth lab after the mission gets you $10,000 in weed, a unique weapon, and a unique bike.\n\nThe guide covers the full process: how to meet Kyle, how to get the chemicals from MC Final Chapter, how to deal with the hazmat suits, and how to choose the good ending over the bad one.",
-    "pasos": [
-     "Meet Kyle.",
-     "Get the chemicals from MC Final Chapter.",
-     "Deal with the hazmat suits.",
-     "Choose the good ending.",
-     "Return to the meth lab and look for the weed, the unique weapon, and the unique bike."
-    ],
-    "src": "6f12ad0d2d"
-   }
-  },
-  {
-   "id": "yt:ieB8NrXYiDY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ieB8NrXYiDY",
-   "video_id": "ieB8NrXYiDY",
-   "author": "RipItRandy GTA",
-   "published_at": "2026-11-23T01:17:20Z",
-   "title_original": "Every RARE Car Location in GTA 6!",
-   "popularity": 4311,
-   "thumbnail": "https://i.ytimg.com/vi/ieB8NrXYiDY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ubicaciones de autos raros",
-   "resumen": "Guía de diez vehículos raros que se pueden conseguir gratis, incluido un auto de Paul Walker y uno de drift. El texto no detalla las ubicaciones.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "ubicaciones-de-autos-raros-597da",
-   "pt": {
-    "titulo": "Localizações de carros raros",
-    "resumen": "Guia de dez veículos raros que podem ser conseguidos de graça, incluindo um carro do Paul Walker e um de drift. O texto não detalha as localizações.",
-    "detalle": "",
-    "pasos": [],
-    "src": "69b72bbeee"
-   },
-   "en": {
-    "titulo": "Rare car locations",
-    "resumen": "Guide to ten rare vehicles that can be obtained for free, including a Paul Walker car and a drift car. The text does not detail the locations.",
-    "detalle": "",
-    "pasos": [],
-    "src": "69b72bbeee"
-   }
-  },
-  {
-   "id": "yt:fLFtoqimD3M",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=fLFtoqimD3M",
-   "video_id": "fLFtoqimD3M",
-   "author": "TIGER ",
-   "published_at": "2026-11-23T01:11:49Z",
-   "title_original": "GTA 6 Has Dexter’s Apartment… and His Kit 💀",
-   "popularity": 27373,
-   "thumbnail": "https://i.ytimg.com/vi/fLFtoqimD3M/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencia a Dexter en Trinity Apartments",
-   "resumen": "Hay pistas de Dexter en los tejados de Trinity Apartments y un bote parecido al de Dexter Morgan cerca, aunque el departamento tiene la puerta cerrada.",
-   "zona": "Trinity Apartments, Washington Island",
-   "como_conseguirlo": "Ir a los tejados de Trinity Apartments en Washington Island y buscar el bote cercano.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay pistas de Dexter en los tejados de Trinity Apartments, en Washington Island. Cerca hay un bote parecido al de Dexter Morgan, aunque el departamento tiene la puerta cerrada.",
-   "pasos": [
-    "Ir a los tejados de Trinity Apartments en Washington Island.",
-    "Buscar el bote cercano."
-   ],
-   "region": "",
-   "slug": "referencia-a-dexter-en-trinity-apartments-40f97",
-   "pt": {
-    "titulo": "Referência a Dexter no Trinity Apartments",
-    "resumen": "Há pistas de Dexter nos telhados do Trinity Apartments e um barco parecido com o de Dexter Morgan por perto, embora o apartamento tenha a porta trancada.",
-    "detalle": "Há pistas de Dexter nos telhados do Trinity Apartments, em Washington Island. Por perto há um barco parecido com o de Dexter Morgan, embora o apartamento tenha a porta trancada.",
-    "pasos": [
-     "Ir até os telhados do Trinity Apartments em Washington Island.",
-     "Procurar o barco próximo."
-    ],
-    "src": "c0fb7afe5a"
-   },
-   "en": {
-    "titulo": "Dexter Reference at Trinity Apartments",
-    "resumen": "There are Dexter clues on the rooftops of Trinity Apartments and a boat similar to Dexter Morgan's nearby, although the apartment has its door locked.",
-    "detalle": "There are Dexter clues on the rooftops of Trinity Apartments, in Washington Island. Nearby there is a boat similar to Dexter Morgan's, although the apartment has its door locked.",
-    "pasos": [
-     "Go to the rooftops of Trinity Apartments in Washington Island.",
-     "Look for the nearby boat."
-    ],
-    "src": "c0fb7afe5a"
-   }
-  },
-  {
-   "id": "yt:yfvXnuY5YrU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=yfvXnuY5YrU",
-   "video_id": "yfvXnuY5YrU",
-   "author": "Maka91Productions",
-   "published_at": "2026-11-23T01:06:01Z",
-   "title_original": "GTA 6 - Dom's Chevelle (Fast & Furious Secret Car) Location Guide",
-   "popularity": 3791,
-   "thumbnail": "https://i.ytimg.com/vi/yfvXnuY5YrU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ubicación del Chevelle de Dom (Rápidos y Furiosos)",
-   "resumen": "Guía con la ubicación exacta del Chevelle de Dom y cómo registrarlo para que quede permanente en tu garaje. También confirma la ubicación del Eclipse de Brian.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Ir a la ubicación indicada en el mapa y registrar el vehículo para guardarlo en el garaje.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "ubicacion-del-chevelle-de-dom-rapidos-y-furiosos-fb713",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Ir a la ubicación indicada en el mapa",
-    "Registrar el vehículo para guardarlo en el garaje"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Localização do Chevelle do Dom (Velozes e Furiosos)",
-    "resumen": "Guia com a localização exata do Chevelle do Dom e como registrá-lo para que fique permanente na sua garagem. Também confirma a localização do Eclipse do Brian.",
-    "detalle": "",
-    "pasos": [
-     "Ir até a localização indicada no mapa",
-     "Registrar o veículo para guardá-lo na garagem"
-    ],
-    "src": "1ce8c3d685"
-   },
-   "en": {
-    "titulo": "Dom's Chevelle Location (Fast & Furious)",
-    "resumen": "Guide with the exact location of Dom's Chevelle and how to register it so it stays permanently in your garage. It also confirms the location of Brian's Eclipse.",
-    "detalle": "",
-    "pasos": [
-     "Go to the location indicated on the map",
-     "Register the vehicle to save it in the garage"
-    ],
-    "src": "1ce8c3d685"
-   }
-  },
-  {
-   "id": "yt:FpKSDSGVTGg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=FpKSDSGVTGg",
-   "video_id": "FpKSDSGVTGg",
-   "author": "Imack Studios",
-   "published_at": "2026-11-23T01:01:12Z",
-   "title_original": "AUNTIE'S PLACE LOCATION AND ACCESS CODE GTA 6! (HOW TO FIND AUNTIE'S PLACE)",
-   "popularity": 4033,
-   "thumbnail": "https://i.ytimg.com/vi/FpKSDSGVTGg/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Ubicación y código de acceso de Auntie's Place",
-   "resumen": "Guía para encontrar Auntie's Place y entrar al edificio usando el código del teclado de acceso.",
-   "zona": "Vice City / Leonida",
-   "como_conseguirlo": "Ir a la entrada, ubicar el teclado e ingresar el código que se muestra en el video.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "ubicacion-y-codigo-de-acceso-de-auntie-s-place-21732",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Ir a la entrada del edificio",
-    "Ubicar el teclado de acceso",
-    "Ingresar el código que se muestra en el video"
-   ],
-   "region": "",
-   "en": {
-    "titulo": "Auntie's Place location and access code",
-    "resumen": "Guide to finding Auntie's Place and entering the building using the code on the access keypad.",
-    "detalle": "",
-    "pasos": [
-     "Go to the building entrance",
-     "Locate the access keypad",
-     "Enter the code shown in the video"
-    ],
-    "src": "b14e2374c9"
-   },
-   "pt": {
-    "titulo": "Localização e código de acesso do Auntie's Place",
-    "resumen": "Guia para encontrar o Auntie's Place e entrar no prédio usando o código do teclado de acesso.",
-    "detalle": "",
-    "pasos": [
-     "Ir até a entrada do prédio",
-     "Localizar o teclado de acesso",
-     "Digitar o código mostrado no vídeo"
-    ],
-    "src": "b14e2374c9"
-   }
-  },
-  {
-   "id": "yt:Qw2roxJHM2o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Qw2roxJHM2o",
-   "video_id": "Qw2roxJHM2o",
-   "author": "Born Wanted",
-   "published_at": "2026-11-23T01:00:28Z",
-   "title_original": "8 Rare Vehicles In GTA 6 (And Exactly Where To Find Them).",
-   "popularity": 31262,
-   "thumbnail": "https://i.ytimg.com/vi/Qw2roxJHM2o/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ocho vehículos raros y dónde encontrarlos",
-   "resumen": "Lista ocho vehículos raros con su ubicación, como un Pegassi Infernus en el nivel 7 de un garaje de comisaría, un Penumbra FF y un Emerus Royal Ruby. Incluye qué obstáculos hay y el costo de mantenerlos.",
-   "zona": "Garaje de comisaría nivel 7; Vespucci Island; Key Lento; M7 junkyard",
-   "como_conseguirlo": "Ir al garaje de la comisaría en el nivel 7 y salir por un salto acrobático desde el techo para el Infernus; los demás autos se ubican en los lugares indicados en el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "ocho-vehiculos-raros-y-donde-encontrarlos-b2e66",
-   "enriched": true,
-   "detalle": "Es una lista de ocho vehículos raros del juego, cada uno con su ubicación exacta y los obstáculos para conseguirlo, como cerraduras, alarmas, rastreadores, pandillas o comisarías. Algunos de los autos mencionados son el Pegassi Infernus, el Penumbra FF y el Emerus Royal Ruby, además del Turbo Ruiner, el Gauntlet Hellfire y un auto de drift de Gellhorn.\n\nEl Infernus (modelo 1996) está estacionado en el nivel 7 de un garaje de comisaría, y la única salida es un salto acrobático desde el techo. El Turbo Ruiner está en Key Lento, el Penumbra FF en Vespucci Island y el Gauntlet Hellfire en el depósito de chatarra M7.\n\nLa descripción también aclara que tener un auto implica costos de mantenimiento una vez que Moses completa los trámites. Los lugares y precios provienen de guías del lanzamiento y reportes de jugadores, y algunos autos solo aparecen de día.",
-   "pasos": [
-    "Ir al garaje de la comisaría en el nivel 7 para encontrar el Pegassi Infernus.",
-    "Salir del garaje con un salto acrobático desde el techo.",
-    "Si el auto no está en el lugar indicado, volver en otro momento del día, ya que algunos solo aparecen de día."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Oito veículos raros e onde encontrá-los",
-    "resumen": "Lista oito veículos raros com a localização, como um Pegassi Infernus no nível 7 de uma garagem de delegacia, um Penumbra FF e um Emerus Royal Ruby. Inclui quais obstáculos existem e o custo de mantê-los.",
-    "detalle": "É uma lista de oito veículos raros do jogo, cada um com a localização exata e os obstáculos para conseguí-lo, como fechaduras, alarmes, rastreadores, gangues ou delegacias. Alguns dos carros mencionados são o Pegassi Infernus, o Penumbra FF e o Emerus Royal Ruby, além do Turbo Ruiner, do Gauntlet Hellfire e de um carro de drift de Gellhorn.\n\nO Infernus (modelo 1996) está estacionado no nível 7 de uma garagem de delegacia, e a única saída é um salto acrobático do teto. O Turbo Ruiner está em Key Lento, o Penumbra FF em Vespucci Island e o Gauntlet Hellfire no depósito de ferro-velho M7.\n\nA descrição também esclarece que ter um carro implica custos de manutenção depois que Moses completa os trâmites. Os locais e preços vêm de guias de lançamento e relatos de jogadores, e alguns carros só aparecem de dia.",
-    "pasos": [
-     "Ir à garagem da delegacia no nível 7 para encontrar o Pegassi Infernus.",
-     "Sair da garagem com um salto acrobático do teto.",
-     "Se o carro não estiver no local indicado, voltar em outro momento do dia, já que alguns só aparecem de dia."
-    ],
-    "src": "8245e576e3"
-   },
-   "en": {
-    "titulo": "Eight rare vehicles and where to find them",
-    "resumen": "Lists eight rare vehicles with their locations, such as a Pegassi Infernus on level 7 of a police station garage, a Penumbra FF and an Emerus Royal Ruby. It includes the obstacles involved and the cost of keeping them.",
-    "detalle": "This is a list of eight rare vehicles in the game, each with its exact location and the obstacles to obtaining it, such as locks, alarms, trackers, gangs or police stations. Some of the cars mentioned are the Pegassi Infernus, the Penumbra FF and the Emerus Royal Ruby, along with the Turbo Ruiner, the Gauntlet Hellfire and a drift car from Gellhorn.\n\nThe Infernus (1996 model) is parked on level 7 of a police station garage, and the only way out is an acrobatic jump from the roof. The Turbo Ruiner is in Key Lento, the Penumbra FF on Vespucci Island and the Gauntlet Hellfire in the M7 scrapyard.\n\nThe description also clarifies that owning a car entails maintenance costs once Moses completes the paperwork. The locations and prices come from launch guides and player reports, and some cars only appear during the day.",
-    "pasos": [
-     "Go to the police station garage on level 7 to find the Pegassi Infernus.",
-     "Leave the garage with an acrobatic jump from the roof.",
-     "If the car is not in the indicated spot, come back at another time of day, since some only appear during the day."
-    ],
-    "src": "8245e576e3"
-   }
-  },
-  {
-   "id": "yt:zyWszhA3Upw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=zyWszhA3Upw",
-   "video_id": "zyWszhA3Upw",
-   "author": "Robbin Rams",
-   "published_at": "2026-11-23T00:29:23Z",
-   "title_original": "GTA 6: ALL Underwater Research Facilities & Meteorite Locations!",
-   "popularity": 44137,
-   "thumbnail": "https://i.ytimg.com/vi/zyWszhA3Upw/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Instalaciones de investigación submarinas y el meteorito",
-   "resumen": "Recorrido por todas las instalaciones de investigación bajo el agua de Leonida y la ubicación de un meteorito misterioso, con las pistas que los conectan.",
-   "zona": "Leonida, bajo el mar",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "instalaciones-de-investigacion-submarinas-y-el-meteorito-bc379",
-   "enriched": true,
-   "detalle": "Recorrido por todas las instalaciones de investigación submarinas de Leonida y la ubicación de un meteorito misterioso, con las pistas que los conectan. El video no detalla pasos concretos para llegar a cada una.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Instalações de pesquisa submarinas e o meteorito",
-    "resumen": "Percurso por todas as instalações de pesquisa debaixo d'água de Leonida e a localização de um meteorito misterioso, com as pistas que os conectam.",
-    "detalle": "Percurso por todas as instalações de pesquisa submarinas de Leonida e a localização de um meteorito misterioso, com as pistas que os conectam. O vídeo não detalha passos específicos para chegar a cada uma.",
-    "pasos": [],
-    "src": "b2593ead29"
-   },
-   "en": {
-    "titulo": "Underwater research facilities and the meteorite",
-    "resumen": "A tour of all the underwater research facilities in Leonida and the location of a mysterious meteorite, with the clues that connect them.",
-    "detalle": "A tour of all the underwater research facilities in Leonida and the location of a mysterious meteorite, with the clues that connect them. The video does not detail specific steps to reach each one.",
-    "pasos": [],
-    "src": "b2593ead29"
-   }
-  },
-  {
-   "id": "yt:FEBCk0oEChQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=FEBCk0oEChQ",
-   "video_id": "FEBCk0oEChQ",
-   "author": "GTA6 Gaming Clips",
-   "published_at": "2026-11-23T00:09:17Z",
-   "title_original": "GTA 6 Rare Cars Early (3 Gang Rides in Chapter 2)",
-   "popularity": 4897,
-   "thumbnail": "https://i.ytimg.com/vi/FEBCk0oEChQ/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres vehículos de pandillas robables temprano",
-   "resumen": "Tres vehículos de pandilla que se pueden robar en el capítulo 2: Vapid Smuggler Caracara, Dominator y LCC Monarch Avarus. Requiere desbloquear antes a Moses, el encubridor de autos.",
-   "zona": "Port Gellhorn; Ambrosia",
-   "como_conseguirlo": "Desbloquear a Moses. Caracara: entrar a la casa allanada por la policía en el norte de Port Gellhorn, tomar el código de la caja fuerte y llevarse la camioneta del medio del predio; no personalizarla en la tienda off-road porque pierde su variante rara. Dominator: estacionado frente al edificio de la pandilla en el oeste de Port Gellhorn, junto al agua. Monarch Avarus: refugio de motociclistas en Ambrosia, en el patio del bar; llevar explosivos.",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "tres-vehiculos-de-pandillas-robables-temprano-e5fd4",
-   "enriched": true,
-   "detalle": "Tres vehículos de pandillas que se pueden robar temprano, en el capítulo 2: Vapid Smuggler Caracara, Dominator y LCC Monarch Avarus. Para habilitarlos hay que desbloquear antes a Moses, el encubridor de autos, que permite registrarlos como propios.\n\nEl Caracara es una camioneta todoterreno que se consigue en una casa allanada por la policía, en el norte de Port Gellhorn. El Dominator está estacionado frente al edificio de la pandilla, en el oeste de Port Gellhorn, junto al agua. El Monarch Avarus se encuentra en un refugio de motociclistas en Ambrosia, en el patio del bar.\n\nOjo: personalizar el Caracara en la tienda off-road le quita su variante rara.",
-   "pasos": [
-    "Desbloquear a Moses, el encubridor de autos, antes de robar los vehículos.",
-    "Caracara: entrar a la casa allanada por la policía en el norte de Port Gellhorn y tomar el código de la caja fuerte que está adentro.",
-    "Caracara: llevarse la camioneta que está en el medio del predio.",
-    "Dominator: ir al oeste de Port Gellhorn, estacionado frente al edificio de la pandilla, junto al agua.",
-    "Monarch Avarus: ir al refugio de motociclistas en Ambrosia, en el patio del bar.",
-    "Monarch Avarus: llevar explosivos para enfrentar a los motociclistas."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Três veículos de gangues para roubar cedo",
-    "resumen": "Três veículos de gangue que podem ser roubados no capítulo 2: Vapid Smuggler Caracara, Dominator e LCC Monarch Avarus. Antes é preciso desbloquear o Moses, o receptador de carros, que permite registrá-los como seus.",
-    "detalle": "Três veículos de gangue que podem ser roubados cedo, no capítulo 2: Vapid Smuggler Caracara, Dominator e LCC Monarch Avarus. Para liberá-los, antes é preciso desbloquear o Moses, o receptador de carros, que permite registrá-los como seus.\n\nO Caracara é uma picape off-road que se consegue em uma casa invadida pela polícia, no norte de Port Gellhorn. O Dominator está estacionado em frente ao prédio da gangue, no oeste de Port Gellhorn, perto da água. O Monarch Avarus fica em um refúgio de motociclistas em Ambrosia, no pátio do bar.\n\nAtenção: personalizar o Caracara na loja off-road tira a variante rara dele.",
-    "pasos": [
-     "Desbloquear o Moses, o receptador de carros, antes de roubar os veículos.",
-     "Caracara: entrar na casa invadida pela polícia no norte de Port Gellhorn e pegar o código do cofre que está lá dentro.",
-     "Caracara: levar a picape que está no meio do terreno.",
-     "Dominator: ir ao oeste de Port Gellhorn, estacionado em frente ao prédio da gangue, perto da água.",
-     "Monarch Avarus: ir ao refúgio de motociclistas em Ambrosia, no pátio do bar.",
-     "Monarch Avarus: levar explosivos para enfrentar os motociclistas."
-    ],
-    "src": "30a2bff744"
-   },
-   "en": {
-    "titulo": "Three Gang Vehicles You Can Steal Early",
-    "resumen": "Three gang vehicles that can be stolen in Chapter 2: the Vapid Smuggler Caracara, the Dominator, and the LCC Monarch Avarus. You first need to unlock Moses, the car fence.",
-    "detalle": "Three gang vehicles that can be stolen early, in Chapter 2: the Vapid Smuggler Caracara, the Dominator, and the LCC Monarch Avarus. To make them available, you first need to unlock Moses, the car fence, who lets you register them as your own.\n\nThe Caracara is an off-road SUV found in a house raided by police, in northern Port Gellhorn. The Dominator is parked in front of the gang's building, in western Port Gellhorn, next to the water. The Monarch Avarus is located at a biker clubhouse in Ambrosia, in the bar's courtyard.\n\nNote: customizing the Caracara at the off-road shop removes its rare variant.",
-    "pasos": [
-     "Unlock Moses, the car fence, before stealing the vehicles.",
-     "Caracara: enter the police-raided house in northern Port Gellhorn and take the safe code inside.",
-     "Caracara: take the SUV that is in the middle of the property.",
-     "Dominator: go to western Port Gellhorn, parked in front of the gang's building, next to the water.",
-     "Monarch Avarus: go to the biker clubhouse in Ambrosia, in the bar's courtyard.",
-     "Monarch Avarus: bring explosives to deal with the bikers."
-    ],
-    "src": "30a2bff744"
-   }
-  },
-  {
-   "id": "yt:8hQqKFpxO0Q",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=8hQqKFpxO0Q",
-   "video_id": "8hQqKFpxO0Q",
-   "author": "Vexies",
-   "published_at": "2026-11-23T00:05:50Z",
-   "title_original": "15 Secret SUPERCARS Nobody Told Me About... (GTA 6)",
-   "popularity": 56614,
-   "thumbnail": "https://i.ytimg.com/vi/8hQqKFpxO0Q/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "15 superautos secretos que podés robar sin avanzar la historia",
-   "resumen": "Guía con ubicaciones de superautos raros, como un Emerus rojo rubí, un Infernus, un Lambo dorado y un patrullero especial, accesibles desde el inicio.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "15-superautos-secretos-que-podes-robar-sin-avanzar-la-histor-da096",
-   "enriched": true,
-   "detalle": "Guía de 15 superautos raros que se pueden conseguir sin avanzar la historia. Entre ellos aparecen un McLaren púrpura, un Emerus rojo rubí, un Pegassi Infernus, un Lamborghini dorado y un patrullero especial de edición limitada. La descripción no indica en qué zona están todos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "15 superesportivos secretos que você pode roubar sem avançar na história",
-    "resumen": "Guia com localizações de superesportivos raros, como um Emerus vermelho rubi, um Infernus, um Lambo dourado e uma viatura especial, acessíveis desde o início.",
-    "detalle": "Guia de 15 superesportivos raros que podem ser conseguidos sem avançar na história. Entre eles aparecem um McLaren roxo, um Emerus vermelho rubi, um Pegassi Infernus, um Lamborghini dourado e uma viatura especial de edição limitada. A descrição não indica em qual zona estão todos.",
-    "pasos": [],
-    "src": "2af9ad070e"
-   },
-   "en": {
-    "titulo": "15 Secret Supercars You Can Steal Without Progressing the Story",
-    "resumen": "A guide to rare supercar locations, such as a ruby red Emerus, an Infernus, a golden Lambo and a special police cruiser, accessible from the start.",
-    "detalle": "A guide to 15 rare supercars that can be obtained without progressing the story. They include a purple McLaren, a ruby red Emerus, a Pegassi Infernus, a golden Lamborghini and a limited-edition special police cruiser. The description does not indicate the area for every car.",
-    "pasos": [],
-    "src": "2af9ad070e"
-   }
-  },
-  {
-   "id": "yt:3mRAn0JoAQo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3mRAn0JoAQo",
-   "video_id": "3mRAn0JoAQo",
-   "author": "Kloud GTA",
-   "published_at": "2026-11-23T00:01:55Z",
-   "title_original": "J'ai trouvé 3 nouvelles voitures cachées dans GTA 6… et je te montre où les trouver",
-   "popularity": 9074,
-   "thumbnail": "https://i.ytimg.com/vi/3mRAn0JoAQo/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres autos escondidos",
-   "resumen": "Muestra tres autos escondidos y dice que el más raro solo aparece bajo una condición que no se revela en la publicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "slug": "tres-autos-escondidos-a12bf",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três carros escondidos",
-    "resumen": "Mostra três carros escondidos e diz que o mais raro só aparece sob uma condição que não é revelada na publicação.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d359767fca"
-   },
-   "en": {
-    "titulo": "Three Hidden Cars",
-    "resumen": "Shows three hidden cars and says the rarest one only appears under a condition that is not revealed in the post.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d359767fca"
-   }
-  },
-  {
-   "id": "yt:4L-jLusmNRk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=4L-jLusmNRk",
-   "video_id": "4L-jLusmNRk",
-   "author": "LaazrGaming",
-   "published_at": "2026-11-23T00:00:37Z",
-   "title_original": "How To Get RARE CAR Vapid Hustler 32 in GTA 6!",
-   "popularity": 2048,
-   "thumbnail": "https://i.ytimg.com/vi/4L-jLusmNRk/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Vapid Hustler 32 en GTA 6",
-   "resumen": "Guía del auto raro Vapid Hustler 32 (hot rod de los 30) con ubicaciones en Leonida y la misión oculta \"Dubious Provenance\" del capítulo 3. Se puede registrar como vehículo personal por $21.900.",
-   "zona": "Leonida (Capri, Key Lento, Isla Catalina)",
-   "como_conseguirlo": "Buscarlo estacionado o circulando en Capri, Key Lento e Isla Catalina; en el capítulo 3, después de completar \"Dealer's Choice\", confiar en Benedict Halifax, completar su historia y saquear su depósito de almacenamiento. Registrarlo como vehículo personal cuesta $21.900.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía del Vapid Hustler 32, un auto raro del tipo hot rod de los 30 que se puede encontrar en Leonida, con ubicaciones en Capri, Key Lento e Isla Catalina.\n\nSegún la descripción, en Capri también aparece una variante personalizada llamada Red Hot Hustler, en un hotel frente a la playa. Registrarlo como vehículo personal cuesta $21.900, y su valor de venta en desguace o fence es de $5.825 a $6.545.\n\nSi confiás en Benedict Halifax en la misión oculta \"Dubious Provenance\", la descripción dice que también obtenés un reloj Crowex Octaine Bobby Ambrose, dinero extra y joyas para vender.",
-   "pasos": [
-    "Buscar el auto estacionado o circulando en Capri, Key Lento o Isla Catalina.",
-    "En el capítulo 3, completar \"Dealer's Choice\".",
-    "Confiar en Benedict Halifax y completar su historia.",
-    "Saquear su depósito de almacenamiento.",
-    "Registrarlo como vehículo personal por $21.900 si querés conservarlo."
-   ],
-   "region": "",
-   "slug": "como-conseguir-el-vapid-hustler-32-en-gta-6-091c6",
-   "pt": {
-    "titulo": "Como conseguir o Vapid Hustler 32 em GTA 6",
-    "resumen": "Guia do carro raro Vapid Hustler 32 (hot rod dos anos 30) com localizações em Leonida e a missão oculta \"Dubious Provenance\" do capítulo 3. Ele pode ser registrado como veículo pessoal por $21.900.",
-    "detalle": "Guia do Vapid Hustler 32, um carro raro do tipo hot rod dos anos 30 que pode ser encontrado em Leonida, com localizações em Capri, Key Lento e Ilha Catalina.\n\nSegundo a descrição, em Capri também aparece uma variante personalizada chamada Red Hot Hustler, em um hotel de frente para a praia. Registrá-lo como veículo pessoal custa $21.900, e o valor de venda em desmanche ou fence fica entre $5.825 e $6.545.\n\nSe você confiar em Benedict Halifax na missão oculta \"Dubious Provenance\", a descrição diz que você também ganha um relógio Crowex Octaine Bobby Ambrose, dinheiro extra e joias para vender.",
-    "pasos": [
-     "Procurar o carro estacionado ou circulando em Capri, Key Lento ou Ilha Catalina.",
-     "No capítulo 3, completar \"Dealer's Choice\".",
-     "Confiar em Benedict Halifax e completar a história dele.",
-     "Saquear o depósito de armazenamento dele.",
-     "Registrar o carro como veículo pessoal por $21.900 se você quiser ficar com ele."
-    ],
-    "src": "7f9f21cf4c"
-   },
-   "en": {
-    "titulo": "How to get the Vapid Hustler 32 in GTA 6",
-    "resumen": "Guide to the rare Vapid Hustler 32 (1930s hot rod) with locations in Leonida and the hidden mission \"Dubious Provenance\" from Chapter 3. It can be registered as a personal vehicle for $21,900.",
-    "detalle": "Guide to the Vapid Hustler 32, a rare 1930s-style hot rod that can be found in Leonida, with locations in Capri, Key Largo and Catalina Island.\n\nAccording to the description, a custom variant called the Red Hot Hustler also appears in Capri, at a beachfront hotel. Registering it as a personal vehicle costs $21,900, and its sale value at a scrapyard or fence is $5,825 to $6,545.\n\nIf you trust Benedict Halifax in the hidden mission \"Dubious Provenance\", the description says you also get a Crowex Octaine Bobby Ambrose watch, extra money and jewelry to sell.",
-    "pasos": [
-     "Look for the car parked or driving in Capri, Key Largo or Catalina Island.",
-     "In Chapter 3, complete \"Dealer's Choice\".",
-     "Trust Benedict Halifax and complete his storyline.",
-     "Loot his storage unit.",
-     "Register it as a personal vehicle for $21,900 if you want to keep it."
-    ],
-    "src": "7f9f21cf4c"
-   }
-  },
-  {
-   "id": "yt:CdYIk_8AEC8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=CdYIk_8AEC8",
-   "video_id": "CdYIk_8AEC8",
-   "author": "LunarGaming",
-   "published_at": "2026-11-23T00:00:27Z",
-   "title_original": "GTA 6 – All LEGENDARY Revolver Locations (Rare & Unique Weapons)",
-   "popularity": 4560,
-   "thumbnail": "https://i.ytimg.com/vi/CdYIk_8AEC8/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Ubicación de los 11 revólveres legendarios",
-   "resumen": "Guía con las ubicaciones de los 11 revólveres únicos (variantes de H&L .38, Mustang .357, WCR-1 y Akulus), algunos escondidos en contenedores, baúles de autos, operaciones ilegales y pantanos, otros comprables en armerías y uno exclusivo de la Ultimate Edition.",
-   "zona": "Vice City, Port Gellhorn, Key Lento, Leonida",
-   "como_conseguirlo": "Los revólveres Hawk y Little Morgan están en la Vercetti Estate; el resto aparece en contenedores de carga, baúles de vehículos, operaciones ilegales y los pantanos, según los timestamps del video.",
-   "spoiler": false,
-   "confianza": "alta",
-   "slug": "ubicacion-de-los-11-revolveres-legendarios-cc312",
-   "enriched": true,
-   "detalle": "Guía con las ubicaciones de los 11 revólveres legendarios únicos, incluyendo variantes de H&L .38, Mustang .357, WCR-1 y Akulus, y uno exclusivo de la Ultimate Edition.\n\nLos revólveres Hawk y Little Morgan están en la Vercetti Estate. El resto aparece en contenedores de carga, baúles de vehículos, operaciones ilegales, pantanos o armerías, según los timestamps del video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Localização dos 11 revólveres lendários",
-    "resumen": "Guia com as localizações dos 11 revólveres únicos (variantes de H&L .38, Mustang .357, WCR-1 e Akulus), alguns escondidos em contêineres, porta-malas de carros, operações ilegais e pântanos, outros compráveis em lojas de armas e um exclusivo da Ultimate Edition.",
-    "detalle": "Guia com as localizações dos 11 revólveres lendários únicos, incluindo variantes de H&L .38, Mustang .357, WCR-1 e Akulus, e um exclusivo da Ultimate Edition.\n\nOs revólveres Hawk e Little Morgan estão na Vercetti Estate. O restante aparece em contêineres de carga, porta-malas de veículos, operações ilegais, pântanos ou lojas de armas, conforme os timestamps do vídeo.",
-    "pasos": [],
-    "src": "5dac27fadc"
-   },
-   "en": {
-    "titulo": "Locations of the 11 legendary revolvers",
-    "resumen": "Guide with the locations of the 11 unique legendary revolvers (H&L .38, Mustang .357, WCR-1 and Akulus variants), some hidden in containers, car trunks, illegal operations and swamps, others purchasable at gun stores, and one exclusive to the Ultimate Edition.",
-    "detalle": "Guide with the locations of the 11 unique legendary revolvers, including H&L .38, Mustang .357, WCR-1 and Akulus variants, and one exclusive to the Ultimate Edition.\n\nThe Hawk and Little Morgan revolvers are at the Vercetti Estate. The rest appear in cargo containers, vehicle trunks, illegal operations, swamps or gun stores, according to the video timestamps.",
-    "pasos": [],
-    "src": "5dac27fadc"
-   }
-  },
-  {
-   "id": "yt:_Kz3LoJiR9s",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_Kz3LoJiR9s",
-   "video_id": "_Kz3LoJiR9s",
-   "author": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-   "published_at": "2026-11-23T00:00:14Z",
-   "title_original": "5 Rare GTA 6 Cars You Can Take for FREE 🚗 (Part 1)",
-   "popularity": 2249,
-   "thumbnail": "https://i.ytimg.com/vi/_Kz3LoJiR9s/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "5 autos raros que podés llevarte gratis en GTA 6",
-   "resumen": "Lista de autos raros que se pueden tomar sin costo, con su ubicación y observaciones sobre rastreador, bloqueo o vigilancia. La parte 1 cubre cinco de diez ubicaciones.",
-   "zona": "Vespucci, Waxman, La Perle, Ambrosia",
-   "como_conseguirlo": "Progen Royal Ruby Emerus: en la mansión de la isla Vespucci, sin cerradura ni rastreador. Progen Purple Drank Emerus: Chatfield Storage en la isla Waxman, con nitro pero muy custodiado. Pegassi Charred Toros: en el patio de una trap house en La Perle, sin rastreador. Bravado Copperheads Gauntlet: en un garaje de Ambrosia, tiene rastreador estándar, se registra en un Pay 'n' Spray. Bravado Devil's Rope Gauntlet: garaje de bikers en Ambrosia, se entra por el techo sin pelear.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Son cinco autos raros que se pueden llevar gratis. Están repartidos en varias zonas: el Progen Royal Ruby Emerus está en la mansión de la isla Vespucci, sin cerradura ni rastreador. El Progen Purple Drank Emerus está en Chatfield Storage, en la isla Waxman, con nitro pero muy custodiado.\n\nEl Pegassi Charred Toros se encuentra en el patio de una trap house en La Perle, sin rastreador. Los dos Bravado Gauntlet están en garajes de Ambrosia: el Copperheads tiene rastreador estándar, así que conviene registrarlo en un Pay 'n' Spray; el Devil's Rope está en un garaje de bikers y se puede entrar por el techo sin pelear.\n\nEl video es la parte 1 de 2, y la descripción menciona que la parte 2 incluye otros cinco autos.",
-   "pasos": [],
-   "region": "",
-   "slug": "5-autos-raros-que-podes-llevarte-gratis-en-gta-6-f572a",
-   "pt": {
-    "titulo": "5 carros raros que você pode levar de graça no GTA 6",
-    "resumen": "Lista de carros raros que podem ser pegos sem custo, com a localização e observações sobre rastreador, trava ou vigilância. A parte 1 cobre cinco das dez localizações.",
-    "detalle": "São cinco carros raros que podem ser levados de graça. Estão espalhados por várias áreas: o Progen Royal Ruby Emerus está na mansão da ilha Vespucci, sem fechadura nem rastreador. O Progen Purple Drank Emerus está no Chatfield Storage, na ilha Waxman, com nitro, mas muito vigiado.\n\nO Pegassi Charred Toros fica no pátio de uma trap house em La Perle, sem rastreador. Os dois Bravado Gauntlet estão em garagens de Ambrosia: o Copperheads tem rastreador padrão, então convém registrá-lo em um Pay 'n' Spray; o Devil's Rope está em uma garagem de bikers e pode ser acessado pelo teto sem precisar lutar.\n\nO vídeo é a parte 1 de 2, e a descrição menciona que a parte 2 traz outros cinco carros.",
-    "pasos": [],
-    "src": "f87a8da947"
-   },
-   "en": {
-    "titulo": "5 rare cars you can take for free in GTA 6",
-    "resumen": "List of rare cars that can be taken at no cost, with their locations and notes about trackers, locks or surveillance. Part 1 covers five of ten locations.",
-    "detalle": "These are five rare cars that can be taken for free. They're spread across several areas: the Progen Royal Ruby Emerus is at the mansion on Vespucci Island, with no lock or tracker. The Progen Purple Drank Emerus is at Chatfield Storage, on Waxman Island, with nitro but heavily guarded.\n\nThe Pegassi Charred Toros is in the courtyard of a trap house in La Perle, with no tracker. The two Bravado Gauntlets are in garages in Ambrosia: the Copperheads has a standard tracker, so it's best to register it at a Pay 'n' Spray; the Devil's Rope is in a biker garage and can be entered through the roof without fighting.\n\nThe video is part 1 of 2, and the description mentions that part 2 includes five other cars.",
-    "pasos": [],
-    "src": "f87a8da947"
    }
   }
  ]
