@@ -1,7 +1,737 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-15T11:27:45Z",
+ "updated_at": "2026-12-16T05:57:56Z",
  "entries": [
+  {
+   "id": "yt:5wyqs_4VJjw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5wyqs_4VJjw",
+   "video_id": "5wyqs_4VJjw",
+   "author": "Myth Gator 305",
+   "published_at": "2026-12-15T23:45:18Z",
+   "title_original": "Creepy Pennywise Clown Easter Egg Hidden in This GTA 6 Elevator 🎈💀 #gta6 #gta6secrets #shorts",
+   "popularity": 5442,
+   "thumbnail": "https://i.ytimg.com/vi/5wyqs_4VJjw/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de Pennywise en un ascensor de Ocean Beach",
+   "resumen": "En un edificio de Ocean Beach con un ascensor roto y un globo rojo afuera, al subir al ascensor de al lado se activa un easter egg de IT/Pennywise.",
+   "zona": "Ocean Beach, Vice City",
+   "como_conseguirlo": "Ir al edificio de Ocean Beach con el ascensor roto, buscar el globo rojo afuera y subir por el ascensor contiguo.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En un edificio de Ocean Beach que tiene un ascensor roto y un único globo rojo afuera, subir por el ascensor de al lado activa un easter egg de IT/Pennywise.",
+   "pasos": [
+    "Ir al edificio de Ocean Beach con el ascensor roto.",
+    "Buscar el globo rojo afuera del edificio.",
+    "Subir por el ascensor contiguo al roto."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Easter egg do Pennywise em um elevador de Ocean Beach",
+    "resumen": "Em um prédio de Ocean Beach com um elevador quebrado e um balão vermelho do lado de fora, subir no elevador ao lado ativa um easter egg de IT/Pennywise.",
+    "detalle": "Em um prédio de Ocean Beach que tem um elevador quebrado e um único balão vermelho do lado de fora, subir pelo elevador ao lado ativa um easter egg de IT/Pennywise.",
+    "pasos": [
+     "Ir ao prédio de Ocean Beach com o elevador quebrado.",
+     "Procurar o balão vermelho do lado de fora do prédio.",
+     "Subir pelo elevador ao lado do quebrado."
+    ],
+    "src": "d57642f7d6"
+   },
+   "en": {
+    "titulo": "Pennywise easter egg in an Ocean Beach elevator",
+    "resumen": "In an Ocean Beach building with a broken elevator and a red balloon outside, riding the elevator next to it triggers an IT/Pennywise easter egg.",
+    "detalle": "In an Ocean Beach building that has a broken elevator and a single red balloon outside, taking the elevator next to it triggers an IT/Pennywise easter egg.",
+    "pasos": [
+     "Go to the Ocean Beach building with the broken elevator.",
+     "Look for the red balloon outside the building.",
+     "Take the elevator next to the broken one."
+    ],
+    "src": "d57642f7d6"
+   },
+   "slug": "easter-egg-de-pennywise-en-un-ascensor-de-ocean-beach-5aae7"
+  },
+  {
+   "id": "yt:qAvMBfLMh9Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qAvMBfLMh9Y",
+   "video_id": "qAvMBfLMh9Y",
+   "author": "No Game No Life",
+   "published_at": "2026-12-15T23:30:11Z",
+   "title_original": "Only True Fans Found These 3 Rare Secrets in GTA 6! 🤖🏎️ #gta6 #shorts #eastereggs",
+   "popularity": 2284,
+   "thumbnail": "https://i.ytimg.com/vi/qAvMBfLMh9Y/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Tres secretos poco conocidos",
+   "resumen": "El video menciona tres secretos: un robot parlante llamado Domestobot, un revólver .357 escondido en un sofá y un código de teléfono (92665) que desbloquea un Porsche rosa gratis.",
+   "zona": "",
+   "como_conseguirlo": "Usar el código 92665 en el teléfono para desbloquear el Porsche rosa. Para el revólver y el robot, el video no da pasos detallados.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Usar el código 92665 en el teléfono para desbloquear el Porsche rosa."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três segredos pouco conhecidos",
+    "resumen": "O vídeo menciona três segredos: um robô falante chamado Domestobot, um revólver .357 escondido em um sofá e um código de telefone (92665) que desbloqueia um Porsche rosa de graça.",
+    "detalle": "",
+    "pasos": [
+     "Usar o código 92665 no telefone para desbloquear o Porsche rosa."
+    ],
+    "src": "9741696e5d"
+   },
+   "en": {
+    "titulo": "Three little-known secrets",
+    "resumen": "The video mentions three secrets: a talking robot called Domestobot, a .357 revolver hidden in a couch, and a phone code (92665) that unlocks a free pink Porsche.",
+    "detalle": "",
+    "pasos": [
+     "Use the code 92665 on the phone to unlock the pink Porsche."
+    ],
+    "src": "9741696e5d"
+   },
+   "slug": "tres-secretos-poco-conocidos-8c110"
+  },
+  {
+   "id": "yt:Qdei9muPJq4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Qdei9muPJq4",
+   "video_id": "Qdei9muPJq4",
+   "author": "ShawnP",
+   "published_at": "2026-12-15T21:00:20Z",
+   "title_original": "I Robbed a SECRET Gang Deal in GTA 6… It Made Me RICH",
+   "popularity": 34920,
+   "thumbnail": "https://i.ytimg.com/vi/Qdei9muPJq4/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Asalto a un trato de pandilla secreto",
+   "resumen": "Un evento aleatorio que no aparece en el mapa: dos pandillas hacen un negocio de drogas y el jugador puede robarlas solo, obteniendo unos 39.600 $. El video también muestra un asalto al escondite M7 Grass Farm.",
+   "zona": "East Lummox County",
+   "como_conseguirlo": "Esperar el evento aleatorio de la transacción entre dos pandillas y robarlas en solitario. Luego atacar el escondite de la pandilla M7 Grass Farm.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un evento aleatorio que no aparece en el mapa: dos pandillas hacen un trato de drogas y el jugador puede robarlas en solitario. Según el video, la mayoría de los jugadores nunca lo llega a ver, y el robo deja unos 39.600 $.\n\nDespués del robo, el video muestra un asalto más al escondite de la pandilla M7 Grass Farm, en East Lummox County, con una racha de bajas usando 4 armas y una incursión con sigilo.",
+   "pasos": [
+    "Esperar el evento aleatorio de la transacción entre dos pandillas.",
+    "Robar a las pandillas en solitario.",
+    "Atacar el escondite de la pandilla M7 Grass Farm en East Lummox County."
+   ],
+   "region": "Lummox County",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Assalto a um acordo de gangue secreto",
+    "resumen": "Um evento aleatório que não aparece no mapa: duas gangues fazem um negócio de drogas e o jogador pode roubá-las sozinho, conseguindo cerca de US$ 39.600. O vídeo também mostra um ataque ao esconderijo M7 Grass Farm.",
+    "detalle": "É um evento aleatório que não aparece no mapa: duas gangues fazem um acordo de drogas e o jogador pode roubá-las sozinho. Segundo o vídeo, a maioria dos jogadores nunca chega a ver isso, e o roubo rende cerca de US$ 39.600.\n\nDepois do roubo, o vídeo mostra mais um ataque ao esconderijo da gangue M7 Grass Farm, em East Lummox County, com uma sequência de abates usando 4 armas e uma invasão furtiva.",
+    "pasos": [
+     "Esperar o evento aleatório da transação entre duas gangues.",
+     "Roubar as gangues sozinho.",
+     "Atacar o esconderijo da gangue M7 Grass Farm em East Lummox County."
+    ],
+    "src": "bd5b0fa3a2"
+   },
+   "en": {
+    "titulo": "Heist on a secret gang deal",
+    "resumen": "A random event that doesn't appear on the map: two gangs make a drug deal and the player can rob them solo, earning about $39,600. The video also shows a raid on the M7 Grass Farm hideout.",
+    "detalle": "It's a random event that doesn't appear on the map: two gangs make a drug deal and the player can rob them solo. According to the video, most players never actually see it, and the robbery pays about $39,600.\n\nAfter the robbery, the video shows another raid on the M7 Grass Farm gang hideout in East Lummox County, with a kill streak using 4 weapons and a stealth infiltration.",
+    "pasos": [
+     "Wait for the random event of the transaction between two gangs.",
+     "Rob the gangs solo.",
+     "Attack the M7 Grass Farm gang hideout in East Lummox County."
+    ],
+    "src": "bd5b0fa3a2"
+   },
+   "slug": "asalto-a-un-trato-de-pandilla-secreto-568fa"
+  },
+  {
+   "id": "yt:_ElnmznY-GY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_ElnmznY-GY",
+   "video_id": "_ElnmznY-GY",
+   "author": "Neon Ledger | GTA 6 Guides",
+   "published_at": "2026-12-15T20:00:08Z",
+   "title_original": "Is There Really $300,000 in This Hidden GTA 6 Cave? 👀 #gta6 #gta",
+   "popularity": 14879,
+   "thumbnail": "https://i.ytimg.com/vi/_ElnmznY-GY/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Cueva oculta en North Kelly County",
+   "resumen": "Una cueva oculta en North Kelly County, con un túnel secundario y una carta coleccionable, supuestamente con 300.000 $. El video muestra la ubicación en el mapa.",
+   "zona": "North Kelly County",
+   "como_conseguirlo": "Buscar la grieta en el acantilado y el túnel oculto indicados en el video. La ubicación exacta está marcada en el mapa del video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Buscar la grieta en el acantilado.",
+    "Marcar en el mapa la ubicación en North Kelly County indicada en el video.",
+    "Entrar por el túnel oculto y buscar la carta coleccionable."
+   ],
+   "region": "North Kelly County",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Caverna escondida em North Kelly County",
+    "resumen": "Uma caverna escondida em North Kelly County, com um túnel secundário e um cartão colecionável, supostamente com US$ 300.000. O vídeo mostra a localização no mapa.",
+    "detalle": "",
+    "pasos": [
+     "Procurar a fenda no penhasco.",
+     "Marcar no mapa a localização em North Kelly County indicada no vídeo.",
+     "Entrar pelo túnel escondido e procurar o cartão colecionável."
+    ],
+    "src": "4e3a34def2"
+   },
+   "en": {
+    "titulo": "Hidden cave in North Kelly County",
+    "resumen": "A hidden cave in North Kelly County, with a secondary tunnel and a collectible card, supposedly holding $300,000. The video shows the location on the map.",
+    "detalle": "",
+    "pasos": [
+     "Look for the crack in the cliff.",
+     "Mark the location in North Kelly County shown in the video on the map.",
+     "Enter through the hidden tunnel and look for the collectible card."
+    ],
+    "src": "4e3a34def2"
+   },
+   "slug": "cueva-oculta-en-north-kelly-county-96e01"
+  },
+  {
+   "id": "yt:TfRRq13vW7k",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=TfRRq13vW7k",
+   "video_id": "TfRRq13vW7k",
+   "author": "HeisenXYZ",
+   "published_at": "2026-12-15T19:58:31Z",
+   "title_original": "LA VIDENTE MALDITA DE GTA 6",
+   "popularity": 5301,
+   "thumbnail": "https://i.ytimg.com/vi/TfRRq13vW7k/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Lectura de Rita, la vidente",
+   "resumen": "Rita, la vidente, da un final especial si visitás de noche y solo la casa morada con la mano de neón roja en Grayson. Cada lectura cuesta 50 $ y se puede repetir hasta 5 veces.",
+   "zona": "Grayson, Lummox County",
+   "como_conseguirlo": "Ir de noche y sin compañía a la casa morada con la mano de neón roja en Grayson. Pagar 50 $ por la lectura y volver hasta 5 veces para ver el final.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ir de noche y sin compañía a la casa morada con la mano de neón roja en Grayson.",
+    "Pagar 50 $ por la lectura.",
+    "Volver hasta 5 veces para ver el final."
+   ],
+   "region": "Lummox County",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Leitura da Rita, a vidente",
+    "resumen": "Rita, a vidente, dá um final especial se você visitar à noite e sozinho a casa roxa com a mão de neon vermelha em Grayson. Cada leitura custa US$ 50 e pode ser repetida até 5 vezes.",
+    "detalle": "",
+    "pasos": [
+     "Ir à noite e sem companhia até a casa roxa com a mão de neon vermelha em Grayson.",
+     "Pagar US$ 50 pela leitura.",
+     "Voltar até 5 vezes para ver o final."
+    ],
+    "src": "972bc48866"
+   },
+   "en": {
+    "titulo": "Rita the psychic's reading",
+    "resumen": "Rita the psychic gives a special ending if you visit at night and alone the purple house with the red neon hand in Grayson. Each reading costs $50 and can be repeated up to 5 times.",
+    "detalle": "",
+    "pasos": [
+     "Go at night and alone to the purple house with the red neon hand in Grayson.",
+     "Pay $50 for the reading.",
+     "Return up to 5 times to see the ending."
+    ],
+    "src": "972bc48866"
+   },
+   "slug": "lectura-de-rita-la-vidente-0d901"
+  },
+  {
+   "id": "yt:uXr4EpwANlg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=uXr4EpwANlg",
+   "video_id": "uXr4EpwANlg",
+   "author": "Kloud GTA",
+   "published_at": "2026-12-15T16:26:33Z",
+   "title_original": "Comment voler la voiture la plus rare de GTA 6 (la Zorrusso unique de Giorgio)",
+   "popularity": 14032,
+   "thumbnail": "https://i.ytimg.com/vi/uXr4EpwANlg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo robar la Zorrusso arcoíris de Giorgio",
+   "resumen": "El video muestra cómo llegar a la Zorrusso arcoíris de Giorgio, que el juego no permite conducir salvo que se llegue por aire, y cómo clonar su llave y registrarla a nombre propio.",
+   "zona": "",
+   "como_conseguirlo": "Llegar por aire hasta la Zorrusso arcoíris de Giorgio, clonar su llave y registrar el vehículo a tu nombre.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Llegar por aire hasta la Zorrusso arcoíris de Giorgio.",
+    "Clonar su llave.",
+    "Registrar el vehículo a tu nombre."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como roubar a Zorrusso arco-íris do Giorgio",
+    "resumen": "O vídeo mostra como chegar à Zorrusso arco-íris do Giorgio, que o jogo não permite dirigir a não ser que se chegue pelo ar, e como clonar a chave dela e registrá-la em seu nome.",
+    "detalle": "",
+    "pasos": [
+     "Chegar pelo ar até a Zorrusso arco-íris do Giorgio.",
+     "Clonar a chave dele.",
+     "Registrar o veículo em seu nome."
+    ],
+    "src": "4495038908"
+   },
+   "en": {
+    "titulo": "How to steal Giorgio's rainbow Zorrusso",
+    "resumen": "The video shows how to get Giorgio's rainbow Zorrusso, which the game doesn't let you drive unless you reach it by air, and how to clone its key and register it in your own name.",
+    "detalle": "",
+    "pasos": [
+     "Reach Giorgio's rainbow Zorrusso by air.",
+     "Clone its key.",
+     "Register the vehicle in your name."
+    ],
+    "src": "4495038908"
+   },
+   "slug": "como-robar-la-zorrusso-arcoiris-de-giorgio-bc83b"
+  },
+  {
+   "id": "yt:CcOIHbkC43Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=CcOIHbkC43Q",
+   "video_id": "CcOIHbkC43Q",
+   "author": "JaeNow",
+   "published_at": "2026-12-15T16:24:34Z",
+   "title_original": "Did You Spot This GTA 4 Easter Egg in GTA 6? 🤯 #easteregg #gta6 #gaming",
+   "popularity": 33913,
+   "thumbnail": "https://i.ytimg.com/vi/CcOIHbkC43Q/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencia al meme de los Scooter Brothers",
+   "resumen": "El meme de los Scooter Brothers de GTA 4 reaparece en Leonida con un encuentro similar al de Liberty City.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referência ao meme dos Scooter Brothers",
+    "resumen": "O meme dos Scooter Brothers de GTA 4 reaparece em Leonida com um encontro parecido com o de Liberty City.",
+    "detalle": "",
+    "pasos": [],
+    "src": "a3c5fb9c81"
+   },
+   "en": {
+    "titulo": "Scooter Brothers meme reference",
+    "resumen": "The GTA 4 Scooter Brothers meme reappears in Leonida with an encounter similar to the one in Liberty City.",
+    "detalle": "",
+    "pasos": [],
+    "src": "a3c5fb9c81"
+   },
+   "slug": "referencia-al-meme-de-los-scooter-brothers-3e3fa"
+  },
+  {
+   "id": "yt:jbJDEzkdRLc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=jbJDEzkdRLc",
+   "video_id": "jbJDEzkdRLc",
+   "author": "Deerky",
+   "published_at": "2026-12-15T16:00:36Z",
+   "title_original": "NO te saltes estos 10 LUGARES SECRETOS de GTA 6 (no salen en el mapa)",
+   "popularity": 5609,
+   "thumbnail": "https://i.ytimg.com/vi/jbJDEzkdRLc/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "10 lugares secretos fuera del mapa",
+   "resumen": "Guía con diez lugares que no aparecen en el mapa, como el hotel Marbelle, una isla de perros, una cabaña con código y joyas, y el laberinto Selkie Hole bajo el agua. Incluye la descripción de cada uno en el video.",
+   "zona": "Marbelle, Belpoint, Lawton, Selkie Hole y otros",
+   "como_conseguirlo": "Seguir el video por capítulos: ir al hotel Marbelle de día y salir de noche, buscar la isla a la que lleva un perro en moto de agua, usar el código de la cabaña Evergreen, entre otros.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video reúne diez lugares que no aparecen en el mapa de GTA 6, con la ubicación, la forma de entrar y lo que hay dentro de cada uno. Entre ellos están el hotel Marbelle, que se recorre de día y se sale de noche, una isla a la que solo lleva un perro en moto de agua, una ballena que explota sola y una cabaña Evergreen con código y joyas.\n\nLos lugares están repartidos en distintas zonas (Marbelle, Belpoint, Lawton, Selkie Hole, entre otras), por eso no se asigna una región única.",
+   "pasos": [
+    "Ir al hotel Marbelle de día y salir de noche.",
+    "Buscar la isla a la que lleva un perro en moto de agua.",
+    "Usar el código de la cabaña Evergreen para entrar."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "10 lugares secretos fora do mapa",
+    "resumen": "Guia com dez lugares que não aparecem no mapa, como o hotel Marbelle, uma ilha de cachorros, uma cabana com código e joias, e o labirinto Selkie Hole debaixo d'água. Inclui a descrição de cada um no vídeo.",
+    "detalle": "O vídeo reúne dez lugares que não aparecem no mapa de GTA 6, com a localização, a forma de entrar e o que há dentro de cada um. Entre eles estão o hotel Marbelle, que se percorre de dia e se sai de noite, uma ilha à qual só leva um cachorro em um jet ski, uma baleia que explode sozinha e uma cabana Evergreen com código e joias.\n\nOs lugares estão espalhados por diferentes zonas (Marbelle, Belpoint, Lawton, Selkie Hole, entre outras), por isso não há uma região única atribuída.",
+    "pasos": [
+     "Ir ao hotel Marbelle de dia e sair de noite.",
+     "Procurar a ilha à qual um cachorro leva em um jet ski.",
+     "Usar o código da cabana Evergreen para entrar."
+    ],
+    "src": "2f901a0885"
+   },
+   "en": {
+    "titulo": "10 secret places off the map",
+    "resumen": "Guide to ten places that don't appear on the map, such as the Marbelle hotel, a dog island, a cabin with a code and jewels, and the Selkie Hole underwater maze. Includes the video's description of each one.",
+    "detalle": "The video gathers ten places that don't appear on the GTA 6 map, with the location, how to get in, and what's inside each one. They include the Marbelle hotel, which you explore by day and leave at night, an island you can only reach with a dog on a jet ski, a whale that explodes on its own, and an Evergreen cabin with a code and jewels.\n\nThe places are spread across different areas (Marbelle, Belpoint, Lawton, Selkie Hole, among others), so no single region is assigned.",
+    "pasos": [
+     "Go to the Marbelle hotel by day and leave at night.",
+     "Find the island you reach with a dog on a jet ski.",
+     "Use the Evergreen cabin code to get in."
+    ],
+    "src": "2f901a0885"
+   },
+   "slug": "10-lugares-secretos-fuera-del-mapa-07870"
+  },
+  {
+   "id": "yt:0Qqh3SbMPVQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0Qqh3SbMPVQ",
+   "video_id": "0Qqh3SbMPVQ",
+   "author": "mryazzie",
+   "published_at": "2026-12-15T16:00:28Z",
+   "title_original": "Crazy Hidden Details, many plays dont know.  #gta6 #rockstargames #gaming #xbox #grandtheftauto6",
+   "popularity": 8525,
+   "thumbnail": "https://i.ytimg.com/vi/0Qqh3SbMPVQ/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Detalles ocultos poco conocidos",
+   "resumen": "Lista detalles del juego como caras al hacer paracaidismo, llantas que se hunden en el barro, asientos que se mueven y tiempo de viaje de las balas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Detalhes escondidos pouco conhecidos",
+    "resumen": "Lista detalhes do jogo como rostos ao fazer paraquedismo, pneus que afundam na lama, assentos que se movem e tempo de viagem das balas.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7828a05c6a"
+   },
+   "en": {
+    "titulo": "Little-known hidden details",
+    "resumen": "Lists game details such as faces when skydiving, tires that sink into mud, seats that move, and bullet travel time.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7828a05c6a"
+   },
+   "slug": "detalles-ocultos-poco-conocidos-6a161"
+  },
+  {
+   "id": "yt:HcUPn6dbtmU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HcUPn6dbtmU",
+   "video_id": "HcUPn6dbtmU",
+   "author": "buycheapkeys",
+   "published_at": "2026-12-15T14:57:16Z",
+   "title_original": "GTA 6 secret tunnel under Leonida State Prison #gta6 #gtavi",
+   "popularity": 9976,
+   "thumbnail": "https://i.ytimg.com/vi/HcUPn6dbtmU/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Túnel secreto bajo la prisión de Leonida",
+   "resumen": "Hay un túnel secreto bajo la prisión estatal de Leonida, con una pistola escondida y un código de garaje según la publicación. El texto mezcla enlaces comerciales y poca explicación.",
+   "zona": "Leonida State Prison",
+   "como_conseguirlo": "Según la descripción, hay que disparar a las tablas para entrar al túnel. La pistola y el código del garaje están dentro del lugar.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=71mGe1xnIx4",
+     "video_id": "71mGe1xnIx4",
+     "author": "THE Patman Studios",
+     "popularity": 4352,
+     "published_at": "2026-12-05T02:06:01Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=BCiVxuFSIg8",
+     "video_id": "BCiVxuFSIg8",
+     "author": "Vice Files",
+     "popularity": 3208,
+     "published_at": "2026-12-02T17:43:35Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4T_kwDEFYq0",
+     "video_id": "4T_kwDEFYq0",
+     "author": "DEX ON GTA",
+     "popularity": 2762,
+     "published_at": "2026-12-03T15:00:00Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Disparar a las tablas para entrar al túnel bajo la prisión estatal de Leonida.",
+    "Dentro del lugar están la pistola escondida y el código del garaje."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Túnel secreto debaixo da prisão de Leonida",
+    "resumen": "Há um túnel secreto debaixo da prisão estadual de Leonida, com uma pistola escondida e um código de garagem, segundo a publicação. O texto mistura links comerciais e pouca explicação.",
+    "detalle": "",
+    "pasos": [
+     "Atirar nas tábuas para entrar no túnel debaixo da prisão estadual de Leonida.",
+     "Dentro do local estão a pistola escondida e o código da garagem."
+    ],
+    "src": "34552270e4"
+   },
+   "en": {
+    "titulo": "Secret tunnel under Leonida prison",
+    "resumen": "There is a secret tunnel under the Leonida state prison, with a hidden pistol and a garage code according to the post. The text mixes commercial links with little explanation.",
+    "detalle": "",
+    "pasos": [
+     "Shoot the boards to get into the tunnel under the Leonida state prison.",
+     "Inside the place are the hidden pistol and the garage code."
+    ],
+    "src": "34552270e4"
+   },
+   "slug": "tunel-secreto-bajo-la-prision-de-leonida-57b8d"
+  },
+  {
+   "id": "yt:G8g6zeELI8Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=G8g6zeELI8Q",
+   "video_id": "G8g6zeELI8Q",
+   "author": "Vitão2k ",
+   "published_at": "2026-12-15T14:45:27Z",
+   "title_original": "O bunker SECRETO do presidente em GTA 6 (tem um TANQUE) 🤯",
+   "popularity": 5738,
+   "thumbnail": "https://i.ytimg.com/vi/G8g6zeELI8Q/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Bunker secreto del presidente en Vice City",
+   "resumen": "Según el video, un hombre que grita en el Memorial de la Libertad en Vice City lleva a Jason a un bunker secreto del presidente, donde al final hay un tanque. El video no muestra el procedimiento completo.",
+   "zona": "Memorial de la Libertad, Vice City",
+   "como_conseguirlo": "Seguir al hombre que grita en el Memorial de la Libertad hasta el bunker secreto del presidente.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, en el Memorial de la Libertad de Vice City hay un hombre que grita y que lleva a Jason hasta un bunker secreto del presidente. Al final de ese bunker aparece un tanque de guerra.\n\nEl video no muestra el procedimiento completo, así que no se sabe con certeza cada paso del recorrido.",
+   "pasos": [
+    "Ir al Memorial de la Libertad en Vice City.",
+    "Encontrar al hombre que grita en el lugar.",
+    "Seguirlo hasta el bunker secreto del presidente.",
+    "Llegar al final del bunker, donde hay un tanque de guerra."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Bunker secreto do presidente em Vice City",
+    "resumen": "Segundo o vídeo, um homem que grita no Memorial da Liberdade em Vice City leva Jason a um bunker secreto do presidente, onde no final há um tanque. O vídeo não mostra o procedimento completo.",
+    "detalle": "Segundo o vídeo, no Memorial da Liberdade de Vice City há um homem que grita e que leva Jason até um bunker secreto do presidente. No fim desse bunker aparece um tanque de guerra.\n\nO vídeo não mostra o procedimento completo, então não se sabe com certeza cada passo do percurso.",
+    "pasos": [
+     "Ir ao Memorial da Liberdade em Vice City.",
+     "Encontrar o homem que grita no local.",
+     "Segui-lo até o bunker secreto do presidente.",
+     "Chegar ao fim do bunker, onde há um tanque de guerra."
+    ],
+    "src": "0581e95999"
+   },
+   "en": {
+    "titulo": "President's secret bunker in Vice City",
+    "resumen": "According to the video, a shouting man at the Liberty Memorial in Vice City leads Jason to a secret presidential bunker, where a tank is found at the end. The video doesn't show the full procedure.",
+    "detalle": "According to the video, at the Liberty Memorial in Vice City there is a shouting man who leads Jason to a secret presidential bunker. At the end of that bunker a war tank appears.\n\nThe video doesn't show the full procedure, so each step of the route isn't known for certain.",
+    "pasos": [
+     "Go to the Liberty Memorial in Vice City.",
+     "Find the shouting man at the location.",
+     "Follow him to the president's secret bunker.",
+     "Reach the end of the bunker, where there is a war tank."
+    ],
+    "src": "0581e95999"
+   },
+   "slug": "bunker-secreto-del-presidente-en-vice-city-866c7"
+  },
+  {
+   "id": "yt:AsXuieD3yeY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=AsXuieD3yeY",
+   "video_id": "AsXuieD3yeY",
+   "author": "Vice Club",
+   "published_at": "2026-12-15T14:00:36Z",
+   "title_original": "O Segredo VICE CITY Escondido no Reator 2 de GTA 6 #gta6 #vicecity",
+   "popularity": 4901,
+   "thumbnail": "https://i.ytimg.com/vi/AsXuieD3yeY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Secreto de Vice City en el Reactor 2",
+   "resumen": "Al tirar la última palanca del Reactor 2 el jugador es llevado al Malibu Club de 1986 con la camisa azul de Tommy Vercetti. El significado de la transición sigue sin confirmarse.",
+   "zona": "Reactor 2",
+   "como_conseguirlo": "Tirar la última palanca del Reactor 2 para activar el apagón que lleva al Malibu Club.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, al tirar la última palanca del Reactor 2 se produce un apagón que transporta al jugador al Malibu Club de 1986, recreado con estética de 2002. Allí aparece el personaje con la camisa azul de Tommy Vercetti.\n\nEl significado de esta transición todavía no está confirmado, y la posibilidad de una futura DLC de Vice City sigue en investigación por la comunidad.",
+   "pasos": [
+    "Ir al Reactor 2.",
+    "Tirar la última palanca del Reactor 2.",
+    "Esperar el apagón que lleva al Malibu Club."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Segredo de Vice City no Reator 2",
+    "resumen": "Ao puxar a última alavanca do Reator 2, o jogador é levado ao Malibu Club de 1986 com a camisa azul de Tommy Vercetti. O significado da transição ainda não foi confirmado.",
+    "detalle": "Segundo o vídeo, ao puxar a última alavanca do Reator 2 ocorre um apagão que transporta o jogador ao Malibu Club de 1986, recriado com estética de 2002. Lá aparece o personagem com a camisa azul de Tommy Vercetti.\n\nO significado dessa transição ainda não está confirmado, e a possibilidade de uma futura DLC de Vice City segue em investigação pela comunidade.",
+    "pasos": [
+     "Ir ao Reator 2.",
+     "Puxar a última alavanca do Reator 2.",
+     "Esperar o apagão que leva ao Malibu Club."
+    ],
+    "src": "dbf129b621"
+   },
+   "en": {
+    "titulo": "Vice City secret at Reactor 2",
+    "resumen": "Pulling the last lever at Reactor 2 takes the player to the 1986 Malibu Club wearing Tommy Vercetti's blue shirt. The meaning of the transition is still unconfirmed.",
+    "detalle": "According to the video, pulling the last lever at Reactor 2 causes a blackout that transports the player to the 1986 Malibu Club, recreated with a 2002 look. There, the character appears wearing Tommy Vercetti's blue shirt.\n\nThe meaning of this transition is not yet confirmed, and the possibility of a future Vice City DLC is still being investigated by the community.",
+    "pasos": [
+     "Go to Reactor 2.",
+     "Pull the last lever at Reactor 2.",
+     "Wait for the blackout that leads to the Malibu Club."
+    ],
+    "src": "dbf129b621"
+   },
+   "slug": "secreto-de-vice-city-en-el-reactor-2-10bfa"
+  },
+  {
+   "id": "yt:tZKSHrLYQk8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tZKSHrLYQk8",
+   "video_id": "tZKSHrLYQk8",
+   "author": "supergashbell",
+   "published_at": "2026-12-15T13:00:33Z",
+   "title_original": "Rubo i veicoli più STRANI di GTA 6! 🐊",
+   "popularity": 18498,
+   "thumbnail": "https://i.ytimg.com/vi/tZKSHrLYQk8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Vehículos más raros de Leonida",
+   "resumen": "Recorrido por vehículos únicos como un pick-up con calavera, un golf cart dorado, un hidroavión con caimanes y una moto colgada de un árbol. El video muestra varios, pero no detalla todas las ubicaciones.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Buscar los vehículos únicos recorriendo el mapa; algunos se encuentran en contenedores secretos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Buscar los vehículos únicos recorriendo el mapa.",
+    "Revisar los contenedores secretos, donde se encuentran algunos de ellos."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Veículos mais raros de Leonida",
+    "resumen": "Passeio por veículos únicos como uma pick-up com caveira, um golf cart dourado, um hidroavião com jacarés e uma moto pendurada em uma árvore. O vídeo mostra vários, mas não detalha todas as localizações.",
+    "detalle": "",
+    "pasos": [
+     "Procurar os veículos únicos percorrendo o mapa.",
+     "Revisar os contêineres secretos, onde se encontram alguns deles."
+    ],
+    "src": "78506e913c"
+   },
+   "en": {
+    "titulo": "Rarest vehicles in Leonida",
+    "resumen": "A tour of unique vehicles such as a skull pickup truck, a gold golf cart, a seaplane with alligators, and a motorcycle hanging from a tree. The video shows several but doesn't detail every location.",
+    "detalle": "",
+    "pasos": [
+     "Find the unique vehicles by exploring the map.",
+     "Check the secret containers, where some of them are found."
+    ],
+    "src": "78506e913c"
+   },
+   "slug": "vehiculos-mas-raros-de-leonida-3e5d5"
+  },
+  {
+   "id": "yt:HcsGNmf_0BA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HcsGNmf_0BA",
+   "video_id": "HcsGNmf_0BA",
+   "author": "Gatabud",
+   "published_at": "2026-12-15T13:00:04Z",
+   "title_original": "GTA 6 Max Stats: Every Permanent Boost & The Hidden Cap Explained",
+   "popularity": 17376,
+   "thumbnail": "https://i.ytimg.com/vi/HcsGNmf_0BA/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cómo llegar al máximo de estadísticas",
+   "resumen": "Guía que explica el límite de 100 en las estadísticas, los bonus de comida de +25 y los refuerzos permanentes únicos (drogas, hongos, fresa, abducción OVNI) para subir salud, resistencia y concentración de Jason y Lucia.",
+   "zona": "Mill Station, Lake Tallaloko, Corsair Key",
+   "como_conseguirlo": "Subir al nivel 4 y usar los refuerzos únicos: Experimental Drug en Mill Station Radar Base (+10 salud), Magic Mushroom en el lago Tallaloko (+5 resistencia), QR de Corsair Key (+3 resistencia), fresa de Kyle (+3 resistencia) y la abducción OVNI (+5 a todas las estadísticas).",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Todas las estadísticas tienen un tope de 100, y la comida y el descanso suman un +25 extra. El nivel 4 da la mayor parte del camino, y según el video cada personaje necesita exactamente 30 puntos de refuerzos únicos para completarlas.\n\nEl autor mide los valores a partir de las barras de estadísticas en pantalla, ya que el juego no muestra los números. Por eso aclara que el valor real podría no ser 100, aunque lo considera casi seguro.",
+   "pasos": [
+    "Subir al nivel 4 para obtener +30 en cada estadística.",
+    "Jason: usar la Experimental Drug en Mill Station Radar Base (+10 salud).",
+    "Jason: comer la Magic Mushroom en el lago Tallaloko (+5 resistencia).",
+    "Jason: usar el QR de Corsair Key (+3 resistencia).",
+    "Jason: comer la fresa de Kyle (+3 resistencia).",
+    "Lucia: hacer la abducción OVNI (+5 a todas las estadísticas)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como chegar ao máximo de atributos",
+    "resumen": "Guia que explica o limite de 100 nos atributos, os bônus de comida de +25 e os reforços permanentes únicos (drogas, cogumelos, morango, abdução por OVNI) para aumentar saúde, resistência e concentração de Jason e Lucia.",
+    "detalle": "Todos os atributos têm um teto de 100, e a comida e o descanso somam um +25 extra. O nível 4 entrega a maior parte do caminho, e segundo o vídeo cada personagem precisa de exatamente 30 pontos de reforços únicos para completá-los.\n\nO autor mede os valores a partir das barras de atributos na tela, já que o jogo não mostra os números. Por isso ele esclarece que o valor real pode não ser 100, embora considere isso quase certo.",
+    "pasos": [
+     "Subir para o nível 4 para obter +30 em cada atributo.",
+     "Jason: usar a Experimental Drug na Mill Station Radar Base (+10 saúde).",
+     "Jason: comer o Magic Mushroom no lago Tallaloko (+5 resistência).",
+     "Jason: usar o QR da Corsair Key (+3 resistência).",
+     "Jason: comer o morango do Kyle (+3 resistência).",
+     "Lucia: fazer a abdução por OVNI (+5 em todos os atributos)."
+    ],
+    "src": "8ac649f033"
+   },
+   "en": {
+    "titulo": "How to max out your stats",
+    "resumen": "Guide explaining the 100 stat cap, the +25 food bonuses, and the unique permanent boosts (drugs, mushrooms, strawberry, UFO abduction) to raise health, stamina and focus for Jason and Lucia.",
+    "detalle": "All stats are capped at 100, and food and rest add an extra +25. Level 4 covers most of the way, and according to the video each character needs exactly 30 points from unique boosts to complete them.\n\nThe author measures values from the on-screen stat bars, since the game doesn't show the numbers. That's why they note the real value might not be 100, although they consider it almost certain.",
+    "pasos": [
+     "Reach level 4 to get +30 in each stat.",
+     "Jason: use the Experimental Drug at Mill Station Radar Base (+10 health).",
+     "Jason: eat the Magic Mushroom at Lake Tallaloko (+5 stamina).",
+     "Jason: use the Corsair Key QR (+3 stamina).",
+     "Jason: eat Kyle's strawberry (+3 stamina).",
+     "Lucia: complete the UFO abduction (+5 to all stats)."
+    ],
+    "src": "8ac649f033"
+   },
+   "slug": "como-llegar-al-maximo-de-estadisticas-fb647"
+  },
+  {
+   "id": "yt:yMTCWGV3sHk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=yMTCWGV3sHk",
+   "video_id": "yMTCWGV3sHk",
+   "author": "LunarGaming",
+   "published_at": "2026-12-15T12:00:18Z",
+   "title_original": "GTA 6 - All 17 Street Racer Standout Vehicle Locations (How To Get Every Car)",
+   "popularity": 2038,
+   "thumbnail": "https://i.ytimg.com/vi/yMTCWGV3sHk/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Las 17 ubicaciones de autos de Street Racer",
+   "resumen": "Guía que promete ubicar los 17 autos de la colección Standout de Street Racer, incluidos algunos por misiones y uno exclusivo de GTA+. El texto es una lista de títulos sin pasos detallados.",
+   "zona": "",
+   "como_conseguirlo": "Completar las misiones de Street Racer y buscar los autos en el mapa; el Venturas BLVD Elegy es exclusivo de GTA+.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La guía repasa los 17 autos de la colección Standout de Street Racer, incluidos los que se obtienen con misiones y el Venturas BLVD Elegy, que es exclusivo de GTA+. El texto no detalla los pasos para conseguir cada auto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "As 17 localizações dos carros de Street Racer",
+    "resumen": "Guia que promete localizar os 17 carros da coleção Standout de Street Racer, incluindo alguns obtidos por missões e um exclusivo do GTA+. O texto é uma lista de títulos sem passos detalhados.",
+    "detalle": "O guia repassa os 17 carros da coleção Standout de Street Racer, incluindo os obtidos por missões e o Venturas BLVD Elegy, que é exclusivo do GTA+. O texto não detalha os passos para conseguir cada carro.",
+    "pasos": [],
+    "src": "c16d317abe"
+   },
+   "en": {
+    "titulo": "The 17 Street Racer car locations",
+    "resumen": "Guide promising to locate the 17 cars from the Street Racer Standout collection, including some obtained through missions and one exclusive to GTA+. The text is a list of titles without detailed steps.",
+    "detalle": "The guide covers the 17 cars in the Street Racer Standout collection, including those obtained through missions and the Venturas BLVD Elegy, which is exclusive to GTA+. The text does not detail the steps to get each car.",
+    "pasos": [],
+    "src": "c16d317abe"
+   },
+   "slug": "las-17-ubicaciones-de-autos-de-street-racer-53199"
+  },
   {
    "id": "yt:bUPCefGSWKE",
    "source": "youtube",
@@ -1239,7 +1969,17 @@
     ],
     "src": "4baabf202c"
    },
-   "slug": "auto-blindado-gratis-en-un-garaje-secreto-87e35"
+   "slug": "auto-blindado-gratis-en-un-garaje-secreto-87e35",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZBXX-hzhCqk",
+     "video_id": "ZBXX-hzhCqk",
+     "author": "GTA VI DAILY",
+     "popularity": 3453,
+     "published_at": "2026-12-15T20:51:47Z"
+    }
+   ]
   },
   {
    "id": "yt:k-mWYNFqOUE",
@@ -10106,7 +10846,17 @@
     "pasos": [],
     "src": "d49b52e8ae"
    },
-   "slug": "porsche-911-gt3-exclusiva-del-autodromo-d7030"
+   "slug": "porsche-911-gt3-exclusiva-del-autodromo-d7030",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=PCubCnnex2k",
+     "video_id": "PCubCnnex2k",
+     "author": "Top Mods BR",
+     "popularity": 2307,
+     "published_at": "2026-12-15T20:00:16Z"
+    }
+   ]
   },
   {
    "id": "yt:euy_yfLSWDc",
@@ -11035,61 +11785,6 @@
     "src": "1284bddc3b"
    },
    "slug": "40-mecanicas-secretas-avanzadas-en-gta-6-398e9"
-  },
-  {
-   "id": "yt:71mGe1xnIx4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=71mGe1xnIx4",
-   "video_id": "71mGe1xnIx4",
-   "author": "THE Patman Studios",
-   "published_at": "2026-12-05T02:06:01Z",
-   "title_original": "This Prisoner NEVER Escaped in GTA 6… His Car Is Still Waiting!",
-   "popularity": 4352,
-   "thumbnail": "https://i.ytimg.com/vi/71mGe1xnIx4/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Túnel secreto de fuga de prisión con pistola y auto escondidos",
-   "resumen": "Un intento fallido de fuga lleva a un túnel subterráneo oculto donde están la pistola legendaria Convict Kalinga .50 y el auto secreto Classique Emancipator Stallion con óxido nitroso.",
-   "zona": "",
-   "como_conseguirlo": "Seguir el intento de fuga de la prisión para llegar al túnel subterráneo; el video muestra cómo encontrar ambas recompensas (detalles de los pasos no incluidos en el texto).",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=BCiVxuFSIg8",
-     "video_id": "BCiVxuFSIg8",
-     "author": "Vice Files",
-     "popularity": 3208,
-     "published_at": "2026-12-02T17:43:35Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4T_kwDEFYq0",
-     "video_id": "4T_kwDEFYq0",
-     "author": "DEX ON GTA",
-     "popularity": 2762,
-     "published_at": "2026-12-03T15:00:00Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Un intento fallido de fuga de prisión lleva a un túnel subterráneo oculto.\n\nAllí están la pistola legendaria Convict Kalinga .50 y el auto secreto Classique Emancipator Stallion, equipado con óxido nitroso. Los pasos de la búsqueda no están detallados en el texto.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Túnel secreto de fuga da prisão com pistola e carro escondidos",
-    "resumen": "Uma tentativa de fuga fracassada leva a um túnel subterrâneo oculto onde estão a pistola lendária Convict Kalinga .50 e o carro secreto Classique Emancipator Stallion com óxido nitroso.",
-    "detalle": "Uma tentativa de fuga fracassada da prisão leva a um túnel subterrâneo oculto.\n\nLá estão a pistola lendária Convict Kalinga .50 e o carro secreto Classique Emancipator Stallion, equipado com óxido nitroso. Os passos da busca não estão detalhados no texto.",
-    "pasos": [],
-    "src": "05f491da74"
-   },
-   "en": {
-    "titulo": "Secret Prison Escape Tunnel with Hidden Gun and Car",
-    "resumen": "A failed prison escape attempt leads to a hidden underground tunnel where the legendary Convict Kalinga .50 pistol and the secret Classique Emancipator Stallion with nitrous oxide are located.",
-    "detalle": "A failed prison escape attempt leads to a hidden underground tunnel.\n\nInside are the legendary Convict Kalinga .50 pistol and the secret Classique Emancipator Stallion, equipped with nitrous oxide. The steps for the search are not detailed in the text.",
-    "pasos": [],
-    "src": "05f491da74"
-   },
-   "slug": "tunel-secreto-de-fuga-de-prision-con-pistola-y-auto-escondid-ef453"
   },
   {
    "id": "yt:3UkPDLA9fmc",
@@ -26517,619 +27212,6 @@
      "Follow the leads until you locate the three missing people."
     ],
     "src": "ad0aee2a58"
-   }
-  },
-  {
-   "id": "yt:ReX0x5f1e8o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ReX0x5f1e8o",
-   "video_id": "ReX0x5f1e8o",
-   "author": "dimfected",
-   "published_at": "2026-11-23T23:45:32Z",
-   "title_original": "How to Get FIRST PERSON in GTA 6 Using Your Controller! 😳 #gta6",
-   "popularity": 166501,
-   "thumbnail": "https://i.ytimg.com/vi/ReX0x5f1e8o/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Primera persona con el control de PS5",
-   "resumen": "Truco para activar la cámara en primera persona usando el panel táctil del mando de PS5, asignando el botón a Cámara en Configuración y cerrando el teléfono mientras se toca rápido el touchpad.",
-   "zona": "",
-   "como_conseguirlo": "Ir a Configuración > Controlador y asignar el botón del Touch Pad a Cámara (2/2). Subirse a un auto, abrir el teléfono y presionar Círculo para cerrarlo mientras se toca rápido el touchpad. Puede requerir varios intentos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Truco para activar la cámara en primera persona con el panel táctil del mando de PS5. Según el video, puede requerir varios intentos, y conviene guardar la partida antes de probarlo.",
-   "pasos": [
-    "Ir a Configuración > Controlador y asignar el botón del Touch Pad a Cámara (2/2).",
-    "Subirse a un auto y abrir el teléfono.",
-    "Presionar Círculo para cerrar el teléfono mientras se toca rápido el touchpad.",
-    "Repetir el intento hasta que la cámara cambie a primera persona."
-   ],
-   "region": "",
-   "slug": "primera-persona-con-el-control-de-ps5-20738",
-   "en": {
-    "titulo": "First-Person Mode With the PS5 Controller",
-    "resumen": "A trick to activate first-person camera using the PS5 controller's touchpad, assigning the button to Camera in Settings and closing the phone while quickly tapping the touchpad.",
-    "detalle": "A trick to activate first-person camera with the PS5 controller's touchpad. According to the video, it may take several attempts, and it's a good idea to save the game before trying it.",
-    "pasos": [
-     "Go to Settings > Controller and assign the Touch Pad button to Camera (2/2).",
-     "Get in a car and open the phone.",
-     "Press Circle to close the phone while quickly tapping the touchpad.",
-     "Repeat the attempt until the camera switches to first person."
-    ],
-    "src": "0059d846de"
-   },
-   "pt": {
-    "titulo": "Primeira pessoa com o controle do PS5",
-    "resumen": "Truque para ativar a câmera em primeira pessoa usando o touchpad do controle do PS5, atribuindo o botão à Câmera nas Configurações e fechando o celular enquanto se toca rápido no touchpad.",
-    "detalle": "Truque para ativar a câmera em primeira pessoa com o touchpad do controle do PS5. Segundo o vídeo, pode exigir várias tentativas, e é bom salvar o jogo antes de testar.",
-    "pasos": [
-     "Ir em Configurações > Controle e atribuir o botão do Touch Pad à Câmera (2/2).",
-     "Entrar em um carro e abrir o celular.",
-     "Pressionar Círculo para fechar o celular enquanto se toca rápido no touchpad.",
-     "Repetir a tentativa até a câmera mudar para primeira pessoa."
-    ],
-    "src": "0059d846de"
-   }
-  },
-  {
-   "id": "yt:_IdfOC3xsv4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_IdfOC3xsv4",
-   "video_id": "_IdfOC3xsv4",
-   "author": "Arekkz Gaming",
-   "published_at": "2026-11-23T23:30:29Z",
-   "title_original": "GTA 6 Has a Secret James Bond Pistol! (Assassin Nipper .38 Location)",
-   "popularity": 5589,
-   "thumbnail": "https://i.ytimg.com/vi/_IdfOC3xsv4/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Pistola Assassin Nipper .38 estilo James Bond",
-   "resumen": "Es una pistola silenciada escondida en el mundo del juego, con estilo de James Bond. El video muestra cómo encontrarla.",
-   "zona": "",
-   "como_conseguirlo": "El video muestra la ubicación; el texto no da los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "pistola-assassin-nipper-38-estilo-james-bond-2b373",
-   "pt": {
-    "titulo": "Pistola Assassin Nipper .38 estilo James Bond",
-    "resumen": "É uma pistola com silenciador escondida no mundo do jogo, com estilo de James Bond. O vídeo mostra como encontrá-la.",
-    "detalle": "",
-    "pasos": [],
-    "src": "39e78eee88"
-   },
-   "en": {
-    "titulo": "James Bond-Style Assassin Nipper .38 Pistol",
-    "resumen": "A suppressed pistol hidden in the game world, styled after James Bond. The video shows how to find it.",
-    "detalle": "",
-    "pasos": [],
-    "src": "39e78eee88"
-   }
-  },
-  {
-   "id": "yt:9LfgMEEAfl0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=9LfgMEEAfl0",
-   "video_id": "9LfgMEEAfl0",
-   "author": "CtrlAltPlay",
-   "published_at": "2026-11-23T22:15:30Z",
-   "title_original": "New Hidden Muscle Car Location in GTA 6!",
-   "popularity": 2556,
-   "thumbnail": "https://i.ytimg.com/vi/9LfgMEEAfl0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Auto muscle car oculto en Leonida",
-   "resumen": "Supuesta ubicación secreta de un muscle car raro en el mapa de Leonida. La descripción no dice el lugar concreto ni los pasos, así que el hallazgo es vago.",
-   "zona": "Leonida",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "auto-muscle-car-oculto-en-leonida-21be2",
-   "pt": {
-    "titulo": "Muscle car oculto em Leonida",
-    "resumen": "Suposta localização secreta de um muscle car raro no mapa de Leonida. A descrição não diz o local exato nem os passos, então a descoberta é vaga.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6d86f95d81"
-   },
-   "en": {
-    "titulo": "Hidden Muscle Car in Leonida",
-    "resumen": "Supposed secret location of a rare muscle car on the Leonida map. The description does not give the exact place or steps, so the find is vague.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6d86f95d81"
-   }
-  },
-  {
-   "id": "yt:f_E3azCCR1Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=f_E3azCCR1Y",
-   "video_id": "f_E3azCCR1Y",
-   "author": "BRO YOU WACK",
-   "published_at": "2026-11-23T22:15:01Z",
-   "title_original": "How To STEAL AND REGISTER All Cars in GTA 6 (Remove Advanced Trackers!)",
-   "popularity": 7043,
-   "thumbnail": "https://i.ytimg.com/vi/f_E3azCCR1Y/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Cómo robar y registrar todos los autos",
-   "resumen": "Guía para conservar los autos robados: quitar rastreadores estándar y avanzados, conseguir el Key Cloner y completar la lista de autos de Randy, incluidos autos ocultos y el Mamba GT.",
-   "zona": "",
-   "como_conseguirlo": "Quitar rastreadores estándar; conseguir el Key Cloner; completar la lista de autos de Randy; hacer sus autos ocultos \"??\"; recoger la bici de regalo de Dre'Quan; entregar el Mamba GT; quitar rastreadores avanzados.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía para conservar los autos robados en el juego. Explica cómo quitar los rastreadores estándar y avanzados, conseguir el Key Cloner y completar la lista de autos de Randy, incluidos sus autos ocultos y la entrega del Mamba GT.",
-   "pasos": [
-    "Quitar los rastreadores estándar.",
-    "Conseguir el Key Cloner.",
-    "Completar la lista de autos de Randy.",
-    "Hacer los autos ocultos de Randy marcados con ??.",
-    "Recoger la bici de regalo de Dre'Quan.",
-    "Entregar el Mamba GT.",
-    "Quitar los rastreadores avanzados."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como roubar e registrar todos os carros",
-    "resumen": "Guia para manter os carros roubados: remover rastreadores padrão e avançados, conseguir o Key Cloner e completar a lista de carros do Randy, incluindo carros escondidos e a entrega do Mamba GT.",
-    "detalle": "Guia para manter os carros roubados no jogo. Explica como remover os rastreadores padrão e avançados, conseguir o Key Cloner e completar a lista de carros do Randy, incluindo seus carros escondidos e a entrega do Mamba GT.",
-    "pasos": [
-     "Remover os rastreadores padrão.",
-     "Conseguir o Key Cloner.",
-     "Completar a lista de carros do Randy.",
-     "Fazer os carros escondidos do Randy marcados com ??.",
-     "Pegar a bicicleta de presente do Dre'Quan.",
-     "Entregar o Mamba GT.",
-     "Remover os rastreadores avançados."
-    ],
-    "src": "2ff70694f8"
-   },
-   "slug": "como-robar-y-registrar-todos-los-autos-24b6a",
-   "en": {
-    "titulo": "How to Steal and Register All Cars",
-    "resumen": "Guide to keeping stolen cars: remove standard and advanced trackers, get the Key Cloner, and complete Randy's car list, including hidden cars and the Mamba GT delivery.",
-    "detalle": "A guide to keeping stolen cars in the game. It explains how to remove standard and advanced trackers, get the Key Cloner, and complete Randy's car list, including his hidden cars and the Mamba GT delivery.",
-    "pasos": [
-     "Remove the standard trackers.",
-     "Get the Key Cloner.",
-     "Complete Randy's car list.",
-     "Do Randy's hidden cars marked with ??.",
-     "Pick up Dre'Quan's gift bike.",
-     "Deliver the Mamba GT.",
-     "Remove the advanced trackers."
-    ],
-    "src": "2ff70694f8"
-   }
-  },
-  {
-   "id": "yt:0EgBDvMQ68I",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0EgBDvMQ68I",
-   "video_id": "0EgBDvMQ68I",
-   "author": "GTA Secretos",
-   "published_at": "2026-11-23T22:00:02Z",
-   "title_original": "El FUSIL del NARCO escondido en una mansión de GTA 6 🔫",
-   "popularity": 2208,
-   "thumbnail": "https://i.ytimg.com/vi/0EgBDvMQ68I/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Fusil del narco en una mansión",
-   "resumen": "Un fusil asociado al narco está escondido en una mansión de GTA 6, y el video menciona además un superdeportivo en el garaje.",
-   "zona": "Mansión (ubicación no especificada)",
-   "como_conseguirlo": "Ir a la mansión indicada en el video y buscar el fusil y el superdeportivo en el garaje. El texto no detalla el camino.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "fusil-del-narco-en-una-mansion-7b719",
-   "pt": {
-    "titulo": "Fuzil do narco em uma mansão",
-    "resumen": "Um fuzil associado ao narcotráfico está escondido em uma mansão do GTA 6, e o vídeo também menciona um superesportivo na garagem.",
-    "detalle": "",
-    "pasos": [],
-    "src": "06d1b14f4c"
-   },
-   "en": {
-    "titulo": "Narco rifle in a mansion",
-    "resumen": "A narco-linked rifle is hidden in a mansion in GTA 6, and the video also mentions a supercar in the garage.",
-    "detalle": "",
-    "pasos": [],
-    "src": "06d1b14f4c"
-   }
-  },
-  {
-   "id": "yt:nelwMraqfKo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=nelwMraqfKo",
-   "video_id": "nelwMraqfKo",
-   "author": "Nbrisky",
-   "published_at": "2026-11-23T20:40:29Z",
-   "title_original": "GTA 6 Money Method: Rob Lombank & Fleeca in Ocean Beach",
-   "popularity": 2343,
-   "thumbnail": "https://i.ytimg.com/vi/nelwMraqfKo/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robar cajas fuertes de Fleeca y Lombank en Ocean Beach",
-   "resumen": "Método de dinero basado en robar las cajas fuertes de los bancos Fleeca y Lombank en Ocean Beach, Vice City, que son de los golpes que más pagan.",
-   "zona": "Ocean Beach, Vice City",
-   "como_conseguirlo": "Robar las cajas fuertes del Fleeca y del Lombank en Ocean Beach. El texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "robar-cajas-fuertes-de-fleeca-y-lombank-en-ocean-beach-978a6",
-   "pt": {
-    "titulo": "Roubar os cofres da Fleeca e da Lombank em Ocean Beach",
-    "resumen": "Método para ganhar dinheiro roubando os cofres dos bancos Fleeca e Lombank em Ocean Beach, Vice City, que estão entre os assaltos que mais pagam.",
-    "detalle": "",
-    "pasos": [],
-    "src": "45ec15538d"
-   },
-   "en": {
-    "titulo": "Robbing Fleeca and Lombank Vaults in Ocean Beach",
-    "resumen": "A money method based on robbing the vaults of the Fleeca and Lombank banks in Ocean Beach, Vice City, which are among the highest-paying heists.",
-    "detalle": "",
-    "pasos": [],
-    "src": "45ec15538d"
-   }
-  },
-  {
-   "id": "yt:ktux0reqfPA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ktux0reqfPA",
-   "video_id": "ktux0reqfPA",
-   "author": "CodeNamePizza",
-   "published_at": "2026-11-23T20:30:37Z",
-   "title_original": "Top 5 BEST Secrets and Easter Eggs in GTA 6",
-   "popularity": 5803,
-   "thumbnail": "https://i.ytimg.com/vi/ktux0reqfPA/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cinco secretos y easter eggs en Leonida",
-   "resumen": "Recopilación de eventos aleatorios y secretos: un oso polar que escapa de un camión, un fantasma en el faro de Little Harden, una mujer fantasma en Lummex County, un rescate de oso en un parque nacional y un ritual con jefe en Port Gellhorn.",
-   "zona": "Leonida (Little Harden Island, Lummex County, Parque Nacional, Port Gellhorn)",
-   "como_conseguirlo": "El texto no detalla los pasos; sólo indica los marcadores de tiempo del video para cada evento.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "cinco-secretos-y-easter-eggs-en-leonida-2c5d0",
-   "pt": {
-    "titulo": "Cinco segredos e easter eggs em Leonida",
-    "resumen": "Compilação de eventos aleatórios e segredos: um urso polar que escapa de um caminhão, um fantasma no farol de Little Harden, uma mulher fantasma em Lummex County, um resgate de urso em um parque nacional e um ritual com chefe em Port Gellhorn.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d8b66785b5"
-   },
-   "en": {
-    "titulo": "Five Secrets and Easter Eggs in Leonida",
-    "resumen": "A roundup of random events and secrets: a polar bear escaping from a truck, a ghost at the Little Harden lighthouse, a ghost woman in Lummex County, a bear rescue in a national park, and a boss ritual in Port Gellhorn.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d8b66785b5"
-   }
-  },
-  {
-   "id": "yt:E4PWQZz4LPU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=E4PWQZz4LPU",
-   "video_id": "E4PWQZz4LPU",
-   "author": "Tony StrongStyle",
-   "published_at": "2026-11-23T20:15:20Z",
-   "title_original": "GTA 6 - Best Way To Get Money in Chapter 3 Guide - $100,000+ in 1 Sitting! 6 EASY Cars Sell To Randy",
-   "popularity": 2136,
-   "thumbnail": "https://i.ytimg.com/vi/E4PWQZz4LPU/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Vender autos de alto valor a Randy en el Capítulo 3",
-   "resumen": "Tras la misión 'Steal The Zorrusso For Randy' se desbloquea el Key Cloner, que permite robar autos caros y venderlos a Randy por dinero fácil. La guía lista seis vehículos Standout cerca de su showroom en Vice City.",
-   "zona": "Randy's Showroom, Vice City",
-   "como_conseguirlo": "Completar la misión 'Steal The Zorrusso For Randy' (aprox. la misión 14 del Capítulo 3) para desbloquear el Key Cloner. Robar y vender a Randy: Lipgloss Vitello, Purple Drank Emerus, Dolce Vita RSX, Lustrous Toros, Big Cat Furia y Gilded Dubsta.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Tras completar la misión 'Steal The Zorrusso For Randy', unas catorce misiones dentro del Capítulo 3, se desbloquea el Key Cloner. Con esa herramienta podés robar autos caros y venderlos a Randy por dinero.\n\nEl video lista seis vehículos Standout cerca del showroom de Randy en Vice City, así que se pueden hacer todos en una sola sesión: Lipgloss Vitello, Purple Drank Emerus, Dolce Vita RSX, Lustrous Toros, Big Cat Furia y Gilded Dubsta.",
-   "pasos": [
-    "Completar la misión 'Steal The Zorrusso For Randy' (aprox. la misión 14 del Capítulo 3) para desbloquear el Key Cloner.",
-    "Robar los autos Standout cerca del showroom de Randy en Vice City.",
-    "Vender los vehículos robados a Randy."
-   ],
-   "region": "",
-   "slug": "vender-autos-de-alto-valor-a-randy-en-el-capitulo-3-c2eb4",
-   "pt": {
-    "titulo": "Vender carros de alto valor para Randy no Capítulo 3",
-    "resumen": "Depois da missão 'Steal The Zorrusso For Randy' é desbloqueado o Key Cloner, que permite roubar carros caros e vendê-los para Randy por dinheiro fácil. O guia lista seis veículos Standout perto do showroom dele em Vice City.",
-    "detalle": "Depois de completar a missão 'Steal The Zorrusso For Randy', cerca de catorze missões dentro do Capítulo 3, é desbloqueado o Key Cloner. Com essa ferramenta você pode roubar carros caros e vendê-los para Randy por dinheiro.\n\nO vídeo lista seis veículos Standout perto do showroom do Randy em Vice City, então dá para fazer todos numa única sessão: Lipgloss Vitello, Purple Drank Emerus, Dolce Vita RSX, Lustrous Toros, Big Cat Furia e Gilded Dubsta.",
-    "pasos": [
-     "Completar a missão 'Steal The Zorrusso For Randy' (aprox. a missão 14 do Capítulo 3) para desbloquear o Key Cloner.",
-     "Roubar os carros Standout perto do showroom do Randy em Vice City.",
-     "Vender os veículos roubados para Randy."
-    ],
-    "src": "767def0e20"
-   },
-   "en": {
-    "titulo": "Selling High-Value Cars to Randy in Chapter 3",
-    "resumen": "After the mission 'Steal The Zorrusso For Randy' you unlock the Key Cloner, which lets you steal expensive cars and sell them to Randy for easy money. The guide lists six Standout vehicles near his showroom in Vice City.",
-    "detalle": "After completing the mission 'Steal The Zorrusso For Randy', about fourteen missions into Chapter 3, you unlock the Key Cloner. With this tool you can steal expensive cars and sell them to Randy for money.\n\nThe video lists six Standout vehicles near Randy's showroom in Vice City, so you can do them all in one session: Lipgloss Vitello, Purple Drank Emerus, Dolce Vita RSX, Lustrous Toros, Big Cat Furia, and Gilded Dubsta.",
-    "pasos": [
-     "Complete the mission 'Steal The Zorrusso For Randy' (around mission 14 of Chapter 3) to unlock the Key Cloner.",
-     "Steal the Standout cars near Randy's showroom in Vice City.",
-     "Sell the stolen vehicles to Randy."
-    ],
-    "src": "767def0e20"
-   }
-  },
-  {
-   "id": "yt:2gcBgAyo81E",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2gcBgAyo81E",
-   "video_id": "2gcBgAyo81E",
-   "author": "TheGigaDad",
-   "published_at": "2026-11-23T20:04:20Z",
-   "title_original": "How to Get a PROFESSIONAL CRIMINAL PROFILE in GTA 6! (Best Loadout & Pro Tips)",
-   "popularity": 3847,
-   "thumbnail": "https://i.ytimg.com/vi/2gcBgAyo81E/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Perfil de criminal profesional",
-   "resumen": "Guía sobre el perfil de criminal profesional, que según el video influye en cómo te perciben los personajes, en las relaciones y posiblemente en los finales. Repasa loadout, armas no letales y manejo de la policía.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, el perfil de criminal profesional influye en cómo te perciben los personajes, en tus relaciones y posiblemente en los finales del juego.\n\nLa guía repasa el loadout recomendado, las armas no letales, herramientas como el Snap Gun y cómo manejar la policía y el nivel de búsqueda sin arruinar el perfil.",
-   "pasos": [],
-   "region": "",
-   "slug": "perfil-de-criminal-profesional-ededa",
-   "pt": {
-    "titulo": "Perfil de criminoso profissional",
-    "resumen": "Guia sobre o perfil de criminoso profissional que, segundo o vídeo, influencia como os personagens te veem, os relacionamentos e possivelmente os finais. Revisa o loadout, as armas não letais e como lidar com a polícia.",
-    "detalle": "Segundo o vídeo, o perfil de criminoso profissional influencia como os personagens te veem, seus relacionamentos e possivelmente os finais do jogo.\n\nO guia revisa o loadout recomendado, as armas não letais, ferramentas como a Snap Gun e como lidar com a polícia e o nível de procurado sem arruinar o perfil.",
-    "pasos": [],
-    "src": "b28f47eaed"
-   },
-   "en": {
-    "titulo": "Professional criminal profile",
-    "resumen": "Guide to the professional criminal profile, which according to the video affects how characters perceive you, relationships, and possibly endings. Covers loadout, non-lethal weapons, and handling the police.",
-    "detalle": "According to the video, the professional criminal profile affects how characters perceive you, your relationships, and possibly the game's endings.\n\nThe guide covers the recommended loadout, non-lethal weapons, tools like the Snap Gun, and how to handle the police and the wanted level without ruining the profile.",
-    "pasos": [],
-    "src": "b28f47eaed"
-   }
-  },
-  {
-   "id": "yt:GByO53W1-fI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=GByO53W1-fI",
-   "video_id": "GByO53W1-fI",
-   "author": "IGN",
-   "published_at": "2026-11-23T19:08:44Z",
-   "title_original": "GTA 6 - How to Get the Mario and Luigi Hat Easter Egg",
-   "popularity": 9720,
-   "thumbnail": "https://i.ytimg.com/vi/GByO53W1-fI/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Gorras de Mario y Luigi",
-   "resumen": "Easter egg con gorras inspiradas en Mario y Luigi, con la inicial bordada del nombre. La publicación no detalla cómo encontrarlas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=CseU3NTOuZg",
-     "video_id": "CseU3NTOuZg",
-     "author": "Jelly",
-     "popularity": 6166,
-     "published_at": "2026-11-26T06:01:34Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4W5aSkPq5Cg",
-     "video_id": "4W5aSkPq5Cg",
-     "author": "TheGamingRevolution",
-     "popularity": 2592,
-     "published_at": "2026-11-23T01:34:54Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "gorras-de-mario-y-luigi-5aa0c",
-   "comunidad": {
-    "likes": 1,
-    "dislikes": 0,
-    "confirms": 0
-   },
-   "pt": {
-    "titulo": "Bonés do Mario e do Luigi",
-    "resumen": "Easter egg com bonés inspirados em Mario e Luigi, com a inicial bordada do nome. A publicação não detalha como encontrá-los.",
-    "detalle": "",
-    "pasos": [],
-    "src": "04429a4ce3"
-   },
-   "en": {
-    "titulo": "Mario and Luigi Caps",
-    "resumen": "Easter egg featuring caps inspired by Mario and Luigi, with the initial of the name embroidered on them. The post does not explain how to find them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "04429a4ce3"
-   }
-  },
-  {
-   "id": "yt:UV9KicYuWIg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=UV9KicYuWIg",
-   "video_id": "UV9KicYuWIg",
-   "author": "Aiming4Gaming",
-   "published_at": "2026-11-23T19:02:14Z",
-   "title_original": "How To Get a GRENADE LAUNCHER & Legendary Rifle In GTA 6!",
-   "popularity": 4101,
-   "thumbnail": "https://i.ytimg.com/vi/UV9KicYuWIg/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Lanzagranadas y rifle Gun Nut SMS-01",
-   "resumen": "Anuncia dónde encontrar un lanzagranadas secreto y el rifle de francotirador Gun Nut SMS-01, que sería uno de los mejores francotiradores avanzados de inicio. El texto no detalla la ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "lanzagranadas-y-rifle-gun-nut-sms-01-eb81c",
-   "pt": {
-    "titulo": "Lança-granadas e rifle Gun Nut SMS-01",
-    "resumen": "Anuncia onde encontrar um lança-granadas secreto e o rifle de precisão Gun Nut SMS-01, que seria um dos melhores snipers avançados de início. O texto não detalha a localização.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c0bf028aae"
-   },
-   "en": {
-    "titulo": "Grenade launcher and Gun Nut SMS-01 rifle",
-    "resumen": "Announces where to find a secret grenade launcher and the Gun Nut SMS-01 sniper rifle, said to be one of the best early-game advanced snipers. The text does not detail the location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c0bf028aae"
-   }
-  },
-  {
-   "id": "yt:5CgDpeQcYJg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5CgDpeQcYJg",
-   "video_id": "5CgDpeQcYJg",
-   "author": "KhrazeGaming",
-   "published_at": "2026-11-23T18:53:45Z",
-   "title_original": "Don't Finish Chapter 3 UNTILL You DO THIS In GTA 6...",
-   "popularity": 371641,
-   "thumbnail": "https://i.ytimg.com/vi/5CgDpeQcYJg/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Cosas para hacer antes de terminar el capítulo 3",
-   "resumen": "Lista de cosas útiles del capítulo 3: laptop y contraseña del Bayside, Snap Gun, robos fáciles, autos y armas especiales, tiendas de ropa, gimnasio dúo y bombas pegajosas diarias.",
-   "zona": "Bayside",
-   "como_conseguirlo": "Seguir los timestamps del video: contraseña de la laptop del apartamento Bayside (00:11), Snap Gun (02:00), robos y fácil 35k (02:53), supercar y fusil del Kingpin (04:28), pistola silenciada (06:03), vaults (12:14).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Video con una lista de cosas útiles para hacer antes de terminar el capítulo 3. Incluye la contraseña de la laptop del apartamento Bayside, la Snap Gun, robos fáciles, autos y armas especiales, tiendas de ropa, gimnasio dúo, bombas pegajosas diarias y consejos para romper bóvedas.",
-   "pasos": [
-    "Conseguir la contraseña de la laptop del apartamento Bayside (00:11).",
-    "Desbloquear la Snap Gun (02:00).",
-    "Seguir los consejos de robos y el fácil 35k (02:53).",
-    "Conseguir la supercar y el fusil de asalto del Kingpin (04:28).",
-    "Conseguir la pistola silenciada en la segunda supercar (06:03).",
-    "Aprender a romper bóvedas (12:14)."
-   ],
-   "region": "",
-   "slug": "cosas-para-hacer-antes-de-terminar-el-capitulo-3-d2074",
-   "en": {
-    "titulo": "Things to Do Before Finishing Chapter 3",
-    "resumen": "A list of useful chapter 3 tips: the Bayside laptop and password, the Snap Gun, easy heists, special cars and weapons, clothing stores, the duo gym, and daily sticky bombs.",
-    "detalle": "A video with a list of useful things to do before finishing chapter 3. It covers the password for the Bayside apartment laptop, the Snap Gun, easy heists, special cars and weapons, clothing stores, the duo gym, daily sticky bombs, and tips for cracking vaults.",
-    "pasos": [
-     "Get the password for the Bayside apartment laptop (00:11).",
-     "Unlock the Snap Gun (02:00).",
-     "Follow the heist tips and the easy $35k heist (02:53).",
-     "Get the Kingpin's supercar and assault rifle (04:28).",
-     "Get the silenced pistol from the second supercar (06:03).",
-     "Learn how to crack vaults (12:14)."
-    ],
-    "src": "07a242fb9e"
-   },
-   "pt": {
-    "titulo": "Coisas para fazer antes de terminar o capítulo 3",
-    "resumen": "Lista de coisas úteis do capítulo 3: laptop e senha do Bayside, Snap Gun, roubos fáceis, carros e armas especiais, lojas de roupa, academia dupla e bombas pegajosas diárias.",
-    "detalle": "Vídeo com uma lista de coisas úteis para fazer antes de terminar o capítulo 3. Inclui a senha do laptop do apartamento Bayside, a Snap Gun, roubos fáceis, carros e armas especiais, lojas de roupa, academia dupla, bombas pegajosas diárias e dicas para estourar cofres.",
-    "pasos": [
-     "Conseguir a senha do laptop do apartamento Bayside (00:11).",
-     "Desbloquear a Snap Gun (02:00).",
-     "Seguir as dicas de roubos e o fácil de 35k (02:53).",
-     "Conseguir a supercar e o rifle de assalto do Kingpin (04:28).",
-     "Conseguir a pistola com silenciador na segunda supercar (06:03).",
-     "Aprender a estourar cofres (12:14)."
-    ],
-    "src": "07a242fb9e"
-   }
-  },
-  {
-   "id": "yt:r6_iW_p7Gx0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=r6_iW_p7Gx0",
-   "video_id": "r6_iW_p7Gx0",
-   "author": "IGN",
-   "published_at": "2026-11-23T18:44:42Z",
-   "title_original": "GTA 6 - How to Get the Slim Jim (Steal Cars More Easily)",
-   "popularity": 10016,
-   "thumbnail": "https://i.ytimg.com/vi/r6_iW_p7Gx0/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Cómo conseguir la Slim Jim",
-   "resumen": "Guía que explica cómo obtener la Slim Jim, un objeto para robar autos con más facilidad. La publicación no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "slug": "como-conseguir-la-slim-jim-83c4d",
-   "pt": {
-    "titulo": "Como conseguir a Slim Jim",
-    "resumen": "Guia que explica como obter a Slim Jim, um item para roubar carros com mais facilidade. A publicação não detalha os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e3e10528cd"
-   },
-   "en": {
-    "titulo": "How to get the Slim Jim",
-    "resumen": "Guide explaining how to obtain the Slim Jim, an item for stealing cars more easily. The post does not detail the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e3e10528cd"
-   }
-  },
-  {
-   "id": "yt:lQ0nkBfu4Go",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=lQ0nkBfu4Go",
-   "video_id": "lQ0nkBfu4Go",
-   "author": "LOOKY",
-   "published_at": "2026-11-23T18:17:25Z",
-   "title_original": "12 véhicules Ultras Rares et SECRETS GTA 6  (Localisations)",
-   "popularity": 5841,
-   "thumbnail": "https://i.ytimg.com/vi/lQ0nkBfu4Go/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "12 vehículos ultra raros y secretos",
-   "resumen": "El video muestra la ubicación de 12 vehículos muy raros y ocultos, con su precio de reventa y las condiciones de aparición. Explica cómo guardarlos en el garaje.",
-   "zona": "",
-   "como_conseguirlo": "Ver el video para la localización exacta en el mapa de cada vehículo y cómo guardarlo en el garaje.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra la ubicación en el mapa de 12 vehículos ultra raros y ocultos, con su precio de reventa y las condiciones de aparición.\n\nTambién explica cómo guardarlos en el garaje para usarlos como vehículos personales.",
-   "pasos": [],
-   "region": "",
-   "slug": "12-vehiculos-ultra-raros-y-secretos-d324e",
-   "pt": {
-    "titulo": "12 veículos ultra raros e secretos",
-    "resumen": "O vídeo mostra a localização de 12 veículos muito raros e escondidos, com seu preço de revenda e as condições de aparecimento. Explica como guardá-los na garagem.",
-    "detalle": "O vídeo mostra a localização no mapa de 12 veículos ultra raros e escondidos, com seu preço de revenda e as condições de aparecimento.\n\nTambém explica como guardá-los na garagem para usá-los como veículos pessoais.",
-    "pasos": [],
-    "src": "64c1e055f4"
-   },
-   "en": {
-    "titulo": "12 ultra-rare secret vehicles",
-    "resumen": "The video shows the locations of 12 very rare, hidden vehicles, along with their resale price and spawn conditions. It explains how to store them in the garage.",
-    "detalle": "The video shows the map locations of 12 ultra-rare, hidden vehicles, along with their resale price and spawn conditions.\n\nIt also explains how to store them in the garage so they can be used as personal vehicles.",
-    "pasos": [],
-    "src": "64c1e055f4"
    }
   }
  ]
