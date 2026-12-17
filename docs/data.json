@@ -1,7 +1,99 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-17T19:00:52Z",
+ "updated_at": "2026-12-17T23:38:09Z",
  "entries": [
+  {
+   "id": "yt:r3sQKPjY9cw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r3sQKPjY9cw",
+   "video_id": "r3sQKPjY9cw",
+   "author": "Chocobo",
+   "published_at": "2026-12-17T16:57:39Z",
+   "title_original": "Did You Know About This Secret Car in GTA 6? #gta6 #shorts",
+   "popularity": 8484,
+   "thumbnail": "https://i.ytimg.com/vi/r3sQKPjY9cw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto deportivo oculto tras un edificio",
+   "resumen": "Un contenedor de scoop detrás de un edificio guarda un deportivo modificado, que se abre con una cuchilla de corte. Es una descripción breve sin confirmación visual.",
+   "zona": "Detrás de un edificio (zona no especificada)",
+   "como_conseguirlo": "Ir a la ubicación detrás del edificio, encontrar el contenedor de scoop y abrirlo con una cuchilla de corte (cutting blade).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Detrás de un edificio hay un contenedor de scoop que guarda un auto deportivo modificado. Según la descripción, el vehículo se abre con una cuchilla de corte.\n\nLa información es breve y no tiene confirmación visual, así que no se sabe con certeza la zona exacta del mapa.",
+   "pasos": [
+    "Ir a la ubicación detrás del edificio.",
+    "Encontrar el contenedor de scoop.",
+    "Abrir el contenedor usando una cuchilla de corte (cutting blade)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carro esportivo escondido atrás de um prédio",
+    "resumen": "Um contêiner de scoop atrás de um prédio guarda um esportivo modificado, que se abre com uma lâmina de corte. É uma descrição breve, sem confirmação visual.",
+    "detalle": "Atrás de um prédio há um contêiner de scoop que guarda um carro esportivo modificado. Segundo a descrição, o veículo se abre com uma lâmina de corte.\n\nA informação é breve e não tem confirmação visual, então não se sabe com certeza a área exata do mapa.",
+    "pasos": [
+     "Ir até a localização atrás do prédio.",
+     "Encontrar o contêiner de scoop.",
+     "Abrir o contêiner usando uma lâmina de corte (cutting blade)."
+    ],
+    "src": "0b341e0194"
+   },
+   "en": {
+    "titulo": "Sports car hidden behind a building",
+    "resumen": "A scoop container behind a building holds a modified sports car, which opens with a cutting blade. It is a brief description with no visual confirmation.",
+    "detalle": "Behind a building there is a scoop container that holds a modified sports car. According to the description, the vehicle is opened with a cutting blade.\n\nThe information is brief and has no visual confirmation, so the exact area of the map is not known for certain.",
+    "pasos": [
+     "Go to the location behind the building.",
+     "Find the scoop container.",
+     "Open the container using a cutting blade (cutting blade)."
+    ],
+    "src": "0b341e0194"
+   },
+   "slug": "auto-deportivo-oculto-tras-un-edificio-4589f"
+  },
+  {
+   "id": "yt:WNRMNVqFAuA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WNRMNVqFAuA",
+   "video_id": "WNRMNVqFAuA",
+   "author": "GameBroo",
+   "published_at": "2026-12-17T13:00:07Z",
+   "title_original": "NEVER Ignore This QR Code in GTA 6! Here's Why...",
+   "popularity": 3531,
+   "thumbnail": "https://i.ytimg.com/vi/WNRMNVqFAuA/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión oculta The Final Flush",
+   "resumen": "Escanear el código QR No Flushers desbloquea la misión secreta The Final Flush, que también da un aumento permanente de resistencia. El texto no detalla la ubicación ni la contraseña.",
+   "zona": "",
+   "como_conseguirlo": "Escanear el código QR No Flushers (ubicación no indicada en el texto).",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Escanear el código QR No Flushers desbloquea la misión secreta The Final Flush, que también otorga un aumento permanente de resistencia.\n\nLos datos no indican la ubicación del código QR ni la contraseña necesaria para la misión.",
+   "pasos": [
+    "Escanear el código QR No Flushers."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Missão oculta The Final Flush",
+    "resumen": "Escanear o código QR No Flushers desbloqueia a missão secreta The Final Flush, que também dá um aumento permanente de resistência. O texto não detalha a localização nem a senha.",
+    "detalle": "Escanear o código QR No Flushers desbloqueia a missão secreta The Final Flush, que também concede um aumento permanente de resistência.\n\nOs dados não indicam a localização do código QR nem a senha necessária para a missão.",
+    "pasos": [
+     "Escanear o código QR No Flushers."
+    ],
+    "src": "425ae3aae6"
+   },
+   "en": {
+    "titulo": "Hidden mission The Final Flush",
+    "resumen": "Scanning the No Flushers QR code unlocks the secret mission The Final Flush, which also grants a permanent stamina boost. The text does not detail the location or the password.",
+    "detalle": "Scanning the No Flushers QR code unlocks the secret mission The Final Flush, which also grants a permanent stamina boost.\n\nThe data does not indicate where the QR code is located or the password needed for the mission.",
+    "pasos": [
+     "Scan the No Flushers QR code."
+    ],
+    "src": "425ae3aae6"
+   },
+   "slug": "mision-oculta-the-final-flush-8064a"
+  },
   {
    "id": "yt:fKWL9nRG7BI",
    "source": "youtube",
@@ -363,6 +455,53 @@
     "src": "8f87ec52aa"
    },
    "slug": "mecanicas-poco-conocidas-de-gta-6-996be"
+  },
+  {
+   "id": "yt:DnfuELIPOB0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=DnfuELIPOB0",
+   "video_id": "DnfuELIPOB0",
+   "author": "IGN",
+   "published_at": "2026-12-17T00:22:22Z",
+   "title_original": "GTA 6: Try These No-Kill, Totally Gross Robberies",
+   "popularity": 46735,
+   "thumbnail": "https://i.ytimg.com/vi/DnfuELIPOB0/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Robos sin matar usando estiércol y animales muertos",
+   "resumen": "Según el video, se pueden usar un rociador de estiércol y carcasas de animales para ahuyentar clientes y reducir testigos, facilitando robar ciertos negocios. El texto no detalla los pasos exactos.",
+   "zona": "",
+   "como_conseguirlo": "El video dice mostrar dónde encontrar un rociador de estiércol, pero el texto no indica la ubicación.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=VP1SYssv8t8",
+     "video_id": "VP1SYssv8t8",
+     "author": "Aiming4Gaming",
+     "popularity": 2356,
+     "published_at": "2026-12-14T21:05:31Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Según el video, se pueden usar un rociador de estiércol y carcasas de animales para ahuyentar clientes y reducir testigos, lo que facilita robar ciertos negocios sin matar a nadie.\n\nEl video muestra dónde encontrar el rociador de estiércol, pero los datos no indican la ubicación ni detallan los pasos exactos para usar cada método.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Roubos sem matar usando esterco e animais mortos",
+    "resumen": "Segundo o vídeo, dá para usar um spray de esterco e carcaças de animais para afastar clientes e reduzir testemunhas, facilitando o roubo de certos negócios. O texto não detalha os passos exatos.",
+    "detalle": "Segundo o vídeo, dá para usar um spray de esterco e carcaças de animais para afastar clientes e reduzir testemunhas, o que facilita roubar certos negócios sem matar ninguém.\n\nO vídeo mostra onde encontrar o spray de esterco, mas os dados não indicam a localização nem detalham os passos exatos para usar cada método.",
+    "pasos": [],
+    "src": "06639bef0f"
+   },
+   "en": {
+    "titulo": "Robberies without killing using manure and dead animals",
+    "resumen": "According to the video, you can use a manure sprayer and animal carcasses to scare off customers and reduce witnesses, making it easier to rob certain businesses. The text does not detail the exact steps.",
+    "detalle": "According to the video, you can use a manure sprayer and animal carcasses to scare off customers and reduce witnesses, which makes it easier to rob certain businesses without killing anyone.\n\nThe video shows where to find the manure sprayer, but the data does not indicate its location or detail the exact steps for using each method.",
+    "pasos": [],
+    "src": "06639bef0f"
+   },
+   "slug": "robos-sin-matar-usando-estiercol-y-animales-muertos-2392e"
   },
   {
    "id": "yt:9c79yxACoCQ",
@@ -766,7 +905,7 @@
     "Terminar el Capítulo 2.",
     "Ir a la cabaña del lago Toloco e ingresar el código 7304."
    ],
-   "region": "Dalton Island",
+   "region": "",
    "pt": {
     "titulo": "Cabana secreta em Dalton Island",
     "resumen": "Descreve uma cabana em Dalton Island que se abre com um código; segundo o vídeo, os jogadores decifraram como 7304. O acesso é pegar a balsa de 50 dólares em Waxman Island e terminar o Capítulo 2.",
@@ -3233,55 +3372,6 @@
    "slug": "cinco-bunkeres-subterraneos-y-sus-codigos-f453e"
   },
   {
-   "id": "yt:VP1SYssv8t8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VP1SYssv8t8",
-   "video_id": "VP1SYssv8t8",
-   "author": "Aiming4Gaming",
-   "published_at": "2026-12-14T21:05:31Z",
-   "title_original": "Best Way to Rob a Jewelry Store in GTA 6!",
-   "popularity": 2356,
-   "thumbnail": "https://i.ytimg.com/vi/VP1SYssv8t8/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Robar una joyería con un Fieldmaster y un remolque de estiércol",
-   "resumen": "Estrategia para robar una joyería: se usa un Fieldmaster con un remolque de estiércol para ahuyentar a clientes y empleados y escapar sin problemas. La descripción es breve y no da pasos detallados.",
-   "zona": "",
-   "como_conseguirlo": "Usar un Fieldmaster con un remolque de estiércol para asustar a clientes y empleados, robar la joyería y escapar.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Estrategia para robar una joyería usando un Fieldmaster con un remolque de estiércol. El remolque sirve para ahuyentar a clientes y empleados, lo que permite juntar el botín y escapar sin problemas.",
-   "pasos": [
-    "Conseguir un Fieldmaster con un remolque de estiércol.",
-    "Usar el remolque para asustar a clientes y empleados de la joyería.",
-    "Robar la joyería y escapar."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubar uma joalheria com um Fieldmaster e um reboque de esterco",
-    "resumen": "Estratégia para roubar uma joalheria: usa-se um Fieldmaster com um reboque de esterco para afastar clientes e funcionários e fugir sem problemas. A descrição é breve e não dá passos detalhados.",
-    "detalle": "Estratégia para roubar uma joalheria usando um Fieldmaster com um reboque de esterco. O reboque serve para afastar clientes e funcionários, o que permite juntar o butim e fugir sem problemas.",
-    "pasos": [
-     "Conseguir um Fieldmaster com um reboque de esterco.",
-     "Usar o reboque para assustar clientes e funcionários da joalheria.",
-     "Roubar a joalheria e fugir."
-    ],
-    "src": "5e919bbce5"
-   },
-   "en": {
-    "titulo": "Robbing a Jewelry Store with a Fieldmaster and a Manure Trailer",
-    "resumen": "Strategy for robbing a jewelry store: a Fieldmaster with a manure trailer is used to scare off customers and employees and escape without trouble. The description is brief and gives no detailed steps.",
-    "detalle": "Strategy for robbing a jewelry store using a Fieldmaster with a manure trailer. The trailer is used to scare off customers and employees, which makes it possible to gather the loot and escape without trouble.",
-    "pasos": [
-     "Get a Fieldmaster with a manure trailer.",
-     "Use the trailer to scare customers and employees of the jewelry store.",
-     "Rob the jewelry store and escape."
-    ],
-    "src": "5e919bbce5"
-   },
-   "slug": "robar-una-joyeria-con-un-fieldmaster-y-un-remolque-de-estier-18283"
-  },
-  {
    "id": "yt:NHztbFbVdTk",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=NHztbFbVdTk",
@@ -4633,6 +4723,14 @@
    },
    "slug": "tanque-de-la-segunda-guerra-en-la-playa-0dfc1",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=fnMRVSL3gos",
+     "video_id": "fnMRVSL3gos",
+     "author": "Vice City 6",
+     "popularity": 5415,
+     "published_at": "2026-12-17T18:00:14Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=bruXxK3wS3o",
@@ -8019,6 +8117,14 @@
      "author": "ViceGuide",
      "popularity": 3672,
      "published_at": "2026-12-03T22:17:01Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4cYCNE65XWI",
+     "video_id": "4cYCNE65XWI",
+     "author": "Sixth Heat",
+     "popularity": 3328,
+     "published_at": "2026-12-17T17:00:02Z"
     }
    ],
    "enriched": true,
@@ -27023,95 +27129,6 @@
     "src": "a73d21827e"
    },
    "slug": "todos-los-autos-de-la-lista-de-deseos-de-randy-4aaf4"
-  },
-  {
-   "id": "yt:ORpdb-Z6Smk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ORpdb-Z6Smk",
-   "video_id": "ORpdb-Z6Smk",
-   "author": "WASHED UP - GTA 6",
-   "published_at": "2026-11-25T00:11:03Z",
-   "title_original": "GTA 6 Bank Money Can EXPLODE (Dye Pack) + 3 Robbery Tips",
-   "popularity": 2295,
-   "thumbnail": "https://i.ytimg.com/vi/ORpdb-Z6Smk/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Billetes marcados y códigos de caja fuerte en robos",
-   "resumen": "Consejos sobre robos de bancos: revisar la lista de robos en el mapa, usar el enfoque para identificar al personal que conoce el código de la caja fuerte y vender los billetes marcados en un punto de entrega.",
-   "zona": "",
-   "como_conseguirlo": "Revisar en el mapa la lista de robos, mirar Seguridad y Valor de botín antes de robar, usar Enfoque (L3 + R3 en PS5) para ver quién tiene el código y vender los billetes marcados en un punto de entrega.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Consejos para robos de bancos: revisar la lista de robos en el mapa, usar el enfoque para identificar al personal que conoce el código de la caja fuerte y vender los billetes marcados en un punto de entrega. Los billetes marcados (dye pack) pueden explotar y arruinar el botín.\n\nLos datos no indican una región específica del mapa.",
-   "pasos": [
-    "Revisar en el mapa la lista de robos",
-    "Mirar Seguridad y Valor de botín antes de robar",
-    "Usar Enfoque (L3 + R3 en PS5) para ver quién tiene el código de la caja fuerte",
-    "Vender los billetes marcados en un punto de entrega"
-   ],
-   "region": "",
-   "slug": "billetes-marcados-y-codigos-de-caja-fuerte-en-robos-7095d",
-   "pt": {
-    "titulo": "Notas marcadas e códigos de cofre em assaltos",
-    "resumen": "Dicas sobre assaltos a bancos: conferir a lista de assaltos no mapa, usar o foco para identificar o funcionário que conhece o código do cofre e vender as notas marcadas em um ponto de entrega.",
-    "detalle": "Dicas para assaltos a bancos: conferir a lista de assaltos no mapa, usar o foco para identificar o funcionário que conhece o código do cofre e vender as notas marcadas em um ponto de entrega. As notas marcadas (dye pack) podem explodir e estragar o butim.\n\nOs dados não indicam uma região específica do mapa.",
-    "pasos": [
-     "Conferir no mapa a lista de assaltos",
-     "Ver Segurança e Valor do butim antes de roubar",
-     "Usar o Foco (L3 + R3 no PS5) para ver quem tem o código do cofre",
-     "Vender as notas marcadas em um ponto de entrega"
-    ],
-    "src": "e926e3df83"
-   },
-   "en": {
-    "titulo": "Marked bills and safe codes in heists",
-    "resumen": "Tips on bank heists: check the heist list on the map, use Focus to identify the staff who know the safe code, and sell the marked bills at a drop-off point.",
-    "detalle": "Tips for bank heists: check the heist list on the map, use Focus to identify the staff who know the safe code, and sell the marked bills at a drop-off point. Marked bills (dye packs) can explode and ruin the loot.\n\nThe data doesn't indicate a specific region of the map.",
-    "pasos": [
-     "Check the heist list on the map",
-     "Look at Security and Loot Value before robbing",
-     "Use Focus (L3 + R3 on PS5) to see who has the safe code",
-     "Sell the marked bills at a drop-off point"
-    ],
-    "src": "e926e3df83"
-   }
-  },
-  {
-   "id": "yt:K5V57yaCXCU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=K5V57yaCXCU",
-   "video_id": "K5V57yaCXCU",
-   "author": "Totoellini",
-   "published_at": "2026-11-25T00:00:20Z",
-   "title_original": "Did You Know? GTA 6 (Hidden Secrets)",
-   "popularity": 12992,
-   "thumbnail": "https://i.ytimg.com/vi/K5V57yaCXCU/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter eggs escondidos del juego",
-   "resumen": "Enumera cuatro easter eggs por nombre: Anti Furry, Silly Physics, Supportive Boyfriend Fat Lucia y Epic Fatty Mobile. No explica cómo encontrarlos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter eggs escondidos do jogo",
-    "resumen": "Enumera quatro easter eggs pelo nome: Anti Furry, Silly Physics, Supportive Boyfriend Fat Lucia e Epic Fatty Mobile. Não explica como encontrá-los.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e3d1c61ac7"
-   },
-   "en": {
-    "titulo": "Hidden game easter eggs",
-    "resumen": "Lists four easter eggs by name: Anti Furry, Silly Physics, Supportive Boyfriend Fat Lucia and Epic Fatty Mobile. It does not explain how to find them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e3d1c61ac7"
-   },
-   "slug": "easter-eggs-escondidos-del-juego-3e2d9"
   }
  ]
 }
