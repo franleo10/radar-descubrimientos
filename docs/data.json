@@ -1,7 +1,102 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-18T18:53:56Z",
+ "updated_at": "2026-12-18T23:42:14Z",
  "entries": [
+  {
+   "id": "yt:z_mEKt-vuRc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=z_mEKt-vuRc",
+   "video_id": "z_mEKt-vuRc",
+   "author": "Bentekkers",
+   "published_at": "2026-12-18T18:33:23Z",
+   "title_original": "I Tested Every Weapon in GTA 6 - These Are the Best",
+   "popularity": 2617,
+   "thumbnail": "https://i.ytimg.com/vi/z_mEKt-vuRc/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Mejores armas y ubicaciones legendarias",
+   "resumen": "Repasa las mejores armas del juego e indica ubicaciones de armas legendarias como la Chromium W-10 y la Mercenary LMG 6.",
+   "zona": "Almacén de Black Eagle (Kalinga y TMR) para algunas armas",
+   "como_conseguirlo": "Ver los capítulos del video: Chromium W-10 (04:35), Mercenary LMG 6 (05:05) y almacén Black Eagle (05:35).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video repasa las mejores armas del juego e indica ubicaciones de armas legendarias como la Chromium W-10 SMG y la Mercenary LMG 6. También menciona un almacén de Black Eagle en Kalinga y TMR, que tiene algunas armas. La descripción no da coordenadas ni pasos detallados.",
+   "pasos": [
+    "Chromium W-10: ver el video desde el minuto 04:35",
+    "Mercenary LMG 6: ver el video desde el minuto 05:05",
+    "Almacén de Black Eagle (Kalinga y TMR): ver el video desde el minuto 05:35"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Melhores armas e localizações lendárias",
+    "resumen": "Analisa as melhores armas do jogo e indica localizações de armas lendárias, como a Chromium W-10 e a Mercenary LMG 6.",
+    "detalle": "O vídeo analisa as melhores armas do jogo e indica localizações de armas lendárias, como a Chromium W-10 SMG e a Mercenary LMG 6. Também menciona um depósito da Black Eagle em Kalinga e TMR, que tem algumas armas. A descrição não traz coordenadas nem passos detalhados.",
+    "pasos": [
+     "Chromium W-10: ver o vídeo a partir do minuto 04:35",
+     "Mercenary LMG 6: ver o vídeo a partir do minuto 05:05",
+     "Depósito da Black Eagle (Kalinga e TMR): ver o vídeo a partir do minuto 05:35"
+    ],
+    "src": "0c52bdd48a"
+   },
+   "en": {
+    "titulo": "Best weapons and legendary weapon locations",
+    "resumen": "Reviews the best weapons in the game and gives locations for legendary weapons such as the Chromium W-10 and the Mercenary LMG 6.",
+    "detalle": "The video reviews the best weapons in the game and gives locations for legendary weapons such as the Chromium W-10 SMG and the Mercenary LMG 6. It also mentions a Black Eagle warehouse in Kalinga and TMR, which has some weapons. The description gives no coordinates or detailed steps.",
+    "pasos": [
+     "Chromium W-10: see the video from the 04:35 mark",
+     "Mercenary LMG 6: see the video from the 05:05 mark",
+     "Black Eagle warehouse (Kalinga and TMR): see the video from the 05:35 mark"
+    ],
+    "src": "0c52bdd48a"
+   },
+   "slug": "mejores-armas-y-ubicaciones-legendarias-7a6f9"
+  },
+  {
+   "id": "yt:Un9S7W15UIs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Un9S7W15UIs",
+   "video_id": "Un9S7W15UIs",
+   "author": "DPJ",
+   "published_at": "2026-12-18T17:46:25Z",
+   "title_original": "GTA 6 - How To STEAL & KEEP Randy's UNOBTAINABLE THRAX / BUGATTI! (Secret Method)",
+   "popularity": 3397,
+   "thumbnail": "https://i.ytimg.com/vi/Un9S7W15UIs/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo quedarse con el Truffade Thrax de Randy",
+   "resumen": "Propone un método para obtener y conservar el Truffade Thrax (Bugatti Divo) de la lista de deseos de Randy en vez de entregarlo.",
+   "zona": "",
+   "como_conseguirlo": "Según el video, acercarse al Bugatti activa la misión; el método para quedárselo se explica en el video y no se detalla en la descripción.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video propone un método para quedarse con el Truffade Thrax (inspirado en el Bugatti Divo), que es el último vehículo de la lista de deseos de Randy. Normalmente, al acercarse al auto comienza la misión de entregárselo a Randy. La descripción no detalla el método para conservarlo.",
+   "pasos": [
+    "Acercarse al Truffade Thrax, lo que según el video activa la misión de Randy",
+    "Seguir el método explicado en el video para quedarse con el auto en vez de entregarlo"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como ficar com o Truffade Thrax do Randy",
+    "resumen": "Propõe um método para obter e manter o Truffade Thrax (Bugatti Divo) da lista de desejos do Randy, em vez de entregá-lo.",
+    "detalle": "O vídeo propõe um método para ficar com o Truffade Thrax (inspirado no Bugatti Divo), que é o último veículo da lista de desejos do Randy. Normalmente, ao se aproximar do carro, começa a missão de entregá-lo ao Randy. A descrição não detalha o método para mantê-lo.",
+    "pasos": [
+     "Aproximar-se do Truffade Thrax, o que, segundo o vídeo, ativa a missão do Randy",
+     "Seguir o método explicado no vídeo para ficar com o carro em vez de entregá-lo"
+    ],
+    "src": "1e8d5bf6fe"
+   },
+   "en": {
+    "titulo": "How to keep Randy's Truffade Thrax",
+    "resumen": "Proposes a method to obtain and keep the Truffade Thrax (Bugatti Divo) from Randy's wish list instead of handing it over.",
+    "detalle": "The video proposes a method to keep the Truffade Thrax (inspired by the Bugatti Divo), which is the last vehicle on Randy's wish list. Normally, approaching the car starts the mission to hand it over to Randy. The description does not detail the method for keeping it.",
+    "pasos": [
+     "Approach the Truffade Thrax, which according to the video triggers Randy's mission",
+     "Follow the method explained in the video to keep the car instead of handing it over"
+    ],
+    "src": "1e8d5bf6fe"
+   },
+   "slug": "como-quedarse-con-el-truffade-thrax-de-randy-bd0d5"
+  },
   {
    "id": "yt:QqiG7fbdl4g",
    "source": "youtube",
@@ -38,6 +133,43 @@
     "src": "0206a95598"
    },
    "slug": "botin-secreto-en-la-casa-de-la-isla-flamingo-76131"
+  },
+  {
+   "id": "yt:m1Q-Fdgne6k",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=m1Q-Fdgne6k",
+   "video_id": "m1Q-Fdgne6k",
+   "author": "GTA VIREON",
+   "published_at": "2026-12-18T12:07:46Z",
+   "title_original": "GTA 6 - How To Get A FREE Dodge Challenger SRT Demon (Secret Location) #shorts #gta6",
+   "popularity": 3433,
+   "thumbnail": "https://i.ytimg.com/vi/m1Q-Fdgne6k/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dodge Challenger SRT Demon gratis (Bravado Gauntlet Hellfire)",
+   "resumen": "Muestra cómo conseguir gratis el Bravado Gauntlet Hellfire, inspirado en el Dodge Challenger SRT Demon, en una ubicación secreta.",
+   "zona": "",
+   "como_conseguirlo": "Ver el video para la ubicación exacta; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, se puede conseguir gratis el Bravado Gauntlet Hellfire, inspirado en el Dodge Challenger SRT Demon, desde una ubicación secreta. La descripción no indica dónde está ni cómo llegar.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Dodge Challenger SRT Demon grátis (Bravado Gauntlet Hellfire)",
+    "resumen": "Mostra como conseguir de graça o Bravado Gauntlet Hellfire, inspirado no Dodge Challenger SRT Demon, em um local secreto.",
+    "detalle": "Segundo o vídeo, é possível conseguir de graça o Bravado Gauntlet Hellfire, inspirado no Dodge Challenger SRT Demon, a partir de um local secreto. A descrição não informa onde fica nem como chegar.",
+    "pasos": [],
+    "src": "d636f1a307"
+   },
+   "en": {
+    "titulo": "Free Dodge Challenger SRT Demon (Bravado Gauntlet Hellfire)",
+    "resumen": "Shows how to get the Bravado Gauntlet Hellfire, inspired by the Dodge Challenger SRT Demon, for free at a secret location.",
+    "detalle": "According to the video, you can get the Bravado Gauntlet Hellfire, inspired by the Dodge Challenger SRT Demon, for free from a secret location. The description does not say where it is or how to get there.",
+    "pasos": [],
+    "src": "d636f1a307"
+   },
+   "slug": "dodge-challenger-srt-demon-gratis-bravado-gauntlet-hellfire-cad01"
   },
   {
    "id": "yt:3vON1cwlW9c",
@@ -134,6 +266,53 @@
     "src": "1892642e9a"
    },
    "slug": "escena-secreta-al-matar-a-gil-reynolds-85c8e"
+  },
+  {
+   "id": "yt:pTMiSEZ76Ow",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=pTMiSEZ76Ow",
+   "video_id": "pTMiSEZ76Ow",
+   "author": "Spartan3319",
+   "published_at": "2026-12-18T06:22:44Z",
+   "title_original": "How to get Jasons Car, a FREE Garage, and more in GTA 6!",
+   "popularity": 10740,
+   "thumbnail": "https://i.ytimg.com/vi/pTMiSEZ76Ow/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto de Jason, garaje gratis y pistola de Brian",
+   "resumen": "Muestra cómo obtener el auto de Jason del capítulo 1, un garaje gratis y la pistola de Brian.",
+   "zona": "",
+   "como_conseguirlo": "Ver el video para los pasos; la descripción no los detalla.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=QKXd4HDxhmg",
+     "video_id": "QKXd4HDxhmg",
+     "author": "TheGamingRevolution",
+     "popularity": 3575,
+     "published_at": "2026-12-13T00:00:34Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El video muestra cómo conseguir el auto de Jason del capítulo 1, un garaje gratis y la pistola de Brian. La descripción no da más detalles sobre los pasos ni la ubicación exacta.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carro de Jason, garagem grátis e pistola do Brian",
+    "resumen": "Mostra como pegar o carro do Jason do capítulo 1, uma garagem grátis e a pistola do Brian.",
+    "detalle": "O vídeo mostra como conseguir o carro do Jason do capítulo 1, uma garagem grátis e a pistola do Brian. A descrição não dá mais detalhes sobre os passos nem a localização exata.",
+    "pasos": [],
+    "src": "799df49169"
+   },
+   "en": {
+    "titulo": "Jason's car, free garage and Brian's pistol",
+    "resumen": "Shows how to get Jason's car from chapter 1, a free garage and Brian's pistol.",
+    "detalle": "The video shows how to get Jason's car from chapter 1, a free garage and Brian's pistol. The description gives no further details on the steps or the exact location.",
+    "pasos": [],
+    "src": "799df49169"
+   },
+   "slug": "auto-de-jason-garaje-gratis-y-pistola-de-brian-6b247"
   },
   {
    "id": "yt:is4dyXBGklM",
@@ -6329,56 +6508,6 @@
     "src": "04ad43d28b"
    },
    "slug": "consejos-y-secretos-acumulados-831b2"
-  },
-  {
-   "id": "yt:QKXd4HDxhmg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=QKXd4HDxhmg",
-   "video_id": "QKXd4HDxhmg",
-   "author": "TheGamingRevolution",
-   "published_at": "2026-12-13T00:00:34Z",
-   "title_original": "GTA 6 FREE Garage & Jason's '70 Ganado Original Car Back & Free 1922 Pistol #GTA6 #grandtheftauto6",
-   "popularity": 3575,
-   "thumbnail": "https://i.ytimg.com/vi/QKXd4HDxhmg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Recuperar el Ganado '70 de Jason y garaje gratis",
-   "resumen": "Después de la historia principal, se puede recuperar el Vapid Ganado '70 de Jason, obtener un garaje gratis y la pistola 1922 de Brian.",
-   "zona": "Hamlet, detrás de Big Shots Ammu-Nation",
-   "como_conseguirlo": "Terminar la historia principal y entrar al free roam posterior al capítulo 5; ir detrás de Big Shots Ammu-Nation en Hamlet y abrir el antiguo depósito de Brian (McClane Garage); ahí se obtiene el garaje y se toma la pistola del escritorio de la oficina trasera.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Después de la historia principal se puede recuperar el Vapid Ganado '70 de Jason, que se pierde al final del capítulo 1. También se obtiene un garaje gratis y la pistola 1922 de Brian.\n\nEl depósito antiguo de Brian (McClane Garage) está en Hamlet, detrás de Big Shots Ammu-Nation. Al abrirlo se consigue el garaje y se toma la pistola del escritorio de la oficina trasera.",
-   "pasos": [
-    "Terminar la historia principal y entrar al free roam posterior al capítulo 5.",
-    "Ir detrás de Big Shots Ammu-Nation en Hamlet y abrir el antiguo depósito de Brian (McClane Garage).",
-    "Tomar la pistola 1922 del escritorio de la oficina trasera."
-   ],
-   "region": "Hamlet",
-   "macro": "Hamlet",
-   "pt": {
-    "titulo": "Recuperar o Ganado '70 de Jason e garagem grátis",
-    "resumen": "Depois da história principal, dá para recuperar o Vapid Ganado '70 de Jason, conseguir uma garagem grátis e a pistola 1922 de Brian.",
-    "detalle": "Depois da história principal dá para recuperar o Vapid Ganado '70 de Jason, que se perde no final do capítulo 1. Também é possível conseguir uma garagem grátis e a pistola 1922 de Brian.\n\nO depósito antigo de Brian (McClane Garage) fica em Hamlet, atrás da Big Shots Ammu-Nation. Ao abri-lo, você consegue a garagem e pega a pistola da mesa do escritório dos fundos.",
-    "pasos": [
-     "Terminar a história principal e entrar no free roam após o capítulo 5.",
-     "Ir atrás da Big Shots Ammu-Nation em Hamlet e abrir o antigo depósito de Brian (McClane Garage).",
-     "Pegar a pistola 1922 da mesa do escritório dos fundos."
-    ],
-    "src": "365dbdb1d0"
-   },
-   "en": {
-    "titulo": "Recover Jason's Vapid Ganado '70 and Free Garage",
-    "resumen": "After the main story, you can recover Jason's Vapid Ganado '70, get a free garage, and Brian's 1922 pistol.",
-    "detalle": "After the main story, you can recover Jason's Vapid Ganado '70, which is lost at the end of Chapter 1. You also get a free garage and Brian's 1922 pistol.\n\nBrian's old depot (McClane Garage) is in Hamlet, behind Big Shots Ammu-Nation. Opening it gets you the garage, and you take the pistol from the desk in the back office.",
-    "pasos": [
-     "Finish the main story and enter free roam after Chapter 5.",
-     "Go behind Big Shots Ammu-Nation in Hamlet and open Brian's old depot (McClane Garage).",
-     "Take the 1922 pistol from the desk in the back office."
-    ],
-    "src": "365dbdb1d0"
-   },
-   "slug": "recuperar-el-ganado-70-de-jason-y-garaje-gratis-2a122"
   },
   {
    "id": "yt:tthst5IAobk",
@@ -15623,6 +15752,14 @@
      "author": "Flasky_GTA_6",
      "popularity": 2494,
      "published_at": "2026-11-29T17:10:56Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=0vr3Cl2dbag",
+     "video_id": "0vr3Cl2dbag",
+     "author": "THE Patman Studios",
+     "popularity": 2231,
+     "published_at": "2026-12-18T17:55:18Z"
     }
    ],
    "enriched": true,
@@ -26745,141 +26882,6 @@
     "src": "485a227d8d"
    },
    "slug": "los-16-finales-de-la-campana-f68e4"
-  },
-  {
-   "id": "yt:Qpb3yf2kEsU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Qpb3yf2kEsU",
-   "video_id": "Qpb3yf2kEsU",
-   "author": "Arekkz Gaming",
-   "published_at": "2026-11-25T22:00:08Z",
-   "title_original": "GTA 6 - 50+ Hidden Mechanics You Didn't Know Existed!",
-   "popularity": 45985,
-   "thumbnail": "https://i.ytimg.com/vi/Qpb3yf2kEsU/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Más de 50 mecánicas ocultas de GTA 6",
-   "resumen": "Recopilación de más de 50 mecánicas y controles poco conocidos, como robar dos autos a la vez, mejoras funcionales de vehículos, ataques con la bici y garajes que sirven de refugio.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Recopilación de más de 50 mecánicas y controles poco conocidos del juego. Según la descripción, incluye robar dos autos a la vez, mejoras funcionales de vehículos, robos a cajeros automáticos, animaciones dinámicas de comida y el uso de garajes como mini refugios.\n\nEl video también repasa interacciones con la pareja (Jason y Lucia), combate cuerpo a cuerpo oculto, opciones de cámara y de conducción como el piloto automático, y detalles como los controles de luces, las señales de giro y los ataques con bici o con la puerta del auto.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Mais de 50 mecânicas ocultas de GTA 6",
-    "resumen": "Compilação de mais de 50 mecânicas e controles pouco conhecidos, como roubar dois carros ao mesmo tempo, melhorias funcionais de veículos, ataques com bicicleta e garagens que servem de esconderijo.",
-    "detalle": "Compilação de mais de 50 mecânicas e controles pouco conhecidos do jogo. Segundo a descrição, inclui roubar dois carros ao mesmo tempo, melhorias funcionais de veículos, assaltos a caixas eletrônicos, animações dinâmicas de comida e o uso de garagens como mini esconderijos.\n\nO vídeo também revisa interações com o casal (Jason e Lucia), combate corpo a corpo oculto, opções de câmera e de direção como o piloto automático, e detalhes como os controles de luzes, as setas de direção e os ataques com bicicleta ou com a porta do carro.",
-    "pasos": [],
-    "src": "8b1ed315c8"
-   },
-   "en": {
-    "titulo": "Over 50 Hidden GTA 6 Mechanics",
-    "resumen": "A compilation of more than 50 little-known mechanics and controls, such as stealing two cars at once, functional vehicle upgrades, bike attacks, and garages that serve as safe houses.",
-    "detalle": "A compilation of more than 50 little-known mechanics and controls in the game. According to the description, it includes stealing two cars at once, functional vehicle upgrades, ATM robberies, dynamic food animations, and using garages as mini safe houses.\n\nThe video also covers interactions with the partner (Jason and Lucia), hidden melee combat, camera and driving options such as autopilot, and details like light controls, turn signals, and bike or car door attacks.",
-    "pasos": [],
-    "src": "8b1ed315c8"
-   },
-   "slug": "mas-de-50-mecanicas-ocultas-de-gta-6-d9cff"
-  },
-  {
-   "id": "yt:gX-bL0NMads",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=gX-bL0NMads",
-   "video_id": "gX-bL0NMads",
-   "author": "View",
-   "published_at": "2026-11-25T21:11:38Z",
-   "title_original": "GTA 6 - Teenage Mutant Ninja Turtles Easter Egg 🐢🐀 (Collectible Card & Waink It)",
-   "popularity": 6438,
-   "thumbnail": "https://i.ytimg.com/vi/gX-bL0NMads/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de las Tortugas Ninja con carta coleccionable",
-   "resumen": "Un short muestra un easter egg de las Tortugas Ninja que incluye una carta coleccionable y una referencia llamada Waink It. La descripción es muy breve y no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=9BYalGApxjo",
-     "video_id": "9BYalGApxjo",
-     "author": "Dynasty",
-     "popularity": 6430,
-     "published_at": "2026-11-25T04:23:26Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ARNPAy9hdFU",
-     "video_id": "ARNPAy9hdFU",
-     "author": "NiktonikH20",
-     "popularity": 5150,
-     "published_at": "2026-11-25T18:30:39Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Un short muestra un easter egg de las Tortugas Ninja en GTA 6 que incluye una carta coleccionable y una referencia llamada Waink It. La descripción del video es muy breve y no detalla dónde está ni cómo llegar.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg das Tartarugas Ninja com carta colecionável",
-    "resumen": "Um short mostra um easter egg das Tartarugas Ninja que inclui uma carta colecionável e uma referência chamada Waink It. A descrição é muito breve e não detalha os passos.",
-    "detalle": "Um short mostra um easter egg das Tartarugas Ninja em GTA 6 que inclui uma carta colecionável e uma referência chamada Waink It. A descrição do vídeo é muito breve e não detalha onde fica nem como chegar.",
-    "pasos": [],
-    "src": "625873c156"
-   },
-   "en": {
-    "titulo": "Teenage Mutant Ninja Turtles Easter Egg with Collectible Card",
-    "resumen": "A Short shows a Teenage Mutant Ninja Turtles easter egg that includes a collectible card and a reference called Waink It. The description is very brief and does not detail the steps.",
-    "detalle": "A Short shows a Teenage Mutant Ninja Turtles easter egg in GTA 6 that includes a collectible card and a reference called Waink It. The video description is very brief and does not detail where it is or how to get there.",
-    "pasos": [],
-    "src": "625873c156"
-   },
-   "slug": "easter-egg-de-las-tortugas-ninja-con-carta-coleccionable-4b278"
-  },
-  {
-   "id": "yt:hzUGxBk0OZc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=hzUGxBk0OZc",
-   "video_id": "hzUGxBk0OZc",
-   "author": "ZacCoxTV",
-   "published_at": "2026-11-25T21:02:47Z",
-   "title_original": "There's a SEA MONSTER in GTA 6! (EASTER EGG)",
-   "popularity": 6975,
-   "thumbnail": "https://i.ytimg.com/vi/hzUGxBk0OZc/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Monstruo marino y esqueleto del Leviatán bajo el mar",
-   "resumen": "En el océano frente a la costa de Leonida hay restos de un esqueleto gigante de criatura marina y seis crías de monstruo marino. El video muestra su ubicación bajo el agua.",
-   "zona": "Costa de Leonida (océano)",
-   "como_conseguirlo": "Bucear en el océano frente a la costa de Leonida hasta el fondo marino donde están los huesos y las crías.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el océano frente a la costa de Leonida hay restos de un esqueleto gigante de criatura marina, con un cráneo más grande que Lucia y costillas que se extienden por el fondo marino. Cerca hay seis crías de monstruo marino.\n\nEl video muestra la ubicación bajo el agua y compara el tamaño de los huesos con el personaje. Según la descripción, el autor se pregunta si las crías son de la misma especie que la criatura de los huesos.",
-   "pasos": [
-    "Bucear en el océano frente a la costa de Leonida hasta el fondo marino donde están los huesos y las seis crías"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Monstro marinho e esqueleto do Leviatã sob o mar",
-    "resumen": "No oceano em frente à costa de Leonida há restos de um esqueleto gigante de criatura marinha e seis filhotes de monstro marinho. O vídeo mostra sua localização debaixo d'água.",
-    "detalle": "No oceano em frente à costa de Leonida há restos de um esqueleto gigante de criatura marinha, com um crânio maior que Lucia e costelas que se estendem pelo fundo do mar. Por perto há seis filhotes de monstro marinho.\n\nO vídeo mostra a localização debaixo d'água e compara o tamanho dos ossos com o personagem. Segundo a descrição, o autor se pergunta se os filhotes são da mesma espécie da criatura dos ossos.",
-    "pasos": [
-     "Mergulhar no oceano em frente à costa de Leonida até o fundo do mar, onde estão os ossos e os seis filhotes"
-    ],
-    "src": "4850a8373a"
-   },
-   "en": {
-    "titulo": "Sea Monster and Leviathan Skeleton Under the Ocean",
-    "resumen": "In the ocean off the coast of Leonida there are remains of a giant sea creature skeleton and six baby sea monsters. The video shows their location underwater.",
-    "detalle": "In the ocean off the coast of Leonida there are remains of a giant sea creature skeleton, with a skull bigger than Lucia and ribs stretching across the seabed. Nearby there are six baby sea monsters.\n\nThe video shows the underwater location and compares the size of the bones to the character. According to the description, the creator wonders whether the babies are the same species as the creature the bones belong to.",
-    "pasos": [
-     "Dive in the ocean off the coast of Leonida down to the seabed where the bones and the six babies are"
-    ],
-    "src": "4850a8373a"
-   },
-   "slug": "monstruo-marino-y-esqueleto-del-leviatan-bajo-el-mar-b4bb2"
   }
  ]
 }
