@@ -1,7 +1,50 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-18T05:19:30Z",
+ "updated_at": "2026-12-18T12:42:13Z",
  "entries": [
+  {
+   "id": "yt:8VcNyIeSA6Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=8VcNyIeSA6Y",
+   "video_id": "8VcNyIeSA6Y",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-18T08:06:53Z",
+   "title_original": "Secret Cutscene You Can Only See If You Kill Gil Reynolds In GTA 6!",
+   "popularity": 3511,
+   "thumbnail": "https://i.ytimg.com/vi/8VcNyIeSA6Y/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Escena secreta al matar a Gil Reynolds",
+   "resumen": "Según el video, matar a Gil Reynolds desbloquea una escena secreta vinculada al easter egg de los Cuatro Jinetes. La descripción no muestra el contenido de la escena en detalle.",
+   "zona": "",
+   "como_conseguirlo": "Matar a Gil Reynolds durante la misión correspondiente, según indica el video.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, matar a Gil Reynolds desbloquea una escena secreta vinculada al easter egg de los Cuatro Jinetes.\n\nLa descripción no muestra el contenido de la escena en detalle.",
+   "pasos": [
+    "Matar a Gil Reynolds durante la misión correspondiente, según indica el video."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cena secreta ao matar Gil Reynolds",
+    "resumen": "Segundo o vídeo, matar Gil Reynolds desbloqueia uma cena secreta ligada ao easter egg dos Quatro Cavaleiros. A descrição não mostra o conteúdo da cena em detalhes.",
+    "detalle": "Segundo o vídeo, matar Gil Reynolds desbloqueia uma cena secreta ligada ao easter egg dos Quatro Cavaleiros.\n\nA descrição não mostra o conteúdo da cena em detalhes.",
+    "pasos": [
+     "Matar Gil Reynolds durante a missão correspondente, conforme indica o vídeo."
+    ],
+    "src": "1892642e9a"
+   },
+   "en": {
+    "titulo": "Secret Scene When Killing Gil Reynolds",
+    "resumen": "According to the video, killing Gil Reynolds unlocks a secret scene linked to the Four Horsemen easter egg. The description does not show the content of the scene in detail.",
+    "detalle": "According to the video, killing Gil Reynolds unlocks a secret scene linked to the Four Horsemen easter egg.\n\nThe description does not show the content of the scene in detail.",
+    "pasos": [
+     "Kill Gil Reynolds during the corresponding mission, as the video indicates."
+    ],
+    "src": "1892642e9a"
+   },
+   "slug": "escena-secreta-al-matar-a-gil-reynolds-85c8e"
+  },
   {
    "id": "yt:waNYJ9GUFAk",
    "source": "youtube",
@@ -38,6 +81,147 @@
     "src": "39bb5d5f62"
    },
    "slug": "como-conseguir-el-pegassi-vitello-con-manejo-9-3-2c4b9"
+  },
+  {
+   "id": "yt:J5UjxDLmzn0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=J5UjxDLmzn0",
+   "video_id": "J5UjxDLmzn0",
+   "author": "Wreckage MG",
+   "published_at": "2026-12-17T23:00:16Z",
+   "title_original": "How to Get the NEW Secret Bulletproof Car in GTA 6!",
+   "popularity": 5166,
+   "thumbnail": "https://i.ytimg.com/vi/J5UjxDLmzn0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el auto blindado secreto",
+   "resumen": "Según el video, el 65 Chino es un auto a prueba de balas que se puede encontrar en el juego. La descripción no detalla la ubicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o carro blindado secreto",
+    "resumen": "Segundo o vídeo, o 65 Chino é um carro à prova de balas que pode ser encontrado no jogo. A descrição não detalha a localização.",
+    "detalle": "",
+    "pasos": [],
+    "src": "2650ff215a"
+   },
+   "en": {
+    "titulo": "How to Get the Secret Armored Car",
+    "resumen": "According to the video, the 65 Chino is a bulletproof car that can be found in the game. The description does not detail its location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "2650ff215a"
+   },
+   "slug": "como-conseguir-el-auto-blindado-secreto-868ef"
+  },
+  {
+   "id": "yt:l0zkBcdqOPQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=l0zkBcdqOPQ",
+   "video_id": "l0zkBcdqOPQ",
+   "author": "VEGETTA777",
+   "published_at": "2026-12-17T21:00:22Z",
+   "title_original": "GTA 6 - ¡TUNEO UNO DE LOS COCHES MÁS EXCLUSIVOS!",
+   "popularity": 84197,
+   "thumbnail": "https://i.ytimg.com/vi/l0zkBcdqOPQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Vapid '32 Hustler en las misiones de Halifax",
+   "resumen": "Un auto exclusivo que se obtiene durante las misiones de Halifax. El video advierte que ciertas decisiones pueden hacer perder el vehículo para siempre.",
+   "zona": "Halifax",
+   "como_conseguirlo": "Completar las misiones de Halifax y conseguir el Vapid '32 Hustler. Cuidado con las decisiones, porque algunas pueden hacer perder el vehículo de forma permanente.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El Vapid '32 Hustler es un auto exclusivo que se consigue durante las misiones de Halifax.\n\nOjo con las decisiones que tomes en esas misiones: algunas pueden hacer que pierdas el vehículo para siempre.",
+   "pasos": [
+    "Completar las misiones de Halifax.",
+    "Conseguir el Vapid '32 Hustler al avanzar en la historia.",
+    "Evitar las decisiones que pueden hacer perder el vehículo de forma permanente."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Vapid '32 Hustler nas missões de Halifax",
+    "resumen": "Um carro exclusivo que se consegue durante as missões de Halifax. O vídeo alerta que certas decisões podem fazer você perder o veículo para sempre.",
+    "detalle": "O Vapid '32 Hustler é um carro exclusivo que se consegue durante as missões de Halifax.\n\nCuidado com as decisões que você tomar nessas missões: algumas podem fazer você perder o veículo para sempre.",
+    "pasos": [
+     "Completar as missões de Halifax.",
+     "Conseguir o Vapid '32 Hustler ao avançar na história.",
+     "Evitar as decisões que podem fazer você perder o veículo de forma permanente."
+    ],
+    "src": "8cdebbf023"
+   },
+   "en": {
+    "titulo": "Vapid '32 Hustler in the Halifax Missions",
+    "resumen": "An exclusive car obtained during the Halifax missions. The video warns that certain choices can cause you to lose the vehicle forever.",
+    "detalle": "The Vapid '32 Hustler is an exclusive car that you can get during the Halifax missions.\n\nBe careful with the choices you make during those missions: some of them can cause you to lose the vehicle forever.",
+    "pasos": [
+     "Complete the Halifax missions.",
+     "Get the Vapid '32 Hustler as you progress through the story.",
+     "Avoid the choices that can permanently cause you to lose the vehicle."
+    ],
+    "src": "8cdebbf023"
+   },
+   "slug": "vapid-32-hustler-en-las-misiones-de-halifax-c2709"
+  },
+  {
+   "id": "yt:81Q0Q_HCd0Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=81Q0Q_HCd0Y",
+   "video_id": "81Q0Q_HCd0Y",
+   "author": "Anubis_RD",
+   "published_at": "2026-12-17T19:30:32Z",
+   "title_original": "GTA 6 – UNLOCK HIDDEN TANK CUSTOMIZATION (SECRET GLITCH) #gta6 #viralshrotvideo #shortsvideo",
+   "popularity": 3514,
+   "thumbnail": "https://i.ytimg.com/vi/81Q0Q_HCd0Y/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Personalización del tanque Hauners Ridgway",
+   "resumen": "Según el video, un glitch con Jason y Lucia en un Pay 'n' Spray permite personalizar el tanque Hauners Ridgway, que normalmente no se puede modificar. Requiere haber desbloqueado el búnker antes.",
+   "zona": "Búnker y taller Pay 'n' Spray",
+   "como_conseguirlo": "Conseguir el tanque en el búnker, llevarlo a un Pay 'n' Spray cercano, cambiar entre Jason y Lucia para activar el glitch de personalización, desbloquear las opciones de repintado y sacar el tanque manteniendo a Lucia dentro de su auto para que el portón quede abierto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, el tanque Hauners Ridgway normalmente no se puede personalizar, pero con un glitch que usa a Jason y Lucia en un Pay 'n' Spray se accede a sus opciones de personalización.\n\nHay que tener desbloqueado el búnker antes de conseguir el tanque.",
+   "pasos": [
+    "Conseguir el tanque Hauners Ridgway en el búnker (hay que tener el búnker desbloqueado).",
+    "Llevar el tanque a un Pay 'n' Spray cercano.",
+    "Cambiar entre Jason y Lucia para activar el glitch de personalización.",
+    "Desbloquear las opciones de repintado del tanque.",
+    "Sacar el tanque manteniendo a Lucia dentro de su auto para que el portón quede abierto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Personalização do tanque Hauners Ridgway",
+    "resumen": "Segundo o vídeo, um glitch com Jason e Lucia em um Pay 'n' Spray permite personalizar o tanque Hauners Ridgway, que normalmente não pode ser modificado. É preciso ter desbloqueado o bunker antes.",
+    "detalle": "Segundo o vídeo, o tanque Hauners Ridgway normalmente não pode ser personalizado, mas com um glitch que usa Jason e Lucia em um Pay 'n' Spray é possível acessar suas opções de personalização.\n\nÉ preciso ter o bunker desbloqueado antes de conseguir o tanque.",
+    "pasos": [
+     "Conseguir o tanque Hauners Ridgway no bunker (é preciso ter o bunker desbloqueado).",
+     "Levar o tanque a um Pay 'n' Spray próximo.",
+     "Trocar entre Jason e Lucia para ativar o glitch de personalização.",
+     "Desbloquear as opções de repintura do tanque.",
+     "Tirar o tanque mantendo Lucia dentro do seu carro para que o portão fique aberto."
+    ],
+    "src": "53a765070c"
+   },
+   "en": {
+    "titulo": "Customizing the Hauners Ridgway Tank",
+    "resumen": "According to the video, a glitch involving Jason and Lucia at a Pay 'n' Spray lets you customize the Hauners Ridgway tank, which normally cannot be modified. You must have unlocked the bunker first.",
+    "detalle": "According to the video, the Hauners Ridgway tank normally cannot be customized, but with a glitch that uses Jason and Lucia at a Pay 'n' Spray, you can access its customization options.\n\nYou must have the bunker unlocked before getting the tank.",
+    "pasos": [
+     "Get the Hauners Ridgway tank at the bunker (you must have the bunker unlocked).",
+     "Take the tank to a nearby Pay 'n' Spray.",
+     "Switch between Jason and Lucia to activate the customization glitch.",
+     "Unlock the tank's repaint options.",
+     "Take the tank out while keeping Lucia inside her car so the gate stays open."
+    ],
+    "src": "53a765070c"
+   },
+   "slug": "personalizacion-del-tanque-hauners-ridgway-ec6f5"
   },
   {
    "id": "yt:pZqR9sLZhb4",
@@ -112,6 +296,101 @@
     "src": "bff309307f"
    },
    "slug": "20-vehiculos-secretos-para-robar-928e0"
+  },
+  {
+   "id": "yt:r5RcJH5sryY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r5RcJH5sryY",
+   "video_id": "r5RcJH5sryY",
+   "author": "THE Patman Studios",
+   "published_at": "2026-12-17T18:46:30Z",
+   "title_original": "Secret Arcade Tattoo in GTA 6 (Electric Fang Butterfly Lady)",
+   "popularity": 12436,
+   "thumbnail": "https://i.ytimg.com/vi/r5RcJH5sryY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Tatuaje secreto de la Butterfly Lady en Electric Fang",
+   "resumen": "Un tatuaje oculto que se desbloquea jugando la máquina arcade de noche en Electric Fang Tattoo. Según el video, es exclusivo de la Ultimate Edition.",
+   "zona": "Electric Fang Tattoo",
+   "como_conseguirlo": "Jugar la máquina arcade de noche para desbloquear el tatuaje de espalda de 6.620 dólares (Butterfly Lady). Después, pasar por Stock 305 para reclamar la remera gratis Faile Storm Gray.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el Electric Fang Tattoo hay un tatuaje oculto, el Butterfly Lady, que se desbloquea jugando la máquina arcade de noche.\n\nSegún el video, es exclusivo de la Ultimate Edition.",
+   "pasos": [
+    "Jugar la máquina arcade del Electric Fang Tattoo de noche.",
+    "Desbloquear el tatuaje de espalda de 6.620 dólares (Butterfly Lady).",
+    "Pasar por Stock 305 para reclamar la remera gratis Faile Storm Gray."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Tatuagem secreta da Butterfly Lady no Electric Fang",
+    "resumen": "Uma tatuagem escondida que se desbloqueia jogando a máquina arcade à noite no Electric Fang Tattoo. Segundo o vídeo, é exclusiva da Ultimate Edition.",
+    "detalle": "No Electric Fang Tattoo há uma tatuagem escondida, a Butterfly Lady, que se desbloqueia jogando a máquina arcade à noite.\n\nSegundo o vídeo, ela é exclusiva da Ultimate Edition.",
+    "pasos": [
+     "Jogar a máquina arcade do Electric Fang Tattoo à noite.",
+     "Desbloquear a tatuagem de costas de 6.620 dólares (Butterfly Lady).",
+     "Passar pela Stock 305 para pegar a camiseta grátis Faile Storm Gray."
+    ],
+    "src": "22d1b8e265"
+   },
+   "en": {
+    "titulo": "Butterfly Lady Secret Tattoo at Electric Fang",
+    "resumen": "A hidden tattoo unlocked by playing the arcade machine at night at Electric Fang Tattoo. According to the video, it is exclusive to the Ultimate Edition.",
+    "detalle": "At Electric Fang Tattoo there is a hidden tattoo, the Butterfly Lady, which is unlocked by playing the arcade machine at night.\n\nAccording to the video, it is exclusive to the Ultimate Edition.",
+    "pasos": [
+     "Play the arcade machine at Electric Fang Tattoo at night.",
+     "Unlock the $6,620 back tattoo (Butterfly Lady).",
+     "Stop by Stock 305 to claim the free Faile Storm Gray t-shirt."
+    ],
+    "src": "22d1b8e265"
+   },
+   "slug": "tatuaje-secreto-de-la-butterfly-lady-en-electric-fang-10bcc"
+  },
+  {
+   "id": "yt:9OSLQSaNWdE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9OSLQSaNWdE",
+   "video_id": "9OSLQSaNWdE",
+   "author": "WantedGator",
+   "published_at": "2026-12-17T18:44:25Z",
+   "title_original": "GTA 6's Secret Cult Tried To Summon The Gliding Man",
+   "popularity": 43183,
+   "thumbnail": "https://i.ytimg.com/vi/9OSLQSaNWdE/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Imagen oculta en las TV del lago Tallaloko",
+   "resumen": "Al disparar a los televisores de las cabañas del lago Tallaloko aparece una imagen detrás del vidrio con la torre de fuego de Moreau, vinculada al Hombre Planeador. La casa vecina sería el sitio de rituales de la secta.",
+   "zona": "Lago Tallaloko, cabañas; torre Moreau",
+   "como_conseguirlo": "Disparar a la TV de una de las cabañas del lago Tallaloko para ver la imagen oculta. La sala del ritual se abre después del capítulo 2.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En las cabañas del lago Tallaloko, si le disparás a los televisores aparece una imagen detrás del vidrio con la torre de fuego de Moreau, vinculada al Hombre Planeador.\n\nSegún el video, la casa vecina sería el sitio donde la secta hace sus rituales. La sala del ritual se abre después del capítulo 2.",
+   "pasos": [
+    "Disparar a la TV de una de las cabañas del lago Tallaloko para ver la imagen oculta.",
+    "Llegar a la casa vecina de las cabañas, que según el video es el sitio de los rituales (la sala se abre después del capítulo 2)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Imagem escondida nas TVs do lago Tallaloko",
+    "resumen": "Ao atirar nas televisões das cabanas do lago Tallaloko, aparece uma imagem atrás do vidro com a torre de fogo de Moreau, ligada ao Homem Planador. A casa vizinha seria o local dos rituais da seita.",
+    "detalle": "Nas cabanas do lago Tallaloko, se você atirar nas televisões, aparece uma imagem atrás do vidro com a torre de fogo de Moreau, ligada ao Homem Planador.\n\nSegundo o vídeo, a casa vizinha seria o lugar onde a seita faz seus rituais. A sala do ritual se abre depois do capítulo 2.",
+    "pasos": [
+     "Atirar na TV de uma das cabanas do lago Tallaloko para ver a imagem escondida.",
+     "Chegar à casa vizinha das cabanas, que segundo o vídeo é o local dos rituais (a sala se abre depois do capítulo 2)."
+    ],
+    "src": "cf00ecf117"
+   },
+   "en": {
+    "titulo": "Hidden Image on the TVs at Lake Tallaloko",
+    "resumen": "Shooting the TVs in the cabins at Lake Tallaloko reveals an image behind the glass featuring the Moreau fire tower, linked to the Glider Man. The neighboring house is reportedly where the cult performs its rituals.",
+    "detalle": "In the cabins at Lake Tallaloko, if you shoot the TVs, an image appears behind the glass featuring the Moreau fire tower, linked to the Glider Man.\n\nAccording to the video, the neighboring house is where the cult holds its rituals. The ritual room opens after Chapter 2.",
+    "pasos": [
+     "Shoot the TV in one of the cabins at Lake Tallaloko to see the hidden image.",
+     "Go to the neighboring house of the cabins, which according to the video is the ritual site (the room opens after Chapter 2)."
+    ],
+    "src": "cf00ecf117"
+   },
+   "slug": "imagen-oculta-en-las-tv-del-lago-tallaloko-af4e1"
   },
   {
    "id": "yt:RBTvwxA1WtI",
@@ -215,6 +494,43 @@
    "slug": "auto-deportivo-oculto-tras-un-edificio-4589f"
   },
   {
+   "id": "yt:UflJqucN07g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=UflJqucN07g",
+   "video_id": "UflJqucN07g",
+   "author": "Anubis_RD",
+   "published_at": "2026-12-17T16:30:15Z",
+   "title_original": "GTA 6 – 8 RARE BIKES YOU NEED TO OWN (Secret Locations) #gta6 #viralshrotvideo #shortsvideo",
+   "popularity": 8646,
+   "thumbnail": "https://i.ytimg.com/vi/UflJqucN07g/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "8 motos raras y sus ubicaciones",
+   "resumen": "Guía de ocho motos poco comunes, algunas en garajes privados y otras en contenedores, incluidas variantes Carbon RS y la Nagasaki SFB 1000. Algunas se consiguen sin completar largas cadenas de misiones.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Ver el video para las ubicaciones exactas: Maibatsu AudaCity Sanchez, Western Oxygen Zombie Bobber, Principe Thicc Esskey, Principe Emilio's Lectro, Nagasaki Smokescreen Carbon RS, Nagasaki Hung Carbon RS, Principe Burnished Alvino y Nagasaki SFB 1000.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video es una guía de ocho motos poco comunes, algunas guardadas en garajes privados y otras en contenedores de envío, incluidas variantes Carbon RS y la Nagasaki SFB 1000.\n\nSegún la descripción, algunas se pueden conseguir sin completar cadenas de misiones largas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "8 motos raras e suas localizações",
+    "resumen": "Guia de oito motos incomuns, algumas em garagens privadas e outras em contêineres, incluindo variantes Carbon RS e a Nagasaki SFB 1000. Algumas podem ser conseguidas sem completar longas cadeias de missões.",
+    "detalle": "O vídeo é um guia de oito motos incomuns, algumas guardadas em garagens privadas e outras em contêineres de transporte, incluindo variantes Carbon RS e a Nagasaki SFB 1000.\n\nSegundo a descrição, algumas podem ser conseguidas sem completar longas cadeias de missões.",
+    "pasos": [],
+    "src": "99bb4e27d9"
+   },
+   "en": {
+    "titulo": "8 Rare Motorcycles and Their Locations",
+    "resumen": "A guide to eight uncommon motorcycles, some stored in private garages and others in shipping containers, including Carbon RS variants and the Nagasaki SFB 1000. Some can be obtained without completing long mission chains.",
+    "detalle": "The video is a guide to eight uncommon motorcycles, some stored in private garages and others in shipping containers, including Carbon RS variants and the Nagasaki SFB 1000.\n\nAccording to the description, some of them can be obtained without completing long mission chains.",
+    "pasos": [],
+    "src": "99bb4e27d9"
+   },
+   "slug": "8-motos-raras-y-sus-ubicaciones-a7bcb"
+  },
+  {
    "id": "yt:xgYFaKlOOCQ",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=xgYFaKlOOCQ",
@@ -251,6 +567,43 @@
     "src": "4769861625"
    },
    "slug": "botin-secreto-en-los-pilares-de-grassrivers-afb82"
+  },
+  {
+   "id": "yt:xwlB3j9owcA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xwlB3j9owcA",
+   "video_id": "xwlB3j9owcA",
+   "author": "KolBe",
+   "published_at": "2026-12-17T14:45:37Z",
+   "title_original": "КАК ПОЛУЧИТЬ СЕКРЕТНУЮ БРОНИРОВАННУЮ МАШИНУ В GTA 6 | ЛУЧШАЯ ТАЧКА ДЛЯ ОГРАБЛЕНИЙ | 100% БРОНЯ",
+   "popularity": 4202,
+   "thumbnail": "https://i.ytimg.com/vi/xwlB3j9owcA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir un auto blindado secreto",
+   "resumen": "Un vehículo blindado que, según el video, sirve para cualquier capítulo y es buen auto para robos. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir um carro blindado secreto",
+    "resumen": "Um veículo blindado que, segundo o vídeo, serve para qualquer capítulo e é um bom carro para assaltos. A descrição não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5f7596feea"
+   },
+   "en": {
+    "titulo": "How to Get a Secret Armored Car",
+    "resumen": "An armored vehicle that, according to the video, is useful for any chapter and is a good car for heists. The description does not detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5f7596feea"
+   },
+   "slug": "como-conseguir-un-auto-blindado-secreto-3052b"
   },
   {
    "id": "yt:-B-svq0Mvs8",
@@ -6122,7 +6475,17 @@
     "pasos": [],
     "src": "a77e7b5a87"
    },
-   "slug": "selkie-hole-un-manantial-con-cueva-submarina-185a0"
+   "slug": "selkie-hole-un-manantial-con-cueva-submarina-185a0",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=tfn_pqu2JmI",
+     "video_id": "tfn_pqu2JmI",
+     "author": "GTA 6 Easter eggs ",
+     "popularity": 2554,
+     "published_at": "2026-12-17T19:06:11Z"
+    }
+   ]
   },
   {
    "id": "yt:L8QgWR4oxIM",
@@ -26527,566 +26890,6 @@
      "Store the car in the safehouse."
     ],
     "src": "4f0c030617"
-   }
-  },
-  {
-   "id": "yt:Bi3xOEuJWJk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Bi3xOEuJWJk",
-   "video_id": "Bi3xOEuJWJk",
-   "author": "TheProfessional",
-   "published_at": "2026-11-25T09:25:54Z",
-   "title_original": "This Is The Easiest Way To Make Money In GTA 6, How To Make $150,000- $200,000 Per Hour No Killing",
-   "popularity": 2580,
-   "thumbnail": "https://i.ytimg.com/vi/Bi3xOEuJWJk/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Cómo ganar mucho dinero robando cajeros",
-   "resumen": "Guía que explica un método de dinero rápido: robar cajeros automáticos con Jason y Lucia usando un inhibidor de tinta, bombas remotas y un vehículo mejorado, y vender luego los billetes marcados. La publicación promete entre 150.000 y 200.000 por hora.",
-   "zona": "",
-   "como_conseguirlo": "Conseguir el Dye Pack Jammer y bombas remotas para Jason y Lucía, buscar cajeros, robarlos con el vehículo mejorado, cambiar de personaje cuando se acaben las cargas y vender los billetes marcados.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía de un método de dinero rápido: robar cajeros automáticos con Jason y Lucia. Usa un inhibidor de tinta, bombas remotas y un vehículo mejorado, y después se venden los billetes marcados. La publicación promete entre 150.000 y 200.000 por hora, dato que no está verificado.\n\nEl video indica cómo encontrar los cajeros y cómo evitar a la policía, pero no detalla las ubicaciones concretas en los datos.",
-   "pasos": [
-    "Conseguir el Dye Pack Jammer",
-    "Comprar bombas remotas para Jason y Lucía",
-    "Elegir el mejor vehículo y mejorarlo",
-    "Buscar cajeros automáticos",
-    "Robar los cajeros con el vehículo mejorado",
-    "Cambiar de personaje cuando se acaben las cargas",
-    "Evitar a la policía",
-    "Vender todos los billetes marcados"
-   ],
-   "region": "",
-   "slug": "como-ganar-mucho-dinero-robando-cajeros-2f400",
-   "pt": {
-    "titulo": "Como ganhar muito dinheiro roubando caixas eletrônicos",
-    "resumen": "Guia que explica um método de dinheiro rápido: roubar caixas eletrônicos com Jason e Lucia usando um inibidor de tinta, bombas remotas e um veículo melhorado, e depois vender as notas marcadas. A publicação promete entre 150.000 e 200.000 por hora.",
-    "detalle": "Guia de um método de dinheiro rápido: roubar caixas eletrônicos com Jason e Lucia. Usa um inibidor de tinta, bombas remotas e um veículo melhorado, e depois as notas marcadas são vendidas. A publicação promete entre 150.000 e 200.000 por hora, dado que não foi verificado.\n\nO vídeo indica como encontrar os caixas eletrônicos e como evitar a polícia, mas não detalha as localizações concretas nos dados.",
-    "pasos": [
-     "Conseguir o Dye Pack Jammer",
-     "Comprar bombas remotas para Jason e Lucia",
-     "Escolher o melhor veículo e melhorá-lo",
-     "Procurar caixas eletrônicos",
-     "Roubar os caixas eletrônicos com o veículo melhorado",
-     "Trocar de personagem quando as cargas acabarem",
-     "Evitar a polícia",
-     "Vender todas as notas marcadas"
-    ],
-    "src": "3b5856ff57"
-   },
-   "en": {
-    "titulo": "How to Make Lots of Money Robbing ATMs",
-    "resumen": "Guide to a quick money method: robbing ATMs with Jason and Lucia using an ink inhibitor, remote bombs and an upgraded vehicle, then selling the marked bills. The post promises between 150,000 and 200,000 per hour.",
-    "detalle": "Guide to a quick money method: robbing ATMs with Jason and Lucia. It uses an ink inhibitor, remote bombs and an upgraded vehicle, and then the marked bills are sold. The post promises between 150,000 and 200,000 per hour, a figure that has not been verified.\n\nThe video shows how to find the ATMs and how to avoid the police, but the specific locations are not detailed in the data.",
-    "pasos": [
-     "Get the Dye Pack Jammer",
-     "Buy remote bombs for Jason and Lucia",
-     "Choose the best vehicle and upgrade it",
-     "Find ATMs",
-     "Rob the ATMs with the upgraded vehicle",
-     "Switch characters when the charges run out",
-     "Avoid the police",
-     "Sell all the marked bills"
-    ],
-    "src": "3b5856ff57"
-   }
-  },
-  {
-   "id": "yt:y3XvJyBlKhw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=y3XvJyBlKhw",
-   "video_id": "y3XvJyBlKhw",
-   "author": "Jay Dunna ",
-   "published_at": "2026-11-25T06:13:25Z",
-   "title_original": "10+ SECRET ITEMS in CHAPTER 2 You Need to Get - GTA 6",
-   "popularity": 2549,
-   "thumbnail": "https://i.ytimg.com/vi/y3XvJyBlKhw/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Objetos secretos del capítulo 2 en Port Gellhorn",
-   "resumen": "Guía de objetos ocultos del capítulo 2: un Mustang con revólver, un Dominator, un SMG, un fusil de asalto, una escopeta, un bate legendario y cajas fuertes con dinero.",
-   "zona": "Port Gellhorn",
-   "como_conseguirlo": "Seguir las marcas de tiempo del video para cada ubicación (Couch Potato Mustang .357, Scrapper SMG, Clunker AR, Gutterball Moreland 850, Legendary Baseball Bat). Combinaciones de cajas fuertes citadas: motel 6969, Boatworks 6823 y bolera 0300.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía de objetos ocultos del capítulo 2 en Port Gellhorn. Incluye un Couch Potato Mustang con revólver .357, un Dominator, una Scrapper SMG, un fusil Clunker, una escopeta Gutterball Moreland 850 y un bate de béisbol legendario, además de cajas fuertes con dinero.\n\nLas combinaciones de cajas fuertes citadas son 6969 (motel), 6823 (Boatworks) y 0300 (bolera). Cada ubicación se explica en las marcas de tiempo del video.",
-   "pasos": [
-    "Seguir las marcas de tiempo del video para cada ubicación",
-    "Buscar el Couch Potato Mustang .357",
-    "Buscar la Scrapper SMG",
-    "Buscar el Clunker Assault Rifle",
-    "Buscar la Gutterball Moreland 850",
-    "Buscar el Legendary Baseball Bat",
-    "Abrir la caja fuerte del motel con el código 6969, la de Boatworks con 6823 y la de la bolera con 0300"
-   ],
-   "region": "",
-   "slug": "objetos-secretos-del-capitulo-2-en-port-gellhorn-03dc9",
-   "pt": {
-    "titulo": "Itens secretos do capítulo 2 em Port Gellhorn",
-    "resumen": "Guia de itens ocultos do capítulo 2: um Mustang com revólver, um Dominator, uma SMG, um rifle de assalto, uma escopeta, um taco lendário e cofres com dinheiro.",
-    "detalle": "Guia de itens ocultos do capítulo 2 em Port Gellhorn. Inclui um Couch Potato Mustang com revólver .357, um Dominator, uma Scrapper SMG, um rifle Clunker, uma escopeta Gutterball Moreland 850 e um taco de beisebol lendário, além de cofres com dinheiro.\n\nAs combinações dos cofres citadas são 6969 (motel), 6823 (Boatworks) e 0300 (boliche). Cada local é explicado nas marcações de tempo do vídeo.",
-    "pasos": [
-     "Seguir as marcações de tempo do vídeo para cada local",
-     "Procurar o Couch Potato Mustang .357",
-     "Procurar a Scrapper SMG",
-     "Procurar o Clunker Assault Rifle",
-     "Procurar a Gutterball Moreland 850",
-     "Procurar o Legendary Baseball Bat",
-     "Abrir o cofre do motel com o código 6969, o de Boatworks com 6823 e o do boliche com 0300"
-    ],
-    "src": "a5b040ab3c"
-   },
-   "en": {
-    "titulo": "Chapter 2 Secret Items in Port Gellhorn",
-    "resumen": "Guide to hidden chapter 2 items: a Mustang with a revolver, a Dominator, an SMG, an assault rifle, a shotgun, a legendary bat and safes with money.",
-    "detalle": "Guide to hidden chapter 2 items in Port Gellhorn. It includes a Couch Potato Mustang with a .357 revolver, a Dominator, a Scrapper SMG, a Clunker rifle, a Gutterball Moreland 850 shotgun and a legendary baseball bat, plus safes containing money.\n\nThe safe combinations mentioned are 6969 (motel), 6823 (Boatworks) and 0300 (bowling alley). Each location is explained in the video's timestamps.",
-    "pasos": [
-     "Follow the video's timestamps for each location",
-     "Find the Couch Potato Mustang .357",
-     "Find the Scrapper SMG",
-     "Find the Clunker Assault Rifle",
-     "Find the Gutterball Moreland 850",
-     "Find the Legendary Baseball Bat",
-     "Open the motel safe with code 6969, the Boatworks safe with 6823 and the bowling alley safe with 0300"
-    ],
-    "src": "a5b040ab3c"
-   }
-  },
-  {
-   "id": "yt:ZgZ0ymulXIc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ZgZ0ymulXIc",
-   "video_id": "ZgZ0ymulXIc",
-   "author": "TheGamingRevolution",
-   "published_at": "2026-11-25T05:50:20Z",
-   "title_original": "GTA 6 - Full Teleport To 1980s Vice City Easter Egg Gameplay The Tommy Vercetti Cameo",
-   "popularity": 10133,
-   "thumbnail": "https://i.ytimg.com/vi/ZgZ0ymulXIc/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Viaje a la Vice City de los 80 desde Leonida",
-   "resumen": "En una instalación de Leonida Power & Light hay un puzzle de generador que, al resolverse, abre un portal temporal a la Vice City de 1986. Allí aparece un cameo de Tommy Vercetti y hay objetos desbloqueables.",
-   "zona": "Leonida Power & Light (instalación de generadores y bunker)",
-   "como_conseguirlo": "Resolver el puzzle del generador del bunker, alinear los interruptores de energía, abrir la puerta de la bóveda del reactor y activar los relés de la subestación secundaria hasta que se abra el portal.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En una instalación de Leonida Power & Light hay un puzzle de generador en el bunker. Según el video, al resolverlo se abre una anomalía temporal en la cámara del reactor que lleva a Vice City en 1986.\n\nAllí aparece un cameo de Tommy Vercetti dentro de un club clásico, se puede explorar el Ocean Drive retro y hay objetos desbloqueables, como una bicicleta Vice Vinyl.",
-   "pasos": [
-    "Resolver el puzzle del generador del bunker.",
-    "Alinear los interruptores de energía.",
-    "Abrir la puerta de la bóveda del reactor.",
-    "Activar los relés de la subestación secundaria hasta que se abra el portal."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Viagem à Vice City dos anos 80 a partir de Leonida",
-    "resumen": "Em uma instalação da Leonida Power & Light há um quebra-cabeça de gerador que, ao ser resolvido, abre um portal temporal para a Vice City de 1986. Lá aparece uma participação de Tommy Vercetti e há itens desbloqueáveis.",
-    "detalle": "Em uma instalação da Leonida Power & Light há um quebra-cabeça de gerador no bunker. Segundo o vídeo, ao resolvê-lo abre-se uma anomalia temporal na câmara do reator que leva à Vice City em 1986.\n\nLá aparece uma participação de Tommy Vercetti dentro de um clube clássico, é possível explorar a Ocean Drive retrô e há itens desbloqueáveis, como uma bicicleta Vice Vinyl.",
-    "pasos": [
-     "Resolver o quebra-cabeça do gerador no bunker.",
-     "Alinhar os interruptores de energia.",
-     "Abrir a porta do cofre do reator.",
-     "Ativar os relés da subestação secundária até que o portal se abra."
-    ],
-    "src": "db3d0314ab"
-   },
-   "en": {
-    "titulo": "Trip to 1980s Vice City from Leonida",
-    "resumen": "In a Leonida Power & Light facility there is a generator puzzle that, once solved, opens a time portal to 1986 Vice City. There, a cameo by Tommy Vercetti appears and there are unlockable items.",
-    "detalle": "In a Leonida Power & Light facility there is a generator puzzle in the bunker. According to the video, solving it opens a temporal anomaly in the reactor chamber that leads to Vice City in 1986.\n\nThere, a cameo by Tommy Vercetti appears inside a classic club, you can explore the retro Ocean Drive, and there are unlockable items, such as a Vice Vinyl bicycle.",
-    "pasos": [
-     "Solve the generator puzzle in the bunker.",
-     "Align the power switches.",
-     "Open the reactor vault door.",
-     "Activate the secondary substation relays until the portal opens."
-    ],
-    "src": "db3d0314ab"
-   },
-   "slug": "viaje-a-la-vice-city-de-los-80-desde-leonida-e0dca"
-  },
-  {
-   "id": "yt:1wVmcMOLx8o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=1wVmcMOLx8o",
-   "video_id": "1wVmcMOLx8o",
-   "author": "Misleading",
-   "published_at": "2026-11-25T05:28:08Z",
-   "title_original": "Another PERMANENT Health Boost in GTA 6! (Secret Lab Location)",
-   "popularity": 14862,
-   "thumbnail": "https://i.ytimg.com/vi/1wVmcMOLx8o/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Otro boost de salud permanente en laboratorio secreto",
-   "resumen": "Muestra un laboratorio oculto con una jeringa que da salud permanente al personaje que la usa. Incluye armas y dinero en el camino.",
-   "zona": "",
-   "como_conseguirlo": "Entrar al laboratorio oculto por la entrada del techo y tomar la jeringa. El boost aplica solo al personaje que la usa.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Muestra un laboratorio oculto con una jeringa que da salud permanente al personaje que la usa. El boost se aplica solo a ese personaje.\n\nEn el camino también hay armas y dinero para tomar.",
-   "pasos": [
-    "Entrar al laboratorio oculto por la entrada del techo.",
-    "Tomar la jeringa."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Mais um boost de vida permanente em laboratório secreto",
-    "resumen": "Mostra um laboratório oculto com uma seringa que dá vida permanente ao personagem que a usa. Inclui armas e dinheiro no caminho.",
-    "detalle": "Mostra um laboratório oculto com uma seringa que dá vida permanente ao personagem que a usa. O boost se aplica somente a esse personagem.\n\nNo caminho também há armas e dinheiro para pegar.",
-    "pasos": [
-     "Entrar no laboratório oculto pela entrada do telhado.",
-     "Pegar a seringa."
-    ],
-    "src": "cea9b59830"
-   },
-   "slug": "otro-boost-de-salud-permanente-en-laboratorio-secreto-cfad1",
-   "en": {
-    "titulo": "Another Permanent Health Boost in a Secret Lab",
-    "resumen": "Shows a hidden lab with a syringe that grants permanent health to the character who uses it. Includes weapons and money along the way.",
-    "detalle": "Shows a hidden lab with a syringe that grants permanent health to the character who uses it. The boost only applies to that character.\n\nAlong the way there are also weapons and money to pick up.",
-    "pasos": [
-     "Enter the hidden lab through the rooftop entrance.",
-     "Take the syringe."
-    ],
-    "src": "cea9b59830"
-   }
-  },
-  {
-   "id": "yt:UHz-UzhlwA4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=UHz-UzhlwA4",
-   "video_id": "UHz-UzhlwA4",
-   "author": "GTA 6 INSIDER",
-   "published_at": "2026-11-25T04:33:52Z",
-   "title_original": "GTA 6 Has 5 Secret Easter Eggs That Upgrade You FOREVER 🤯 The Last One Boosts EVERYTHING",
-   "popularity": 27281,
-   "thumbnail": "https://i.ytimg.com/vi/UHz-UzhlwA4/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cinco easter eggs que mejoran al personaje",
-   "resumen": "Según el video, hay cinco easter eggs que suben de forma permanente salud, aguante o foco. Incluyen el inodoro con el código No Flushers, una fresa gigante en la granja, un contenedor al sur del lago Tallaloko, un ritual en Port Gellhorn y un alien tras las 2 AM.",
-   "zona": "Port Gellhorn, lago Tallaloko, granja de Kyle McKittrick",
-   "como_conseguirlo": "Inodoro: escanear el código No Flushers en un baño Corsair Key y responder TRUTH. Granja: comer la fresa mutada de Kyle McKittrick. Contenedor: comer hongos, superar el circuito flotante y nadar junto a las medusas. Ritual: después de medianoche en Port Gellhorn, vencer al jefe demonio. Alien: después de las 2 AM cerca de Port Gellhorn, seguir el auto que parpadea y liberar al alien del laboratorio bajo la pista de aterrizaje.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, hay cinco easter eggs que mejoran de forma permanente la salud, el aguante o el foco del personaje. Están repartidos en distintas zonas: un inodoro, una granja, un contenedor al sur del lago Tallaloko, un ritual en Port Gellhorn y un alien que aparece cerca de Port Gellhorn.\n\nCada uno requiere una acción concreta, como escanear un código en un baño, comer una fresa gigante o vencer a un jefe demonio después de medianoche. El último, el alien, da salud, aguante y foco a la vez.",
-   "pasos": [
-    "Inodoro: escanear el código No Flushers en un baño de Corsair Key y responder TRUTH",
-    "Granja: comer la fresa mutada de Kyle McKittrick",
-    "Contenedor al sur del lago Tallaloko: comer hongos, superar el circuito flotante y nadar junto a las medusas",
-    "Ritual: después de medianoche en Port Gellhorn, vencer al jefe demonio",
-    "Alien: después de las 2 AM cerca de Port Gellhorn, seguir el auto que parpadea, ser abducido, soñar el código y liberar al alien del laboratorio bajo la pista de aterrizaje"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Cinco easter eggs que melhoram o personagem",
-    "resumen": "Segundo o vídeo, há cinco easter eggs que aumentam de forma permanente vida, resistência ou foco. Incluem o vaso sanitário com o código No Flushers, um morango gigante na fazenda, um contêiner ao sul do lago Tallaloko, um ritual em Port Gellhorn e um alienígena após as 2 da manhã.",
-    "detalle": "Segundo o vídeo, há cinco easter eggs que melhoram de forma permanente a vida, a resistência ou o foco do personagem. Estão espalhados por diferentes áreas: um vaso sanitário, uma fazenda, um contêiner ao sul do lago Tallaloko, um ritual em Port Gellhorn e um alienígena que aparece perto de Port Gellhorn.\n\nCada um exige uma ação específica, como escanear um código em um banheiro, comer um morango gigante ou derrotar um chefe demônio depois da meia-noite. O último, o alienígena, concede vida, resistência e foco ao mesmo tempo.",
-    "pasos": [
-     "Vaso sanitário: escanear o código No Flushers em um banheiro de Corsair Key e responder TRUTH",
-     "Fazenda: comer o morango mutante de Kyle McKittrick",
-     "Contêiner ao sul do lago Tallaloko: comer cogumelos, superar o circuito flutuante e nadar junto às águas-vivas",
-     "Ritual: depois da meia-noite em Port Gellhorn, derrotar o chefe demônio",
-     "Alienígena: depois das 2 da manhã perto de Port Gellhorn, seguir o carro que pisca, ser abduzido, sonhar o código e libertar o alienígena do laboratório sob a pista de pouso"
-    ],
-    "src": "302023d184"
-   },
-   "en": {
-    "titulo": "Five Easter Eggs That Boost Your Character",
-    "resumen": "According to the video, there are five easter eggs that permanently increase health, stamina, or focus. They include the toilet with the No Flushers code, a giant strawberry on the farm, a shipping container south of Lake Tallaloko, a ritual in Port Gellhorn, and an alien after 2 AM.",
-    "detalle": "According to the video, there are five easter eggs that permanently improve the character's health, stamina, or focus. They are spread across different areas: a toilet, a farm, a shipping container south of Lake Tallaloko, a ritual in Port Gellhorn, and an alien that appears near Port Gellhorn.\n\nEach one requires a specific action, such as scanning a code in a bathroom, eating a giant strawberry, or defeating a demon boss after midnight. The last one, the alien, grants health, stamina, and focus all at once.",
-    "pasos": [
-     "Toilet: scan the No Flushers code in a bathroom in Corsair Key and answer TRUTH",
-     "Farm: eat the mutated strawberry from Kyle McKittrick",
-     "Shipping container south of Lake Tallaloko: eat mushrooms, complete the floating circuit, and swim alongside the jellyfish",
-     "Ritual: after midnight in Port Gellhorn, defeat the demon boss",
-     "Alien: after 2 AM near Port Gellhorn, follow the blinking car, get abducted, dream the code, and free the alien from the lab under the landing strip"
-    ],
-    "src": "302023d184"
-   },
-   "slug": "cinco-easter-eggs-que-mejoran-al-personaje-72486"
-  },
-  {
-   "id": "yt:zn5b-rcgM48",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=zn5b-rcgM48",
-   "video_id": "zn5b-rcgM48",
-   "author": "Fateh2r Gaming",
-   "published_at": "2026-11-25T04:25:00Z",
-   "title_original": "3 Hidden Legendary Weapon Locations in GTA 6 😳 #gta6 #gtavi #shorts",
-   "popularity": 7371,
-   "thumbnail": "https://i.ytimg.com/vi/zn5b-rcgM48/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Tres fusiles de asalto legendarios escondidos",
-   "resumen": "Muestra la ubicación de tres fusiles legendarios: el Guardia Brothers FRA en Vice City y el Clunker 556 y el Kolt & Associates 556 en Port Gellhorn.",
-   "zona": "Vice City y Port Gellhorn",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três fuzis de assalto lendários escondidos",
-    "resumen": "Mostra a localização de três fuzis lendários: o Guardia Brothers FRA em Vice City e o Clunker 556 e o Kolt & Associates 556 em Port Gellhorn.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d631719dbb"
-   },
-   "en": {
-    "titulo": "Three hidden legendary assault rifles",
-    "resumen": "Shows the locations of three legendary rifles: the Guardia Brothers FRA in Vice City, and the Clunker 556 and the Kolt & Associates 556 in Port Gellhorn.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d631719dbb"
-   },
-   "slug": "tres-fusiles-de-asalto-legendarios-escondidos-e750d"
-  },
-  {
-   "id": "yt:FgMySjfhIp0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=FgMySjfhIp0",
-   "video_id": "FgMySjfhIp0",
-   "author": "Hollow",
-   "published_at": "2026-11-25T03:26:38Z",
-   "title_original": "I Time Traveled Back to Vice City (2002) in GTA 6..",
-   "popularity": 107653,
-   "thumbnail": "https://i.ytimg.com/vi/FgMySjfhIp0/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Portal al Vice City de 2002 en el Malibu Club",
-   "resumen": "Al activar 12 interruptores eléctricos de subestaciones LPL repartidos por el mapa y entrar al Malibu Club se abre un portal a una versión retro de Vice City, con la camisa hawaiana de Tommy Vercetti y su motocicleta American Glory.",
-   "zona": "Malibu Club, Vice City",
-   "como_conseguirlo": "Activar las 12 llaves de energía de las subestaciones LPL repartidas por el mapa y entrar al Malibu Club para abrir el portal.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=5BW8LOnL1GE",
-     "video_id": "5BW8LOnL1GE",
-     "author": "TmarTn2",
-     "popularity": 81653,
-     "published_at": "2026-11-23T17:41:02Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=eR_uvTyw3_4",
-     "video_id": "eR_uvTyw3_4",
-     "author": "gimnoar",
-     "popularity": 69780,
-     "published_at": "2026-11-25T23:00:38Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=wHDlyCRERbQ",
-     "video_id": "wHDlyCRERbQ",
-     "author": "FlayHQ",
-     "popularity": 68322,
-     "published_at": "2026-11-24T05:50:15Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=q49xgJynaRM",
-     "video_id": "q49xgJynaRM",
-     "author": "The Cosmic Boy",
-     "popularity": 45018,
-     "published_at": "2026-11-25T12:30:28Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=clkDfN3Q4fs",
-     "video_id": "clkDfN3Q4fs",
-     "author": "MrDalekJD",
-     "popularity": 43171,
-     "published_at": "2026-11-24T03:51:45Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4zVYLPSTvao",
-     "video_id": "4zVYLPSTvao",
-     "author": "ZacCoxTV",
-     "popularity": 28302,
-     "published_at": "2026-11-23T13:17:44Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=t3zvakxz0js",
-     "video_id": "t3zvakxz0js",
-     "author": "Misleading",
-     "popularity": 28265,
-     "published_at": "2026-11-23T12:44:53Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=bxWAygrBsIs",
-     "video_id": "bxWAygrBsIs",
-     "author": "GameRiot",
-     "popularity": 17680,
-     "published_at": "2026-11-23T14:39:33Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ghM3FLgQnGk",
-     "video_id": "ghM3FLgQnGk",
-     "author": "Gamer's Little Playground",
-     "popularity": 16331,
-     "published_at": "2026-11-25T03:13:44Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=PIfk0s6Qe8Y",
-     "video_id": "PIfk0s6Qe8Y",
-     "author": "GTA Series Videos",
-     "popularity": 15852,
-     "published_at": "2026-11-24T18:16:21Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=4KwBs_RkilM",
-     "video_id": "4KwBs_RkilM",
-     "author": "Dan Allen Gaming",
-     "popularity": 12463,
-     "published_at": "2026-11-23T15:48:36Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=b-pL8bRJFsE",
-     "video_id": "b-pL8bRJFsE",
-     "author": "Vandal",
-     "popularity": 7288,
-     "published_at": "2026-11-26T17:30:11Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=Bwfks9dGUy8",
-     "video_id": "Bwfks9dGUy8",
-     "author": "ZoneX",
-     "popularity": 5876,
-     "published_at": "2026-11-23T14:53:23Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=puhksjX8F2k",
-     "video_id": "puhksjX8F2k",
-     "author": "Chris Chem",
-     "popularity": 4989,
-     "published_at": "2026-11-23T14:08:16Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=h2Bxj3TnCE4",
-     "video_id": "h2Bxj3TnCE4",
-     "author": "JS GameTalk",
-     "popularity": 4824,
-     "published_at": "2026-11-30T19:29:51Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=NVXXMZ9YDvY",
-     "video_id": "NVXXMZ9YDvY",
-     "author": "zWillyx",
-     "popularity": 4480,
-     "published_at": "2026-11-24T13:46:23Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ftMow0Pc-PY",
-     "video_id": "ftMow0Pc-PY",
-     "author": "MarleyThirteen",
-     "popularity": 3934,
-     "published_at": "2026-11-23T19:06:19Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=8fmuqGMWgJA",
-     "video_id": "8fmuqGMWgJA",
-     "author": "Genie",
-     "popularity": 3470,
-     "published_at": "2026-11-23T13:53:31Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=RQKhlKn6AEQ",
-     "video_id": "RQKhlKn6AEQ",
-     "author": "HelloItsVG",
-     "popularity": 3385,
-     "published_at": "2026-11-24T04:12:36Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=w5111n00PQ4",
-     "video_id": "w5111n00PQ4",
-     "author": "Darian Gameplays",
-     "popularity": 3112,
-     "published_at": "2026-11-25T20:48:45Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Es un easter egg que abre un portal a una versión retro de Vice City con gráficos al estilo PS2 de 2002. Al cruzarlo aparecen la camisa hawaiana de Tommy Vercetti y su motocicleta American Glory.\n\nPara activarlo hay que encender las 12 llaves de energía de las subestaciones LPL repartidas por el mapa y después entrar al Malibu Club. Recién ahí se abre el portal.",
-   "pasos": [
-    "Activar los 12 interruptores eléctricos de las subestaciones LPL repartidas por el mapa.",
-    "Entrar al Malibu Club en Vice City para abrir el portal a la versión de 2002."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Portal para o Vice City de 2002 no Malibu Club",
-    "resumen": "Ao ativar 12 interruptores elétricos de subestações LPL espalhados pelo mapa e entrar no Malibu Club, abre-se um portal para uma versão retrô de Vice City, com a camisa havaiana de Tommy Vercetti e sua motocicleta American Glory.",
-    "detalle": "É um easter egg que abre um portal para uma versão retrô de Vice City com gráficos no estilo PS2 de 2002. Ao atravessá-lo, aparecem a camisa havaiana de Tommy Vercetti e sua motocicleta American Glory.\n\nPara ativar, é preciso ligar as 12 chaves de energia das subestações LPL espalhadas pelo mapa e depois entrar no Malibu Club. Só então o portal se abre.",
-    "pasos": [
-     "Ativar os 12 interruptores elétricos das subestações LPL espalhadas pelo mapa.",
-     "Entrar no Malibu Club em Vice City para abrir o portal para a versão de 2002."
-    ],
-    "src": "4059cb089e"
-   },
-   "en": {
-    "titulo": "2002 Vice City Portal at the Malibu Club",
-    "resumen": "Turning on the 12 electrical switches at LPL substations spread across the map and then entering the Malibu Club opens a portal to a retro version of Vice City, featuring Tommy Vercetti's Hawaiian shirt and his American Glory motorcycle.",
-    "detalle": "This is an easter egg that opens a portal to a retro version of Vice City with PS2-style graphics from 2002. Crossing it reveals Tommy Vercetti's Hawaiian shirt and his American Glory motorcycle.\n\nTo activate it, you need to power up the 12 energy keys at the LPL substations spread across the map, then enter the Malibu Club. Only then does the portal open.",
-    "pasos": [
-     "Activate the 12 electrical switches at the LPL substations spread across the map.",
-     "Enter the Malibu Club in Vice City to open the portal to the 2002 version."
-    ],
-    "src": "4059cb089e"
-   },
-   "slug": "portal-al-vice-city-de-2002-en-el-malibu-club-ec0e8"
-  },
-  {
-   "id": "yt:ihtobSTJVEY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ihtobSTJVEY",
-   "video_id": "ihtobSTJVEY",
-   "author": "THE Patman Studios",
-   "published_at": "2026-11-25T03:00:55Z",
-   "title_original": "GTA 6 Secret Loot Location: $30,000, Gold AR & Rare Vehicle!",
-   "popularity": 2302,
-   "thumbnail": "https://i.ytimg.com/vi/ihtobSTJVEY/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Botín escondido con 30.000 dólares y auto raro",
-   "resumen": "Describe un botín oculto con 30.000 dólares, un fusil de asalto dorado con silenciador, un Kamacho Black Moth y un reloj raro.",
-   "zona": "",
-   "como_conseguirlo": "El texto dice que explica exactamente dónde está, pero no lo detalla en la descripción.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el resumen, se trata de un botín oculto con 30.000 dólares, un fusil de asalto dorado con silenciador, un Kamacho Black Moth, un reloj raro y otros objetos.\n\nLa descripción no detalla la ubicación exacta, aunque el texto dice que explica dónde encontrarlo.",
-   "pasos": [],
-   "region": "",
-   "slug": "botin-escondido-con-30-000-dolares-y-auto-raro-37fe8",
-   "pt": {
-    "titulo": "Butim escondido com US$ 30.000 e carro raro",
-    "resumen": "Descreve um butim escondido com US$ 30.000, um fuzil de assalto dourado com silenciador, um Kamacho Black Moth e um relógio raro.",
-    "detalle": "Segundo o resumo, trata-se de um butim escondido com US$ 30.000, um fuzil de assalto dourado com silenciador, um Kamacho Black Moth, um relógio raro e outros itens.\n\nA descrição não detalha a localização exata, embora o texto diga que o vídeo explica onde encontrá-lo.",
-    "pasos": [],
-    "src": "5a30fad48d"
-   },
-   "en": {
-    "titulo": "Hidden stash with $30,000 and a rare car",
-    "resumen": "Describes a hidden stash with $30,000, a gold assault rifle with a suppressor, a Kamacho Black Moth and a rare watch.",
-    "detalle": "According to the summary, it's a hidden stash with $30,000, a gold assault rifle with a suppressor, a Kamacho Black Moth, a rare watch and other items.\n\nThe description doesn't detail the exact location, although the text says the video explains where to find it.",
-    "pasos": [],
-    "src": "5a30fad48d"
    }
   }
  ]
