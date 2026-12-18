@@ -1,7 +1,97 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-18T12:42:13Z",
+ "updated_at": "2026-12-18T18:53:56Z",
  "entries": [
+  {
+   "id": "yt:QqiG7fbdl4g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QqiG7fbdl4g",
+   "video_id": "QqiG7fbdl4g",
+   "author": "Next Level Games",
+   "published_at": "2026-12-18T12:45:28Z",
+   "title_original": "Secret Loot Spot in GTA6 - Flamingo Island House #gta6 #shorts",
+   "popularity": 2098,
+   "thumbnail": "https://i.ytimg.com/vi/QqiG7fbdl4g/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Botín secreto en la casa de la isla Flamingo",
+   "resumen": "Un punto de botín escondido en la casa de la isla Flamingo, según el título del short.",
+   "zona": "Isla Flamingo",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Isla Flamingo",
+   "pt": {
+    "titulo": "Saque secreto na casa da ilha Flamingo",
+    "resumen": "Um ponto de saque escondido na casa da ilha Flamingo, segundo o título do short.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0206a95598"
+   },
+   "en": {
+    "titulo": "Secret Loot Spot in the Flamingo Island House",
+    "resumen": "A hidden loot spot in the Flamingo Island house, according to the short's title.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0206a95598"
+   },
+   "slug": "botin-secreto-en-la-casa-de-la-isla-flamingo-76131"
+  },
+  {
+   "id": "yt:3vON1cwlW9c",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3vON1cwlW9c",
+   "video_id": "3vON1cwlW9c",
+   "author": "Chocobo",
+   "published_at": "2026-12-18T08:21:01Z",
+   "title_original": "Did You Know About This Secret Location In GTA 6? #gta6 #shorts",
+   "popularity": 2600,
+   "thumbnail": "https://i.ytimg.com/vi/3vON1cwlW9c/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Hot Rod oculto en Kelly County",
+   "resumen": "En el granero del noroeste de Kelly County hay una ventana escondida con una carta coleccionable y una revista. En la casa cercana, un código de garaje (360782) desbloquea un Hot Rod clásico.",
+   "zona": "Noroeste de Kelly County",
+   "como_conseguirlo": "Ir al granero del noroeste de Kelly County, trepar por la ventana escondida para hallar la carta y la revista coleccionables. Visitar la casa cercana, entrar al garaje con el código 360782 y desbloquear el Hot Rod.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En el granero del noroeste de Kelly County hay una ventana escondida que lleva a una carta coleccionable y a una revista.\n\nEn la casa cercana hay un garaje con un código (360782) que desbloquea un Hot Rod clásico.",
+   "pasos": [
+    "Ir al granero del noroeste de Kelly County.",
+    "Trepar por la ventana escondida para hallar la carta y la revista coleccionables.",
+    "Visitar la casa cercana.",
+    "Entrar al garaje con el código 360782 y desbloquear el Hot Rod."
+   ],
+   "region": "Kelly County",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Hot Rod oculto em Kelly County",
+    "resumen": "No celeiro do noroeste de Kelly County há uma janela escondida com uma carta colecionável e uma revista. Na casa próxima, um código de garagem (360782) desbloqueia um Hot Rod clássico.",
+    "detalle": "No celeiro do noroeste de Kelly County há uma janela escondida que leva a uma carta colecionável e a uma revista.\n\nNa casa próxima há uma garagem com um código (360782) que desbloqueia um Hot Rod clássico.",
+    "pasos": [
+     "Ir ao celeiro do noroeste de Kelly County.",
+     "Subir pela janela escondida para encontrar a carta e a revista colecionáveis.",
+     "Visitar a casa próxima.",
+     "Entrar na garagem com o código 360782 e desbloquear o Hot Rod."
+    ],
+    "src": "ae2d461613"
+   },
+   "en": {
+    "titulo": "Hidden Hot Rod in Kelly County",
+    "resumen": "In the barn in northwest Kelly County there is a hidden window with a collectible card and a magazine. In the nearby house, a garage code (360782) unlocks a classic Hot Rod.",
+    "detalle": "In the barn in northwest Kelly County there is a hidden window that leads to a collectible card and a magazine.\n\nIn the nearby house there is a garage with a code (360782) that unlocks a classic Hot Rod.",
+    "pasos": [
+     "Go to the barn in northwest Kelly County.",
+     "Climb through the hidden window to find the collectible card and magazine.",
+     "Visit the nearby house.",
+     "Enter the garage with code 360782 and unlock the Hot Rod."
+    ],
+    "src": "ae2d461613"
+   },
+   "slug": "hot-rod-oculto-en-kelly-county-0584c"
+  },
   {
    "id": "yt:8VcNyIeSA6Y",
    "source": "youtube",
@@ -44,6 +134,150 @@
     "src": "1892642e9a"
    },
    "slug": "escena-secreta-al-matar-a-gil-reynolds-85c8e"
+  },
+  {
+   "id": "yt:is4dyXBGklM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=is4dyXBGklM",
+   "video_id": "is4dyXBGklM",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-18T05:31:19Z",
+   "title_original": "How to Rob FLEECA TEQUESTA BANK in GTA 6",
+   "popularity": 2341,
+   "thumbnail": "https://i.ytimg.com/vi/is4dyXBGklM/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Cómo robar el banco Fleeca Tequesta",
+   "resumen": "Guía del robo al banco Fleeca Tequesta con enfoque sigiloso, apertura de la bóveda, maximización del botín y escape de la policía. Según la publicación, se puede superar los 100.000 dólares.",
+   "zona": "Fleeca Tequesta (Leonida)",
+   "como_conseguirlo": "Preparar el golpe, avanzar con un enfoque sigiloso, entrar a la bóveda, juntar el botín con el compañero y escapar de la policía.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video es una guía para robar el banco Fleeca Tequesta en Leonida. Cubre el enfoque sigiloso, la apertura de la bóveda, la maximización del botín y la huida de la policía. Según la publicación, el botín puede superar los 100.000 dólares.",
+   "pasos": [
+    "Preparar el golpe y revisar la ubicación del banco",
+    "Avanzar con un enfoque sigiloso",
+    "Abrir la bóveda",
+    "Maximizar el botín",
+    "Administrar las bolsas junto con el compañero",
+    "Escapar de la policía"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como roubar o banco Fleeca Tequesta",
+    "resumen": "Guia do assalto ao banco Fleeca Tequesta com foco furtivo, abertura do cofre, maximização do saque e fuga da polícia. Segundo a publicação, é possível ultrapassar 100.000 dólares.",
+    "detalle": "O vídeo é um guia para roubar o banco Fleeca Tequesta em Leonida. Aborda a abordagem furtiva, a abertura do cofre, a maximização do saque e a fuga da polícia. Segundo a publicação, o saque pode ultrapassar 100.000 dólares.",
+    "pasos": [
+     "Preparar o assalto e revisar a localização do banco",
+     "Avançar com uma abordagem furtiva",
+     "Abrir o cofre",
+     "Maximizar o saque",
+     "Administrar as sacolas junto com o parceiro",
+     "Escapar da polícia"
+    ],
+    "src": "e2d3c227f9"
+   },
+   "en": {
+    "titulo": "How to Rob the Fleeca Tequesta Bank",
+    "resumen": "Guide to robbing the Fleeca Tequesta bank with a stealth approach, vault opening, loot maximization and escaping the police. According to the post, you can exceed $100,000.",
+    "detalle": "The video is a guide to robbing the Fleeca Tequesta bank in Leonida. It covers the stealth approach, opening the vault, maximizing the loot and escaping the police. According to the post, the loot can exceed $100,000.",
+    "pasos": [
+     "Prepare the heist and review the bank's location",
+     "Move in with a stealth approach",
+     "Open the vault",
+     "Maximize the loot",
+     "Manage the bags together with your partner",
+     "Escape the police"
+    ],
+    "src": "e2d3c227f9"
+   },
+   "slug": "como-robar-el-banco-fleeca-tequesta-a3d1e"
+  },
+  {
+   "id": "yt:3HTLOMU56go",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3HTLOMU56go",
+   "video_id": "3HTLOMU56go",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-18T05:15:31Z",
+   "title_original": "How to FAST TRAVEL to Your SAFE HOUSE in GTA 6 (FREE)",
+   "popularity": 7423,
+   "thumbnail": "https://i.ytimg.com/vi/3HTLOMU56go/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Viaje rápido gratis al escondite seguro",
+   "resumen": "Explica tres métodos de viaje rápido, incluido teletransportarse gratis al escondite seguro. También muestra cómo saltear viajes de RydeMe y que el compañero maneje automáticamente.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Usar el viaje rápido al escondite seguro sin costo; saltear viajes de RydeMe; el compañero (Jason o Lucia) conduce automáticamente. Los pasos detallados no se incluyen en la descripción.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video explica tres métodos de viaje rápido en Leonida, especialmente útiles en los capítulos 4 y 5. Incluye teletransportarse gratis al escondite seguro, saltear viajes de RydeMe al instante y que el compañero, Jason o Lucia, conduzca automáticamente hasta el destino sin gastar dinero.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Viagem rápida grátis ao esconderijo seguro",
+    "resumen": "Explica três métodos de viagem rápida, incluindo teletransporte grátis ao esconderijo seguro. Também mostra como pular viagens da RydeMe e fazer com que o parceiro dirija automaticamente.",
+    "detalle": "O vídeo explica três métodos de viagem rápida em Leonida, especialmente úteis nos capítulos 4 e 5. Inclui teletransporte grátis ao esconderijo seguro, pular viagens da RydeMe instantaneamente e fazer com que o parceiro, Jason ou Lucia, dirija automaticamente até o destino sem gastar dinheiro.",
+    "pasos": [],
+    "src": "50eb5ef46a"
+   },
+   "en": {
+    "titulo": "Free fast travel to the safehouse",
+    "resumen": "Explains three fast travel methods, including teleporting to the safehouse for free. It also shows how to skip RydeMe rides and have your companion drive automatically.",
+    "detalle": "The video explains three fast travel methods in Leonida, especially useful in chapters 4 and 5. It includes teleporting to the safehouse for free, skipping RydeMe rides instantly, and having your companion, Jason or Lucia, drive automatically to the destination without spending money.",
+    "pasos": [],
+    "src": "50eb5ef46a"
+   },
+   "slug": "viaje-rapido-gratis-al-escondite-seguro-f6574"
+  },
+  {
+   "id": "yt:x8BnjQP5xtg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=x8BnjQP5xtg",
+   "video_id": "x8BnjQP5xtg",
+   "author": "dp | Секреты и пасхалки GTA 6",
+   "published_at": "2026-12-18T05:00:09Z",
+   "title_original": "Секретная раскраска как в «Троне» в GTA 6 #гта6 #gta6",
+   "popularity": 7854,
+   "thumbnail": "https://i.ytimg.com/vi/x8BnjQP5xtg/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cyberlíneas luminosas en el tuning",
+   "resumen": "Opción de tuning secreta con cyberlíneas luminosas por $1.850, que no funciona en todos los autos. Se consigue en el taller marcado en el mapa del video.",
+   "zona": "Taller indicado en el mapa del video",
+   "como_conseguirlo": "Comprar en el taller marcado en el mapa del video la opción de cyberlíneas por $1.850; verificar que sea compatible con el auto.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una opción de tuning secreta que agrega cyberlíneas luminosas por $1.850. No funciona en todos los autos, así que conviene verificar la compatibilidad antes de comprarla.",
+   "pasos": [
+    "Ir al taller marcado en el mapa del video",
+    "Comprar la opción de cyberlíneas luminosas por $1.850",
+    "Verificar que la opción sea compatible con tu auto"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cyberlinhas luminosas no tuning",
+    "resumen": "Opção de tuning secreta com cyberlinhas luminosas por US$ 1.850, que não funciona em todos os carros. É vendida na oficina marcada no mapa do vídeo.",
+    "detalle": "É uma opção de tuning secreta que adiciona cyberlinhas luminosas por US$ 1.850. Não funciona em todos os carros, então é bom verificar a compatibilidade antes de comprar.",
+    "pasos": [
+     "Ir até a oficina marcada no mapa do vídeo",
+     "Comprar a opção de cyberlinhas luminosas por US$ 1.850",
+     "Verificar se a opção é compatível com o seu carro"
+    ],
+    "src": "b102186544"
+   },
+   "en": {
+    "titulo": "Glowing cyberlines in tuning",
+    "resumen": "Secret tuning option with glowing cyberlines for $1,850, which doesn't work on every car. It's bought at the workshop marked on the map in the video.",
+    "detalle": "This is a secret tuning option that adds glowing cyberlines for $1,850. It doesn't work on every car, so it's worth checking compatibility before buying it.",
+    "pasos": [
+     "Go to the workshop marked on the map in the video",
+     "Buy the glowing cyberlines option for $1,850",
+     "Check that the option is compatible with your car"
+    ],
+    "src": "b102186544"
+   },
+   "slug": "cyberlineas-luminosas-en-el-tuning-38602"
   },
   {
    "id": "yt:waNYJ9GUFAk",
@@ -120,6 +354,135 @@
    "slug": "como-conseguir-el-auto-blindado-secreto-868ef"
   },
   {
+   "id": "yt:6tX-jcn73wY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6tX-jcn73wY",
+   "video_id": "6tX-jcn73wY",
+   "author": "3NZ Games",
+   "published_at": "2026-12-17T22:01:51Z",
+   "title_original": "I Found the SECRET Ninja Turtles & Ratstar Card in GTA 6!",
+   "popularity": 5298,
+   "thumbnail": "https://i.ytimg.com/vi/6tX-jcn73wY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencia de Ninja Turtles y carta Ratstar",
+   "resumen": "Un ratón con referencia a las Tortugas Ninja y una carta secreta de Ratstar escondidos en el juego. El video no muestra dónde están ni cómo activarlos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referência de Ninja Turtles e carta Ratstar",
+    "resumen": "Um rato com referência às Tartarugas Ninja e uma carta secreta do Ratstar escondidos no jogo. O vídeo não mostra onde estão nem como ativá-los.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6d793a9555"
+   },
+   "en": {
+    "titulo": "Ninja Turtles Reference and Ratstar Letter",
+    "resumen": "A mouse with a Ninja Turtles reference and a secret Ratstar letter hidden in the game. The video does not show where they are or how to trigger them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6d793a9555"
+   },
+   "slug": "referencia-de-ninja-turtles-y-carta-ratstar-a52c6"
+  },
+  {
+   "id": "yt:vYiDVSy8GOc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vYiDVSy8GOc",
+   "video_id": "vYiDVSy8GOc",
+   "author": "Modo Bueno",
+   "published_at": "2026-12-17T21:15:31Z",
+   "title_original": "Localização secreta: Onde achar Bonnie e Clyde no GTA 6 📍 #gta6 #dicas #easteregg",
+   "popularity": 2825,
+   "thumbnail": "https://i.ytimg.com/vi/vYiDVSy8GOc/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Itens de Martha y Lyle en Bonanza y Moreau",
+   "resumen": "Objetos vinculados a la pareja Martha y Lyle: un auto, armas y un álbum de recortes en una garaje de Bonanza, y una carta y una pistola en una casa de Moreau. La carta y las iniciales vienen de un relato no verificado, y el esqueleto del garaje solo se menciona.",
+   "zona": "Bonanza y Moreau, Leonida",
+   "como_conseguirlo": "Garaje abandonado en Bonanza (auto Declasse Vamos de Martha, álbum de recortes, revólver .38 de Lyle en el baúl). Casa en Moreau: carta coleccionable y pistola 1922 de Martha en la chimenea.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Son objetos vinculados a la pareja Martha y Lyle, inspirada en Bonnie y Clyde. Entre ellos hay un auto, dos armas, un álbum de recortes con notas de prensa y una carta de amor. La carta coleccionable y las iniciales grabadas en la pistola provienen de un relato del creador que no fue verificado. El video solo menciona un esqueleto en el garaje, sin mostrarlo.",
+   "pasos": [
+    "Ir al garaje abandonado en Bonanza",
+    "Buscar el auto Declasse Vamos de Martha y el álbum de recortes",
+    "Revisar el baúl del auto para encontrar el revólver .38 de Lyle",
+    "Ir a una casa en Moreau",
+    "Buscar la carta coleccionable y la pistola 1922 de Martha en la chimenea"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Itens de Martha e Lyle em Bonanza e Moreau",
+    "resumen": "Objetos ligados ao casal Martha e Lyle: um carro, armas e um álbum de recortes em uma garagem de Bonanza, e uma carta e uma pistola em uma casa de Moreau. A carta e as iniciais vêm de um relato não verificado, e o esqueleto da garagem só é mencionado.",
+    "detalle": "São objetos ligados ao casal Martha e Lyle, inspirado em Bonnie e Clyde. Entre eles há um carro, duas armas, um álbum de recortes com notas de imprensa e uma carta de amor. A carta colecionável e as iniciais gravadas na pistola vêm de um relato do criador que não foi verificado. O vídeo só menciona um esqueleto na garagem, sem mostrá-lo.",
+    "pasos": [
+     "Ir à garagem abandonada em Bonanza",
+     "Procurar o carro Declasse Vamos de Martha e o álbum de recortes",
+     "Revistar o porta-malas do carro para encontrar o revólver .38 de Lyle",
+     "Ir a uma casa em Moreau",
+     "Procurar a carta colecionável e a pistola 1922 de Martha na lareira"
+    ],
+    "src": "71f9d07495"
+   },
+   "en": {
+    "titulo": "Martha and Lyle Items in Bonanza and Moreau",
+    "resumen": "Items tied to the couple Martha and Lyle: a car, weapons and a scrapbook in a Bonanza garage, and a letter and a pistol in a Moreau house. The letter and the engravings come from an unverified story, and the garage skeleton is only mentioned.",
+    "detalle": "These are items tied to the couple Martha and Lyle, inspired by Bonnie and Clyde. Among them are a car, two weapons, a scrapbook with press clippings and a love letter. The collectible letter and the initials engraved on the pistol come from a story by the creator that has not been verified. The video only mentions a skeleton in the garage, without showing it.",
+    "pasos": [
+     "Go to the abandoned garage in Bonanza",
+     "Search for Martha's Declasse Vamos and the scrapbook",
+     "Check the car trunk to find Lyle's .38 revolver",
+     "Go to a house in Moreau",
+     "Search the fireplace for Martha's collectible letter and 1922 pistol"
+    ],
+    "src": "71f9d07495"
+   },
+   "slug": "itens-de-martha-y-lyle-en-bonanza-y-moreau-a9256"
+  },
+  {
+   "id": "yt:s_30E6ghwvk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=s_30E6ghwvk",
+   "video_id": "s_30E6ghwvk",
+   "author": "Hazard",
+   "published_at": "2026-12-17T21:05:44Z",
+   "title_original": "RANKING EVERY Robbery From WORST To BEST in GTA 6",
+   "popularity": 29490,
+   "thumbnail": "https://i.ytimg.com/vi/s_30E6ghwvk/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Ranking de robos de peor a mejor",
+   "resumen": "Ranking de los distintos tipos de robos del juego según cuánto pagan, desde tiendas hasta bancos. Es una comparación de ganancias de robos legítimos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Ranking de roubos do pior ao melhor",
+    "resumen": "Ranking dos diferentes tipos de roubo do jogo de acordo com quanto pagam, desde lojas até bancos. É uma comparação dos ganhos de roubos legítimos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "3bf63c3042"
+   },
+   "en": {
+    "titulo": "Robbery ranking from worst to best",
+    "resumen": "Ranking of the game's different robbery types by how much they pay, from stores to banks. It compares the earnings of legitimate robberies.",
+    "detalle": "",
+    "pasos": [],
+    "src": "3bf63c3042"
+   },
+   "slug": "ranking-de-robos-de-peor-a-mejor-94c19"
+  },
+  {
    "id": "yt:l0zkBcdqOPQ",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=l0zkBcdqOPQ",
@@ -167,6 +530,126 @@
     "src": "8cdebbf023"
    },
    "slug": "vapid-32-hustler-en-las-misiones-de-halifax-c2709"
+  },
+  {
+   "id": "yt:LlxRZHqjcfA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=LlxRZHqjcfA",
+   "video_id": "LlxRZHqjcfA",
+   "author": "iDeaLPlay",
+   "published_at": "2026-12-17T20:38:51Z",
+   "title_original": "GTA 6 - Free THRAX Spot (Bugatti Hyper Car Location FREE)  #gta6 #gtavi #thrax #bugatti",
+   "popularity": 15554,
+   "thumbnail": "https://i.ytimg.com/vi/LlxRZHqjcfA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Ubicación del Thrax gratis",
+   "resumen": "Video que muestra cómo conseguir gratis el Truffade Thrax, un hiperauto tipo Bugatti. No se describen los pasos en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Localização do Thrax grátis",
+    "resumen": "Vídeo que mostra como conseguir de graça o Truffade Thrax, um hiperesportivo estilo Bugatti. Os passos não são descritos no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7dc0d84ea0"
+   },
+   "en": {
+    "titulo": "Free Thrax location",
+    "resumen": "Video showing how to get the Truffade Thrax for free, a Bugatti-style hypercar. The steps are not described in the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "7dc0d84ea0"
+   },
+   "slug": "ubicacion-del-thrax-gratis-b5daf"
+  },
+  {
+   "id": "yt:-JVsVJz8m2A",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-JVsVJz8m2A",
+   "video_id": "-JVsVJz8m2A",
+   "author": "ShawnP",
+   "published_at": "2026-12-17T20:25:37Z",
+   "title_original": "I Robbed GTA 6's SECRET SERVICE Solo… It Made Me RICH (Stealth)",
+   "popularity": 140161,
+   "thumbnail": "https://i.ytimg.com/vi/-JVsVJz8m2A/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo solitario a Private Resort Security",
+   "resumen": "Según el video, atacar en sigilo a Private Resort Security en el lago Tallaloko da $80.000, un arma única, un vehículo único y un reloj. También menciona $15.000 en el club Mount Hailes en Waning Sands.",
+   "zona": "Lago Tallaloko; Mount Hailes Club en Waning Sands",
+   "como_conseguirlo": "Hacer en sigilo el atraco a Private Resort Security en el lago Tallaloko; luego robar el Mount Hailes Club en Waning Sands.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, Private Resort Security es un grupo secreto de hombres de traje que cuida el lago Tallaloko. Atacarlos en sigilo y en solitario dio $80.000, un arma única, un vehículo único y un reloj personalizado.\n\nDespués, el video muestra un robo al Mount Hailes Club en Waning Sands, que dejó $15.000.",
+   "pasos": [
+    "Hacer en sigilo el atraco a Private Resort Security en el lago Tallaloko.",
+    "Robar el Mount Hailes Club en Waning Sands."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubo solitário à Private Resort Security",
+    "resumen": "De acordo com o vídeo, atacar a Private Resort Security furtivamente no lago Tallaloko rende US$ 80.000, uma arma única, um veículo único e um relógio. Também menciona US$ 15.000 no clube Mount Hailes em Waning Sands.",
+    "detalle": "De acordo com o vídeo, a Private Resort Security é um grupo secreto de homens de terno que cuida do lago Tallaloko. Atacá-los furtivamente e sozinho rendeu US$ 80.000, uma arma única, um veículo único e um relógio personalizado.\n\nDepois, o vídeo mostra um assalto ao Mount Hailes Club em Waning Sands, que rendeu US$ 15.000.",
+    "pasos": [
+     "Fazer o assalto furtivo à Private Resort Security no lago Tallaloko.",
+     "Roubar o Mount Hailes Club em Waning Sands."
+    ],
+    "src": "a86af0e80c"
+   },
+   "en": {
+    "titulo": "Solo stealth robbery of Private Resort Security",
+    "resumen": "According to the video, sneak attacking Private Resort Security at Lake Tallaloko pays $80,000, a unique weapon, a unique vehicle, and a watch. It also mentions $15,000 at the Mount Hailes club in Waning Sands.",
+    "detalle": "According to the video, Private Resort Security is a secret group of suited men who guard Lake Tallaloko. Attacking them stealthily and alone paid $80,000, a unique weapon, a unique vehicle, and a custom watch.\n\nAfterwards, the video shows a robbery of the Mount Hailes Club in Waning Sands, which paid $15,000.",
+    "pasos": [
+     "Carry out the stealth heist on Private Resort Security at Lake Tallaloko.",
+     "Rob the Mount Hailes Club in Waning Sands."
+    ],
+    "src": "a86af0e80c"
+   },
+   "slug": "robo-solitario-a-private-resort-security-d10e6"
+  },
+  {
+   "id": "yt:VqmnqAGPYIc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=VqmnqAGPYIc",
+   "video_id": "VqmnqAGPYIc",
+   "author": "MrBossFTW",
+   "published_at": "2026-12-17T20:16:06Z",
+   "title_original": "If You DON'T Pull Off The Perfect Heist In GTA 6 You Have A VERY Important Decision To Make!",
+   "popularity": 11577,
+   "thumbnail": "https://i.ytimg.com/vi/VqmnqAGPYIc/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Final secreto de la historia de Raúl",
+   "resumen": "Si no se completa el gran robo perfecto, aparece una decisión importante más adelante. Hay un final secreto de la historia de Raúl donde se decide matar o perdonar a Felipe, el conductor de huida.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Si no se logra el gran robo perfecto, más adelante aparece una decisión importante que puede cambiar cómo se desarrolla la historia.\n\nHay un final secreto en la historia de Raúl en el que hay que decidir si matar o perdonar a Felipe, el conductor de huida.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Final secreto da história de Raúl",
+    "resumen": "Se o grande roubo perfeito não for completado, aparece uma decisão importante mais adiante. Há um final secreto da história de Raúl em que você decide matar ou perdoar Felipe, o motorista de fuga.",
+    "detalle": "Se o grande roubo perfeito não for concluído, mais adiante aparece uma decisão importante que pode mudar o rumo da história.\n\nHá um final secreto na história de Raúl em que é preciso decidir se mata ou perdoa Felipe, o motorista de fuga.",
+    "pasos": [],
+    "src": "089cadf569"
+   },
+   "en": {
+    "titulo": "Secret ending of Raúl's story",
+    "resumen": "If the Perfect Big Score isn't completed, an important choice appears later on. There is a secret ending to Raúl's story where you decide whether to kill or spare Felipe, the getaway driver.",
+    "detalle": "If the Perfect Big Score isn't completed, an important choice appears later on that can change how the story unfolds.\n\nThere is a secret ending to Raúl's story in which you must decide whether to kill or spare Felipe, the getaway driver.",
+    "pasos": [],
+    "src": "089cadf569"
+   },
+   "slug": "final-secreto-de-la-historia-de-raul-b4fad"
   },
   {
    "id": "yt:81Q0Q_HCd0Y",
@@ -222,6 +705,124 @@
     "src": "53a765070c"
    },
    "slug": "personalizacion-del-tanque-hauners-ridgway-ec6f5"
+  },
+  {
+   "id": "yt:_yxcLI3sL5Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_yxcLI3sL5Q",
+   "video_id": "_yxcLI3sL5Q",
+   "author": "dooms humor ",
+   "published_at": "2026-12-17T19:30:06Z",
+   "title_original": "Tommy Vercetti's Secret Hideout Found in GTA 6",
+   "popularity": 9815,
+   "thumbnail": "https://i.ytimg.com/vi/_yxcLI3sL5Q/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Escondite de Tommy Vercetti en Starfish Island",
+   "resumen": "Según el short, detrás de la casa abandonada de Tommy Vercetti en Starfish Island hay un escondite con una habitación oculta. La fuente es un post sin verificar.",
+   "zona": "Starfish Island",
+   "como_conseguirlo": "Ir a la casa abandonada de Tommy Vercetti en Starfish Island y buscar la habitación oculta detrás de ella.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el short, detrás de la casa abandonada de Tommy Vercetti en Starfish Island hay un escondite con una habitación oculta. La fuente es un post que no está verificado, así que conviene tomarlo con cautela.",
+   "pasos": [
+    "Ir a la casa abandonada de Tommy Vercetti en Starfish Island.",
+    "Buscar la habitación oculta detrás de la casa."
+   ],
+   "region": "Starfish Island",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Esconderijo de Tommy Vercetti em Starfish Island",
+    "resumen": "De acordo com o short, atrás da casa abandonada de Tommy Vercetti em Starfish Island há um esconderijo com um cômodo oculto. A fonte é uma postagem não verificada.",
+    "detalle": "De acordo com o short, atrás da casa abandonada de Tommy Vercetti em Starfish Island há um esconderijo com um cômodo oculto. A fonte é uma postagem que não foi verificada, então é melhor encarar com cautela.",
+    "pasos": [
+     "Ir até a casa abandonada de Tommy Vercetti em Starfish Island.",
+     "Procurar o cômodo oculto atrás da casa."
+    ],
+    "src": "3d8781ce22"
+   },
+   "en": {
+    "titulo": "Tommy Vercetti's hideout on Starfish Island",
+    "resumen": "According to the short, behind Tommy Vercetti's abandoned house on Starfish Island there is a hideout with a hidden room. The source is an unverified post.",
+    "detalle": "According to the short, behind Tommy Vercetti's abandoned house on Starfish Island there is a hideout with a hidden room. The source is an unverified post, so take it with a grain of salt.",
+    "pasos": [
+     "Go to Tommy Vercetti's abandoned house on Starfish Island.",
+     "Look for the hidden room behind the house."
+    ],
+    "src": "3d8781ce22"
+   },
+   "slug": "escondite-de-tommy-vercetti-en-starfish-island-99f2f"
+  },
+  {
+   "id": "yt:HI-28x1bFag",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HI-28x1bFag",
+   "video_id": "HI-28x1bFag",
+   "author": "Mr Lawrence",
+   "published_at": "2026-12-17T19:27:34Z",
+   "title_original": "*EASY* How to Get GLOVES & SKULL MASK in GTA 6! (Save Rare Outfits)",
+   "popularity": 10591,
+   "thumbnail": "https://i.ytimg.com/vi/HI-28x1bFag/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Cómo obtener la máscara de calavera y los guantes",
+   "resumen": "Tutorial para obtener la máscara de calavera y los guantes, dos prendas raras, y guardarlas para armar outfits propios. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como obter a máscara de caveira e as luvas",
+    "resumen": "Tutorial para obter a máscara de caveira e as luvas, duas peças raras, e guardá-las para montar seus próprios outfits. A descrição não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ee72e8337c"
+   },
+   "en": {
+    "titulo": "How to get the skull mask and gloves",
+    "resumen": "Tutorial on getting the skull mask and gloves, two rare pieces of clothing, and saving them to build your own outfits. The description doesn't detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ee72e8337c"
+   },
+   "slug": "como-obtener-la-mascara-de-calavera-y-los-guantes-09c75"
+  },
+  {
+   "id": "yt:vHvj8VkaR_w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vHvj8VkaR_w",
+   "video_id": "vHvj8VkaR_w",
+   "author": "MrRoflWaffles",
+   "published_at": "2026-12-17T19:18:19Z",
+   "title_original": "WHERE TO FIND ALL BULLETPROOF CARS IN GTA 6",
+   "popularity": 102519,
+   "thumbnail": "https://i.ytimg.com/vi/vHvj8VkaR_w/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dónde encontrar todos los autos blindados",
+   "resumen": "Guía de ubicaciones de los autos blindados del juego. La descripción no lista los lugares.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "pt": {
+    "titulo": "Onde encontrar todos os carros blindados",
+    "resumen": "Guia das localizações dos carros blindados do jogo. A descrição não lista os lugares.",
+    "detalle": "",
+    "pasos": [],
+    "src": "12970e0efb"
+   },
+   "en": {
+    "titulo": "Where to find all the armored cars",
+    "resumen": "Location guide for the game's armored cars. The description doesn't list the locations.",
+    "detalle": "",
+    "pasos": [],
+    "src": "12970e0efb"
+   },
+   "slug": "donde-encontrar-todos-los-autos-blindados-fc5dc"
   },
   {
    "id": "yt:pZqR9sLZhb4",
@@ -15009,6 +15610,14 @@
     },
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=RLYIYC0gAwc",
+     "video_id": "RLYIYC0gAwc",
+     "author": "Kody McHugh",
+     "popularity": 2787,
+     "published_at": "2026-12-18T12:00:10Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=4rO-olBEVw4",
      "video_id": "4rO-olBEVw4",
      "author": "Flasky_GTA_6",
@@ -26271,626 +26880,6 @@
     "src": "4850a8373a"
    },
    "slug": "monstruo-marino-y-esqueleto-del-leviatan-bajo-el-mar-b4bb2"
-  },
-  {
-   "id": "yt:4a85RermHPA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=4a85RermHPA",
-   "video_id": "4a85RermHPA",
-   "author": "Doms Roundtable",
-   "published_at": "2026-11-25T20:05:54Z",
-   "title_original": "18 Hidden Tricks You Didn't Know You Could Do In GTA6 - Grand Theft Auto 6 Hints & Tips",
-   "popularity": 43544,
-   "thumbnail": "https://i.ytimg.com/vi/4a85RermHPA/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "18 trucos ocultos de GTA 6",
-   "resumen": "Video con 18 trucos poco conocidos, que arranca con cómo vender botín automáticamente al mejor precio.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "18 truques ocultos de GTA 6",
-    "resumen": "Vídeo com 18 truques pouco conhecidos, que começa com como vender o saque automaticamente pelo melhor preço.",
-    "detalle": "",
-    "pasos": [],
-    "src": "8bb4107fd1"
-   },
-   "en": {
-    "titulo": "18 Hidden GTA 6 Tricks",
-    "resumen": "A video with 18 little-known tricks, starting with how to automatically sell loot at the best price.",
-    "detalle": "",
-    "pasos": [],
-    "src": "8bb4107fd1"
-   },
-   "slug": "18-trucos-ocultos-de-gta-6-b64a0"
-  },
-  {
-   "id": "yt:G4TicI6-2sc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=G4TicI6-2sc",
-   "video_id": "G4TicI6-2sc",
-   "author": "Gaming with Griff Griffin",
-   "published_at": "2026-11-25T19:30:15Z",
-   "title_original": "GTA 6: Secret Controls You Missed",
-   "popularity": 2211,
-   "thumbnail": "https://i.ytimg.com/vi/G4TicI6-2sc/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Controles secretos que te perdiste",
-   "resumen": "Video con 20 controles y mecánicas poco conocidas del juego, como combinaciones de botones e interacciones con personajes. La descripción es vaga y no especifica cuáles son.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Controles secretos que você deixou passar",
-    "resumen": "Vídeo com 20 controles e mecânicas pouco conhecidas do jogo, como combinações de botões e interações com personagens. A descrição é vaga e não especifica quais são.",
-    "detalle": "",
-    "pasos": [],
-    "src": "12ec747dfd"
-   },
-   "slug": "controles-secretos-que-te-perdiste-a893c",
-   "en": {
-    "titulo": "Secret controls you missed",
-    "resumen": "Video with 20 little-known controls and mechanics in the game, such as button combinations and character interactions. The description is vague and doesn't specify which ones they are.",
-    "detalle": "",
-    "pasos": [],
-    "src": "12ec747dfd"
-   }
-  },
-  {
-   "id": "yt:XY-pxIO1KgU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=XY-pxIO1KgU",
-   "video_id": "XY-pxIO1KgU",
-   "author": "Dunkz",
-   "published_at": "2026-11-25T18:15:23Z",
-   "title_original": "So machst du das Backrooms Easter Egg in GTA 6!",
-   "popularity": 7955,
-   "thumbnail": "https://i.ytimg.com/vi/XY-pxIO1KgU/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cómo activar el easter egg de Backrooms",
-   "resumen": "Tutorial en alemán sobre cómo hacer el easter egg de los Backrooms en GTA 6. La descripción no trae los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como ativar o easter egg de Backrooms",
-    "resumen": "Tutorial em alemão sobre como fazer o easter egg dos Backrooms no GTA 6. A descrição não traz os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "dc2aad5ece"
-   },
-   "en": {
-    "titulo": "How to Activate the Backrooms Easter Egg",
-    "resumen": "A German-language tutorial on how to trigger the Backrooms easter egg in GTA 6. The description does not include the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "dc2aad5ece"
-   },
-   "slug": "como-activar-el-easter-egg-de-backrooms-c8ac4"
-  },
-  {
-   "id": "yt:N1L4ALYn9Qk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=N1L4ALYn9Qk",
-   "video_id": "N1L4ALYn9Qk",
-   "author": "Lone Wastelander",
-   "published_at": "2026-11-25T18:00:25Z",
-   "title_original": "RDR2 Easter Eggs Hidden in GTA 6",
-   "popularity": 11092,
-   "thumbnail": "https://i.ytimg.com/vi/N1L4ALYn9Qk/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter eggs de RDR2 en GTA 6: sombrero de Arthur y chihuahua",
-   "resumen": "Dos referencias a Red Dead Redemption 2: el sombrero de Arthur Morgan se compra en una venta de garage y se puede usar, y un chihuahua con un Arthur en miniatura aparece en un minigolf.",
-   "zona": "Port Gellhorn (venta de garage al sur) y Waning Sands (Frontier Adventure Golf)",
-   "como_conseguirlo": "Ir a una venta de garage en el sur de Port Gellhorn y comprar el sombrero de Arthur Morgan para usarlo; visitar Frontier Adventure Golf en Waning Sands y buscar el chihuahua con el Arthur en miniatura.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El video muestra dos referencias a Red Dead Redemption 2 en GTA 6: el sombrero de Arthur Morgan, que se puede comprar en una venta de garage y usar, y un chihuahua con un Arthur Morgan en miniatura en Frontier Adventure Golf, en Waning Sands.",
-   "pasos": [
-    "Ir a una venta de garage en el sur de Port Gellhorn y comprar el sombrero de Arthur Morgan para usarlo.",
-    "Visitar Frontier Adventure Golf en Waning Sands y buscar el chihuahua con el Arthur en miniatura."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter eggs de RDR2 em GTA 6: chapéu do Arthur e chihuahua",
-    "resumen": "Duas referências a Red Dead Redemption 2: o chapéu de Arthur Morgan é comprado em um bazar de garagem e pode ser usado, e um chihuahua com um Arthur em miniatura aparece em um minigolfe.",
-    "detalle": "O vídeo mostra duas referências a Red Dead Redemption 2 em GTA 6: o chapéu de Arthur Morgan, que pode ser comprado em um bazar de garagem e usado, e um chihuahua com um Arthur Morgan em miniatura no Frontier Adventure Golf, em Waning Sands.",
-    "pasos": [
-     "Ir a um bazar de garagem no sul de Port Gellhorn e comprar o chapéu de Arthur Morgan para usá-lo.",
-     "Visitar o Frontier Adventure Golf em Waning Sands e procurar o chihuahua com o Arthur em miniatura."
-    ],
-    "src": "6c04ce3034"
-   },
-   "en": {
-    "titulo": "RDR2 Easter Eggs in GTA 6: Arthur's Hat and Chihuahua",
-    "resumen": "Two references to Red Dead Redemption 2: Arthur Morgan's hat can be bought at a garage sale and worn, and a chihuahua with a miniature Arthur appears at a mini golf course.",
-    "detalle": "The video shows two references to Red Dead Redemption 2 in GTA 6: Arthur Morgan's hat, which can be bought at a garage sale and worn, and a chihuahua with a miniature Arthur Morgan at Frontier Adventure Golf in Waning Sands.",
-    "pasos": [
-     "Go to a garage sale in southern Port Gellhorn and buy Arthur Morgan's hat to wear it.",
-     "Visit Frontier Adventure Golf in Waning Sands and look for the chihuahua with the miniature Arthur."
-    ],
-    "src": "6c04ce3034"
-   },
-   "slug": "easter-eggs-de-rdr2-en-gta-6-sombrero-de-arthur-y-chihuahua-6ed76"
-  },
-  {
-   "id": "yt:n25U6ZIHl1Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=n25U6ZIHl1Y",
-   "video_id": "n25U6ZIHl1Y",
-   "author": "Southern Vice",
-   "published_at": "2026-11-25T18:00:23Z",
-   "title_original": "6 Secret Fast & Furious Cars Hidden in GTA 6",
-   "popularity": 2113,
-   "thumbnail": "https://i.ytimg.com/vi/n25U6ZIHl1Y/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Seis autos secretos inspirados en Fast & Furious",
-   "resumen": "El video muestra seis autos ocultos en GTA 6 inspirados en la saga Fast & Furious, con sus ubicaciones en el mapa indicadas por marcas de tiempo. Los modelos incluyen Chevelle SS, Charger Daytona, Eclipse RS, Charger R/T, Challenger SRT8 y Skyline GT-R.",
-   "zona": "Vice City",
-   "como_conseguirlo": "Seguir las coordenadas del mapa indicadas en el video para cada uno de los seis vehículos; la descripción no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra seis autos ocultos en GTA 6 inspirados en la saga Fast & Furious: Chevrolet Chevelle SS, Dodge Charger Daytona, Mitsubishi Eclipse RS, Dodge Charger R/T, Dodge Challenger SRT8 y Nissan Skyline GT-R. Los autos se ubican en Vice City según la descripción.\n\nLas marcas de tiempo del video indican la ubicación de cada vehículo en el mapa, pero los datos no detallan los pasos exactos para llegar a cada uno.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Seis carros secretos inspirados em Velozes e Furiosos",
-    "resumen": "O vídeo mostra seis carros escondidos no GTA 6 inspirados na franquia Velozes e Furiosos, com suas localizações no mapa indicadas por marcas de tempo. Os modelos incluem Chevelle SS, Charger Daytona, Eclipse RS, Charger R/T, Challenger SRT8 e Skyline GT-R.",
-    "detalle": "O vídeo mostra seis carros escondidos no GTA 6 inspirados na franquia Velozes e Furiosos: Chevrolet Chevelle SS, Dodge Charger Daytona, Mitsubishi Eclipse RS, Dodge Charger R/T, Dodge Challenger SRT8 e Nissan Skyline GT-R. Os carros ficam em Vice City, segundo a descrição.\n\nAs marcas de tempo do vídeo indicam a localização de cada veículo no mapa, mas os dados não detalham os passos exatos para chegar a cada um.",
-    "pasos": [],
-    "src": "104184a2ef"
-   },
-   "en": {
-    "titulo": "Six Secret Cars Inspired by Fast & Furious",
-    "resumen": "The video shows six hidden cars in GTA 6 inspired by the Fast & Furious franchise, with their locations on the map marked by timestamps. The models include the Chevelle SS, Charger Daytona, Eclipse RS, Charger R/T, Challenger SRT8 and Skyline GT-R.",
-    "detalle": "The video shows six hidden cars in GTA 6 inspired by the Fast & Furious franchise: Chevrolet Chevelle SS, Dodge Charger Daytona, Mitsubishi Eclipse RS, Dodge Charger R/T, Dodge Challenger SRT8 and Nissan Skyline GT-R. The cars are located in Vice City according to the description.\n\nThe video's timestamps indicate the location of each vehicle on the map, but the data does not detail the exact steps to reach each one.",
-    "pasos": [],
-    "src": "104184a2ef"
-   },
-   "slug": "seis-autos-secretos-inspirados-en-fast-furious-82508"
-  },
-  {
-   "id": "yt:isJdT_P46O4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=isJdT_P46O4",
-   "video_id": "isJdT_P46O4",
-   "author": "Game Record",
-   "published_at": "2026-11-25T17:00:59Z",
-   "title_original": "Arthur Morgan's Hat Is Hidden in GTA 6!",
-   "popularity": 23450,
-   "thumbnail": "https://i.ytimg.com/vi/isJdT_P46O4/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Sombrero de Arthur Morgan en una venta de garage",
-   "resumen": "Según la publicación, el sombrero de Arthur Morgan de RDR2 está escondido en una venta de garage dentro del juego.",
-   "zona": "",
-   "como_conseguirlo": "Buscar la venta de garage oculta y comprar el sombrero de Arthur Morgan.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=f0DBLY-wK90",
-     "video_id": "f0DBLY-wK90",
-     "author": "AridChimp",
-     "popularity": 15409,
-     "published_at": "2026-11-22T19:04:32Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=Y2OD5AC-aUA",
-     "video_id": "Y2OD5AC-aUA",
-     "author": "DogManX",
-     "popularity": 2283,
-     "published_at": "2026-11-23T14:51:56Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Buscar la venta de garage oculta.",
-    "Comprar el sombrero de Arthur Morgan."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Chapéu de Arthur Morgan em um bazar de garagem",
-    "resumen": "Segundo a publicação, o chapéu de Arthur Morgan de RDR2 está escondido em um bazar de garagem dentro do jogo.",
-    "detalle": "",
-    "pasos": [
-     "Procurar o bazar de garagem escondido.",
-     "Comprar o chapéu de Arthur Morgan."
-    ],
-    "src": "2c4fea2a1f"
-   },
-   "en": {
-    "titulo": "Arthur Morgan's Hat at a Garage Sale",
-    "resumen": "According to the post, RDR2's Arthur Morgan hat is hidden in a garage sale within the game.",
-    "detalle": "",
-    "pasos": [
-     "Find the hidden garage sale.",
-     "Buy Arthur Morgan's hat."
-    ],
-    "src": "2c4fea2a1f"
-   },
-   "slug": "sombrero-de-arthur-morgan-en-una-venta-de-garage-6b380"
-  },
-  {
-   "id": "yt:yuyVQqkAGXI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=yuyVQqkAGXI",
-   "video_id": "yuyVQqkAGXI",
-   "author": "Reviews de Games",
-   "published_at": "2026-11-25T16:34:43Z",
-   "title_original": "O MAIOR SEGREDO DE GTA 6?  EASTER EGGS #5",
-   "popularity": 2785,
-   "thumbnail": "https://i.ytimg.com/vi/yuyVQqkAGXI/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencias a Vice City PS2, Tommy y ET",
-   "resumen": "Menciona referencias a Tommy Vercetti, un Vice City con gráficos de PS2, una van misteriosa, naves alienígenas y un easter egg de ET. La descripción no explica cómo llegar a ellos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Referências a Vice City de PS2, Tommy e ET",
-    "resumen": "Menciona referências a Tommy Vercetti, uma Vice City com gráficos de PS2, uma van misteriosa, naves alienígenas e um easter egg de ET. A descrição não explica como chegar até eles.",
-    "detalle": "",
-    "pasos": [],
-    "src": "ac5ade04b8"
-   },
-   "en": {
-    "titulo": "References to PS2 Vice City, Tommy and ET",
-    "resumen": "Mentions references to Tommy Vercetti, a Vice City with PS2-style graphics, a mysterious van, alien spaceships and an ET easter egg. The description does not explain how to reach them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "ac5ade04b8"
-   },
-   "slug": "referencias-a-vice-city-ps2-tommy-y-et-d7c76"
-  },
-  {
-   "id": "yt:DrlGapBXFrM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=DrlGapBXFrM",
-   "video_id": "DrlGapBXFrM",
-   "author": "Asyari MH",
-   "published_at": "2026-11-25T16:23:05Z",
-   "title_original": "GTA 6 - Restoration Abandoned DODGE CHARGER (Bravado '69 Gauntlet Custom) Dom's Toretto",
-   "popularity": 98950,
-   "thumbnail": "https://i.ytimg.com/vi/DrlGapBXFrM/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Restauración de un Dodge Charger abandonado",
-   "resumen": "Muestra la restauración de un Dodge Charger 1970 abandonado que se encuentra en Leonida y se mejora en el taller de modificaciones. El video muestra el proceso de motor, sobrealimentación y pintura.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Encontrar el Dodge Charger abandonado en Leonida y llevarlo al taller de modificaciones para restaurarlo.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ugQIeaJ-m78",
-     "video_id": "ugQIeaJ-m78",
-     "author": "DPJ",
-     "popularity": 21236,
-     "published_at": "2026-11-23T01:54:06Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=F8QqCqhDw8w",
-     "video_id": "F8QqCqhDw8w",
-     "author": "Maka91Productions",
-     "popularity": 7631,
-     "published_at": "2026-11-23T01:17:02Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=axR-PS-sa0M",
-     "video_id": "axR-PS-sa0M",
-     "author": "Dynasty",
-     "popularity": 2339,
-     "published_at": "2026-11-23T04:35:31Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "El video muestra la restauración de un Dodge Charger 1970 abandonado que se encuentra en Leonida. El auto se mejora en el taller de modificaciones, con trabajo de motor, sobrealimentación, carrocería y pintura, y termina con una prueba de manejo en Vice City.\n\nLa descripción no indica la ubicación exacta del auto dentro de Leonida.",
-   "pasos": [
-    "Encontrar el Dodge Charger abandonado en Leonida.",
-    "Llevarlo al taller de modificaciones para restaurarlo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Restauração de um Dodge Charger abandonado",
-    "resumen": "Mostra a restauração de um Dodge Charger 1970 abandonado que fica em Leonida e é melhorado na oficina de modificações. O vídeo mostra o processo de motor, sobrealimentação e pintura.",
-    "detalle": "O vídeo mostra a restauração de um Dodge Charger 1970 abandonado que fica em Leonida. O carro é melhorado na oficina de modificações, com trabalho de motor, sobrealimentação, lataria e pintura, e termina com um teste de direção em Vice City.\n\nA descrição não indica a localização exata do carro dentro de Leonida.",
-    "pasos": [
-     "Encontrar o Dodge Charger abandonado em Leonida.",
-     "Levá-lo à oficina de modificações para restaurá-lo."
-    ],
-    "src": "5cff9ba635"
-   },
-   "en": {
-    "titulo": "Restoration of an Abandoned Dodge Charger",
-    "resumen": "Shows the restoration of an abandoned 1970 Dodge Charger found in Leonida, upgraded at the mod shop. The video covers the engine, supercharging, and paint job.",
-    "detalle": "The video shows the restoration of an abandoned 1970 Dodge Charger found in Leonida. The car is upgraded at the mod shop, with engine work, supercharging, bodywork, and paint, and ends with a test drive in Vice City.\n\nThe description does not specify the car's exact location within Leonida.",
-    "pasos": [
-     "Find the abandoned Dodge Charger in Leonida.",
-     "Take it to the mod shop to restore it."
-    ],
-    "src": "5cff9ba635"
-   },
-   "slug": "restauracion-de-un-dodge-charger-abandonado-875a7"
-  },
-  {
-   "id": "yt:-yffRHHfs-I",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=-yffRHHfs-I",
-   "video_id": "-yffRHHfs-I",
-   "author": "SpawnPoiint",
-   "published_at": "2026-11-25T16:08:09Z",
-   "title_original": "GTA 6: 40 Tips You NEED to Know!",
-   "popularity": 37017,
-   "thumbnail": "https://i.ytimg.com/vi/-yffRHHfs-I/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "40 consejos y trucos de GTA 6",
-   "resumen": "Recopilación de consejos sobre autos gratis, modo primera persona, viaje rápido y desbloqueo del mapa. La descripción no detalla cómo hacer cada cosa.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "40 dicas e truques de GTA 6",
-    "resumen": "Compilação de dicas sobre carros grátis, modo primeira pessoa, viagem rápida e desbloqueio do mapa. A descrição não detalha como fazer cada coisa.",
-    "detalle": "",
-    "pasos": [],
-    "src": "87dfedc89a"
-   },
-   "en": {
-    "titulo": "40 GTA 6 tips and tricks",
-    "resumen": "A roundup of tips on free cars, first-person mode, fast travel and unlocking the map. The description does not detail how to do each one.",
-    "detalle": "",
-    "pasos": [],
-    "src": "87dfedc89a"
-   },
-   "slug": "40-consejos-y-trucos-de-gta-6-f06ae"
-  },
-  {
-   "id": "yt:ea4Y-A4IA0E",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ea4Y-A4IA0E",
-   "video_id": "ea4Y-A4IA0E",
-   "author": "Gui Costa",
-   "published_at": "2026-11-25T15:00:02Z",
-   "title_original": "ACHARAM AS ÚLTIMAS CENAS SECRETAS DE GTA 6! O 16º Final Revelado",
-   "popularity": 28032,
-   "thumbnail": "https://i.ytimg.com/vi/ea4Y-A4IA0E/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Escenas secretas posteriores a los créditos",
-   "resumen": "Describe escenas posteriores a los créditos que completan los 16 finales, con variantes de Mendes, la lanchonete y la fuga de Jason con Rocco.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=PBE9w9V6NPo",
-     "video_id": "PBE9w9V6NPo",
-     "author": "Gui GTA",
-     "popularity": 24362,
-     "published_at": "2026-11-24T23:39:30Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "El video reúne escenas posteriores a los créditos que completan los 16 finales de la campaña. Incluye la ruta sombria con el acuerdo con el policía Mendes, escenas secretas en el bar y un misterio en el Pier, y el secreto de la lanchonete en el final de Lucia.\n\nEl 16º final muestra la fuga secreta de Jason con el perro Rocco y variaciones de dinero. La descripción no explica los pasos para desbloquear cada escena.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Cenas secretas pós-créditos",
-    "resumen": "Descreve cenas pós-créditos que completam os 16 finais, com variantes de Mendes, a lanchonete e a fuga de Jason com Rocco.",
-    "detalle": "O vídeo reúne cenas pós-créditos que completam os 16 finais da campanha. Inclui a rota sombria com o acordo com o policial Mendes, cenas secretas no bar e um mistério no Pier, e o segredo da lanchonete no final de Lucia.\n\nO 16º final mostra a fuga secreta de Jason com o cachorro Rocco e variações de dinheiro. A descrição não explica os passos para desbloquear cada cena.",
-    "pasos": [],
-    "src": "92e78654be"
-   },
-   "en": {
-    "titulo": "Secret post-credits scenes",
-    "resumen": "Describes post-credits scenes that complete all 16 endings, with Mendes variants, the snack bar and Jason's escape with Rocco.",
-    "detalle": "The video gathers post-credits scenes that complete the campaign's 16 endings. It includes the shady route with the deal with police officer Mendes, secret scenes at the bar and a mystery at the Pier, and the snack bar secret in Lucia's ending.\n\nThe 16th ending shows Jason's secret escape with the dog Rocco and money variations. The description does not explain the steps to unlock each scene.",
-    "pasos": [],
-    "src": "92e78654be"
-   },
-   "slug": "escenas-secretas-posteriores-a-los-creditos-6e8d9"
-  },
-  {
-   "id": "yt:52_Kx7Nvwes",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=52_Kx7Nvwes",
-   "video_id": "52_Kx7Nvwes",
-   "author": "Diggy",
-   "published_at": "2026-11-25T14:22:26Z",
-   "title_original": "21 GTA 6 Hidden Mechanics I Wish I Knew Sooner",
-   "popularity": 2156,
-   "thumbnail": "https://i.ytimg.com/vi/52_Kx7Nvwes/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "21 mecánicas ocultas de GTA 6",
-   "resumen": "Video que presenta 21 mecánicas ocultas del juego y enlaza a un mapa interactivo de Leonida. La descripción no detalla cuáles son.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "21 mecânicas ocultas de GTA 6",
-    "resumen": "Vídeo que apresenta 21 mecânicas ocultas do jogo e linka para um mapa interativo de Leonida. A descrição não detalha quais são.",
-    "detalle": "",
-    "pasos": [],
-    "src": "dc64b3a500"
-   },
-   "slug": "21-mecanicas-ocultas-de-gta-6-acdb3",
-   "en": {
-    "titulo": "21 hidden mechanics in GTA 6",
-    "resumen": "Video presenting 21 hidden mechanics in the game and linking to an interactive map of Leonida. The description doesn't detail which ones they are.",
-    "detalle": "",
-    "pasos": [],
-    "src": "dc64b3a500"
-   }
-  },
-  {
-   "id": "yt:5f6c9HkezD8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5f6c9HkezD8",
-   "video_id": "5f6c9HkezD8",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-11-25T14:00:35Z",
-   "title_original": "GTA 6: These Top 10 Tracker-Free Cars Make You RICH (Keep or Sell!)",
-   "popularity": 59422,
-   "thumbnail": "https://i.ytimg.com/vi/5f6c9HkezD8/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Diez autos sin rastreador",
-   "resumen": "Lista diez autos que se pueden tomar sin que tengan rastreador, con la opción de quedárselos o venderlos. Las ubicaciones aparecen solo como marcas de tiempo en la descripción.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra diez autos que se pueden tomar sin rastreador, para quedártelos en tu colección o venderlos sin llamar la atención de la policía.\n\nEntre los modelos destacados están el Progen Royal Ruby Emerus, el Buckingham Bourbon Windsor, el Pegassi Charred Toros, el Camus Black Moth Kamacho y el Albany Teniente Manana. Las ubicaciones de cada uno aparecen solo como marcas de tiempo en la descripción, sin pasos escritos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Dez carros sem rastreador",
-    "resumen": "Lista dez carros que podem ser pegos sem que tenham rastreador, com a opção de ficar com eles ou vendê-los. As localizações aparecem apenas como marcas de tempo na descrição.",
-    "detalle": "O vídeo mostra dez carros que podem ser pegos sem rastreador, para ficar com eles na sua coleção ou vendê-los sem chamar a atenção da polícia.\n\nEntre os modelos destacados estão o Progen Royal Ruby Emerus, o Buckingham Bourbon Windsor, o Pegassi Charred Toros, o Camus Black Moth Kamacho e o Albany Teniente Manana. As localizações de cada um aparecem apenas como marcas de tempo na descrição, sem passos escritos.",
-    "pasos": [],
-    "src": "8ab573b1f9"
-   },
-   "en": {
-    "titulo": "Ten cars without a tracker",
-    "resumen": "Lists ten cars that can be taken without a tracker, with the option to keep them or sell them. The locations only appear as timestamps in the description.",
-    "detalle": "The video shows ten cars that can be taken without a tracker, so you can keep them in your collection or sell them without drawing police attention.\n\nStandout models include the Progen Royal Ruby Emerus, the Buckingham Bourbon Windsor, the Pegassi Charred Toros, the Camus Black Moth Kamacho and the Albany Teniente Manana. The location of each one appears only as a timestamp in the description, with no written steps.",
-    "pasos": [],
-    "src": "8ab573b1f9"
-   },
-   "slug": "diez-autos-sin-rastreador-94fe3"
-  },
-  {
-   "id": "yt:_BTHAMR014M",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_BTHAMR014M",
-   "video_id": "_BTHAMR014M",
-   "author": "パパテラ【PAPATERA】",
-   "published_at": "2026-11-25T12:00:03Z",
-   "title_original": "【高級車無料】GTA6で現金も貰えて天候ハリケーンを解除する方法",
-   "popularity": 12412,
-   "thumbnail": "https://i.ytimg.com/vi/_BTHAMR014M/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Autos gratis y trucos de inicio",
-   "resumen": "Serie de guías en japonés sobre autos raros gratuitos, vehículos con nitro, una tienda de usados, recompensa por ayudar a NPC accidentados y cómo conseguir un Lamborghini Urus gratis.",
-   "zona": "",
-   "como_conseguirlo": "Seguir los videos enlazados en la descripción de cada tema (autos gratis, NPC accidentado, Urus gratis).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Mirar los videos enlazados en la descripción de cada tema (autos gratis, NPC accidentado, Urus gratis)."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Carros grátis e dicas de início",
-    "resumen": "Série de guias em japonês sobre carros raros grátis, veículos com nitro, uma loja de usados, recompensa por ajudar NPCs acidentados e como conseguir um Lamborghini Urus grátis.",
-    "detalle": "",
-    "pasos": [
-     "Assistir aos vídeos linkados na descrição de cada tema (carros grátis, NPC acidentado, Urus grátis)."
-    ],
-    "src": "99cec9339d"
-   },
-   "en": {
-    "titulo": "Free cars and starter tricks",
-    "resumen": "A series of Japanese-language guides on rare free cars, nitro vehicles, a used car dealership, the reward for helping crashed NPCs, and how to get a free Lamborghini Urus.",
-    "detalle": "",
-    "pasos": [
-     "Watch the videos linked in the description of each topic (free cars, crashed NPC, free Urus)."
-    ],
-    "src": "99cec9339d"
-   },
-   "slug": "autos-gratis-y-trucos-de-inicio-7f2ea"
-  },
-  {
-   "id": "yt:fko3r4ezcZA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=fko3r4ezcZA",
-   "video_id": "fko3r4ezcZA",
-   "author": "Premium Gaming",
-   "published_at": "2026-11-25T09:54:05Z",
-   "title_original": "Is this the rarest car in GTA 6? 💀 #gta6 #gaming #fastandfurious",
-   "popularity": 2086,
-   "thumbnail": "https://i.ytimg.com/vi/fko3r4ezcZA/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg del Mitsubishi Eclipse de Fast & Furious",
-   "resumen": "Supuesto auto de Paul Walker escondido en una villa de Rialto Island. Para conservarlo hay que registrarlo en un Pay 'n' Spray y guardarlo en un refugio.",
-   "zona": "Rialto Island, cerca de Vice Beach",
-   "como_conseguirlo": "Ir a la villa de Rialto Island, entrar al garaje y encontrar el auto. Para quedarse con él, llevarlo a un Pay 'n' Spray para registrarlo y guardarlo en el refugio.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, el supuesto auto de Paul Walker (un Mitsubishi Eclipse verde de Fast & Furious) está escondido dentro de una villa en Rialto Island, cerca de Vice Beach. Se encuentra en el garaje de la propiedad.\n\nPara quedarse con el auto hay que llevarlo a un Pay 'n' Spray para registrarlo y guardarlo después en un refugio.",
-   "pasos": [
-    "Ir a la villa de Rialto Island, cerca de Vice Beach.",
-    "Entrar al garaje y encontrar el auto.",
-    "Llevar el auto a un Pay 'n' Spray para registrarlo.",
-    "Guardar el auto en el refugio."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg do Mitsubishi Eclipse de Velozes e Furiosos",
-    "resumen": "Suposto carro de Paul Walker escondido em uma mansão de Rialto Island. Para ficar com ele é preciso registrá-lo em uma Pay 'n' Spray e guardá-lo em um esconderijo.",
-    "detalle": "Segundo o vídeo, o suposto carro de Paul Walker (um Mitsubishi Eclipse verde de Velozes e Furiosos) está escondido dentro de uma mansão em Rialto Island, perto de Vice Beach. Ele fica na garagem da propriedade.\n\nPara ficar com o carro, é preciso levá-lo a uma Pay 'n' Spray para registrá-lo e depois guardá-lo em um esconderijo.",
-    "pasos": [
-     "Ir até a mansão de Rialto Island, perto de Vice Beach.",
-     "Entrar na garagem e encontrar o carro.",
-     "Levar o carro a uma Pay 'n' Spray para registrá-lo.",
-     "Guardar o carro no esconderijo."
-    ],
-    "src": "4f0c030617"
-   },
-   "slug": "easter-egg-del-mitsubishi-eclipse-de-fast-furious-91a3d",
-   "en": {
-    "titulo": "Easter egg of the Mitsubishi Eclipse from Fast & Furious",
-    "resumen": "Supposed Paul Walker car hidden in a villa on Rialto Island. To keep it, you have to register it at a Pay 'n' Spray and store it in a safehouse.",
-    "detalle": "According to the video, the supposed Paul Walker car (a green Mitsubishi Eclipse from Fast & Furious) is hidden inside a villa on Rialto Island, near Vice Beach. It's in the property's garage.\n\nTo keep the car, you need to take it to a Pay 'n' Spray to register it and then store it in a safehouse.",
-    "pasos": [
-     "Go to the villa on Rialto Island, near Vice Beach.",
-     "Enter the garage and find the car.",
-     "Take the car to a Pay 'n' Spray to register it.",
-     "Store the car in the safehouse."
-    ],
-    "src": "4f0c030617"
-   }
   }
  ]
 }
