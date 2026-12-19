@@ -1,7 +1,44 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-18T23:42:14Z",
+ "updated_at": "2026-12-19T05:08:43Z",
  "entries": [
+  {
+   "id": "yt:zu-FaCYPwZM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zu-FaCYPwZM",
+   "video_id": "zu-FaCYPwZM",
+   "author": "MrDalekJD",
+   "published_at": "2026-12-18T21:45:32Z",
+   "title_original": "40 INSANE Movie & TV Easter Eggs in GTA 6 You Didn't Know Existed!",
+   "popularity": 24301,
+   "thumbnail": "https://i.ytimg.com/vi/zu-FaCYPwZM/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias de películas y series en GTA 6",
+   "resumen": "Recopilación de easter eggs inspirados en películas y series (Breaking Bad, Stranger Things, Jurassic Park, Dexter, entre otras), con ubicaciones como la pizza en un techo de Ambrosia o la cueva roja de Manifest Canyon. Algunos implican misiones de la historia y el video advierte spoilers.",
+   "zona": "Ambrosia, Manifest Canyon, Ocean Beach",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Recopilación de 40 easter eggs de GTA 6 inspirados en películas y series, como Breaking Bad, Stranger Things, Jurassic Park, Dexter, Back to the Future, SAW o The X-Files. Entre los ejemplos figuran una pizza en un techo de Ambrosia, una cueva roja en Manifest Canyon y un payaso junto a un ascensor en Ocean Beach.\n\nEl video advierte que algunos de estos easter eggs están dentro de misiones de la historia y que el último muestra el final del juego, por lo que hay spoilers.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Referências de filmes e séries em GTA 6",
+    "resumen": "Compilação de easter eggs inspirados em filmes e séries (Breaking Bad, Stranger Things, Jurassic Park, Dexter, entre outras), com localizações como a pizza no telhado de um prédio em Ambrosia ou a caverna vermelha em Manifest Canyon. Alguns envolvem missões da história e o vídeo avisa que há spoilers.",
+    "detalle": "Compilação de 40 easter eggs de GTA 6 inspirados em filmes e séries, como Breaking Bad, Stranger Things, Jurassic Park, Dexter, Back to the Future, SAW ou The X-Files. Entre os exemplos estão uma pizza no telhado em Ambrosia, uma caverna vermelha em Manifest Canyon e um palhaço ao lado de um elevador em Ocean Beach.\n\nO vídeo avisa que alguns desses easter eggs estão dentro de missões da história e que o último mostra o final do jogo, por isso há spoilers.",
+    "pasos": [],
+    "src": "2a2d04b7ad"
+   },
+   "en": {
+    "titulo": "Movie and TV Show References in GTA 6",
+    "resumen": "A roundup of easter eggs inspired by movies and TV shows (Breaking Bad, Stranger Things, Jurassic Park, Dexter, among others), with locations such as the pizza on an Ambrosia rooftop or the red cave in Manifest Canyon. Some involve story missions, and the video warns of spoilers.",
+    "detalle": "A roundup of 40 GTA 6 easter eggs inspired by movies and TV shows, such as Breaking Bad, Stranger Things, Jurassic Park, Dexter, Back to the Future, SAW, or The X-Files. Examples include a pizza on an Ambrosia rooftop, a red cave in Manifest Canyon, and a clown next to an elevator in Ocean Beach.\n\nThe video warns that some of these easter eggs are part of story missions and that the last one shows the game's ending, so there are spoilers.",
+    "pasos": [],
+    "src": "2a2d04b7ad"
+   },
+   "slug": "referencias-de-peliculas-y-series-en-gta-6-8f7fe"
+  },
   {
    "id": "yt:z_mEKt-vuRc",
    "source": "youtube",
@@ -52,6 +89,109 @@
    "slug": "mejores-armas-y-ubicaciones-legendarias-7a6f9"
   },
   {
+   "id": "yt:tp-7znGwGDU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tp-7znGwGDU",
+   "video_id": "tp-7znGwGDU",
+   "author": "ManishortsEN",
+   "published_at": "2026-12-18T18:09:36Z",
+   "title_original": "How to do the cannon easter egg in GTA 6 (gnome tattoo)",
+   "popularity": 3963,
+   "thumbnail": "https://i.ytimg.com/vi/tp-7znGwGDU/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg del cañón con tatuaje de gnomo",
+   "resumen": "Al usar un cañón en Port Gellhorn se despierta a Lucia en otro lugar; luego, un bosque de gnomos y una revista de casas rodantes desbloquean tatuajes de gnomo para Lucia y Jason.",
+   "zona": "Port Gellhorn",
+   "como_conseguirlo": "Tomar la carta coleccionable, consumir dos caladas y después visitar el bosque de gnomos y leer la revista de casas rodantes.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Al usar un cañón en Port Gellhorn, Lucia despierta en otro lugar. Después, un bosque de gnomos y una revista de casas rodantes desbloquean tatuajes de gnomo para Lucia y Jason.",
+   "pasos": [
+    "Tomar la carta coleccionable.",
+    "Consumir dos caladas.",
+    "Visitar el bosque de gnomos.",
+    "Leer la revista de casas rodantes."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Easter egg do canhão com tatuagem de gnomo",
+    "resumen": "Ao usar um canhão em Port Gellhorn, a Lucia acorda em outro lugar; depois, uma floresta de gnomos e uma revista de trailers desbloqueiam tatuagens de gnomo para Lucia e Jason.",
+    "detalle": "Ao usar um canhão em Port Gellhorn, Lucia acorda em outro lugar. Depois, uma floresta de gnomos e uma revista de trailers desbloqueiam tatuagens de gnomo para Lucia e Jason.",
+    "pasos": [
+     "Pegar a carta colecionável.",
+     "Dar duas tragadas.",
+     "Visitar a floresta de gnomos.",
+     "Ler a revista de trailers."
+    ],
+    "src": "22a53a6d4a"
+   },
+   "en": {
+    "titulo": "Cannon Easter Egg with Gnome Tattoo",
+    "resumen": "Using a cannon in Port Gellhorn wakes Lucia up in another location; then, a gnome forest and a RV magazine unlock gnome tattoos for Lucia and Jason.",
+    "detalle": "Using a cannon in Port Gellhorn, Lucia wakes up in another location. Afterward, a gnome forest and an RV magazine unlock gnome tattoos for Lucia and Jason.",
+    "pasos": [
+     "Pick up the collectible card.",
+     "Take two puffs.",
+     "Visit the gnome forest.",
+     "Read the RV magazine."
+    ],
+    "src": "22a53a6d4a"
+   },
+   "slug": "easter-egg-del-canon-con-tatuaje-de-gnomo-39e80"
+  },
+  {
+   "id": "yt:do4avEMb3VQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=do4avEMb3VQ",
+   "video_id": "do4avEMb3VQ",
+   "author": "cryotalks",
+   "published_at": "2026-12-18T17:52:59Z",
+   "title_original": "GTA 6 Hidden $2M Watch In A Crashed Yacht 👀",
+   "popularity": 20887,
+   "thumbnail": "https://i.ytimg.com/vi/do4avEMb3VQ/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Yate hundido con caja fuerte y reloj de 2 millones",
+   "resumen": "Un yate de multimillonario hundido cerca de Capri tiene una caja fuerte con un reloj coleccionable de dos millones de dólares que se puede usar. El código de seis dígitos está escrito detrás de un cuadro.",
+   "zona": "Capri",
+   "como_conseguirlo": "Buscar el yate hundido, encontrar el código de seis dígitos detrás del cuadro cercano y abrir la caja fuerte.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En GTA 6 hay un yate de multimillonario hundido cerca de Capri. Dentro del yate hay una caja fuerte cerrada con un código de seis dígitos, que está escrito detrás de un cuadro cercano. Al abrirla se obtiene un reloj coleccionable de dos millones de dólares que se puede usar.",
+   "pasos": [
+    "Buscar el yate hundido cerca de Capri.",
+    "Encontrar el código de seis dígitos escrito detrás del cuadro cercano.",
+    "Abrir la caja fuerte del yate con ese código."
+   ],
+   "region": "Capri",
+   "macro": "Capri",
+   "pt": {
+    "titulo": "Iate afundado com cofre e relógio de 2 milhões",
+    "resumen": "Um iate de bilionário afundado perto de Capri tem um cofre com um relógio colecionável de dois milhões de dólares que pode ser usado. O código de seis dígitos está escrito atrás de um quadro.",
+    "detalle": "Em GTA 6 há um iate de bilionário afundado perto de Capri. Dentro do iate há um cofre trancado com um código de seis dígitos, que está escrito atrás de um quadro próximo. Ao abrir o cofre, você obtém um relógio colecionável de dois milhões de dólares que pode ser usado.",
+    "pasos": [
+     "Procurar o iate afundado perto de Capri.",
+     "Encontrar o código de seis dígitos escrito atrás do quadro próximo.",
+     "Abrir o cofre do iate com esse código."
+    ],
+    "src": "4881121764"
+   },
+   "en": {
+    "titulo": "Sunken Yacht with Safe and $2 Million Watch",
+    "resumen": "A sunken billionaire's yacht near Capri has a safe containing a usable collectible watch worth two million dollars. The six-digit code is written behind a painting.",
+    "detalle": "In GTA 6 there is a sunken billionaire's yacht near Capri. Inside the yacht is a locked safe with a six-digit code, which is written behind a nearby painting. Opening it yields a usable collectible watch worth two million dollars.",
+    "pasos": [
+     "Find the sunken yacht near Capri.",
+     "Find the six-digit code written behind the nearby painting.",
+     "Open the yacht's safe with that code."
+    ],
+    "src": "4881121764"
+   },
+   "slug": "yate-hundido-con-caja-fuerte-y-reloj-de-2-millones-288ef"
+  },
+  {
    "id": "yt:Un9S7W15UIs",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=Un9S7W15UIs",
@@ -98,6 +238,200 @@
    "slug": "como-quedarse-con-el-truffade-thrax-de-randy-bd0d5"
   },
   {
+   "id": "yt:t8Hgu8uP8dw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=t8Hgu8uP8dw",
+   "video_id": "t8Hgu8uP8dw",
+   "author": "CTG Clips",
+   "published_at": "2026-12-18T17:09:18Z",
+   "title_original": "HUGE Hidden Loot Stash You Shouldn't Miss in GTA 6",
+   "popularity": 5781,
+   "thumbnail": "https://i.ytimg.com/vi/t8Hgu8uP8dw/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Escondite de botín de Donnie",
+   "resumen": "Escondite con botín de Donnie en el Mile Zero Air Station de Southwind, accesible en menos de un minuto. Según el video, hay que subir las escaleras y trepar a la pared para encontrarlo.",
+   "zona": "Southwind, Mile Zero Air Station",
+   "como_conseguirlo": "Ir al Mile Zero Air Station en Southwind, entrar por las escaleras y trepar a la pared para hallar el escondite de Donnie.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el Mile Zero Air Station de Southwind hay un escondite con el botín de Donnie. Según el video, encontrarlo lleva menos de un minuto.",
+   "pasos": [
+    "Ir al Mile Zero Air Station en Southwind.",
+    "Entrar por las escaleras.",
+    "Trepar a la pared para encontrar el escondite de Donnie."
+   ],
+   "region": "Southwind",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Esconderijo do saque do Donnie",
+    "resumen": "Esconderijo com o saque do Donnie no Mile Zero Air Station, em Southwind, acessível em menos de um minuto. Segundo o vídeo, é preciso subir as escadas e escalar a parede para encontrá-lo.",
+    "detalle": "No Mile Zero Air Station, em Southwind, há um esconderijo com o saque do Donnie. Segundo o vídeo, encontrá-lo leva menos de um minuto.",
+    "pasos": [
+     "Ir ao Mile Zero Air Station em Southwind.",
+     "Entrar pelas escadas.",
+     "Escalar a parede para encontrar o esconderijo do Donnie."
+    ],
+    "src": "dbaa2a6e09"
+   },
+   "en": {
+    "titulo": "Donnie's Loot Stash",
+    "resumen": "A stash of Donnie's loot at the Mile Zero Air Station in Southwind, reachable in under a minute. According to the video, you need to climb the stairs and scale the wall to find it.",
+    "detalle": "At the Mile Zero Air Station in Southwind there is a stash of Donnie's loot. According to the video, finding it takes less than a minute.",
+    "pasos": [
+     "Go to the Mile Zero Air Station in Southwind.",
+     "Enter via the stairs.",
+     "Climb the wall to find Donnie's stash."
+    ],
+    "src": "dbaa2a6e09"
+   },
+   "slug": "escondite-de-botin-de-donnie-dda85"
+  },
+  {
+   "id": "yt:NCMYsXWwp_s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=NCMYsXWwp_s",
+   "video_id": "NCMYsXWwp_s",
+   "author": "Putther",
+   "published_at": "2026-12-18T16:11:22Z",
+   "title_original": "Robbing Gangs For Rare Cars In GTA 6",
+   "popularity": 5764,
+   "thumbnail": "https://i.ytimg.com/vi/NCMYsXWwp_s/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Robar autos raros de pandillas",
+   "resumen": "Video donde el creador roba autos de tres pandillas: un superdeportivo de cártel, un auto de carreras callejeras y un convertible dorado blindado. Muestra un método para conseguir vehículos raros.",
+   "zona": "",
+   "como_conseguirlo": "Robar los autos de tres pandillas durante el juego, según muestra el video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El creador muestra un método para conseguir autos raros robando a tres pandillas. Se queda con el superdeportivo de un cártel, un auto de carreras callejeras y un convertible dorado que resulta ser blindado.",
+   "pasos": [
+    "Robar los autos de tres pandillas durante el juego, según muestra el video."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubar carros raros de gangues",
+    "resumen": "Vídeo em que o criador rouba carros de três gangues: um superesportivo de cartel, um carro de racha e um conversível dourado blindado. Mostra um método para conseguir veículos raros.",
+    "detalle": "O criador mostra um método para conseguir carros raros roubando de três gangues. Ele fica com o superesportivo de um cartel, um carro de racha e um conversível dourado que acaba sendo blindado.",
+    "pasos": [
+     "Roubar os carros de três gangues durante o jogo, como mostra o vídeo."
+    ],
+    "src": "e0c9383fd8"
+   },
+   "en": {
+    "titulo": "Stealing Rare Gang Cars",
+    "resumen": "A video in which the creator steals cars from three gangs: a cartel supercar, a street racing car, and a armored gold convertible. It shows a method for obtaining rare vehicles.",
+    "detalle": "The creator shows a method for getting rare cars by stealing from three gangs. He ends up with a cartel's supercar, a street racing car, and a gold convertible that turns out to be armored.",
+    "pasos": [
+     "Steal the cars from three gangs during the game, as shown in the video."
+    ],
+    "src": "e0c9383fd8"
+   },
+   "slug": "robar-autos-raros-de-pandillas-1ec1f"
+  },
+  {
+   "id": "yt:WjL5qhoSi1I",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WjL5qhoSi1I",
+   "video_id": "WjL5qhoSi1I",
+   "author": "Agente Leonida | GTA 6",
+   "published_at": "2026-12-18T15:57:50Z",
+   "title_original": "8 CONTROLES SECRETOS de GTA 6 que el juego no te explica 🎮 #gta6",
+   "popularity": 2191,
+   "thumbnail": "https://i.ytimg.com/vi/WjL5qhoSi1I/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "8 controles secretos poco conocidos",
+   "resumen": "Lista de ocho atajos de control no explicados en el juego, como intermitentes al manejar, apoyarse contra una pared, tiempo lento con L3 + R3 y manejo automático marcando un destino. Incluye equivalencias para mando Xbox.",
+   "zona": "",
+   "como_conseguirlo": "Intermitente: manejando, tocar izquierda o derecha en la cruceta. Apoyarse: mantener ○ cerca de una pared. Portazo: manejando, pulsar □. Dar vuelta un auto volcado: pulsar L3 y mantener □. Primera persona: quieto, mantener L2 y pulsar R3 (zoom con R2). Escanear un auto: mantener arriba y apuntar con R1. Tiempo lento: pulsar L3 + R3 a la vez. Manejo automático: marcar destino, mantener abajo, pulsar Options y mantener ○.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video con ocho controles secretos de GTA 6 que el juego no explica: intermitentes al manejar, apoyarse contra una pared, portazo, dar vuelta un auto volcado, primera persona, escanear un auto, tiempo lento y manejo automático.\n\nEl resumen original incluye equivalencias para mando de Xbox (○=B, □=X, L2=LT, R2=RT, R1=RB, L3/R3=LS/RS, Options=Menú), útiles si jugás con ese control.",
+   "pasos": [
+    "Intermitente: manejando, tocar izquierda o derecha en la cruceta.",
+    "Apoyarse: mantener ○ cerca de una pared.",
+    "Portazo: manejando, pulsar □.",
+    "Dar vuelta un auto volcado: pulsar L3 y mantener □.",
+    "Primera persona: quieto, mantener L2 y pulsar R3 (zoom con R2).",
+    "Escanear un auto: mantener arriba y apuntar con R1.",
+    "Tiempo lento: pulsar L3 + R3 a la vez.",
+    "Manejo automático: marcar destino, mantener abajo, pulsar Options y mantener ○."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "8 controles secretos pouco conhecidos",
+    "resumen": "Lista de oito atalhos de controle não explicados no jogo, como pisca-alerta ao dirigir, encostar-se na parede, câmera lenta com L3 + R3 e direção automática marcando um destino. Inclui equivalências para controle Xbox.",
+    "detalle": "Vídeo com oito controles secretos de GTA 6 que o jogo não explica: pisca-alerta ao dirigir, encostar-se na parede, bater a porta, virar um carro capotado, primeira pessoa, escanear um carro, câmera lenta e direção automática.\n\nO resumo original inclui equivalências para o controle Xbox (○=B, □=X, L2=LT, R2=RT, R1=RB, L3/R3=LS/RS, Options=Menu), úteis se você joga com esse controle.",
+    "pasos": [
+     "Pisca-alerta: dirigindo, toque para esquerda ou direita no direcional.",
+     "Encostar-se: segure ○ perto de uma parede.",
+     "Bater a porta: dirigindo, pressione □.",
+     "Virar um carro capotado: pressione L3 e segure □.",
+     "Primeira pessoa: parado, segure L2 e pressione R3 (zoom com R2).",
+     "Escanear um carro: segure para cima e mire com R1.",
+     "Câmera lenta: pressione L3 + R3 ao mesmo tempo.",
+     "Direção automática: marque um destino, segure para baixo, pressione Options e segure ○."
+    ],
+    "src": "2f29250dd0"
+   },
+   "en": {
+    "titulo": "8 Lesser-Known Secret Controls",
+    "resumen": "A list of eight control shortcuts the game doesn't explain, such as turn signals while driving, leaning against a wall, slow motion with L3 + R3, and automatic driving by marking a destination. Includes Xbox controller equivalents.",
+    "detalle": "A video with eight secret GTA 6 controls the game doesn't explain: turn signals while driving, leaning against a wall, slamming a door, flipping an overturned car, first person, scanning a car, slow motion, and automatic driving.\n\nThe original summary includes Xbox controller equivalents (○=B, □=X, L2=LT, R2=RT, R1=RB, L3/R3=LS/RS, Options=Menu), useful if you play with that controller.",
+    "pasos": [
+     "Turn signal: while driving, tap left or right on the D-pad.",
+     "Lean: hold ○ near a wall.",
+     "Slam door: while driving, press □.",
+     "Flip an overturned car: press L3 and hold □.",
+     "First person: while standing still, hold L2 and press R3 (zoom with R2).",
+     "Scan a car: hold up and aim with R1.",
+     "Slow motion: press L3 + R3 at the same time.",
+     "Automatic driving: mark a destination, hold down, press Options, and hold ○."
+    ],
+    "src": "2f29250dd0"
+   },
+   "slug": "8-controles-secretos-poco-conocidos-9af0f"
+  },
+  {
+   "id": "yt:O_3ljpGlfRw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=O_3ljpGlfRw",
+   "video_id": "O_3ljpGlfRw",
+   "author": "CR GAMING AND TECH",
+   "published_at": "2026-12-18T15:39:17Z",
+   "title_original": "Hidden Military Tank in GTA 6! #gta6 #gta #gameplay #ps5",
+   "popularity": 10734,
+   "thumbnail": "https://i.ytimg.com/vi/O_3ljpGlfRw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tanque militar oculto",
+   "resumen": "Video de gameplay en PS5 que muestra un tanque militar escondido en el juego. No se explica la ubicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Tanque militar escondido",
+    "resumen": "Vídeo de gameplay no PS5 que mostra um tanque militar escondido no jogo. A localização não é explicada.",
+    "detalle": "",
+    "pasos": [],
+    "src": "eb7a349d35"
+   },
+   "en": {
+    "titulo": "Hidden Military Tank",
+    "resumen": "A PS5 gameplay video showing a military tank hidden in the game. Its location is not explained.",
+    "detalle": "",
+    "pasos": [],
+    "src": "eb7a349d35"
+   },
+   "slug": "tanque-militar-oculto-1a1a0"
+  },
+  {
    "id": "yt:QqiG7fbdl4g",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=QqiG7fbdl4g",
@@ -117,7 +451,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Isla Flamingo",
+   "region": "",
    "pt": {
     "titulo": "Saque secreto na casa da ilha Flamingo",
     "resumen": "Um ponto de saque escondido na casa da ilha Flamingo, segundo o título do short.",
@@ -170,6 +504,80 @@
     "src": "d636f1a307"
    },
    "slug": "dodge-challenger-srt-demon-gratis-bravado-gauntlet-hellfire-cad01"
+  },
+  {
+   "id": "yt:HhQFqh0wDwI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=HhQFqh0wDwI",
+   "video_id": "HhQFqh0wDwI",
+   "author": "Walking in Games",
+   "published_at": "2026-12-18T11:00:15Z",
+   "title_original": "Unexpected Loot & a Collectible – GTA 6 #shorts #gta",
+   "popularity": 43529,
+   "thumbnail": "https://i.ytimg.com/vi/HhQFqh0wDwI/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Botín inesperado y coleccionable",
+   "resumen": "Video que muestra dinero escondido y una carta rara coleccionable. La descripción no dice dónde se encuentran.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Saque inesperado e colecionável",
+    "resumen": "Vídeo que mostra dinheiro escondido e uma carta rara colecionável. A descrição não diz onde eles se encontram.",
+    "detalle": "",
+    "pasos": [],
+    "src": "28f1981717"
+   },
+   "en": {
+    "titulo": "Unexpected Loot and Collectible",
+    "resumen": "A video showing hidden money and a rare collectible card. The description does not say where they are found.",
+    "detalle": "",
+    "pasos": [],
+    "src": "28f1981717"
+   },
+   "slug": "botin-inesperado-y-coleccionable-81788"
+  },
+  {
+   "id": "yt:EvTnYGwk9wo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=EvTnYGwk9wo",
+   "video_id": "EvTnYGwk9wo",
+   "author": "Dadging",
+   "published_at": "2026-12-18T09:00:33Z",
+   "title_original": "GTA 6: Những Điều Thú Vị Nhất Được Cộng Đồng Phát Hiện - Easter Eggs Phần 17",
+   "popularity": 7210,
+   "thumbnail": "https://i.ytimg.com/vi/EvTnYGwk9wo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter eggs parte 17: 14 secretos del juego",
+   "resumen": "Recopilación en vietnamita de 14 detalles, entre ellos un Hermes de Vice City encerrado en un contenedor, la caída de un auto en un depósito y un camión de basura con la hermana de Jason. Algunas teorías son de jugadores y Rockstar no las confirmó.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Compilación en vietnamita de 14 secretos de GTA 6 detectados por la comunidad. Entre ellos aparecen un Hermes de Vice City encerrado en un contenedor, un camión de basura relacionado con la hermana de Jason, un bosque de gnomos y referencias a Pee-Wee's, al juego Akedo y a películas de Eminem.\n\nAlgunas teorías, como la paternidad de la hija de Vicki o la figura que observa a Jason desde la ventana, son de jugadores. Rockstar no las confirmó.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Easter eggs parte 17: 14 segredos do jogo",
+    "resumen": "Compilação em vietnamita de 14 detalhes, entre eles um Hermes de Vice City trancado em um contêiner, a queda de um carro em um depósito e um caminhão de lixo com a irmã de Jason. Algumas teorias são de jogadores e a Rockstar não as confirmou.",
+    "detalle": "Compilação em vietnamita de 14 segredos de GTA 6 identificados pela comunidade. Entre eles aparecem um Hermes de Vice City trancado em um contêiner, um caminhão de lixo relacionado à irmã de Jason, uma floresta de gnomos e referências a Pee-Wee's, ao jogo Akedo e a filmes do Eminem.\n\nAlgumas teorias, como a paternidade da filha da Vicki ou a figura que observa Jason pela janela, são de jogadores. A Rockstar não as confirmou.",
+    "pasos": [],
+    "src": "02a0056e31"
+   },
+   "en": {
+    "titulo": "Easter Eggs Part 17: 14 Secrets in the Game",
+    "resumen": "A Vietnamese-language roundup of 14 details, including a Vice City Hermes locked in a container, a car falling into a depot, and a garbage truck connected to Jason's sister. Some theories come from players, and Rockstar has not confirmed them.",
+    "detalle": "A Vietnamese-language compilation of 14 GTA 6 secrets detected by the community. They include a Vice City Hermes locked in a container, a garbage truck related to Jason's sister, a gnome forest, and references to Pee-Wee's, the game Akedo, and Eminem movies.\n\nSome theories, such as the paternity of Vicki's daughter or the figure watching Jason from the window, come from players. Rockstar has not confirmed them.",
+    "pasos": [],
+    "src": "02a0056e31"
+   },
+   "slug": "easter-eggs-parte-17-14-secretos-del-juego-b9fdd"
   },
   {
    "id": "yt:3vON1cwlW9c",
@@ -8541,7 +8949,17 @@
     "pasos": [],
     "src": "d83ef172df"
    },
-   "slug": "como-salvar-a-la-chica-fantasma-d5f33"
+   "slug": "como-salvar-a-la-chica-fantasma-d5f33",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=sDDrKFScy_w",
+     "video_id": "sDDrKFScy_w",
+     "author": "비류천무",
+     "popularity": 16984,
+     "published_at": "2026-12-18T11:07:00Z"
+    }
+   ]
   },
   {
    "id": "yt:O1KfAhT8ZU0",
@@ -26498,390 +26916,6 @@
     "src": "d90d66b0bb"
    },
    "slug": "ubicacion-de-la-moto-deportiva-mas-rapida-ee459"
-  },
-  {
-   "id": "yt:e7XJhrlnOEQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=e7XJhrlnOEQ",
-   "video_id": "e7XJhrlnOEQ",
-   "author": "MrDalekJD",
-   "published_at": "2026-11-26T02:46:55Z",
-   "title_original": "50 HIDDEN MECHANICS In GTA 6 The Game NEVER Teaches You",
-   "popularity": 24394,
-   "thumbnail": "https://i.ytimg.com/vi/e7XJhrlnOEQ/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "50 mecánicas ocultas de GTA 6",
-   "resumen": "Lista de mecánicas poco explicadas: salir del auto dejando el motor encendido, luces altas, empujar y voltear autos, pedirle a la pareja que maneje y mover objetos entre personajes. También menciona la forma de reproducir música en cualquier lugar de Leonida.",
-   "zona": "",
-   "como_conseguirlo": "Doble toque de Triángulo/Y para salir dejando el motor encendido; doble toque de Círculo/B para luces altas; mantener R3 para mirar atrás; mantener Triángulo/Y junto a la puerta del auto para subir atrás; mantener D-pad Derecha para el menú de la pareja.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Doble toque de Triángulo/Y para salir del auto dejando el motor encendido.",
-    "Doble toque de Círculo/B para activar las luces altas.",
-    "Mantener R3 para mirar atrás.",
-    "Mantener Triángulo/Y junto a la puerta del auto para subirse atrás.",
-    "Mantener D-pad Derecha para abrir el menú de la pareja."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "50 mecânicas ocultas de GTA 6",
-    "resumen": "Lista de mecânicas pouco explicadas: sair do carro deixando o motor ligado, luzes altas, empurrar e virar carros, pedir para a parceira dirigir e mover objetos entre personagens. Também menciona como tocar música em qualquer lugar de Leonida.",
-    "detalle": "",
-    "pasos": [
-     "Toque duplo em Triângulo/Y para sair do carro deixando o motor ligado.",
-     "Toque duplo em Círculo/B para ativar os faróis altos.",
-     "Segurar R3 para olhar para trás.",
-     "Segurar Triângulo/Y ao lado da porta do carro para entrar no banco de trás.",
-     "Segurar D-pad Direita para abrir o menu da parceira."
-    ],
-    "src": "69a4ca2ba4"
-   },
-   "en": {
-    "titulo": "50 Hidden GTA 6 Mechanics",
-    "resumen": "A list of little-explained mechanics: exiting the car while leaving the engine running, high beams, pushing and flipping cars, asking your partner to drive, and moving objects between characters. It also covers how to play music anywhere in Leonida.",
-    "detalle": "",
-    "pasos": [
-     "Double-tap Triangle/Y to exit the car and leave the engine running.",
-     "Double-tap Circle/B to turn on the high beams.",
-     "Hold R3 to look back.",
-     "Hold Triangle/Y next to the car door to get in the back seat.",
-     "Hold D-pad Right to open the partner menu."
-    ],
-    "src": "69a4ca2ba4"
-   },
-   "slug": "50-mecanicas-ocultas-de-gta-6-fbe9a"
-  },
-  {
-   "id": "yt:U6TYd8hA9mU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=U6TYd8hA9mU",
-   "video_id": "U6TYd8hA9mU",
-   "author": "Incredilags",
-   "published_at": "2026-11-26T01:46:59Z",
-   "title_original": "GTA 6 - Complete Bank Robbery Guide ($150K, Deposit Boxes, Vault Access, and Safe Codes)",
-   "popularity": 4800,
-   "thumbnail": "https://i.ytimg.com/vi/U6TYd8hA9mU/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Guía de robo a bancos",
-   "resumen": "Guía de robos a bancos pequeños y grandes con cajas de seguridad, acceso a bóvedas y códigos de cajas fuertes, con un botín de unos 150 mil dólares. El índice del video indica los pasos, pero el texto no detalla los métodos.",
-   "zona": "",
-   "como_conseguirlo": "Seguir los atracos a bancos pequeños y grandes descriptos en el video (preparación, robo, escape).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía en video sobre robos a bancos en GTA 6, que cubre la preparación del golpe, los atracos a bancos pequeños y grandes, el acceso a bóvedas y cajas de seguridad, y el escape con el botín. Según el título, el video menciona un botín de unos 150 mil dólares y códigos de cajas fuertes.\n\nLa descripción solo trae el índice del video y no detalla los métodos concretos, así que para los pasos específicos hace falta mirar el video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de assalto a bancos",
-    "resumen": "Guia de assaltos a bancos pequenos e grandes com cofres, acesso a cofres de segurança e códigos de cofres, com um saque de cerca de 150 mil dólares. O índice do vídeo indica os passos, mas o texto não detalha os métodos.",
-    "detalle": "Guia em vídeo sobre assaltos a bancos em GTA 6, que cobre a preparação do golpe, os assaltos a bancos pequenos e grandes, o acesso a cofres e cofres de segurança, e a fuga com o saque. Segundo o título, o vídeo menciona um saque de cerca de 150 mil dólares e códigos de cofres.\n\nA descrição traz apenas o índice do vídeo e não detalha os métodos específicos, então para os passos exatos é preciso assistir ao vídeo.",
-    "pasos": [],
-    "src": "e8d44aa153"
-   },
-   "en": {
-    "titulo": "Bank Robbery Guide",
-    "resumen": "A guide to robbing small and large banks, covering safe deposit boxes, vault access and safe codes, with a haul of around $150,000. The video's chapter list outlines the steps, but the text does not detail the methods.",
-    "detalle": "Video guide on bank robberies in GTA 6, covering how to prepare the heist, robbing small and large banks, accessing vaults and safe deposit boxes, and escaping with the loot. According to the title, the video mentions a haul of around $150,000 and safe codes.\n\nThe description only includes the video's chapter list and does not detail the specific methods, so you'll need to watch the video for the exact steps.",
-    "pasos": [],
-    "src": "e8d44aa153"
-   },
-   "slug": "guia-de-robo-a-bancos-0b065"
-  },
-  {
-   "id": "yt:VcsrApeybuI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VcsrApeybuI",
-   "video_id": "VcsrApeybuI",
-   "author": "IGN",
-   "published_at": "2026-11-26T00:28:21Z",
-   "title_original": "GTA 6 - How to Get Three Free Rocket Launchers Early Game",
-   "popularity": 45081,
-   "thumbnail": "https://i.ytimg.com/vi/VcsrApeybuI/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Tres lanzacohetes gratis al inicio del juego",
-   "resumen": "Guía que indica que hay tres lugares relativamente fáciles para conseguir un lanzacohetes H-AT temprano en el juego. La descripción no dice dónde están.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três lança-foguetes grátis no início do jogo",
-    "resumen": "Guia que indica que há três lugares relativamente fáceis para conseguir um lança-foguetes H-AT no início do jogo. A descrição não diz onde estão.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a78d392bd7"
-   },
-   "en": {
-    "titulo": "Three Free Rocket Launchers Early in the Game",
-    "resumen": "Guide stating there are three relatively easy places to get an H-AT rocket launcher early in the game. The description does not say where they are.",
-    "detalle": "",
-    "pasos": [],
-    "src": "a78d392bd7"
-   },
-   "slug": "tres-lanzacohetes-gratis-al-inicio-del-juego-90aa5"
-  },
-  {
-   "id": "yt:fmrcHE8N1uk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=fmrcHE8N1uk",
-   "video_id": "fmrcHE8N1uk",
-   "author": "BennyCentral",
-   "published_at": "2026-11-26T00:00:12Z",
-   "title_original": "GTA 6 - 100 HUGE Hidden Mechanics I Wish I Knew Sooner",
-   "popularity": 56130,
-   "thumbnail": "https://i.ytimg.com/vi/fmrcHE8N1uk/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "100 mecánicas ocultas de GTA 6",
-   "resumen": "Lista de mecánicas poco conocidas como robar remolques con enganche, hacer que la pareja siga en un segundo auto, arrancar cajeros o detener un tren con un camión. Muestra cómo hacerlas en Xbox y PlayStation.",
-   "zona": "",
-   "como_conseguirlo": "Enganchar un remolque con el enganche para robarlo; hacer que la pareja siga en un segundo auto; arrancar un cajero de la pared; prender fuego un rastro de combustible; detener un tren con un camión.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "100 mecânicas ocultas de GTA 6",
-    "resumen": "Lista de mecânicas pouco conhecidas, como roubar reboques com engate, fazer a parceira seguir em um segundo carro, arrombar caixas eletrônicos ou parar um trem com um caminhão. Mostra como fazê-las no Xbox e no PlayStation.",
-    "detalle": "",
-    "pasos": [],
-    "src": "08a29e7197"
-   },
-   "en": {
-    "titulo": "100 Hidden GTA 6 Mechanics",
-    "resumen": "A list of lesser-known mechanics such as stealing trailers with a hitch, making your partner follow in a second car, cracking ATMs, or stopping a train with a truck. It shows how to do them on Xbox and PlayStation.",
-    "detalle": "",
-    "pasos": [],
-    "src": "08a29e7197"
-   },
-   "slug": "100-mecanicas-ocultas-de-gta-6-a184d"
-  },
-  {
-   "id": "yt:D0g8hUzSzxU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=D0g8hUzSzxU",
-   "video_id": "D0g8hUzSzxU",
-   "author": "hella-flush",
-   "published_at": "2026-11-25T23:55:05Z",
-   "title_original": "GTA 6 - Truffade Thrax Customization & How To Get It (Bugatti Divo) In Euroform Automotive",
-   "popularity": 20029,
-   "thumbnail": "https://i.ytimg.com/vi/D0g8hUzSzxU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Personalización del Truffade Thrax en Euroform Automotive",
-   "resumen": "Video sobre personalizar el Truffade Thrax (Bugatti Divo) y cómo conseguirlo en Euroform Automotive. La descripción no incluye los pasos.",
-   "zona": "Euroform Automotive",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Personalização do Truffade Thrax na Euroform Automotive",
-    "resumen": "Vídeo sobre como personalizar o Truffade Thrax (Bugatti Divo) e como consegui-lo na Euroform Automotive. A descrição não inclui os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6e41135ba2"
-   },
-   "en": {
-    "titulo": "Customizing the Truffade Thrax at Euroform Automotive",
-    "resumen": "Video about customizing the Truffade Thrax (Bugatti Divo) and how to get it at Euroform Automotive. The description does not include the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6e41135ba2"
-   },
-   "slug": "personalizacion-del-truffade-thrax-en-euroform-automotive-48ddb"
-  },
-  {
-   "id": "yt:B68Nfjm8Tjk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=B68Nfjm8Tjk",
-   "video_id": "B68Nfjm8Tjk",
-   "author": "Arekkz Gaming",
-   "published_at": "2026-11-25T23:00:04Z",
-   "title_original": "GTA 6 - MUST HAVE Black Eagle Rifle Location!",
-   "popularity": 25988,
-   "thumbnail": "https://i.ytimg.com/vi/B68Nfjm8Tjk/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Ubicación del rifle Black Eagle M306 TMR",
-   "resumen": "Rifle de precisión gratuito con silenciador integrado y mira ajustable, ubicado dentro del depósito de Black Eagle en Balsero.",
-   "zona": "Depósito de Black Eagle, Balsero",
-   "como_conseguirlo": "Ir al depósito de Black Eagle en Balsero y buscar el Black Eagle Import M306 TMR dentro del lugar.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El Black Eagle Import M306 TMR es un rifle de precisión gratuito que viene con silenciador integrado y mira ajustable. Está dentro del depósito de Black Eagle, en Balsero.",
-   "pasos": [
-    "Ir al depósito de Black Eagle en Balsero",
-    "Buscar el Black Eagle Import M306 TMR dentro del lugar"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Localização do rifle Black Eagle M306 TMR",
-    "resumen": "Rifle de precisão grátis com silenciador integrado e mira ajustável, localizado dentro do depósito da Black Eagle em Balsero.",
-    "detalle": "O Black Eagle Import M306 TMR é um rifle de precisão grátis que vem com silenciador integrado e mira ajustável. Ele está dentro do depósito da Black Eagle, em Balsero.",
-    "pasos": [
-     "Ir ao depósito da Black Eagle em Balsero",
-     "Procurar o Black Eagle Import M306 TMR dentro do local"
-    ],
-    "src": "77d5d3fbce"
-   },
-   "en": {
-    "titulo": "Location of the Black Eagle M306 TMR Rifle",
-    "resumen": "Free precision rifle with a built-in suppressor and adjustable scope, located inside the Black Eagle depot in Balsero.",
-    "detalle": "The Black Eagle Import M306 TMR is a free precision rifle that comes with a built-in suppressor and an adjustable scope. It is inside the Black Eagle depot in Balsero.",
-    "pasos": [
-     "Go to the Black Eagle depot in Balsero",
-     "Look for the Black Eagle Import M306 TMR inside the location"
-    ],
-    "src": "77d5d3fbce"
-   },
-   "slug": "ubicacion-del-rifle-black-eagle-m306-tmr-79a2a"
-  },
-  {
-   "id": "yt:ler0cfPLAnE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ler0cfPLAnE",
-   "video_id": "ler0cfPLAnE",
-   "author": "JorgeIsaac GTA",
-   "published_at": "2026-11-25T22:54:08Z",
-   "title_original": "30 SECRETOS y EASTER EGGS de GTA 6 que NADIE ha NOTADO 😱 (Niko Bellic, Huracán y Más)",
-   "popularity": 46972,
-   "thumbnail": "https://i.ytimg.com/vi/ler0cfPLAnE/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "30 secretos y easter eggs",
-   "resumen": "Lista de secretos del juego, como un huracán oculto desbloqueable en un búnker, referencias a Niko Bellic y al hijo de Michael. El texto solo muestra capítulos sin explicar cómo activarlos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "30 segredos e easter eggs",
-    "resumen": "Lista de segredos do jogo, como um furacão oculto desbloqueável em um bunker, referências a Niko Bellic e ao filho de Michael. O texto só mostra capítulos sem explicar como ativá-los.",
-    "detalle": "",
-    "pasos": [],
-    "src": "4ea2fc0ea4"
-   },
-   "en": {
-    "titulo": "30 Secrets and Easter Eggs",
-    "resumen": "A list of game secrets, such as a hidden unlockable hurricane in a bunker, references to Niko Bellic and Michael's son. The text only shows chapters without explaining how to trigger them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "4ea2fc0ea4"
-   },
-   "slug": "30-secretos-y-easter-eggs-be948"
-  },
-  {
-   "id": "yt:KDzqPTok8pY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=KDzqPTok8pY",
-   "video_id": "KDzqPTok8pY",
-   "author": "NorZZa",
-   "published_at": "2026-11-25T22:39:13Z",
-   "title_original": "SECRET Containers Hold Many ITEMS In Grand Theft Auto 6! | GTA6 Beginner's Guide & Tips",
-   "popularity": 13801,
-   "thumbnail": "https://i.ytimg.com/vi/KDzqPTok8pY/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Contenedores secretos con vehículos",
-   "resumen": "Según el video, la herramienta de corte permite abrir contenedores amarillos secretos que contienen vehículos especiales. El creador dice haber encontrado tres de ellos.",
-   "zona": "",
-   "como_conseguirlo": "Obtener la herramienta de corte y abrir los contenedores amarillos con ella; el video indica las ubicaciones.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra cómo usar la herramienta de corte para abrir contenedores amarillos secretos que contienen vehículos especiales. El creador dice haber encontrado tres de ellos.\n\nLa descripción no indica las ubicaciones de los contenedores.",
-   "pasos": [
-    "Obtener la herramienta de corte.",
-    "Abrir los contenedores amarillos con la herramienta de corte."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Contêineres secretos com veículos",
-    "resumen": "Segundo o vídeo, a ferramenta de corte permite abrir contêineres amarelos secretos que guardam veículos especiais. O criador diz ter encontrado três deles.",
-    "detalle": "O vídeo mostra como usar a ferramenta de corte para abrir contêineres amarelos secretos que guardam veículos especiais. O criador diz ter encontrado três deles.\n\nA descrição não indica a localização dos contêineres.",
-    "pasos": [
-     "Obter a ferramenta de corte.",
-     "Abrir os contêineres amarelos com a ferramenta de corte."
-    ],
-    "src": "53f4f19bd4"
-   },
-   "en": {
-    "titulo": "Secret Vehicle Containers",
-    "resumen": "According to the video, the cutting tool can open secret yellow containers that hold special vehicles. The creator says they found three of them.",
-    "detalle": "The video shows how to use the cutting tool to open secret yellow containers that hold special vehicles. The creator says they found three of them.\n\nThe description does not specify the locations of the containers.",
-    "pasos": [
-     "Get the cutting tool.",
-     "Open the yellow containers with the cutting tool."
-    ],
-    "src": "53f4f19bd4"
-   },
-   "slug": "contenedores-secretos-con-vehiculos-08556"
-  },
-  {
-   "id": "yt:aBC_KtRd8Kc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=aBC_KtRd8Kc",
-   "video_id": "aBC_KtRd8Kc",
-   "author": "Gui GTA",
-   "published_at": "2026-11-25T22:21:29Z",
-   "title_original": "TODOS OS 16 FINAIS DE GTA 6 RESUMIDOS EM 3 MINUTOS!",
-   "popularity": 5031,
-   "thumbnail": "https://i.ytimg.com/vi/aBC_KtRd8Kc/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Los 16 finales de la campaña",
-   "resumen": "Resume cómo desbloquear los 16 finales de la campaña según las decisiones del Capítulo 5, el acuerdo con Mendes y la relación de la pareja. Incluye un final secreto y una escena posterior a los créditos.",
-   "zona": "",
-   "como_conseguirlo": "Tomar las decisiones correspondientes en el Capítulo 5 (puente, cobertura, ruta de Mendes) y mantener dos millones de dólares en el banco; el detalle completo está en el video.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Resumen de los 16 finales de la campaña, que dependen de las decisiones del Capítulo 5, del acuerdo con el policía Mendes, de la relación de la pareja Jason y Lucia y de los tipos de perfil criminal. Según el video, también importa tener dos millones de dólares guardados en el banco.\n\nEl video incluye un final secreto o verdadero y una escena posterior a los créditos con Tommy. Entre los finales hay desenlaces con separación de la pareja y finales trágicos en el pantano.",
-   "pasos": [
-    "Tomar las decisiones correspondientes en el Capítulo 5 (puente, cobertura y ruta de Mendes)",
-    "Mantener dos millones de dólares en el banco",
-    "Elegir la ruta de la pareja que corresponda, incluida la separación",
-    "Completar el final secreto o verdadero, con la escena posterior a los créditos"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Os 16 finais da campanha",
-    "resumen": "Resume como desbloquear os 16 finais da campanha de acordo com as decisões do Capítulo 5, o acordo com Mendes e o relacionamento do casal. Inclui um final secreto e uma cena pós-créditos.",
-    "detalle": "Resumo dos 16 finais da campanha, que dependem das decisões do Capítulo 5, do acordo com o policial Mendes, do relacionamento do casal Jason e Lucia e dos tipos de perfil criminoso. Segundo o vídeo, também é importante ter dois milhões de dólares guardados no banco.\n\nO vídeo inclui um final secreto ou verdadeiro e uma cena pós-créditos com Tommy. Entre os finais há desfechos com a separação do casal e finais trágicos no pântano.",
-    "pasos": [
-     "Tomar as decisões correspondentes no Capítulo 5 (ponte, cobertura e rota de Mendes)",
-     "Manter dois milhões de dólares no banco",
-     "Escolher a rota do casal que corresponda, incluindo a separação",
-     "Completar o final secreto ou verdadeiro, com a cena pós-créditos"
-    ],
-    "src": "485a227d8d"
-   },
-   "en": {
-    "titulo": "All 16 Campaign Endings",
-    "resumen": "Explains how to unlock the 16 campaign endings based on Chapter 5 decisions, the deal with Mendes, and the partner relationship. Includes a secret ending and a post-credits scene.",
-    "detalle": "A summary of the 16 campaign endings, which depend on decisions in Chapter 5, the deal with the cop Mendes, the relationship between partners Jason and Lucia, and the types of criminal profile. According to the video, having two million dollars saved in the bank also matters.\n\nThe video includes a secret or true ending and a post-credits scene with Tommy. Among the endings are outcomes with the couple separating and tragic endings in the swamp.",
-    "pasos": [
-     "Make the corresponding decisions in Chapter 5 (bridge, cover-up, and Mendes's route)",
-     "Keep two million dollars in the bank",
-     "Choose the partner route that applies, including the separation",
-     "Complete the secret or true ending, with the post-credits scene"
-    ],
-    "src": "485a227d8d"
-   },
-   "slug": "los-16-finales-de-la-campana-f68e4"
   }
  ]
 }
