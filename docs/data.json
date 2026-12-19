@@ -1,7 +1,93 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-19T17:02:15Z",
+ "updated_at": "2026-12-19T21:15:36Z",
  "entries": [
+  {
+   "id": "yt:KHHKlPaYpfY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KHHKlPaYpfY",
+   "video_id": "KHHKlPaYpfY",
+   "author": "IceManIsaac",
+   "published_at": "2026-12-19T17:12:58Z",
+   "title_original": "GTA 6 - 40+ BROKEN Vehicle Mechanics I Wish I Knew Sooner",
+   "popularity": 20074,
+   "thumbnail": "https://i.ytimg.com/vi/KHHKlPaYpfY/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Más de 40 mecánicas ocultas de vehículos",
+   "resumen": "Guía que reúne más de 40 mecánicas poco conocidas de vehículos en GTA 6; la descripción es de promoción y no detalla ninguna.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mais de 40 mecânicas ocultas de veículos",
+    "resumen": "Guia que reúne mais de 40 mecânicas pouco conhecidas de veículos no GTA 6; a descrição é promocional e não detalha nenhuma.",
+    "detalle": "",
+    "pasos": [],
+    "src": "11026d3d87"
+   },
+   "en": {
+    "titulo": "Over 40 Hidden Vehicle Mechanics",
+    "resumen": "A guide covering more than 40 little-known vehicle mechanics in GTA 6; the description is promotional and doesn't detail any of them.",
+    "detalle": "",
+    "pasos": [],
+    "src": "11026d3d87"
+   },
+   "slug": "mas-de-40-mecanicas-ocultas-de-vehiculos-10442"
+  },
+  {
+   "id": "yt:vYjZ0TGKHtQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vYjZ0TGKHtQ",
+   "video_id": "vYjZ0TGKHtQ",
+   "author": "cryotalks",
+   "published_at": "2026-12-19T17:05:37Z",
+   "title_original": "GTA 6 Secret Gun You Missed 👀",
+   "popularity": 5540,
+   "thumbnail": "https://i.ytimg.com/vi/vYjZ0TGKHtQ/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Pistola legendaria en un parapente caído",
+   "resumen": "Un parapente estrellado en un árbol tiene una pistola legendaria gratuita dentro; si le disparás a las cuerdas cae al suelo y podés quedártela.",
+   "zona": "Árbol alto con parapente estrellado (ubicación indicada en el mapa en el video)",
+   "como_conseguirlo": "Disparar a las cuerdas del parapente hasta que caiga al suelo y tomar la pistola legendaria que está adentro.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un parapente estrellado en lo alto de un árbol que tiene una pistola legendaria dentro, la cual se puede conservar sin costo.\n\nSegún la descripción, el video muestra la ubicación exacta en el mapa, pero el texto no indica la región.",
+   "pasos": [
+    "Encontrar el parapente estrellado en lo alto de un árbol.",
+    "Disparar a las cuerdas del parapente para hacerlo caer al suelo.",
+    "Tomar la pistola legendaria que está adentro."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Pistola lendária em um parapente caído",
+    "resumen": "Um parapente preso em uma árvore tem uma pistola lendária grátis dentro; se você atirar nas cordas, ele cai no chão e você pode ficar com a arma.",
+    "detalle": "Há um parapente destroçado no alto de uma árvore que tem uma pistola lendária dentro, a qual pode ser mantida sem custo.\n\nSegundo a descrição, o vídeo mostra a localização exata no mapa, mas o texto não indica a região.",
+    "pasos": [
+     "Encontrar o parapente destroçado no alto de uma árvore.",
+     "Atirar nas cordas do parapente para fazê-lo cair no chão.",
+     "Pegar a pistola lendária que está dentro dele."
+    ],
+    "src": "aaa64370ad"
+   },
+   "en": {
+    "titulo": "Legendary Pistol in a Crashed Paraglider",
+    "resumen": "A paraglider crashed into a tree has a free legendary pistol inside; shoot the ropes and it falls to the ground so you can keep it.",
+    "detalle": "There is a paraglider crashed high up in a tree that holds a legendary pistol, which can be kept at no cost.\n\nAccording to the description, the video shows the exact location on the map, but the text doesn't specify the region.",
+    "pasos": [
+     "Find the crashed paraglider high up in a tree.",
+     "Shoot the paraglider's ropes to make it fall to the ground.",
+     "Take the legendary pistol that's inside."
+    ],
+    "src": "aaa64370ad"
+   },
+   "slug": "pistola-legendaria-en-un-parapente-caido-4cc60"
+  },
   {
    "id": "yt:9Hnld81vUhA",
    "source": "youtube",
@@ -38,6 +124,80 @@
     "src": "f5d53cc4d8"
    },
    "slug": "compilado-de-easter-eggs-y-detalles-ocultos-6ba1a"
+  },
+  {
+   "id": "yt:JuuBI-vsggs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=JuuBI-vsggs",
+   "video_id": "JuuBI-vsggs",
+   "author": "HJDoogan",
+   "published_at": "2026-12-19T15:05:12Z",
+   "title_original": "I Took Out The Secret Service Base UNDETECTED in GTA 6...",
+   "popularity": 62270,
+   "thumbnail": "https://i.ytimg.com/vi/JuuBI-vsggs/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Base secreta del Servicio Secreto tomada sin ser detectado",
+   "resumen": "El creador dice haber atacado una base gubernamental secreta en medio de la nada sin ser detectado, pero el texto no explica el método ni la ubicación.",
+   "zona": "Base del Servicio Secreto en una zona aislada",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El creador asegura haber atacado una base gubernamental secreta en medio de la nada en GTA 6 sin ser detectado, eliminando a todos los que llevaban traje y encontrando un misterio más profundo en el lugar.\n\nLos datos disponibles no explican el método usado ni la ubicación exacta de la base, así que no hay más detalles prácticos para confirmar.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Base secreta do Serviço Secreto invadida sem ser detectado",
+    "resumen": "O criador diz ter atacado uma base governamental secreta no meio do nada sem ser detectado, mas o texto não explica o método nem a localização.",
+    "detalle": "O criador garante ter atacado uma base governamental secreta no meio do nada no GTA 6 sem ser detectado, eliminando todos que usavam terno e encontrando um mistério mais profundo no local.\n\nAs informações disponíveis não explicam o método usado nem a localização exata da base, então não há mais detalhes práticos para confirmar.",
+    "pasos": [],
+    "src": "711fe0ba02"
+   },
+   "en": {
+    "titulo": "Secret Secret Service Base Taken Without Being Detected",
+    "resumen": "The creator claims to have attacked a secret government base in the middle of nowhere without being detected, but the text doesn't explain the method or the location.",
+    "detalle": "The creator says they attacked a secret government base in the middle of nowhere in GTA 6 without being detected, eliminating everyone wearing suits and finding a deeper mystery inside.\n\nThe available information doesn't explain the method used or the exact location of the base, so there are no further practical details to confirm.",
+    "pasos": [],
+    "src": "711fe0ba02"
+   },
+   "slug": "base-secreta-del-servicio-secreto-tomada-sin-ser-detectado-8a543"
+  },
+  {
+   "id": "yt:7BpJ4b6ss9w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7BpJ4b6ss9w",
+   "video_id": "7BpJ4b6ss9w",
+   "author": "Krimzo",
+   "published_at": "2026-12-19T14:45:37Z",
+   "title_original": "Ubicaciones de coches SECRETOS de GTA 6 #3 🏎️",
+   "popularity": 2684,
+   "thumbnail": "https://i.ytimg.com/vi/7BpJ4b6ss9w/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Ubicaciones de 3 autos secretos (parte 3)",
+   "resumen": "Serie que muestra dónde encontrar tres autos secretos con la ubicación de cada uno; la publicación no detalla los lugares en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Localizações de 3 carros secretos (parte 3)",
+    "resumen": "Série que mostra onde encontrar três carros secretos, com a localização de cada um; a publicação não detalha os lugares no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e877df40de"
+   },
+   "en": {
+    "titulo": "Locations of 3 Secret Cars (Part 3)",
+    "resumen": "A series showing where to find three secret cars, with the location of each; the post doesn't detail the places in the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e877df40de"
+   },
+   "slug": "ubicaciones-de-3-autos-secretos-parte-3-c35d2"
   },
   {
    "id": "yt:i12C4sbKSPk",
@@ -26769,154 +26929,6 @@
     "src": "9a24962068"
    },
    "slug": "easter-eggs-de-red-dead-redemption-en-gta-6-7e290"
-  },
-  {
-   "id": "yt:wKdO-5nYBqk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=wKdO-5nYBqk",
-   "video_id": "wKdO-5nYBqk",
-   "author": "Aiming4Gaming",
-   "published_at": "2026-11-26T15:51:35Z",
-   "title_original": "How To Get an Early Legendary Shotgun In GTA 6!",
-   "popularity": 3151,
-   "thumbnail": "https://i.ytimg.com/vi/wKdO-5nYBqk/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Escopeta legendaria temprana: Gorse 425",
-   "resumen": "Guía para conseguir la escopeta secreta Smuggler Gorse 425, presentada como una de las mejores escopetas cortas tempranas del juego. No se detallan los pasos en la descripción.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía para conseguir la escopeta secreta Smuggler Gorse 425, que según el video es una de las mejores escopetas cortas tempranas del juego.\n\nLa descripción no detalla dónde encontrarla ni los pasos para obtenerla.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Escopeta lendária no início: Gorse 425",
-    "resumen": "Guia para conseguir a escopeta secreta Smuggler Gorse 425, apresentada como uma das melhores espingardas de cano curto do início do jogo. Os passos não são detalhados na descrição.",
-    "detalle": "Guia para conseguir a escopeta secreta Smuggler Gorse 425, que, segundo o vídeo, é uma das melhores escopetas de cano curto do início do jogo.\n\nA descrição não detalha onde encontrá-la nem os passos para obtê-la.",
-    "pasos": [],
-    "src": "f31b418df1"
-   },
-   "en": {
-    "titulo": "Early Legendary Shotgun: Gorse 425",
-    "resumen": "A guide to obtaining the secret Smuggler Gorse 425 shotgun, presented as one of the best early-game shotguns in the game. The steps are not detailed in the description.",
-    "detalle": "Guide to obtaining the secret Smuggler Gorse 425 shotgun, which according to the video is one of the best early-game pump shotguns in the game.\n\nThe description does not detail where to find it or the steps to obtain it.",
-    "pasos": [],
-    "src": "f31b418df1"
-   },
-   "slug": "escopeta-legendaria-temprana-gorse-425-b4502"
-  },
-  {
-   "id": "yt:W0BaSHpYp8c",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=W0BaSHpYp8c",
-   "video_id": "W0BaSHpYp8c",
-   "author": "Digo Lemos",
-   "published_at": "2026-11-26T15:00:27Z",
-   "title_original": "Achei todas as 6 garrafas secretas de GTA 6 (Final inesperado) #gta6 #eastereggs #gta",
-   "popularity": 3587,
-   "thumbnail": "https://i.ytimg.com/vi/W0BaSHpYp8c/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Las 6 botellas secretas y sus mensajes",
-   "resumen": "Un video que explica dónde están seis botellas escondidas en las islas del mapa, con mensajes dentro y un final de la búsqueda. La descripción no detalla las ubicaciones concretas.",
-   "zona": "Islas del mapa",
-   "como_conseguirlo": "Seguir el video para llegar a cada botella en los puntos marcados como Terceira y Outra.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Video que muestra dónde están seis botellas escondidas en las islas del mapa, con cartas o mensajes dentro de cada una, y el final de esta búsqueda.\n\nLa descripción no indica las ubicaciones exactas de las botellas, solo menciona que hay que llegar a los puntos marcados como Terceira y Outra.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "As 6 garrafas secretas e suas mensagens",
-    "resumen": "Um vídeo que explica onde estão seis garrafas escondidas nas ilhas do mapa, com mensagens dentro e o final dessa busca. A descrição não detalha as localizações exatas.",
-    "detalle": "Vídeo que mostra onde estão seis garrafas escondidas nas ilhas do mapa, com cartas ou mensagens dentro de cada uma, e o final dessa busca.\n\nA descrição não indica as localizações exatas das garrafas, só menciona que é preciso chegar aos pontos marcados como Terceira e Outra.",
-    "pasos": [],
-    "src": "b0b5e62580"
-   },
-   "en": {
-    "titulo": "The 6 Secret Bottles and Their Messages",
-    "resumen": "A video showing where six hidden bottles are located across the islands of the map, with messages inside and the ending of this search. The description does not detail the exact locations.",
-    "detalle": "Video showing where six hidden bottles are located across the islands of the map, with letters or messages inside each one, and the ending of this search.\n\nThe description does not give the exact locations of the bottles, only mentioning that you need to reach the marked points called Terceira and Outra.",
-    "pasos": [],
-    "src": "b0b5e62580"
-   },
-   "slug": "las-6-botellas-secretas-y-sus-mensajes-392e5"
-  },
-  {
-   "id": "yt:0l22doSQfO8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0l22doSQfO8",
-   "video_id": "0l22doSQfO8",
-   "author": "GTA Secretos",
-   "published_at": "2026-11-26T15:00:26Z",
-   "title_original": "LANZACOHETES GRATIS en un BÚNKER secreto de GTA 6 🚀",
-   "popularity": 3759,
-   "thumbnail": "https://i.ytimg.com/vi/0l22doSQfO8/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Lanzacohetes gratis en búnker secreto",
-   "resumen": "Short que muestra un lanzacohetes que se puede conseguir gratis en un búnker secreto. Se puede ir cuando se quiera.",
-   "zona": "Búnker secreto (ubicación no especificada)",
-   "como_conseguirlo": "Ir al búnker secreto cuando se quiera; el video no detalla la ubicación ni los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Lança-foguetes grátis em bunker secreto",
-    "resumen": "Short que mostra um lança-foguetes que pode ser conseguido de graça em um bunker secreto. Dá para ir quando quiser.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6359c61f56"
-   },
-   "en": {
-    "titulo": "Free rocket launcher in secret bunker",
-    "resumen": "Short showing a rocket launcher that can be obtained for free in a secret bunker. You can go whenever you want.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6359c61f56"
-   },
-   "slug": "lanzacohetes-gratis-en-bunker-secreto-137c7"
-  },
-  {
-   "id": "yt:84-i0QCLAO4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=84-i0QCLAO4",
-   "video_id": "84-i0QCLAO4",
-   "author": "ABH MOBILE",
-   "published_at": "2026-11-26T14:30:59Z",
-   "title_original": "I BROKE INTO a SECRET GARAGE in GTA 6… NOBODY EXPECTED THIS! 😳🏍️",
-   "popularity": 5974,
-   "thumbnail": "https://i.ytimg.com/vi/84-i0QCLAO4/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Garaje secreto con moto",
-   "resumen": "El video muestra que el autor entró a un garaje misterioso y encontró algo en su interior, pero no revela qué es. La publicación no da la ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El autor entra a un garaje misterioso y encuentra algo adentro, pero el video no revela qué es. La publicación no da la ubicación.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Garagem secreta com moto",
-    "resumen": "O vídeo mostra que o autor entrou em uma garagem misteriosa e encontrou algo lá dentro, mas não revela o que é. A publicação não informa a localização.",
-    "detalle": "O autor entra em uma garagem misteriosa e encontra algo lá dentro, mas o vídeo não revela o que é. A publicação não informa a localização.",
-    "pasos": [],
-    "src": "ea2408b7aa"
-   },
-   "en": {
-    "titulo": "Secret garage with a motorcycle",
-    "resumen": "The video shows the creator entering a mysterious garage and finding something inside, but doesn't reveal what it is. The post doesn't give the location.",
-    "detalle": "The creator enters a mysterious garage and finds something inside, but the video doesn't reveal what it is. The post doesn't give the location.",
-    "pasos": [],
-    "src": "ea2408b7aa"
-   },
-   "slug": "garaje-secreto-con-moto-d48e4"
   }
  ]
 }
