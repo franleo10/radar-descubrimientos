@@ -1,7 +1,333 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-20T14:32:02Z",
+ "updated_at": "2026-12-20T20:04:14Z",
  "entries": [
+  {
+   "id": "yt:6Kx1T9NFolw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6Kx1T9NFolw",
+   "video_id": "6Kx1T9NFolw",
+   "author": "Camodo Gaming",
+   "published_at": "2026-12-20T19:15:18Z",
+   "title_original": "I Found a Secret Supercharged Muscle Car in GTA 6!",
+   "popularity": 2293,
+   "thumbnail": "https://i.ytimg.com/vi/6Kx1T9NFolw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Declasse Caliente Picador oculto en contenedor",
+   "resumen": "Un muscle car supercargado, el Declasse Caliente Picador, aparece dentro de un contenedor de carga. Se muestra en el video.",
+   "zona": "Contenedor de carga (ubicación exacta no indicada)",
+   "como_conseguirlo": "Buscar el contenedor de envío donde está escondido el vehículo (pasos exactos no indicados en el texto).",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El Declasse Caliente Picador es un muscle car supercargado inspirado en el Chevy El Camino. Según el video, aparece escondido dentro de un contenedor de carga, durante una búsqueda de autos abandonados y vehículos secretos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Declasse Caliente Picador escondido em contêiner",
+    "resumen": "Um muscle car turbinado, o Declasse Caliente Picador, aparece dentro de um contêiner de carga. Ele é mostrado no vídeo.",
+    "detalle": "O Declasse Caliente Picador é um muscle car turbinado inspirado no Chevy El Camino. Segundo o vídeo, ele aparece escondido dentro de um contêiner de carga, durante uma busca por carros abandonados e veículos secretos.",
+    "pasos": [],
+    "src": "8d1480f765"
+   },
+   "en": {
+    "titulo": "Hidden Declasse Caliente Picador in a Container",
+    "resumen": "A supercharged muscle car, the Declasse Caliente Picador, appears inside a cargo container. It is shown in the video.",
+    "detalle": "The Declasse Caliente Picador is a supercharged muscle car inspired by the Chevy El Camino. According to the video, it appears hidden inside a cargo container during a search for abandoned cars and secret vehicles.",
+    "pasos": [],
+    "src": "8d1480f765"
+   },
+   "slug": "declasse-caliente-picador-oculto-en-contenedor-6ece5"
+  },
+  {
+   "id": "yt:jVucerw31ns",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=jVucerw31ns",
+   "video_id": "jVucerw31ns",
+   "author": "BLA 1420",
+   "published_at": "2026-12-20T16:30:01Z",
+   "title_original": "GTA 6 - SECRETS & EASTER EGGS que Vous N'AVEZ SÛREMENT JAMAIS REMARQUÉS !",
+   "popularity": 2034,
+   "thumbnail": "https://i.ytimg.com/vi/jVucerw31ns/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Secretos y easter eggs en Vice City",
+   "resumen": "Video en francés que recorre una lista de easter eggs y secretos del juego, como un tatuaje secreto, una vaca llamada Tootsie, un ovni sobre un techo y una referencia a Stranger Things. El texto no detalla cómo llegar a cada uno.",
+   "zona": "Vice City",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un video en francés que recorre easter eggs y secretos del juego en Vice City y sus alrededores, como un tatuaje secreto, una vaca llamada Tootsie, un ovni sobre un techo, un satélite estrellado y una referencia a Stranger Things.\n\nLos datos no explican cómo llegar a cada uno de estos secretos.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Segredos e easter eggs em Vice City",
+    "resumen": "Vídeo em francês que percorre uma lista de easter eggs e segredos do jogo, como uma tatuagem secreta, uma vaca chamada Tootsie, um OVNI sobre um telhado e uma referência a Stranger Things. O texto não detalha como chegar a cada um.",
+    "detalle": "Um vídeo em francês que percorre easter eggs e segredos do jogo em Vice City e arredores, como uma tatuagem secreta, uma vaca chamada Tootsie, um OVNI sobre um telhado, um satélite estatelado e uma referência a Stranger Things.\n\nOs dados não explicam como chegar a cada um desses segredos.",
+    "pasos": [],
+    "src": "cb8159cd5a"
+   },
+   "en": {
+    "titulo": "Secrets and Easter Eggs in Vice City",
+    "resumen": "French-language video that goes through a list of the game's easter eggs and secrets, such as a secret tattoo, a cow named Tootsie, a UFO on a rooftop, and a reference to Stranger Things. The text does not detail how to reach each one.",
+    "detalle": "A French-language video that covers easter eggs and secrets in Vice City and its surroundings, such as a secret tattoo, a cow named Tootsie, a UFO on a rooftop, a crashed satellite, and a reference to Stranger Things.\n\nThe data does not explain how to reach each of these secrets.",
+    "pasos": [],
+    "src": "cb8159cd5a"
+   },
+   "slug": "secretos-y-easter-eggs-en-vice-city-2a2b2"
+  },
+  {
+   "id": "yt:8HEpJL41r-o",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=8HEpJL41r-o",
+   "video_id": "8HEpJL41r-o",
+   "author": "ClaveGTA",
+   "published_at": "2026-12-20T12:00:37Z",
+   "title_original": "GTA 6: el garaje secreto #gta6",
+   "popularity": 3348,
+   "thumbnail": "https://i.ytimg.com/vi/8HEpJL41r-o/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Garaje secreto con moto de Franklin",
+   "resumen": "Hay un garaje escondido tras dos verjas que guarda una moto deportiva de Franklin de GTA 5. Para verla hay que levantar la persiana.",
+   "zona": "",
+   "como_conseguirlo": "Llegar al garaje entre dos verjas y levantar su persiana.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Llegar al garaje escondido entre dos verjas",
+    "Levantar la persiana del garaje"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Garagem secreta com moto do Franklin",
+    "resumen": "Há uma garagem escondida atrás de dois portões que guarda uma moto esportiva do Franklin de GTA 5. Para vê-la é preciso levantar a persiana.",
+    "detalle": "",
+    "pasos": [
+     "Chegar à garagem escondida entre dois portões",
+     "Levantar a persiana da garagem"
+    ],
+    "src": "cbc32c6cae"
+   },
+   "en": {
+    "titulo": "Secret Garage with Franklin's Motorcycle",
+    "resumen": "A garage hidden behind two fences holds a sports bike belonging to Franklin from GTA 5. To see it, you have to raise the garage shutter.",
+    "detalle": "",
+    "pasos": [
+     "Reach the hidden garage between two fences",
+     "Raise the garage shutter"
+    ],
+    "src": "cbc32c6cae"
+   },
+   "slug": "garaje-secreto-con-moto-de-franklin-74501"
+  },
+  {
+   "id": "yt:_rJUIhPVllA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_rJUIhPVllA",
+   "video_id": "_rJUIhPVllA",
+   "author": "Nox Rogue",
+   "published_at": "2026-12-20T10:56:01Z",
+   "title_original": "Secret Stranger Things Easter Egg in GTA 6?! #gta6 #gaming",
+   "popularity": 11917,
+   "thumbnail": "https://i.ytimg.com/vi/_rJUIhPVllA/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cueva que parece de Stranger Things",
+   "resumen": "El autor dice haber encontrado una cueva que se parece al escondite de Max de Stranger Things, con marcas en las paredes similares. Es una interpretación personal sin confirmación oficial.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=2cVXigsUP7o",
+     "video_id": "2cVXigsUP7o",
+     "author": "Rockit14",
+     "popularity": 2824,
+     "published_at": "2026-12-16T19:25:10Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZY254tecZss",
+     "video_id": "ZY254tecZss",
+     "author": "VesK",
+     "popularity": 2477,
+     "published_at": "2026-12-15T03:00:33Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Caverna que parece de Stranger Things",
+    "resumen": "O autor diz ter encontrado uma caverna parecida com o esconderijo da Max de Stranger Things, com marcas nas paredes semelhantes. É uma interpretação pessoal, sem confirmação oficial.",
+    "detalle": "",
+    "pasos": [],
+    "src": "91d058eeb9"
+   },
+   "en": {
+    "titulo": "Cave That Looks Like Stranger Things",
+    "resumen": "The creator says they found a cave that resembles Max's hideout from Stranger Things, with similar marks on the walls. It is a personal interpretation with no official confirmation.",
+    "detalle": "",
+    "pasos": [],
+    "src": "91d058eeb9"
+   },
+   "slug": "cueva-que-parece-de-stranger-things-4f6a3"
+  },
+  {
+   "id": "yt:lP9Qh_Aw-BE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=lP9Qh_Aw-BE",
+   "video_id": "lP9Qh_Aw-BE",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-20T06:51:31Z",
+   "title_original": "7 Ways to Get the TRUFFADE THRAX in GTA 6 (Fastest Car)",
+   "popularity": 5916,
+   "thumbnail": "https://i.ytimg.com/vi/lP9Qh_Aw-BE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Siete formas de conseguir el Truffade Thrax",
+   "resumen": "Guía con varias ubicaciones del Truffade Thrax, incluidas variantes raras y una copia secreta. Menciona también una puerta secreta del quest No Flushers.",
+   "zona": "Boone Speedway y otros puntos",
+   "como_conseguirlo": "Seguir las ubicaciones del video: Boone Speedway (tracker avanzado), Andrew Node (glitch temprano), Papa Audacity (misión perdible), Randy (misión), spawns callejeros raros y el Zorrusso secreto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El Truffade Thrax es el auto más rápido del juego según el video. La guía reúne varias formas de conseguirlo: ubicaciones en Boone Speedway, un glitch temprano con Andrew Node, una misión perdible con Papa Audacity, la misión de Randy, spawns callejeros raros y un Zorrusso secreto.\n\nEl video también muestra cómo conseguir el Thrax de Andrew Node dos veces, encontrar los 10 marcadores de utilidad para la misión No Flushers, robar el Thrax de Giorgio en el Capítulo 5 y hallar un auto secreto con un pintado muy raro.",
+   "pasos": [
+    "Boone Speedway: Thrax con tracker avanzado (00:10 del video)",
+    "Andrew Node: glitch temprano del Thrax sin tracker (00:34)",
+    "Papa Audacity: Thrax perdible con tracker avanzado (01:46)",
+    "Randy: misión del Thrax sin tracker (02:43)",
+    "Spawns callejeros raros del Thrax con tracker avanzado (03:19)",
+    "Segundo Thrax de Andrew Node sin tracker (07:50)",
+    "Thrax de Giorgio mediante glitch del Capítulo 5 sin tracker (08:33)",
+    "Zorrusso secreto raro sin tracker (09:35)"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sete formas de conseguir o Truffade Thrax",
+    "resumen": "Guia com várias localizações do Truffade Thrax, incluindo variantes raras e uma cópia secreta. Também menciona uma porta secreta da missão No Flushers.",
+    "detalle": "O Truffade Thrax é o carro mais rápido do jogo segundo o vídeo. O guia reúne várias formas de conseguir o veículo: localizações no Boone Speedway, um glitch no começo do jogo com Andrew Node, uma missão perdível com Papa Audacity, a missão do Randy, spawns raros nas ruas do Thrax com rastreador avançado e um Zorrusso secreto.\n\nO vídeo também mostra como conseguir o Thrax do Andrew Node duas vezes, encontrar os 10 marcadores de utilidade da missão No Flushers, roubar o Thrax do Giorgio no Capítulo 5 e achar um carro secreto com uma pintura muito rara.",
+    "pasos": [
+     "Boone Speedway: Thrax com rastreador avançado (00:10 do vídeo)",
+     "Andrew Node: glitch no começo do Thrax sem rastreador (00:34)",
+     "Papa Audacity: Thrax perdível com rastreador avançado (01:46)",
+     "Randy: missão do Thrax sem rastreador (02:43)",
+     "Spawns raros nas ruas do Thrax com rastreador avançado (03:19)",
+     "Segundo Thrax do Andrew Node sem rastreador (07:50)",
+     "Thrax do Giorgio por meio de glitch do Capítulo 5 sem rastreador (08:33)",
+     "Zorrusso secreto raro sem rastreador (09:35)"
+    ],
+    "src": "20ffc3d3c6"
+   },
+   "en": {
+    "titulo": "Seven Ways to Get the Truffade Thrax",
+    "resumen": "A guide with several locations for the Truffade Thrax, including rare variants and a secret copy. It also mentions a secret door in the No Flushers quest.",
+    "detalle": "According to the video, the Truffade Thrax is the fastest car in the game. The guide gathers several ways to get it: locations at Boone Speedway, an early glitch with Andrew Node, a missable mission with Papa Audacity, Randy's mission, rare street spawns, and a secret Zorrusso.\n\nThe video also shows how to get Andrew Node's Thrax twice, find the 10 utility markers for the No Flushers mission, steal Giorgio's Thrax in Chapter 5, and find a secret car with a very rare paint job.",
+    "pasos": [
+     "Boone Speedway: Thrax with advanced tracker (video at 00:10)",
+     "Andrew Node: early Thrax glitch without tracker (00:34)",
+     "Papa Audacity: missable Thrax with advanced tracker (01:46)",
+     "Randy: Thrax mission without tracker (02:43)",
+     "Rare street spawns of the Thrax with advanced tracker (03:19)",
+     "Second Thrax from Andrew Node without tracker (07:50)",
+     "Giorgio's Thrax via Chapter 5 glitch without tracker (08:33)",
+     "Rare secret Zorrusso without tracker (09:35)"
+    ],
+    "src": "20ffc3d3c6"
+   },
+   "slug": "siete-formas-de-conseguir-el-truffade-thrax-91d35"
+  },
+  {
+   "id": "yt:WR-rBYLCyes",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WR-rBYLCyes",
+   "video_id": "WR-rBYLCyes",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-20T05:49:55Z",
+   "title_original": "How to Get the Buckingham WINDSOR DROP in GTA 6 (Randy's Wishlist)",
+   "popularity": 4081,
+   "thumbnail": "https://i.ytimg.com/vi/WR-rBYLCyes/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir el Buckingham Windsor Drop",
+   "resumen": "Video que explica dos ubicaciones para encontrar el convertible Buckingham Windsor Drop, una de ellas con aparición garantizada cerca de la casa segura del Capítulo 3, además de cómo robarlo. Algunos métodos mencionados (guardar y recargar para generar autos raros) pueden ser trucos fuera de lo legítimo.",
+   "zona": "Cerca de la casa segura del Capítulo 3; club 919",
+   "como_conseguirlo": "Ver el video: ubicación en el club 919, aparición garantizada en un concesionario cerca de la casa segura del Capítulo 3, y robo del auto en la ubicación exacta de aparición. Parte del contenido es un truco de guardar y recargar, que no se detalla en el texto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El Buckingham Windsor Drop es un convertible que el video muestra en dos ubicaciones. Una de ellas, en el club 919, y otra con aparición garantizada en un concesionario cerca de la casa segura del Capítulo 3.\n\nEl video también explica cómo robar el auto en el punto exacto de aparición. Algunos métodos mencionados, como guardar y recargar para generar autos raros, pueden quedar fuera de lo legítimo.",
+   "pasos": [
+    "Ir al club 919 (ubicación indicada en el video)",
+    "Ir al concesionario con aparición garantizada cerca de la casa segura del Capítulo 3",
+    "Robar el Windsor Drop en el punto exacto de aparición"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir o Buckingham Windsor Drop",
+    "resumen": "Vídeo que explica duas localizações para encontrar o conversível Buckingham Windsor Drop, sendo uma delas com aparição garantida perto do esconderijo do Capítulo 3, além de como roubá-lo. Alguns métodos mencionados (salvar e carregar para gerar carros raros) podem ser truques fora das regras.",
+    "detalle": "O Buckingham Windsor Drop é um conversível que o vídeo mostra em duas localizações. Uma delas fica no clube 919, e outra tem aparição garantida em uma concessionária perto da casa segura do Capítulo 3.\n\nO vídeo também explica como roubar o carro no ponto exato de aparição. Alguns métodos mencionados, como salvar e carregar para gerar carros raros, podem ficar fora do legítimo.",
+    "pasos": [
+     "Ir ao clube 919 (localização indicada no vídeo)",
+     "Ir à concessionária com aparição garantida perto da casa segura do Capítulo 3",
+     "Roubar o Windsor Drop no ponto exato de aparição"
+    ],
+    "src": "37d1468c0c"
+   },
+   "en": {
+    "titulo": "How to Get the Buckingham Windsor Drop",
+    "resumen": "A video explaining two locations to find the Buckingham Windsor Drop convertible, one with a guaranteed spawn near the Chapter 3 safehouse, plus how to steal it. Some methods mentioned (saving and reloading to generate rare cars) may be exploits outside of legitimate play.",
+    "detalle": "The Buckingham Windsor Drop is a convertible that the video shows in two locations. One is at Club 919, and the other is a guaranteed spawn at a dealership near the Chapter 3 safehouse.\n\nThe video also explains how to steal the car at its exact spawn point. Some methods mentioned, such as saving and reloading to generate rare cars, may fall outside legitimate play.",
+    "pasos": [
+     "Go to Club 919 (location indicated in the video)",
+     "Go to the dealership with a guaranteed spawn near the Chapter 3 safehouse",
+     "Steal the Windsor Drop at its exact spawn point"
+    ],
+    "src": "37d1468c0c"
+   },
+   "slug": "como-conseguir-el-buckingham-windsor-drop-b8be2"
+  },
+  {
+   "id": "yt:n0hsNPWlIZU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=n0hsNPWlIZU",
+   "video_id": "n0hsNPWlIZU",
+   "author": "Viceprint",
+   "published_at": "2026-12-20T04:23:10Z",
+   "title_original": "This SNEAKY Trick Makes an Airboat YOURS in GTA 6",
+   "popularity": 14796,
+   "thumbnail": "https://i.ytimg.com/vi/n0hsNPWlIZU/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Truco del garaje para tener una lancha",
+   "resumen": "Un truco en un garaje secreto permite registrar una lancha propia. La primera es gratis y las siguientes cuestan dinero.",
+   "zona": "",
+   "como_conseguirlo": "Usar el truco del garaje secreto para registrar la primera lancha sin costo (pasos no detallados en el texto).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Truque da garagem para ter uma lancha",
+    "resumen": "Um truque em uma garagem secreta permite registrar uma lancha própria. A primeira é grátis e as seguintes custam dinheiro.",
+    "detalle": "",
+    "pasos": [],
+    "src": "fa35de24c1"
+   },
+   "en": {
+    "titulo": "Garage Trick for Getting a Boat",
+    "resumen": "A trick in a secret garage lets you register your own boat. The first one is free and the following ones cost money.",
+    "detalle": "",
+    "pasos": [],
+    "src": "fa35de24c1"
+   },
+   "slug": "truco-del-garaje-para-tener-una-lancha-5cca2"
+  },
   {
    "id": "yt:il6xL5UxdvI",
    "source": "youtube",
@@ -38,6 +364,80 @@
     "src": "aee91e2c28"
    },
    "slug": "mejores-autos-por-categoria-70cf6"
+  },
+  {
+   "id": "yt:rsxuhBXcCTk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=rsxuhBXcCTk",
+   "video_id": "rsxuhBXcCTk",
+   "author": "HAND GAMING",
+   "published_at": "2026-12-20T02:30:03Z",
+   "title_original": "GTA 6 FAKE ROAD TRICKED ME! | gta 6 fake tunnel 😂 #gta6 #gtavi #shorts #viralshorts #gta6shorts",
+   "popularity": 89103,
+   "thumbnail": "https://i.ytimg.com/vi/rsxuhBXcCTk/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Falso túnel pintado en la pared",
+   "resumen": "Video que muestra un muro pintado que parece un túnel real y termina en un choque cómico al manejar contra él. Es un detalle visual gracioso del mapa.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Falso túnel pintado na parede",
+    "resumen": "Vídeo que mostra um muro pintado que parece um túnel de verdade e termina em uma batida cômica ao dirigir contra ele. É um detalhe visual engraçado do mapa.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e8d1fd6999"
+   },
+   "en": {
+    "titulo": "Fake Tunnel Painted on the Wall",
+    "resumen": "A video showing a painted wall that looks like a real tunnel and ends in a comical crash when driving into it. It's a funny visual detail of the map.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e8d1fd6999"
+   },
+   "slug": "falso-tunel-pintado-en-la-pared-fe975"
+  },
+  {
+   "id": "yt:MM44D1BqrmY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=MM44D1BqrmY",
+   "video_id": "MM44D1BqrmY",
+   "author": "UncDubs Gaming",
+   "published_at": "2026-12-20T01:19:02Z",
+   "title_original": "GTA 6: 5 Hidden Rarities You NEED to Get RIGHT NOW! 😱",
+   "popularity": 2830,
+   "thumbnail": "https://i.ytimg.com/vi/MM44D1BqrmY/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Cinco rarezas ocultas",
+   "resumen": "Video que lista cinco ubicaciones secretas con premios como una tarjeta de Leroy Rook, dos armas Black Eagle, la Fuente de la Juventud, una moto Manchez y un Firebird dorado. Indica que no hacen falta misiones, pero no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un video que lista cinco ubicaciones secretas con premios: una tarjeta Gold de Leroy Rook con $8.500, dos armas Black Eagle, la Fuente de la Juventud (que mejora las tres estadísticas), una moto Manchez MyWays y un Firebird Soaring Phoenix dorado.\n\nSegún la descripción, no hacen falta misiones dedicadas para encontrarlos, pero los datos no detallan dónde están ni cómo llegar a cada uno.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco raridades escondidas",
+    "resumen": "Vídeo que lista cinco localizações secretas com prêmios, como um cartão do Leroy Rook, duas armas Black Eagle, a Fonte da Juventude, uma moto Manchez e um Firebird dourado. Indica que não são necessárias missões, mas não detalha os passos.",
+    "detalle": "Um vídeo que lista cinco localizações secretas com prêmios: um cartão Gold do Leroy Rook com $8.500, duas armas Black Eagle, a Fonte da Juventude (que melhora as três estatísticas), uma moto Manchez MyWays e um Firebird Soaring Phoenix dourado.\n\nSegundo a descrição, não são necessárias missões dedicadas para encontrá-los, mas os dados não detalham onde estão nem como chegar a cada um.",
+    "pasos": [],
+    "src": "64a280b186"
+   },
+   "en": {
+    "titulo": "Five Hidden Rarities",
+    "resumen": "A video listing five secret locations with rewards such as a Leroy Rook card, two Black Eagle weapons, the Fountain of Youth, a Manchez motorcycle, and a golden Firebird. It states that no missions are needed, but does not detail the steps.",
+    "detalle": "A video listing five secret locations with rewards: a Gold Leroy Rook card with $8,500, two Black Eagle weapons, the Fountain of Youth (which upgrades all three stats), a Manchez MyWays motorcycle, and a golden Firebird Soaring Phoenix.\n\nAccording to the description, no dedicated missions are needed to find them, but the data does not specify where each one is or how to reach it.",
+    "pasos": [],
+    "src": "64a280b186"
+   },
+   "slug": "cinco-rarezas-ocultas-ddeb0"
   },
   {
    "id": "yt:rs7wyHi6oOI",
@@ -166,6 +566,55 @@
    "slug": "11-trajes-secretos-y-raros-b4881"
   },
   {
+   "id": "yt:zhl-Rehb3iM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zhl-Rehb3iM",
+   "video_id": "zhl-Rehb3iM",
+   "author": "vitucabra",
+   "published_at": "2026-12-19T21:15:13Z",
+   "title_original": "ENCONTREI O CORVETTE DO HOMEM-ARANHA no GTA 6! 🕷️",
+   "popularity": 4164,
+   "thumbnail": "https://i.ytimg.com/vi/zhl-Rehb3iM/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Corvette inspirado en Spider-Man en una garaje secreto",
+   "resumen": "Un Corvette con temática de Spider-Man se encuentra en una garaje secreto de una casa abandonada. Para entrar hay que descubrir una fecha en un póster y usar el código de la garaje.",
+   "zona": "Quilento",
+   "como_conseguirlo": "Explorar una casa abandonada en Quilento, descubrir la fecha en un póster y usar el código 092319 para abrir la garaje.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Dentro de una casa abandonada en Quilento hay un garaje secreto con un Corvette inspirado en Spider-Man. Según la descripción, la casa también esconde items raros, una carta coleccionable y otras sorpresas.",
+   "pasos": [
+    "Explorar la casa abandonada en Quilento",
+    "Descubrir la fecha en un póster",
+    "Usar el código 092319 para abrir el garaje"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Corvette inspirado no Homem-Aranha em uma garagem secreta",
+    "resumen": "Um Corvette com temática do Homem-Aranha fica em uma garagem secreta de uma casa abandonada. Para entrar é preciso descobrir uma data em um pôster e usar o código da garagem.",
+    "detalle": "Dentro de uma casa abandonada em Quilento há uma garagem secreta com um Corvette inspirado no Homem-Aranha. Segundo a descrição, a casa também esconde itens raros, uma carta colecionável e outras surpresas.",
+    "pasos": [
+     "Explorar a casa abandonada em Quilento",
+     "Descobrir a data em um pôster",
+     "Usar o código 092319 para abrir a garagem"
+    ],
+    "src": "9e546fc9bc"
+   },
+   "en": {
+    "titulo": "Spider-Man-Inspired Corvette in a Secret Garage",
+    "resumen": "A Spider-Man-themed Corvette is found in a secret garage in an abandoned house. To enter, you have to find a date on a poster and use the garage code.",
+    "detalle": "Inside an abandoned house in Quilento there is a secret garage with a Spider-Man-inspired Corvette. According to the description, the house also hides rare items, a collectible card, and other surprises.",
+    "pasos": [
+     "Explore the abandoned house in Quilento",
+     "Find the date on a poster",
+     "Use the code 092319 to open the garage"
+    ],
+    "src": "9e546fc9bc"
+   },
+   "slug": "corvette-inspirado-en-spider-man-en-una-garaje-secreto-c0862"
+  },
+  {
    "id": "yt:GnY3d1V05dk",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=GnY3d1V05dk",
@@ -201,6 +650,55 @@
     "src": "2706432171"
    },
    "slug": "pistola-secreta-en-la-presa-dawson-84948"
+  },
+  {
+   "id": "yt:86fjgjxrKIs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=86fjgjxrKIs",
+   "video_id": "86fjgjxrKIs",
+   "author": "AllCity LiveTV",
+   "published_at": "2026-12-19T21:00:11Z",
+   "title_original": "GTA 6 – I Was NOT Supposed to Enter This Building!",
+   "popularity": 3006,
+   "thumbnail": "https://i.ytimg.com/vi/86fjgjxrKIs/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Hotel embrujado con reloj de lujo",
+   "resumen": "Video que describe un hotel con eventos extraños donde se encuentran un reloj Crowex Ambassador Breakfast, una carta de Death of Swallow Ratface y una libreta en la azotea. Incluye una combinación de caja fuerte, aunque el texto no indica la ubicación exacta.",
+   "zona": "Hotel embrujado",
+   "como_conseguirlo": "Buscar el reloj de lujo en el hotel, abrir la caja fuerte con la combinación indicada y subir a la azotea para la libreta.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un hotel embrujado con eventos extraños donde se encuentran un reloj de lujo Crowex Ambassador Breakfast, una carta de Death of Swallow Ratface y una libreta en la azotea. El video también menciona una combinación de caja fuerte, aunque no indica la ubicación exacta del hotel.\n\nSegún la descripción, el clima cambia de un día soleado a una noche oscura y con niebla mientras se está en el lugar.",
+   "pasos": [
+    "Buscar el reloj de lujo en el hotel.",
+    "Abrir la caja fuerte con la combinación indicada en el video.",
+    "Subir a la azotea para encontrar la libreta."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Hotel assombrado com relógio de luxo",
+    "resumen": "Vídeo que descreve um hotel com eventos estranhos, onde se encontram um relógio Crowex Ambassador Breakfast, uma carta de Death of Swallow Ratface e um caderno no terraço. Inclui uma combinação de cofre, embora o texto não indique a localização exata.",
+    "detalle": "Um hotel assombrado com eventos estranhos, onde se encontram um relógio de luxo Crowex Ambassador Breakfast, uma carta de Death of Swallow Ratface e um caderno no terraço. O vídeo também menciona uma combinação de cofre, embora não indique a localização exata do hotel.\n\nSegundo a descrição, o clima muda de um dia ensolarado para uma noite escura e com neblina enquanto você está no local.",
+    "pasos": [
+     "Procurar o relógio de luxo no hotel.",
+     "Abrir o cofre com a combinação indicada no vídeo.",
+     "Subir ao terraço para encontrar o caderno."
+    ],
+    "src": "878934c22a"
+   },
+   "en": {
+    "titulo": "Haunted Hotel with a Luxury Watch",
+    "resumen": "A video describing a hotel with strange events where you can find a Crowex Ambassador Breakfast watch, a letter from Death of Swallow Ratface, and a notebook on the rooftop. It includes a safe combination, although the text does not specify the exact location.",
+    "detalle": "A haunted hotel with strange events where you can find a Crowex Ambassador Breakfast luxury watch, a letter from Death of Swallow Ratface, and a notebook on the rooftop. The video also mentions a safe combination, although it does not indicate the exact location of the hotel.\n\nAccording to the description, the weather changes from a sunny day to a dark, foggy night while you are there.",
+    "pasos": [
+     "Look for the luxury watch in the hotel.",
+     "Open the safe with the combination shown in the video.",
+     "Go up to the rooftop to find the notebook."
+    ],
+    "src": "878934c22a"
+   },
+   "slug": "hotel-embrujado-con-reloj-de-lujo-98792"
   },
   {
    "id": "yt:IPIr7Tc9vb0",
@@ -4443,74 +4941,6 @@
     "src": "f2294d085e"
    },
    "slug": "lugares-de-botin-que-casi-nadie-revisa-en-leonida-67eff"
-  },
-  {
-   "id": "yt:2cVXigsUP7o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2cVXigsUP7o",
-   "video_id": "2cVXigsUP7o",
-   "author": "Rockit14",
-   "published_at": "2026-12-16T19:25:10Z",
-   "title_original": "hidden STRANGER THINGS Easter egg in gta 6 #gta6 #gtavi #playstation",
-   "popularity": 2824,
-   "thumbnail": "https://i.ytimg.com/vi/2cVXigsUP7o/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de Stranger Things en la cueva de Manifest Canyon",
-   "resumen": "Cueva cerca de Manifest Canyon con una bicicleta, marcas de conteo y una carta coleccionable, en referencia a Stranger Things. Además, tras el Capítulo 1, la casa del protagonista de la serie tiene una serpiente mascota, y en Vice City hay un afiche que al escanearlo desbloquea la radio The Vault y un apartamento con un bote parecido al de Dexter.",
-   "zona": "Manifest Canyon; Vice City; Washington Island",
-   "como_conseguirlo": "Ir a la cueva indicada en el mapa cerca de Manifest Canyon, bajar por el sendero y las rocas y entrar. Para la casa, después del Capítulo 1, ir a la calle indicada y mirar bajo las escaleras. En The Vault de Vice City, escanear el afiche rojo con la app móvil. En Washington Island, buscar el complejo de departamentos y subir al techo, y en el muelle hay un bote.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ZY254tecZss",
-     "video_id": "ZY254tecZss",
-     "author": "VesK",
-     "popularity": 2477,
-     "published_at": "2026-12-15T03:00:33Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Hallazgo con varios easter eggs de GTA 6 en referencia a Stranger Things y Dexter. Cerca de Manifest Canyon hay una cueva con una bicicleta, marcas de conteo en la pared y una carta coleccionable, en alusión a la cueva de la temporada 5 de la serie.\n\nTras completar el Capítulo 1, la casa del protagonista de Stranger Things tiene una serpiente mascota que sobrevivió y puso huevos, debajo de las escaleras. En el piso de arriba hay fotos viejas y un escondite.\n\nEn Vice City, en The Vault, hay un afiche rojo en la pared que al escanearlo con la app móvil desbloquea una nueva emisora de radio llamada The Vault. En Washington Island, en un complejo de departamentos que recuerda al de Dexter Morgan, hay varias armas en una caja de herramientas en el techo, y en el muelle un bote parecido al Slice of Life de la serie.",
-   "pasos": [
-    "Ir a la cueva indicada en el mapa cerca de Manifest Canyon, bajar por el sendero y las rocas y entrar",
-    "Para la casa: después del Capítulo 1, ir a la ubicación indicada en el mapa y bajar por la calle",
-    "Mirar debajo de las escaleras de la casa para encontrar la serpiente",
-    "En The Vault de Vice City, buscar el afiche rojo en la pared y escanearlo con la app móvil",
-    "En Washington Island, buscar el complejo de departamentos y subir al techo para encontrar las armas",
-    "Ir al muelle para encontrar el bote"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg de Stranger Things na caverna de Manifest Canyon",
-    "resumen": "Caverna perto de Manifest Canyon com uma bicicleta, marcas de contagem e um cartão colecionável, em referência a Stranger Things. Além disso, depois do Capítulo 1, a casa do protagonista da série tem uma cobra de estimação, e em Vice City há um pôster que, ao ser escaneado, desbloqueia a rádio The Vault e um apartamento com um barco parecido com o do Dexter.",
-    "detalle": "Descoberta com vários easter eggs de GTA 6 em referência a Stranger Things e Dexter. Perto de Manifest Canyon há uma caverna com uma bicicleta, marcas de contagem na parede e um cartão colecionável, numa alusão à caverna da temporada 5 da série.\n\nDepois de completar o Capítulo 1, a casa do protagonista de Stranger Things tem uma cobra de estimação que sobreviveu e pôs ovos, debaixo da escada. No andar de cima há fotos antigas e um esconderijo.\n\nEm Vice City, no The Vault, há um pôster vermelho na parede que, ao ser escaneado com o app do celular, desbloqueia uma nova estação de rádio chamada The Vault. Em Washington Island, em um complexo de apartamentos que lembra o de Dexter Morgan, há várias armas em uma caixa de ferramentas no telhado, e no píer um barco parecido com o Slice of Life da série.",
-    "pasos": [
-     "Ir até a caverna indicada no mapa perto de Manifest Canyon, descer pela trilha e pelas rochas e entrar",
-     "Para a casa: depois do Capítulo 1, ir até o local indicado no mapa e descer pela rua",
-     "Olhar debaixo da escada da casa para encontrar a cobra",
-     "No The Vault de Vice City, procurar o pôster vermelho na parede e escaneá-lo com o app do celular",
-     "Em Washington Island, procurar o complexo de apartamentos e subir ao telhado para encontrar as armas",
-     "Ir até o píer para encontrar o barco"
-    ],
-    "src": "829e1372c3"
-   },
-   "en": {
-    "titulo": "Stranger Things Easter Egg in the Manifest Canyon Cave",
-    "resumen": "A cave near Manifest Canyon contains a bicycle, tally marks, and a collectible card, a reference to Stranger Things. Also, after Chapter 1, the main character's house from the series has a pet snake, and in Vice City there is a poster that, when scanned, unlocks the radio station The Vault and an apartment with a boat similar to Dexter's.",
-    "detalle": "A finding with several GTA 6 easter eggs referencing Stranger Things and Dexter. Near Manifest Canyon there is a cave with a bicycle, tally marks on the wall, and a collectible card, alluding to the cave from season 5 of the series.\n\nAfter completing Chapter 1, the protagonist's house from Stranger Things has a pet snake that survived and laid eggs, under the stairs. Upstairs there are old photos and a hiding spot.\n\nIn Vice City, at The Vault, there is a red poster on the wall that, when scanned with the mobile app, unlocks a new radio station called The Vault. On Washington Island, in an apartment complex reminiscent of Dexter Morgan's, there are several weapons in a toolbox on the roof, and on the dock there is a boat similar to the Slice of Life from the series.",
-    "pasos": [
-     "Go to the cave marked on the map near Manifest Canyon, go down the trail and rocks, and enter",
-     "For the house: after Chapter 1, go to the location marked on the map and head down the street",
-     "Look under the stairs of the house to find the snake",
-     "In The Vault in Vice City, find the red poster on the wall and scan it with the mobile app",
-     "On Washington Island, find the apartment complex and climb onto the roof to find the weapons",
-     "Go to the dock to find the boat"
-    ],
-    "src": "829e1372c3"
-   },
-   "slug": "easter-egg-de-stranger-things-en-la-cueva-de-manifest-canyon-ce47c"
   },
   {
    "id": "yt:ihgEKUCBovY",
@@ -17539,7 +17969,17 @@
     "pasos": [],
     "src": "91eac98651"
    },
-   "slug": "ubicacion-del-chevy-silverado-1c006"
+   "slug": "ubicacion-del-chevy-silverado-1c006",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=3kA_eS80OcU",
+     "video_id": "3kA_eS80OcU",
+     "author": "CODY-SEVEN2",
+     "popularity": 4585,
+     "published_at": "2026-12-20T15:10:22Z"
+    }
+   ]
   },
   {
    "id": "yt:ymkKEeCalu0",
@@ -26544,444 +26984,6 @@
     "src": "a2c6f5a1b0"
    },
    "slug": "glitch-para-jugar-con-lucia-sin-pantalon-en-modo-libre-36d33"
-  },
-  {
-   "id": "yt:sDiKez7e8a0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=sDiKez7e8a0",
-   "video_id": "sDiKez7e8a0",
-   "author": "SpeirsTheAmazingHD",
-   "published_at": "2026-11-27T16:07:00Z",
-   "title_original": "Stealing Secret Bikes in GTA 6",
-   "popularity": 72755,
-   "thumbnail": "https://i.ytimg.com/vi/sDiKez7e8a0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Diez motos secretas para robar",
-   "resumen": "Recorrido por diez motos escondidas en el mapa, incluyendo una moto deportiva en un árbol y una de las más rápidas del juego en una mansión de Starfish Island. El texto no detalla pasos exactos.",
-   "zona": "Starfish Island (mansión)",
-   "como_conseguirlo": "Buscar las motos ocultas; la publicación menciona una deportiva sobre un árbol y una moto rápida en una mansión de Starfish Island, sin pasos detallados en el texto.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Recorrido por diez motos secretas escondidas en el mapa. Entre ellas hay una moto deportiva ubicada sobre un árbol y una de las más rápidas del juego, que se encuentra en una mansión de Starfish Island.\n\nLa publicación no detalla pasos exactos para conseguirlas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Dez motos secretas para roubar",
-    "resumen": "Passeio por dez motos escondidas no mapa, incluindo uma moto esportiva em cima de uma árvore e uma das mais rápidas do jogo em uma mansão em Starfish Island. O texto não detalha passos exatos.",
-    "detalle": "Passeio por dez motos secretas escondidas no mapa. Entre elas há uma moto esportiva posicionada em cima de uma árvore e uma das mais rápidas do jogo, que fica em uma mansão em Starfish Island.\n\nA publicação não detalha passos exatos para consegui-las.",
-    "pasos": [],
-    "src": "f0f8f056a0"
-   },
-   "en": {
-    "titulo": "Ten Secret Bikes to Steal",
-    "resumen": "A tour of ten motorcycles hidden around the map, including a sport bike on a tree and one of the fastest in the game inside a mansion on Starfish Island. The text does not detail exact steps.",
-    "detalle": "A tour of ten secret motorcycles hidden around the map. Among them is a sport bike located on top of a tree and one of the fastest bikes in the game, found in a mansion on Starfish Island.\n\nThe post does not detail exact steps for getting them.",
-    "pasos": [],
-    "src": "f0f8f056a0"
-   },
-   "slug": "diez-motos-secretas-para-robar-6f95e"
-  },
-  {
-   "id": "yt:O9iNZT3DrWM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=O9iNZT3DrWM",
-   "video_id": "O9iNZT3DrWM",
-   "author": "HAYDZ",
-   "published_at": "2026-11-27T14:04:58Z",
-   "title_original": "How to get ULTRA RARE FERRARI SF90 RACE CAR + FASTEST/MOST EXPENSIVE CAR in GTA 6 🤯🏎️",
-   "popularity": 6221,
-   "thumbnail": "https://i.ytimg.com/vi/O9iNZT3DrWM/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Ferrari SF90 de carrera",
-   "resumen": "El video dice explicar cómo obtener un Ferrari SF90 de carrera ultra raro, que sería el auto más rápido y caro. La descripción no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video promete explicar cómo conseguir un Ferrari SF90 de carrera ultra raro, que sería el auto más rápido y caro del juego. La descripción no detalla los pasos ni la ubicación.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir o Ferrari SF90 de corrida",
-    "resumen": "O vídeo diz explicar como obter um Ferrari SF90 de corrida ultrarraro, que seria o carro mais rápido e caro. A descrição não detalha os passos.",
-    "detalle": "O vídeo promete explicar como conseguir um Ferrari SF90 de corrida ultrarraro, que seria o carro mais rápido e caro do jogo. A descrição não detalha os passos nem a localização.",
-    "pasos": [],
-    "src": "361cc23b0c"
-   },
-   "en": {
-    "titulo": "How to get the race-spec Ferrari SF90",
-    "resumen": "The video says it explains how to obtain an ultra-rare race-spec Ferrari SF90, which would be the fastest and most expensive car. The description does not detail the steps.",
-    "detalle": "The video promises to explain how to get an ultra-rare race-spec Ferrari SF90, which would be the fastest and most expensive car in the game. The description does not detail the steps or the location.",
-    "pasos": [],
-    "src": "361cc23b0c"
-   },
-   "slug": "como-conseguir-el-ferrari-sf90-de-carrera-e304e"
-  },
-  {
-   "id": "yt:dFStBhWRHBA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=dFStBhWRHBA",
-   "video_id": "dFStBhWRHBA",
-   "author": "HELLOO",
-   "published_at": "2026-11-27T12:49:26Z",
-   "title_original": "How to Get the Custom Bentley GT in GTA 6",
-   "popularity": 2535,
-   "thumbnail": "https://i.ytimg.com/vi/dFStBhWRHBA/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Bentley GT personalizado",
-   "resumen": "Video corto que muestra dónde encontrar y cómo conseguir un Bentley GT personalizado. La descripción no detalla la ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Bentley GT personalizado",
-    "resumen": "Vídeo curto que mostra onde encontrar e como conseguir um Bentley GT personalizado. A descrição não detalha a localização.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1ae8ba00a2"
-   },
-   "en": {
-    "titulo": "Custom Bentley GT",
-    "resumen": "Short video showing where to find and how to get a custom Bentley GT. The description does not detail the location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1ae8ba00a2"
-   },
-   "slug": "bentley-gt-personalizado-60dd7"
-  },
-  {
-   "id": "yt:wDtLAHLS3ZY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=wDtLAHLS3ZY",
-   "video_id": "wDtLAHLS3ZY",
-   "author": "KingAlexHD",
-   "published_at": "2026-11-27T08:45:34Z",
-   "title_original": "How to Find SECRET Karin Contender (Toyota Tundra) Location in GTA 6! (EASY STEPS)",
-   "popularity": 3269,
-   "thumbnail": "https://i.ytimg.com/vi/wDtLAHLS3ZY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo encontrar la Karin Contender",
-   "resumen": "La Karin Contender es una camioneta pickup todoterreno con un valor de venta de 11.200 dólares y un costo de registro de 29.150. El video muestra cómo ubicarla, aunque el texto no da los pasos.",
-   "zona": "",
-   "como_conseguirlo": "Seguir el video para ver la ubicación; el texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La Karin Contender es una camioneta pickup todoterreno con diseño parecido a la Toyota Tundra. Según los datos, tiene carrocería plateada, paragolpes personalizado para todoterreno y llantas robustas.\n\nEl valor de venta es de 11.200 dólares y el costo de registro es de 29.150 dólares. El video muestra cómo encontrarla, pero el texto no describe los pasos ni la ubicación exacta.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como encontrar a Karin Contender",
-    "resumen": "A Karin Contender é uma picape todoterreno com valor de venda de 11.200 dólares e custo de registro de 29.150. O vídeo mostra como localizá-la, mas o texto não dá os passos.",
-    "detalle": "A Karin Contender é uma picape todoterreno com design parecido com a Toyota Tundra. Segundo os dados, tem carroceria prateada, para-choque personalizado para todoterreno e rodas robustas.\n\nO valor de venda é de 11.200 dólares e o custo de registro é de 29.150 dólares. O vídeo mostra como encontrá-la, mas o texto não descreve os passos nem a localização exata.",
-    "pasos": [],
-    "src": "5f164b1405"
-   },
-   "en": {
-    "titulo": "How to Find the Karin Contender",
-    "resumen": "The Karin Contender is an off-road pickup truck with a sale value of $11,200 and a registration cost of $29,150. The video shows how to locate it, although the text does not give the steps.",
-    "detalle": "The Karin Contender is an off-road pickup truck with a design similar to the Toyota Tundra. According to the data, it has a silver body, an off-road custom bumper, and rugged wheels.\n\nThe sale value is $11,200 and the registration cost is $29,150. The video shows how to find it, but the text does not describe the steps or the exact location.",
-    "pasos": [],
-    "src": "5f164b1405"
-   },
-   "slug": "como-encontrar-la-karin-contender-7fe07"
-  },
-  {
-   "id": "yt:jj14qc7r8NU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=jj14qc7r8NU",
-   "video_id": "jj14qc7r8NU",
-   "author": "6IX CLIPS",
-   "published_at": "2026-11-27T07:38:16Z",
-   "title_original": "GTA 6 Secrets #50: Clunker 556 Location: Brooks Boatworks",
-   "popularity": 3318,
-   "thumbnail": "https://i.ytimg.com/vi/jj14qc7r8NU/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Clunker 556 en Brooks Boatworks",
-   "resumen": "Un fusil de asalto sin culata, el Clunker 556, custodiado por hombres armados en Brooks Boatworks. Está en el edificio pequeño a la derecha del principal.",
-   "zona": "Brooks Boatworks, cerca de Port Gellhorn",
-   "como_conseguirlo": "Entrar por el lado este de Brooks Boatworks atravesando la reja rota. El fusil está en el edificio pequeño a la derecha del principal. Hay un Smuggler Caracara estacionado afuera.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "En Brooks Boatworks, cerca de Port Gellhorn, hay un fusil de asalto sin culata llamado Clunker 556. Está custodiado por hombres armados.\n\nEl fusil está en el edificio pequeño a la derecha del principal. Afuera hay un Smuggler Caracara estacionado.",
-   "pasos": [
-    "Entrar por el lado este de Brooks Boatworks atravesando la reja rota.",
-    "Ir al edificio pequeño a la derecha del principal.",
-    "Tomar el Clunker 556 del interior."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Clunker 556 na Brooks Boatworks",
-    "resumen": "Um fuzil de assalto sem coronha, o Clunker 556, guardado por homens armados na Brooks Boatworks. Está no prédio pequeno à direita do principal.",
-    "detalle": "Na Brooks Boatworks, perto de Port Gellhorn, há um fuzil de assalto sem coronha chamado Clunker 556. Ele é guardado por homens armados.\n\nO fuzil está no prédio pequeno à direita do principal. Do lado de fora há um Smuggler Caracara estacionado.",
-    "pasos": [
-     "Entrar pelo lado leste da Brooks Boatworks atravessando o portão quebrado.",
-     "Ir ao prédio pequeno à direita do principal.",
-     "Pegar o Clunker 556 do interior."
-    ],
-    "src": "53d5fb8a63"
-   },
-   "en": {
-    "titulo": "Clunker 556 at Brooks Boatworks",
-    "resumen": "A stockless assault rifle, the Clunker 556, guarded by armed men at Brooks Boatworks. It is in the small building to the right of the main one.",
-    "detalle": "At Brooks Boatworks, near Port Gellhorn, there is a stockless assault rifle called the Clunker 556. It is guarded by armed men.\n\nThe rifle is in the small building to the right of the main one. Outside there is a parked Smuggler Caracara.",
-    "pasos": [
-     "Enter from the east side of Brooks Boatworks by going through the broken fence.",
-     "Go to the small building to the right of the main one.",
-     "Take the Clunker 556 from inside."
-    ],
-    "src": "53d5fb8a63"
-   },
-   "slug": "clunker-556-en-brooks-boatworks-b7ce8"
-  },
-  {
-   "id": "yt:W5L459RZG6w",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=W5L459RZG6w",
-   "video_id": "W5L459RZG6w",
-   "author": "TGG",
-   "published_at": "2026-11-27T05:34:18Z",
-   "title_original": "GTA 6: How to Get SECRET Legendary Weapons Early! (RPG, Grenade Launcher, Snipers & Gold Guns)",
-   "popularity": 30098,
-   "thumbnail": "https://i.ytimg.com/vi/W5L459RZG6w/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Armas legendarias secretas tempranas",
-   "resumen": "Guía para obtener armas legendarias y secretas antes de lo normal, como sniper SM69, Kingfisher, Gorse, lanzacohetes y rifle dorado. La descripción en el video tiene marcas de tiempo, pero no explica los pasos para conseguirlas.",
-   "zona": "",
-   "como_conseguirlo": "Seguir las marcas de tiempo del video para ver cada arma; el texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una guía para conseguir armas legendarias y secretas antes de lo normal. Según las marcas de tiempo del video, incluye sniper SM69, Kingfisher Laird, pistola silenciada Assassin, escopeta Smuggler Gorse, revólver y sniper legendarios, lanzagranadas, rifle legendario, lanzacohetes y rifle dorado.\n\nEl texto no explica los pasos para conseguir cada arma.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Armas lendárias secretas antecipadas",
-    "resumen": "Guia para obter armas lendárias e secretas antes do normal, como o sniper SM69, Kingfisher, Gorse, lança-foguetes e rifle dourado. A descrição do vídeo tem marcações de tempo, mas não explica os passos para consegui-las.",
-    "detalle": "É um guia para conseguir armas lendárias e secretas antes do normal. Segundo as marcações de tempo do vídeo, inclui o sniper SM69, Kingfisher Laird, pistola silenciada Assassin, espingarda Smuggler Gorse, revólver e sniper lendários, lança-granadas, rifle lendário, lança-foguetes e rifle dourado.\n\nO texto não explica os passos para conseguir cada arma.",
-    "pasos": [],
-    "src": "8a0800137b"
-   },
-   "en": {
-    "titulo": "Early Secret Legendary Weapons",
-    "resumen": "A guide to getting secret and legendary weapons earlier than usual, such as the SM69 sniper, Kingfisher, Gorse, rocket launcher, and gold rifle. The video description has timestamps, but it does not explain the steps to get them.",
-    "detalle": "This is a guide to getting secret and legendary weapons earlier than usual. According to the video's timestamps, it covers the SM69 sniper, Kingfisher Laird, Assassin silenced pistol, Smuggler Gorse shotgun, legendary revolver and sniper, grenade launcher, legendary rifle, rocket launcher, and gold rifle.\n\nThe text does not explain the steps to get each weapon.",
-    "pasos": [],
-    "src": "8a0800137b"
-   },
-   "slug": "armas-legendarias-secretas-tempranas-10235"
-  },
-  {
-   "id": "yt:hrCZvnHF-FA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=hrCZvnHF-FA",
-   "video_id": "hrCZvnHF-FA",
-   "author": "AdamHartGaming",
-   "published_at": "2026-11-27T03:31:34Z",
-   "title_original": "How To Make Money in GTA 6 - Best Cars To Sell To Moses",
-   "popularity": 3615,
-   "thumbnail": "https://i.ytimg.com/vi/hrCZvnHF-FA/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Ganar dinero vendiendo autos a Moses",
-   "resumen": "Explica que se pueden robar autos, registrarlos o venderlos limpios a Moses para ganar dinero de forma legítima. El creador afirma haber ganado 30.000 dólares con este método en el capítulo 2.",
-   "zona": "",
-   "como_conseguirlo": "Robar los autos, registrarlos o venderlos limpios a Moses (la descripción no detalla los pasos).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Método para ganar dinero robando autos y vendiéndolos a Moses, ya sea registrándolos o vendiéndolos limpios. El creador afirma haber ganado 30.000 dólares con esta técnica en el capítulo 2.\n\nLa descripción no detalla los pasos exactos.",
-   "pasos": [
-    "Robar los autos.",
-    "Registrarlos o venderlos limpios a Moses."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Ganhar dinheiro vendendo carros para o Moses",
-    "resumen": "Explica que é possível roubar carros, registrá-los ou vendê-los limpos para o Moses para ganhar dinheiro de forma legítima. O criador afirma ter ganhado 30.000 dólares com esse método no capítulo 2.",
-    "detalle": "Método para ganhar dinheiro roubando carros e vendendo-os para o Moses, seja registrando-os ou vendendo-os limpos. O criador afirma ter ganhado 30.000 dólares com essa técnica no capítulo 2.\n\nA descrição não detalha os passos exatos.",
-    "pasos": [
-     "Roubar os carros.",
-     "Registrá-los ou vendê-los limpos para o Moses."
-    ],
-    "src": "5b0756dc11"
-   },
-   "en": {
-    "titulo": "Making Money Selling Cars to Moses",
-    "resumen": "Explains that you can steal cars, register them, or sell them clean to Moses to earn money legitimately. The creator claims to have earned $30,000 with this method in Chapter 2.",
-    "detalle": "A method for making money by stealing cars and selling them to Moses, either registered or sold clean. The creator claims to have earned $30,000 with this technique in Chapter 2.\n\nThe description does not detail the exact steps.",
-    "pasos": [
-     "Steal the cars.",
-     "Register them or sell them clean to Moses."
-    ],
-    "src": "5b0756dc11"
-   },
-   "slug": "ganar-dinero-vendiendo-autos-a-moses-4ae58",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=yRISYsXGHWk",
-     "video_id": "yRISYsXGHWk",
-     "author": "Ligiit GTA Guides",
-     "popularity": 2281,
-     "published_at": "2026-12-11T18:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:AvHpXnJGdzc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=AvHpXnJGdzc",
-   "video_id": "AvHpXnJGdzc",
-   "author": "TroubleChute Basics",
-   "published_at": "2026-11-27T02:53:54Z",
-   "title_original": "How to get Silencers/Suppressors | GTA 6 Guide",
-   "popularity": 2412,
-   "thumbnail": "https://i.ytimg.com/vi/AvHpXnJGdzc/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Cómo conseguir silenciadores",
-   "resumen": "Guía para comprar silenciadores y colocarlos en armas para usar el sigilo en misiones. Explica dónde se compran y cómo revisar si un arma ya tiene uno.",
-   "zona": "Ammu-Nation",
-   "como_conseguirlo": "Comprar el silenciador en Ammu-Nation y colocarlo desde el menú de modificación del arma.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Para usar sigilo en las misiones, podés conseguir silenciadores y colocarlos en tus armas. Según la guía, se compran en Ammu-Nation.\n\nLa guía también explica cómo ponerle silenciador a un arma desde el menú de modificación y cómo revisar si un arma ya tiene uno.",
-   "pasos": [
-    "Ir a una Ammu-Nation.",
-    "Comprar el silenciador.",
-    "Abrir el menú de modificación del arma.",
-    "Colocar el silenciador en el arma.",
-    "Revisar si el arma ya tiene silenciador."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir silenciadores",
-    "resumen": "Guia para comprar silenciadores e colocá-los em armas para usar a furtividade nas missões. Explica onde são vendidos e como verificar se uma arma já tem um.",
-    "detalle": "Para usar a furtividade nas missões, você pode conseguir silenciadores e colocá-los nas suas armas. De acordo com o guia, eles são comprados na Ammu-Nation.\n\nO guia também explica como colocar silenciador em uma arma pelo menu de modificação e como verificar se uma arma já tem um.",
-    "pasos": [
-     "Ir até uma Ammu-Nation.",
-     "Comprar o silenciador.",
-     "Abrir o menu de modificação da arma.",
-     "Colocar o silenciador na arma.",
-     "Verificar se a arma já tem silenciador."
-    ],
-    "src": "00d5077810"
-   },
-   "en": {
-    "titulo": "How to Get Suppressors",
-    "resumen": "Guide to buying suppressors and attaching them to weapons to use stealth in missions. It explains where to buy them and how to check whether a weapon already has one.",
-    "detalle": "To use stealth in missions, you can get suppressors and attach them to your weapons. According to the guide, they are bought at Ammu-Nation.\n\nThe guide also explains how to add a suppressor to a weapon from the modification menu and how to check whether a weapon already has one.",
-    "pasos": [
-     "Go to an Ammu-Nation.",
-     "Buy the suppressor.",
-     "Open the weapon's modification menu.",
-     "Attach the suppressor to the weapon.",
-     "Check whether the weapon already has a suppressor."
-    ],
-    "src": "00d5077810"
-   },
-   "slug": "como-conseguir-silenciadores-42a12"
-  },
-  {
-   "id": "yt:0yJ4KPK0wQc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0yJ4KPK0wQc",
-   "video_id": "0yJ4KPK0wQc",
-   "author": "ZacCoxTV",
-   "published_at": "2026-11-27T02:21:34Z",
-   "title_original": "GTA 6 SEA MONSTER LOCATION (EASTER EGG) #gta6 #gtavi",
-   "popularity": 4906,
-   "thumbnail": "https://i.ytimg.com/vi/0yJ4KPK0wQc/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Esqueleto de monstruo marino frente a Mariana",
-   "resumen": "En el océano frente al condado de Mariana hay un esqueleto gigante de monstruo marino en el fondo. Es uno de los descubrimientos submarinos numerados del juego.",
-   "zona": "Océano frente al condado de Mariana",
-   "como_conseguirlo": "Bucear en el océano cerca de Mariana y buscar los restos en el fondo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el océano frente al condado de Mariana hay un esqueleto gigante de monstruo marino en el fondo. Es uno de los descubrimientos submarinos numerados del juego, en este caso el número 1 de 33.",
-   "pasos": [
-    "Bucear en el océano cerca de Mariana.",
-    "Buscar los restos en el fondo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Esqueleto de monstro marinho em frente a Mariana",
-    "resumen": "No oceano em frente ao condado de Mariana há um esqueleto gigante de monstro marinho no fundo. É uma das descobertas submarinas numeradas do jogo.",
-    "detalle": "No oceano em frente ao condado de Mariana há um esqueleto gigante de monstro marinho no fundo. É uma das descobertas submarinas numeradas do jogo, neste caso a número 1 de 33.",
-    "pasos": [
-     "Mergulhar no oceano perto de Mariana.",
-     "Procurar os restos no fundo."
-    ],
-    "src": "413ffcd19c"
-   },
-   "en": {
-    "titulo": "Sea monster skeleton off Mariana",
-    "resumen": "In the ocean off Mariana County there's a giant sea monster skeleton on the seafloor. It's one of the game's numbered underwater discoveries.",
-    "detalle": "In the ocean off Mariana County there's a giant sea monster skeleton on the seafloor. It's one of the game's numbered underwater discoveries, in this case number 1 of 33.",
-    "pasos": [
-     "Dive into the ocean near Mariana.",
-     "Look for the remains on the seafloor."
-    ],
-    "src": "413ffcd19c"
-   },
-   "slug": "esqueleto-de-monstruo-marino-frente-a-mariana-4531b"
-  },
-  {
-   "id": "yt:bOSxNr7QPkw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=bOSxNr7QPkw",
-   "video_id": "bOSxNr7QPkw",
-   "author": "FlayHQ",
-   "published_at": "2026-11-27T02:08:10Z",
-   "title_original": "Get the Carbon Fiber Black Widow McLaren for FREE in GTA 6! (No Tracker)",
-   "popularity": 70190,
-   "thumbnail": "https://i.ytimg.com/vi/bOSxNr7QPkw/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Emerus Black Widow de fibra de carbono sin rastreador",
-   "resumen": "Versión especial del superauto inspirado en McLaren, con fibra de carbono y sin rastreador, que según el video se puede obtener gratis. El texto no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Emerus Black Widow de fibra de carbono sem rastreador",
-    "resumen": "Versão especial do superesportivo inspirado na McLaren, com fibra de carbono e sem rastreador, que, segundo o vídeo, pode ser obtida de graça. O texto não detalha os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "79cfe18f25"
-   },
-   "en": {
-    "titulo": "Emerus Black Widow Carbon Fiber Without Tracker",
-    "resumen": "A special version of the McLaren-inspired supercar, with carbon fiber and no tracker, which according to the video can be obtained for free. The text does not detail the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "79cfe18f25"
-   },
-   "slug": "emerus-black-widow-de-fibra-de-carbono-sin-rastreador-738ca",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=cA0-fzY9fPo",
-     "video_id": "cA0-fzY9fPo",
-     "author": "DebtFee",
-     "popularity": 5245,
-     "published_at": "2026-11-27T15:00:01Z"
-    }
-   ]
   }
  ]
 }
