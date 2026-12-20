@@ -1,7 +1,133 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-20T00:55:55Z",
+ "updated_at": "2026-12-20T08:07:53Z",
  "entries": [
+  {
+   "id": "yt:i7YxraF72FU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=i7YxraF72FU",
+   "video_id": "i7YxraF72FU",
+   "author": "ColdBwoyy",
+   "published_at": "2026-12-19T22:01:43Z",
+   "title_original": "How to Clear Gang Hideouts WITHOUT Alerting the Cops! (GTA 6)",
+   "popularity": 3270,
+   "thumbnail": "https://i.ytimg.com/vi/i7YxraF72FU/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Limpiar guaridas de pandillas sin alertar a la policía",
+   "resumen": "Tips de sigilo para despejar guaridas: usar Enfoque, cigarrillos, armas silenciadas, silbidos y entradas alternativas para eliminar enemigos sin disparar y recoger el botín.",
+   "zona": "",
+   "como_conseguirlo": "Usar Enfoque para detectar enemigos, distraer con cigarrillos o silbidos, usar armas silenciadas y entrar por accesos alternativos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra tips de sigilo para despejar guaridas de pandillas sin alertar a la policía. La idea es eliminar enemigos en silencio, evitar tiroteos y recolectar todo el botín.",
+   "pasos": [
+    "Usar Enfoque para detectar enemigos.",
+    "Distraer a los enemigos con cigarrillos o silbidos.",
+    "Usar armas silenciadas.",
+    "Entrar por accesos alternativos."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Limpar esconderijos de gangues sem alertar a polícia",
+    "resumen": "Dicas de furtividade para limpar esconderijos: usar Foco, cigarros, armas silenciadas, assobios e entradas alternativas para eliminar inimigos sem atirar e recolher o saque.",
+    "detalle": "O vídeo mostra dicas de furtividade para limpar esconderijos de gangues sem alertar a polícia. A ideia é eliminar inimigos em silêncio, evitar tiroteios e recolher todo o saque.",
+    "pasos": [
+     "Usar Foco para detectar inimigos.",
+     "Distrair os inimigos com cigarros ou assobios.",
+     "Usar armas silenciadas.",
+     "Entrar por acessos alternativos."
+    ],
+    "src": "1748757b90"
+   },
+   "en": {
+    "titulo": "Clearing Gang Hideouts Without Alerting the Police",
+    "resumen": "Stealth tips for clearing hideouts: use Focus, cigarettes, silenced weapons, whistles and alternate entrances to eliminate enemies without firing and collect the loot.",
+    "detalle": "The video shows stealth tips for clearing gang hideouts without alerting the police. The idea is to eliminate enemies quietly, avoid shootouts and collect all the loot.",
+    "pasos": [
+     "Use Focus to detect enemies.",
+     "Distract enemies with cigarettes or whistles.",
+     "Use silenced weapons.",
+     "Enter through alternate access points."
+    ],
+    "src": "1748757b90"
+   },
+   "slug": "limpiar-guaridas-de-pandillas-sin-alertar-a-la-policia-ffb42"
+  },
+  {
+   "id": "yt:MuIDXvWqpig",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=MuIDXvWqpig",
+   "video_id": "MuIDXvWqpig",
+   "author": "Camacho",
+   "published_at": "2026-12-19T21:36:21Z",
+   "title_original": "10 TRAJES SECRETOS y RAROS que puedes TENER en GTA 6",
+   "popularity": 13446,
+   "thumbnail": "https://i.ytimg.com/vi/MuIDXvWqpig/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "11 trajes secretos y raros",
+   "resumen": "Guía de atuendos poco comunes como el traje negro del golpe al cártel, el hazmat, el mono rojo y máscaras especiales, con indicaciones para conservar algunas prendas de misiones.",
+   "zona": "",
+   "como_conseguirlo": "Mirar el video para ver cómo obtener cada traje; algunos se consiguen en misiones y hay que hacer algo especial para conservar ciertas prendas.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "11 roupas secretas e raras",
+    "resumen": "Guia de trajes incomuns, como o terno preto do golpe no cartel, o hazmat, o macacão vermelho e máscaras especiais, com indicações para manter algumas peças de missões.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6208a84117"
+   },
+   "en": {
+    "titulo": "11 Secret and Rare Outfits",
+    "resumen": "Guide to uncommon outfits such as the black suit from the cartel heist, the hazmat suit, the red jumpsuit and special masks, with tips on keeping some pieces of clothing from missions.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6208a84117"
+   },
+   "slug": "11-trajes-secretos-y-raros-b4881"
+  },
+  {
+   "id": "yt:kqOvSJYfpOI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kqOvSJYfpOI",
+   "video_id": "kqOvSJYfpOI",
+   "author": "TropicalLuca",
+   "published_at": "2026-12-19T19:26:00Z",
+   "title_original": "Come fare la conclusione dell’Easter Egg del bagno su GTA VI #gta6 #gtavi #shorts",
+   "popularity": 2998,
+   "thumbnail": "https://i.ytimg.com/vi/kqOvSJYfpOI/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Conclusión del easter egg del baño",
+   "resumen": "Short en italiano que muestra cómo completar el final del easter egg del baño. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Conclusão do easter egg do banheiro",
+    "resumen": "Short em italiano que mostra como completar o final do easter egg do banheiro. A descrição não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "01d335eccb"
+   },
+   "en": {
+    "titulo": "Bathroom Easter Egg Ending",
+    "resumen": "Short in Italian showing how to complete the ending of the bathroom easter egg. The description doesn't detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "01d335eccb"
+   },
+   "slug": "conclusion-del-easter-egg-del-bano-b64ae"
+  },
   {
    "id": "yt:J4PWbBau97o",
    "source": "youtube",
@@ -233,6 +359,53 @@
    "slug": "compilado-de-easter-eggs-y-detalles-ocultos-6ba1a"
   },
   {
+   "id": "yt:B1JakdDhDMY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=B1JakdDhDMY",
+   "video_id": "B1JakdDhDMY",
+   "author": "Chikomoney GTA",
+   "published_at": "2026-12-19T15:16:50Z",
+   "title_original": "HOW TO FIND DRAKE'S MAYBACH IN GTA 6! 🤯🔥 (SECRET LOCATION)",
+   "popularity": 19814,
+   "thumbnail": "https://i.ytimg.com/vi/B1JakdDhDMY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Maybach de Drake escondido",
+   "resumen": "Tutorial que dice que el Maybach Vision 6 de Drake se puede encontrar en el juego. La descripción no indica la ubicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=y-Th8_cRTM4",
+     "video_id": "y-Th8_cRTM4",
+     "author": "ImBones",
+     "popularity": 2631,
+     "published_at": "2026-12-09T06:19:01Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Maybach do Drake escondido",
+    "resumen": "Tutorial que diz que o Maybach Vision 6 do Drake pode ser encontrado no jogo. A descrição não indica a localização.",
+    "detalle": "",
+    "pasos": [],
+    "src": "af5d921df4"
+   },
+   "en": {
+    "titulo": "Drake's Hidden Maybach",
+    "resumen": "Tutorial saying Drake's Maybach Vision 6 can be found in the game. The description doesn't indicate the location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "af5d921df4"
+   },
+   "slug": "maybach-de-drake-escondido-d245d"
+  },
+  {
    "id": "yt:JuuBI-vsggs",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=JuuBI-vsggs",
@@ -307,6 +480,60 @@
    "slug": "ubicaciones-de-3-autos-secretos-parte-3-c35d2"
   },
   {
+   "id": "yt:azWwEKUmggQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=azWwEKUmggQ",
+   "video_id": "azWwEKUmggQ",
+   "author": "iTz Fuze",
+   "published_at": "2026-12-19T14:00:34Z",
+   "title_original": "Hidden Finds in GTA 6!",
+   "popularity": 18409,
+   "thumbnail": "https://i.ytimg.com/vi/azWwEKUmggQ/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Garaje oculto con Spiderweb Coquette",
+   "resumen": "Hay un garaje escondido que contiene un Spiderweb Coquette; para desbloquearlo hay que encontrar una cita dentro de una casa en Key Lento. Además hay un reloj dorado y una carta coleccionable.",
+   "zona": "Key Lento",
+   "como_conseguirlo": "Buscar la cita escondida dentro de una casa en Key Lento para desbloquear el garaje.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=V4htv45VeoA",
+     "video_id": "V4htv45VeoA",
+     "author": "MayhemRocker",
+     "popularity": 6903,
+     "published_at": "2026-12-05T13:00:26Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Hay un garaje oculto en GTA 6 que guarda un Spiderweb Coquette. Para desbloquearlo hay que encontrar una cita escondida dentro de una casa en Key Lento. Dentro del garaje también hay un reloj dorado coleccionable y una carta coleccionable.",
+   "pasos": [
+    "Encontrar la cita escondida dentro de una casa en Key Lento para desbloquear el garaje."
+   ],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Garagem oculta com Spiderweb Coquette",
+    "resumen": "Há uma garagem escondida que guarda um Spiderweb Coquette; para desbloqueá-la é preciso encontrar um encontro dentro de uma casa em Key Lento. Além disso, há um relógio dourado e uma carta colecionável.",
+    "detalle": "Há uma garagem oculta no GTA 6 que guarda um Spiderweb Coquette. Para desbloqueá-la é preciso encontrar um encontro escondido dentro de uma casa em Key Lento. Dentro da garagem também há um relógio dourado colecionável e uma carta colecionável.",
+    "pasos": [
+     "Encontrar o encontro escondido dentro de uma casa em Key Lento para desbloquear a garagem."
+    ],
+    "src": "9d97ef8d01"
+   },
+   "en": {
+    "titulo": "Hidden Garage with Spiderweb Coquette",
+    "resumen": "There's a hidden garage that contains a Spiderweb Coquette; to unlock it you need to find a date inside a house in Key Lento. There's also a golden watch and a collectible letter.",
+    "detalle": "There's a hidden garage in GTA 6 that holds a Spiderweb Coquette. To unlock it, you need to find a hidden date inside a house in Key Lento. Inside the garage there's also a collectible golden watch and a collectible letter.",
+    "pasos": [
+     "Find the hidden date inside a house in Key Lento to unlock the garage."
+    ],
+    "src": "9d97ef8d01"
+   },
+   "slug": "garaje-oculto-con-spiderweb-coquette-19992"
+  },
+  {
    "id": "yt:NUtrvrXjWJI",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=NUtrvrXjWJI",
@@ -351,6 +578,53 @@
     "src": "22ef3d0846"
    },
    "slug": "despedida-de-donnie-y-detalles-ocultos-db245"
+  },
+  {
+   "id": "yt:2Pf9nc3kH2Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2Pf9nc3kH2Q",
+   "video_id": "2Pf9nc3kH2Q",
+   "author": "GTA Vice Snapped",
+   "published_at": "2026-12-19T12:36:54Z",
+   "title_original": "GTA 6 Donnie's Secret Stash Location 💰 Hidden Money Most Players Miss #shorts #gta6",
+   "popularity": 30047,
+   "thumbnail": "https://i.ytimg.com/vi/2Pf9nc3kH2Q/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Escondite de dinero de Donnie",
+   "resumen": "Short que indica la ubicación de un escondite secreto de Donnie con dinero extra temprano en el juego.",
+   "zona": "",
+   "como_conseguirlo": "Según el video, hay que encontrar el escondite de Donnie; la descripción no da los pasos exactos.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=t8Hgu8uP8dw",
+     "video_id": "t8Hgu8uP8dw",
+     "author": "CTG Clips",
+     "popularity": 5781,
+     "published_at": "2026-12-18T17:09:18Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Esconderijo de dinheiro do Donnie",
+    "resumen": "Short que indica a localização de um esconderijo secreto do Donnie com dinheiro extra no início do jogo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "9dc3ca7aaa"
+   },
+   "en": {
+    "titulo": "Donnie's Money Stash",
+    "resumen": "Short showing the location of a secret stash of extra money belonging to Donnie, early in the game.",
+    "detalle": "",
+    "pasos": [],
+    "src": "9dc3ca7aaa"
+   },
+   "slug": "escondite-de-dinero-de-donnie-617ca"
   },
   {
    "id": "yt:i12C4sbKSPk",
@@ -1214,56 +1488,6 @@
     "src": "1e8d5bf6fe"
    },
    "slug": "como-quedarse-con-el-truffade-thrax-de-randy-bd0d5"
-  },
-  {
-   "id": "yt:t8Hgu8uP8dw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=t8Hgu8uP8dw",
-   "video_id": "t8Hgu8uP8dw",
-   "author": "CTG Clips",
-   "published_at": "2026-12-18T17:09:18Z",
-   "title_original": "HUGE Hidden Loot Stash You Shouldn't Miss in GTA 6",
-   "popularity": 5781,
-   "thumbnail": "https://i.ytimg.com/vi/t8Hgu8uP8dw/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Escondite de botín de Donnie",
-   "resumen": "Escondite con botín de Donnie en el Mile Zero Air Station de Southwind, accesible en menos de un minuto. Según el video, hay que subir las escaleras y trepar a la pared para encontrarlo.",
-   "zona": "Southwind, Mile Zero Air Station",
-   "como_conseguirlo": "Ir al Mile Zero Air Station en Southwind, entrar por las escaleras y trepar a la pared para hallar el escondite de Donnie.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el Mile Zero Air Station de Southwind hay un escondite con el botín de Donnie. Según el video, encontrarlo lleva menos de un minuto.",
-   "pasos": [
-    "Ir al Mile Zero Air Station en Southwind.",
-    "Entrar por las escaleras.",
-    "Trepar a la pared para encontrar el escondite de Donnie."
-   ],
-   "region": "Southwind",
-   "macro": "Leonida Keys",
-   "pt": {
-    "titulo": "Esconderijo do saque do Donnie",
-    "resumen": "Esconderijo com o saque do Donnie no Mile Zero Air Station, em Southwind, acessível em menos de um minuto. Segundo o vídeo, é preciso subir as escadas e escalar a parede para encontrá-lo.",
-    "detalle": "No Mile Zero Air Station, em Southwind, há um esconderijo com o saque do Donnie. Segundo o vídeo, encontrá-lo leva menos de um minuto.",
-    "pasos": [
-     "Ir ao Mile Zero Air Station em Southwind.",
-     "Entrar pelas escadas.",
-     "Escalar a parede para encontrar o esconderijo do Donnie."
-    ],
-    "src": "dbaa2a6e09"
-   },
-   "en": {
-    "titulo": "Donnie's Loot Stash",
-    "resumen": "A stash of Donnie's loot at the Mile Zero Air Station in Southwind, reachable in under a minute. According to the video, you need to climb the stairs and scale the wall to find it.",
-    "detalle": "At the Mile Zero Air Station in Southwind there is a stash of Donnie's loot. According to the video, finding it takes less than a minute.",
-    "pasos": [
-     "Go to the Mile Zero Air Station in Southwind.",
-     "Enter via the stairs.",
-     "Climb the wall to find Donnie's stash."
-    ],
-    "src": "dbaa2a6e09"
-   },
-   "slug": "escondite-de-botin-de-donnie-dda85"
   },
   {
    "id": "yt:WEgKjFGoyUE",
@@ -10866,7 +11090,17 @@
     "pasos": [],
     "src": "34afc0de20"
    },
-   "slug": "cinco-atuendos-raros-del-juego-846e8"
+   "slug": "cinco-atuendos-raros-del-juego-846e8",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=NIZtxwn-eMQ",
+     "video_id": "NIZtxwn-eMQ",
+     "author": "Mr Lawrence",
+     "popularity": 5803,
+     "published_at": "2026-12-19T16:15:51Z"
+    }
+   ]
   },
   {
    "id": "yt:i9E2su83jJk",
@@ -11258,43 +11492,6 @@
     "src": "37be17f475"
    },
    "slug": "boveda-de-armas-en-kelly-county-y-codigo-de-caja-en-ambrosia-7aa86"
-  },
-  {
-   "id": "yt:y-Th8_cRTM4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=y-Th8_cRTM4",
-   "video_id": "y-Th8_cRTM4",
-   "author": "ImBones",
-   "published_at": "2026-12-09T06:19:01Z",
-   "title_original": "Where To Find The RARE Mercedes Maybach In GTA 6!",
-   "popularity": 2631,
-   "thumbnail": "https://i.ytimg.com/vi/y-Th8_cRTM4/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Dónde encontrar el Mercedes Maybach raro",
-   "resumen": "El título promete indicar dónde está el Mercedes Maybach raro de GTA 6. La descripción no explica la ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Onde encontrar o Mercedes Maybach raro",
-    "resumen": "O título promete indicar onde fica o Mercedes Maybach raro de GTA 6. A descrição não explica a localização.",
-    "detalle": "",
-    "pasos": [],
-    "src": "06098883f0"
-   },
-   "en": {
-    "titulo": "Where to Find the Rare Mercedes Maybach",
-    "resumen": "The title promises to show where the rare Mercedes Maybach in GTA 6 is. The description does not explain the location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "06098883f0"
-   },
-   "slug": "donde-encontrar-el-mercedes-maybach-raro-b67ce"
   },
   {
    "id": "yt:35Khfx4fTVs",
@@ -14173,7 +14370,17 @@
     "pasos": [],
     "src": "5fe4f723e4"
    },
-   "slug": "easter-egg-de-mario-y-luigi-21360"
+   "slug": "easter-egg-de-mario-y-luigi-21360",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=6SKX16suu9M",
+     "video_id": "6SKX16suu9M",
+     "author": "Shattered0_0",
+     "popularity": 3408,
+     "published_at": "2026-12-19T20:22:02Z"
+    }
+   ]
   },
   {
    "id": "yt:Oer2qp1Nv5o",
@@ -15642,7 +15849,17 @@
     "pasos": [],
     "src": "5868e67993"
    },
-   "slug": "bunker-secreto-con-armas-raras-7630e"
+   "slug": "bunker-secreto-con-armas-raras-7630e",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=bleEZ15RFoM",
+     "video_id": "bleEZ15RFoM",
+     "author": "CHEVVY_OP",
+     "popularity": 8511,
+     "published_at": "2026-12-19T11:20:25Z"
+    }
+   ]
   },
   {
    "id": "yt:Z68RANQjVzA",
@@ -16150,43 +16367,6 @@
     "src": "09100625bc"
    },
    "slug": "metodos-para-ganar-dinero-3748a"
-  },
-  {
-   "id": "yt:V4htv45VeoA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=V4htv45VeoA",
-   "video_id": "V4htv45VeoA",
-   "author": "MayhemRocker",
-   "published_at": "2026-12-05T13:00:26Z",
-   "title_original": "One of the BEST Secret Loot Spots in GTA 6 #gta6",
-   "popularity": 6903,
-   "thumbnail": "https://i.ytimg.com/vi/V4htv45VeoA/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Casa escondida con botín y garaje secreto",
-   "resumen": "Una casa escondida tiene reloj caro, dinero, una carta coleccionable de Lionel Taber y un garaje secreto con un Invetero Spiderweb Coquette.",
-   "zona": "",
-   "como_conseguirlo": "Ubicar la casa escondida, desbloquear el garaje secreto y reclamar el botín siguiendo la guía del video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Casa escondida con botín: un reloj caro, dinero en efectivo y una carta coleccionable de Lionel Taber.\n\nDentro hay además un garaje secreto con un Invetero Spiderweb Coquette, que el video indica que vale 12.320$. Los datos no dicen dónde está la casa ni cómo llegar al garaje.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Casa escondida com saque e garagem secreta",
-    "resumen": "Uma casa escondida tem um relógio caro, dinheiro, uma carta colecionável de Lionel Taber e uma garagem secreta com um Invetero Spiderweb Coquette.",
-    "detalle": "Casa escondida com saque: um relógio caro, dinheiro em espécie e uma carta colecionável de Lionel Taber.\n\nDentro há também uma garagem secreta com um Invetero Spiderweb Coquette, que o vídeo indica valer 12.320$. Os dados não informam onde fica a casa nem como chegar à garagem.",
-    "pasos": [],
-    "src": "3d57348f29"
-   },
-   "en": {
-    "titulo": "Hidden House with Loot and Secret Garage",
-    "resumen": "A hidden house contains an expensive watch, cash, a collectible Lionel Taber card and a secret garage with an Invetero Spiderweb Coquette.",
-    "detalle": "Hidden house with loot: an expensive watch, cash and a collectible Lionel Taber card.\n\nInside there is also a secret garage with an Invetero Spiderweb Coquette, which the video says is worth $12,320. The details do not say where the house is or how to reach the garage.",
-    "pasos": [],
-    "src": "3d57348f29"
-   },
-   "slug": "casa-escondida-con-botin-y-garaje-secreto-c1615"
   },
   {
    "id": "yt:XTXkZZtOQRU",
@@ -26787,200 +26967,6 @@
     "src": "5282607f46"
    },
    "slug": "como-conseguir-el-porsche-53808"
-  },
-  {
-   "id": "yt:uvTfcHsdfBQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=uvTfcHsdfBQ",
-   "video_id": "uvTfcHsdfBQ",
-   "author": "Robbin Rams",
-   "published_at": "2026-11-26T20:16:21Z",
-   "title_original": "I Found the Secret Bonnie & Clyde Hideout in GTA 6",
-   "popularity": 22098,
-   "thumbnail": "https://i.ytimg.com/vi/uvTfcHsdfBQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Escondite de Bonnie y Clyde con Martha",
-   "resumen": "Un escondite de forajidos con Martha y Lyle que lleva a una pistola rara de 1922 y a un Vamos de 1974 oxidado en Leonida.",
-   "zona": "Norte de Moreau (cabaña); Rockledge Rd en Bonanza (cobertizo)",
-   "como_conseguirlo": "La pistola 1922 está dentro de la chimenea de la cabaña de los forajidos, al norte de Moreau. El Vamos 1974 está dentro del cobertizo abandonado sobre Rockledge Rd, en Bonanza.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Es un escondite de forajidos con Martha y Lyle, una referencia a Bonnie y Clyde. Allí se consiguen una pistola rara de 1922 y un Declasse Vamos de 1974 oxidado.\n\nLa pistola 1922 está dentro de la chimenea de la cabaña de los forajidos, al norte de Moreau. El Vamos 1974 está dentro del cobertizo abandonado sobre Rockledge Rd, en Bonanza.",
-   "pasos": [
-    "Ir a la cabaña de los forajidos, al norte de Moreau.",
-    "Buscar la pistola 1922 dentro de la chimenea.",
-    "Ir al cobertizo abandonado sobre Rockledge Rd, en Bonanza.",
-    "Buscar el Vamos 1974 dentro del cobertizo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Esconderijo de Bonnie e Clyde com Martha",
-    "resumen": "Um esconderijo de foragidos com Martha e Lyle que leva a uma pistola rara de 1922 e a um Vamos de 1974 enferrujado em Leonida.",
-    "detalle": "É um esconderijo de foragidos com Martha e Lyle, uma referência a Bonnie e Clyde. Lá se conseguem uma pistola rara de 1922 e um Declasse Vamos de 1974 enferrujado.\n\nA pistola 1922 está dentro da chaminé da cabana dos foragidos, ao norte de Moreau. O Vamos 1974 está dentro do galpão abandonado na Rockledge Rd, em Bonanza.",
-    "pasos": [
-     "Ir à cabana dos foragidos, ao norte de Moreau.",
-     "Procurar a pistola 1922 dentro da chaminé.",
-     "Ir ao galpão abandonado na Rockledge Rd, em Bonanza.",
-     "Procurar o Vamos 1974 dentro do galpão."
-    ],
-    "src": "4013c12485"
-   },
-   "en": {
-    "titulo": "Bonnie and Clyde Hideout with Martha",
-    "resumen": "An outlaw hideout with Martha and Lyle that leads to a rare 1922 pistol and a rusted 1974 Vamos in Leonida.",
-    "detalle": "This is an outlaw hideout with Martha and Lyle, a reference to Bonnie and Clyde. There you can get a rare 1922 pistol and a rusted 1974 Declasse Vamos.\n\nThe 1922 pistol is inside the fireplace of the outlaws' cabin, north of Moreau. The 1974 Vamos is inside the abandoned shed on Rockledge Rd, in Bonanza.",
-    "pasos": [
-     "Go to the outlaws' cabin, north of Moreau.",
-     "Look for the 1922 pistol inside the fireplace.",
-     "Go to the abandoned shed on Rockledge Rd, in Bonanza.",
-     "Look for the 1974 Vamos inside the shed."
-    ],
-    "src": "4013c12485"
-   },
-   "slug": "escondite-de-bonnie-y-clyde-con-martha-e6d60",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=H54j3mYL36U",
-     "video_id": "H54j3mYL36U",
-     "author": "Dynasty",
-     "popularity": 6683,
-     "published_at": "2026-11-29T10:35:33Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=5-I1m7XBmGI",
-     "video_id": "5-I1m7XBmGI",
-     "author": "Off Radar Six",
-     "popularity": 6432,
-     "published_at": "2026-12-05T01:38:55Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=iN0EfMWU7zY",
-     "video_id": "iN0EfMWU7zY",
-     "author": "Pixel Evidence",
-     "popularity": 5103,
-     "published_at": "2026-11-29T13:30:23Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=Cgafd4_IJPo",
-     "video_id": "Cgafd4_IJPo",
-     "author": "TheGamingRevolution",
-     "popularity": 3540,
-     "published_at": "2026-11-27T02:58:36Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:Csb4qCNQ83A",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Csb4qCNQ83A",
-   "video_id": "Csb4qCNQ83A",
-   "author": "Ray Snakeyes",
-   "published_at": "2026-11-26T20:15:39Z",
-   "title_original": "GTA 6: HAZ LOS ATRACOS PERFECTOS Y GANA MUCHO DINERO",
-   "popularity": 47588,
-   "thumbnail": "https://i.ytimg.com/vi/Csb4qCNQ83A/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Atracos perfectos y trabajos de Yasmani",
-   "resumen": "Guía de cómo ganar dinero con atracos a bancos y camiones blindados, desbloqueando las cámaras acorazadas con Yasmani. Incluye consejos para escapar de la policía y una ruta para atracar varios bancos.",
-   "zona": "Cámaras acorazadas (Yasmani), furgón de seguridad",
-   "como_conseguirlo": "Desbloquear las cámaras acorazadas con Yasmani, luego preparar y ejecutar los atracos siguiendo las técnicas del video.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una guía para ganar mucho dinero con atracos a bancos y camiones blindados. Para acceder a las cámaras acorazadas hay que desbloquearlas antes con Yasmani, y el video explica técnicas, preparativos y cómo escapar de la policía.\n\nTambién incluye un furgón de seguridad, actividades del Capítulo 3, joyerías, cajas fuertes y una ruta para atracar varios bancos.",
-   "pasos": [
-    "Desbloquear las cámaras acorazadas con Yasmani.",
-    "Preparar los atracos siguiendo los preparativos del video.",
-    "Ejecutar los atracos con las técnicas del video y escapar de la policía."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Assaltos perfeitos e trabalhos do Yasmani",
-    "resumen": "Guia de como ganhar dinheiro com assaltos a bancos e carros-fortes, desbloqueando os cofres blindados com o Yasmani. Inclui dicas para fugir da polícia e uma rota para assaltar vários bancos.",
-    "detalle": "É um guia para ganhar muito dinheiro com assaltos a bancos e carros-fortes. Para acessar os cofres blindados, é preciso desbloqueá-los antes com o Yasmani, e o vídeo explica técnicas, preparativos e como fugir da polícia.\n\nTambém inclui uma van de segurança, atividades do Capítulo 3, joalherias, cofres e uma rota para assaltar vários bancos.",
-    "pasos": [
-     "Desbloquear os cofres blindados com o Yasmani.",
-     "Preparar os assaltos seguindo os preparativos do vídeo.",
-     "Executar os assaltos com as técnicas do vídeo e fugir da polícia."
-    ],
-    "src": "dac4a5fa89"
-   },
-   "en": {
-    "titulo": "Perfect Heists and Yasmani Jobs",
-    "resumen": "A guide to making big money from bank and armored truck heists by unlocking the armored vaults with Yasmani. It includes tips for escaping the police and a route for robbing several banks.",
-    "detalle": "This is a guide to making big money from bank and armored truck heists. To access the armored vaults, you first have to unlock them with Yasmani, and the video explains techniques, preparations, and how to escape the police.\n\nIt also includes a security van, Chapter 3 activities, jewelry stores, safes, and a route for robbing several banks.",
-    "pasos": [
-     "Unlock the armored vaults with Yasmani.",
-     "Prepare the heists by following the preparations shown in the video.",
-     "Carry out the heists using the techniques from the video and escape the police."
-    ],
-    "src": "dac4a5fa89"
-   },
-   "slug": "atracos-perfectos-y-trabajos-de-yasmani-0b120"
-  },
-  {
-   "id": "yt:3iR9aEQVHxY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3iR9aEQVHxY",
-   "video_id": "3iR9aEQVHxY",
-   "author": "LaazrGaming",
-   "published_at": "2026-11-26T19:59:40Z",
-   "title_original": "GTA 6 BuckMe Fully Explained - How To INCREASE Bank Limit, Withdraw, Deposit Money, Black Card!",
-   "popularity": 11544,
-   "thumbnail": "https://i.ytimg.com/vi/3iR9aEQVHxY/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Cómo usar BuckMe y aumentar el límite del banco",
-   "resumen": "Explica la app bancaria BuckMe: cómo desbloquearla con la misión del Capítulo 1 en Fleeca Bank, cómo depositar y retirar, y cómo subir los límites con los capítulos y la cuenta Family Savings.",
-   "zona": "Key Lento (Fleeca Bank), Leonida, Vice City",
-   "como_conseguirlo": "Completar la misión 'Buck Me' del Capítulo 1 en Fleeca Bank de Key Lento para desbloquear BuckMe; los límites suben al avanzar por los capítulos 2, 3 y 4.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "BuckMe es la app bancaria del juego. Se desbloquea con la misión 'Buck Me' del Capítulo 1 en Fleeca Bank de Key Lento, y los límites de la cuenta suben al avanzar por los capítulos 2, 3 y 4.\n\nSegún el video, la cuenta corriente tiene un tope de 15.000 dólares y la de ahorro de 5.000. Las compras con menos de 1.000 dólares se pagan con efectivo de bolsillo, y las de 1.000 o más se descuentan de la cuenta BuckMe. Tampoco se puede depositar dinero desde el teléfono como en GTA 5.",
-   "pasos": [
-    "Completar la misión 'Buck Me' del Capítulo 1 en Fleeca Bank de Key Lento para desbloquear BuckMe.",
-    "Usar el BuckMe ATM Finder para ubicar cajeros cercanos.",
-    "Avanzar por los capítulos 2, 3 y 4 para subir los límites."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como usar o BuckMe e aumentar o limite do banco",
-    "resumen": "Explica o app bancário BuckMe: como desbloqueá-lo com a missão do Capítulo 1 no Fleeca Bank, como depositar e sacar, e como aumentar os limites com os capítulos e a conta Family Savings.",
-    "detalle": "BuckMe é o app bancário do jogo. Ele é desbloqueado com a missão 'Buck Me' do Capítulo 1 no Fleeca Bank de Key Lento, e os limites da conta aumentam conforme você avança pelos capítulos 2, 3 e 4.\n\nSegundo o vídeo, a conta corrente tem teto de 15.000 dólares e a poupança de 5.000. Compras de menos de 1.000 dólares são pagas com dinheiro do bolso, e as de 1.000 ou mais são descontadas da conta BuckMe. Também não é possível depositar dinheiro pelo celular como no GTA 5.",
-    "pasos": [
-     "Completar a missão 'Buck Me' do Capítulo 1 no Fleeca Bank de Key Lento para desbloquear o BuckMe.",
-     "Usar o BuckMe ATM Finder para localizar caixas eletrônicos próximos.",
-     "Avançar pelos capítulos 2, 3 e 4 para aumentar os limites."
-    ],
-    "src": "0877e80f02"
-   },
-   "en": {
-    "titulo": "How to Use BuckMe and Raise Your Bank Limit",
-    "resumen": "Explains the BuckMe banking app: how to unlock it with the Chapter 1 mission at Fleeca Bank, how to deposit and withdraw, and how to raise limits with chapters and the Family Savings account.",
-    "detalle": "BuckMe is the game's banking app. It is unlocked with the Chapter 1 mission 'Buck Me' at the Fleeca Bank in Key Lento, and account limits increase as you progress through Chapters 2, 3, and 4.\n\nAccording to the video, the checking account has a cap of $15,000 and the savings account a cap of $5,000. Purchases under $1,000 are paid with pocket cash, and those of $1,000 or more are deducted from the BuckMe account. You also cannot deposit money from your phone like in GTA 5.",
-    "pasos": [
-     "Complete the Chapter 1 mission 'Buck Me' at the Fleeca Bank in Key Lento to unlock BuckMe.",
-     "Use the BuckMe ATM Finder to locate nearby ATMs.",
-     "Progress through Chapters 2, 3, and 4 to raise the limits."
-    ],
-    "src": "0877e80f02"
-   },
-   "slug": "como-usar-buckme-y-aumentar-el-limite-del-banco-c479a",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=wZ1xFO7mopM",
-     "video_id": "wZ1xFO7mopM",
-     "author": "GTA 6 Answers",
-     "popularity": 2169,
-     "published_at": "2026-12-06T18:37:59Z"
-    }
-   ]
   }
  ]
 }
