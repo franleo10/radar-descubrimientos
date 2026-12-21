@@ -1,7 +1,206 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-21T15:14:17Z",
+ "updated_at": "2026-12-21T23:01:15Z",
  "entries": [
+  {
+   "id": "yt:aN3hFaP0ezU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=aN3hFaP0ezU",
+   "video_id": "aN3hFaP0ezU",
+   "author": "GhillieMaster",
+   "published_at": "2026-12-21T18:00:00Z",
+   "title_original": "GTA 6: How to Get An EXCLUSIVE RED DOT .50 Cal Sniper! (Hyde Island Hunter Easter Egg Guide)",
+   "popularity": 4256,
+   "thumbnail": "https://i.ytimg.com/vi/aN3hFaP0ezU/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Variante exclusiva del FF .50 con mira roja",
+   "resumen": "Una variante única del FF .50 con mira roja, pensada para distancias cortas, que el video dice obtener con un easter egg en Hyde Island. La publicación es mayormente promoción y no detalla los pasos en el texto.",
+   "zona": "Hyde Island",
+   "como_conseguirlo": "Según el título, seguir el easter egg de Hyde Island Hunter; el texto no describe los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Variante exclusiva do FF .50 com mira vermelha",
+    "resumen": "Uma variante única do FF .50 com mira vermelha, pensada para distâncias curtas, que o vídeo diz obter com um easter egg em Hyde Island. A publicação é majoritariamente promocional e não detalha os passos no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "53f9b5f6a1"
+   },
+   "en": {
+    "titulo": "Exclusive FF .50 variant with red sight",
+    "resumen": "A unique FF .50 variant with a red sight, designed for short range, which the video says is obtained through an easter egg on Hyde Island. The post is mostly promotional and does not detail the steps in the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "53f9b5f6a1"
+   },
+   "slug": "variante-exclusiva-del-ff-50-con-mira-roja-425ef"
+  },
+  {
+   "id": "yt:9pioXlIgdcs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9pioXlIgdcs",
+   "video_id": "9pioXlIgdcs",
+   "author": "GTA 6 BRASIL",
+   "published_at": "2026-12-21T15:00:05Z",
+   "title_original": "Localização SECRETA do SHELBY DAYTONA no GTA 6 🗺️ #gta6 #shorts",
+   "popularity": 2503,
+   "thumbnail": "https://i.ytimg.com/vi/9pioXlIgdcs/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Shelby Daytona escondido en cuatro lugares",
+   "resumen": "Un Shelby Daytona Coupe de 1964 (Mamba GT) se consigue escaneando cuatro piezas repartidas por el mapa y pagando a Wyman para registrarlo. La colección de Wyman solo aparece en la edición Ultimate.",
+   "zona": "Prisión Estatal, Ambrosia, Thrillbilly Mud Club y Bonanza",
+   "como_conseguirlo": "Buscar las cuatro garajes/ubicaciones: granja al norte de la Prisión Estatal, garaje tras el puesto Xero en Ambrosia, laguna del Thrillbilly Mud Club y bajo el puente de madera al este de Bonanza. Escanear las cuatro piezas con el celular, pagar US$ 1.500 a Wyman y registrar el auto por US$ 100.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El Shelby Daytona Coupe de 1964 (Mamba GT) no se compra de forma normal: hay que recuperarlo escaneando cuatro piezas repartidas por el mapa. Las ubicaciones indicadas son una granja al norte de la Prisión Estatal, un garaje en un callejón detrás del puesto Xero en Ambrosia, la laguna del Thrillbilly Mud Club y un punto bajo el puente de madera que se cayó, al este de Bonanza.\n\nUna vez escaneadas las cuatro piezas con el celular, hay que pagarle US$ 1.500 a Wyman, buscar el auto en su taller y registrarlo por US$ 100. La colección de Wyman solo aparece en la edición Ultimate del juego.",
+   "pasos": [
+    "Escanear la pieza de la granja al norte de la Prisión Estatal, frente a Gruppe6.",
+    "Escanear la pieza del garaje en el callejón detrás del puesto Xero, en Ambrosia (subir la puerta de hierro).",
+    "Escanear la pieza dentro de la laguna del Thrillbilly Mud Club, al este de las carreras de tierra.",
+    "Escanear la pieza debajo del puente de madera que se cayó, al este de Bonanza (se llega en auto por terreno malo).",
+    "Pagar US$ 1.500 a Wyman.",
+    "Buscar el auto en el taller de Wyman y registrarlo por US$ 100."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Shelby Daytona escondido em quatro lugares",
+    "resumen": "Um Shelby Daytona Coupe de 1964 (Mamba GT) é conseguido escaneando quatro peças espalhadas pelo mapa e pagando a Wyman para registrá-lo. A coleção de Wyman só aparece na edição Ultimate.",
+    "detalle": "O Shelby Daytona Coupe de 1964 (Mamba GT) não é comprado de forma normal: é preciso recuperá-lo escaneando quatro peças espalhadas pelo mapa. As localizações indicadas são uma fazenda ao norte da Prisão Estadual, uma garagem em um beco atrás do posto Xero em Ambrosia, a lagoa do Thrillbilly Mud Club e um ponto embaixo da ponte de madeira que caiu, a leste de Bonanza.\n\nDepois de escaneadas as quatro peças com o celular, é preciso pagar US$ 1.500 a Wyman, buscar o carro na oficina dele e registrá-lo por US$ 100. A coleção de Wyman só aparece na edição Ultimate do jogo.",
+    "pasos": [
+     "Escanear a peça da fazenda ao norte da Prisão Estadual, em frente à Gruppe6.",
+     "Escanear a peça da garagem no beco atrás do posto Xero, em Ambrosia (levantar a porta de ferro).",
+     "Escanear a peça dentro da lagoa do Thrillbilly Mud Club, a leste das corridas de terra.",
+     "Escanear a peça embaixo da ponte de madeira que caiu, a leste de Bonanza (chega-se de carro por terreno ruim).",
+     "Pagar US$ 1.500 a Wyman.",
+     "Buscar o carro na oficina de Wyman e registrá-lo por US$ 100."
+    ],
+    "src": "7993e862b7"
+   },
+   "en": {
+    "titulo": "Shelby Daytona hidden in four locations",
+    "resumen": "A 1964 Shelby Daytona Coupe (Mamba GT) is obtained by scanning four pieces scattered across the map and paying Wyman to register it. Wyman's collection only appears in the Ultimate edition.",
+    "detalle": "The 1964 Shelby Daytona Coupe (Mamba GT) can't be bought normally: you have to recover it by scanning four pieces scattered across the map. The indicated locations are a farm north of the State Prison, a garage in an alley behind the Xero stand in Ambrosia, the lagoon at Thrillbilly Mud Club, and a spot under the collapsed wooden bridge, east of Bonanza.\n\nOnce the four pieces are scanned with the cellphone, you have to pay Wyman US$1,500, find the car in his shop and register it for US$100. Wyman's collection only appears in the Ultimate edition of the game.",
+    "pasos": [
+     "Scan the piece at the farm north of the State Prison, in front of Gruppe6.",
+     "Scan the piece in the garage in the alley behind the Xero stand, in Ambrosia (raise the iron door).",
+     "Scan the piece inside the lagoon at Thrillbilly Mud Club, east of the dirt races.",
+     "Scan the piece under the collapsed wooden bridge, east of Bonanza (reached by car over rough terrain).",
+     "Pay Wyman US$1,500.",
+     "Find the car in Wyman's shop and register it for US$100."
+    ],
+    "src": "7993e862b7"
+   },
+   "slug": "shelby-daytona-escondido-en-cuatro-lugares-08c1c"
+  },
+  {
+   "id": "yt:W1e9buWUIMc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=W1e9buWUIMc",
+   "video_id": "W1e9buWUIMc",
+   "author": "GameRiot",
+   "published_at": "2026-12-21T15:00:03Z",
+   "title_original": "GTA 6 - How to Get SECRET Gloves (Billy Side Missions)",
+   "popularity": 4189,
+   "thumbnail": "https://i.ytimg.com/vi/W1e9buWUIMc/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Guantes tácticos secretos de Billy",
+   "resumen": "Los guantes tácticos secretos se desbloquean completando misiones secundarias de Billy. Son una recompensa de ropa oculta para Jason.",
+   "zona": "",
+   "como_conseguirlo": "Completar las misiones secundarias de Billy: Twist Wrist/Smash/Grab, Mall Rats, The Impaler y Hometown Heroes (según los capítulos del video).",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Los guantes tácticos secretos son una recompensa de ropa oculta para Jason. Se desbloquean completando misiones secundarias de Billy, que están repartidas por distintos capítulos del video.\n\nLas misiones mencionadas son Twist Wrist, Smash y Grab, Mall Rats, The Impaler y Hometown Heroes.",
+   "pasos": [
+    "Completar las misiones secundarias de Billy Twist Wrist, Smash y Grab.",
+    "Completar la misión secundaria de Billy Mall Rats.",
+    "Completar la misión secundaria de Billy The Impaler.",
+    "Completar la misión secundaria de Billy Hometown Heroes."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Luvas táticas secretas do Billy",
+    "resumen": "As luvas táticas secretas são desbloqueadas completando missões secundárias do Billy. São uma recompensa de roupa oculta para o Jason.",
+    "detalle": "As luvas táticas secretas são uma recompensa de roupa oculta para o Jason. São desbloqueadas completando missões secundárias do Billy, espalhadas por diferentes capítulos do vídeo.\n\nAs missões mencionadas são Twist Wrist, Smash e Grab, Mall Rats, The Impaler e Hometown Heroes.",
+    "pasos": [
+     "Completar as missões secundárias do Billy Twist Wrist, Smash e Grab.",
+     "Completar a missão secundária do Billy Mall Rats.",
+     "Completar a missão secundária do Billy The Impaler.",
+     "Completar a missão secundária do Billy Hometown Heroes."
+    ],
+    "src": "f4f6f38c99"
+   },
+   "en": {
+    "titulo": "Billy's secret tactical gloves",
+    "resumen": "Billy's secret tactical gloves are unlocked by completing Billy's side missions. They are a hidden clothing reward for Jason.",
+    "detalle": "The secret tactical gloves are a hidden clothing reward for Jason. They are unlocked by completing Billy's side missions, which are spread across different chapters of the video.\n\nThe missions mentioned are Twist Wrist, Smash and Grab, Mall Rats, The Impaler and Hometown Heroes.",
+    "pasos": [
+     "Complete Billy's side missions Twist Wrist, Smash and Grab.",
+     "Complete Billy's side mission Mall Rats.",
+     "Complete Billy's side mission The Impaler.",
+     "Complete Billy's side mission Hometown Heroes."
+    ],
+    "src": "f4f6f38c99"
+   },
+   "slug": "guantes-tacticos-secretos-de-billy-dd198"
+  },
+  {
+   "id": "yt:zuRxxNzPXSU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zuRxxNzPXSU",
+   "video_id": "zuRxxNzPXSU",
+   "author": "LunarGaming",
+   "published_at": "2026-12-21T14:00:00Z",
+   "title_original": "GTA 6 - Lake Tallaloko Secret Room (Evergreen Cabin Door Code)",
+   "popularity": 6071,
+   "thumbnail": "https://i.ytimg.com/vi/zuRxxNzPXSU/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Sala secreta del lago Tallaloko",
+   "resumen": "Una sala secreta en la cabaña Evergreen, en el lago Tallaloko, con un cuchillo único y joyas por unos 67.200 dólares. La puerta se abre con un código y se conecta con archivos de computadora ocultos.",
+   "zona": "Lago Tallaloko, cabaña Evergreen (complejo del Servicio Secreto)",
+   "como_conseguirlo": "Obtener el código de la puerta de la cabaña Evergreen (7304) e ingresar a la sala secreta; allí está el cuchillo Tallaloko y las joyas. Para el Dundreary Beast Chino hay que desbloquearlo a través de los archivos ocultos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es una sala secreta ubicada en la cabaña Evergreen, en el lago Tallaloko, dentro del complejo del Servicio Secreto. Según los datos, adentro hay un cuchillo único (el Cuchillo Tallaloko) y joyas por un valor de hasta unos 67.200 dólares. La puerta se abre con un código.\n\nLa cabaña se relaciona con dos archivos de computadora ocultos, que también sirven para desbloquear el Dundreary Beast Chino, un vehículo raro.",
+   "pasos": [
+    "Ir a la cabaña Evergreen, en el complejo del Servicio Secreto del lago Tallaloko.",
+    "Ingresar el código de la puerta: 7304.",
+    "Dentro de la sala secreta, conseguir el Cuchillo Tallaloko y las joyas.",
+    "Para desbloquear el Dundreary Beast Chino, seguir los archivos de computadora ocultos."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sala secreta do lago Tallaloko",
+    "resumen": "Uma sala secreta na cabana Evergreen, no lago Tallaloko, com uma faca única e joias por cerca de US$ 67.200. A porta abre com um código e se conecta a arquivos de computador ocultos.",
+    "detalle": "É uma sala secreta localizada na cabana Evergreen, no lago Tallaloko, dentro do complexo do Serviço Secreto. Segundo as informações, lá dentro há uma faca única (a Faca Tallaloko) e joias com valor de até cerca de US$ 67.200. A porta abre com um código.\n\nA cabana se relaciona com dois arquivos de computador ocultos, que também servem para desbloquear o Dundreary Beast Chino, um veículo raro.",
+    "pasos": [
+     "Ir até a cabana Evergreen, no complexo do Serviço Secreto do lago Tallaloko.",
+     "Digitar o código da porta: 7304.",
+     "Dentro da sala secreta, pegar a Faca Tallaloko e as joias.",
+     "Para desbloquear o Dundreary Beast Chino, seguir os arquivos de computador ocultos."
+    ],
+    "src": "132329b981"
+   },
+   "en": {
+    "titulo": "Secret room at Lake Tallaloko",
+    "resumen": "A secret room in the Evergreen cabin at Lake Tallaloko, with a unique knife and jewelry worth around $67,200. The door opens with a code and connects to hidden computer files.",
+    "detalle": "It's a secret room located in the Evergreen cabin at Lake Tallaloko, inside the Secret Service complex. According to the details, inside there is a unique knife (the Tallaloko Knife) and jewelry worth up to around $67,200. The door opens with a code.\n\nThe cabin is linked to two hidden computer files, which are also used to unlock the Dundreary Beast Chino, a rare vehicle.",
+    "pasos": [
+     "Go to the Evergreen cabin, inside the Secret Service complex at Lake Tallaloko.",
+     "Enter the door code: 7304.",
+     "Inside the secret room, grab the Tallaloko Knife and the jewelry.",
+     "To unlock the Dundreary Beast Chino, follow the hidden computer files."
+    ],
+    "src": "132329b981"
+   },
+   "slug": "sala-secreta-del-lago-tallaloko-be099"
+  },
   {
    "id": "yt:ljIHBziYJss",
    "source": "youtube",
@@ -226,6 +425,65 @@
    "slug": "codigo-de-la-caja-fuerte-6969-en-la-cascara-fabc1"
   },
   {
+   "id": "yt:IQIcHrQNxfg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=IQIcHrQNxfg",
+   "video_id": "IQIcHrQNxfg",
+   "author": "Jay Dunna ",
+   "published_at": "2026-12-21T06:16:26Z",
+   "title_original": "How to Rob SHOREFRONT OCEAN BEACH BANK in GTA 6 (100% Guide)",
+   "popularity": 3820,
+   "thumbnail": "https://i.ytimg.com/vi/IQIcHrQNxfg/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Robo al banco de Shorefront Ocean Beach",
+   "resumen": "Guía para robar el banco Shorefront Ocean Beach obteniendo unos 150.000 dólares en botín, con acceso a la bóveda, una entrada trasera secreta y un truco para escapar de la policía bajo el agua. Incluye un código de caja fuerte.",
+   "zona": "Shorefront Ocean Beach",
+   "como_conseguirlo": "Robar el banco en dos corridas separadas; acceder a la bóveda por la entrada trasera secreta, saquear la bóveda, buscar el código de la caja fuerte de oficina (9640) y recolectar los billetes marcados. Para escapar, huir bajo el agua.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El banco Shorefront Ocean Beach se puede robar para conseguir unos 150.000 dólares de botín, con acceso a la bóveda, una entrada trasera secreta y una caja fuerte de oficina con código. Según la guía, también permite completar al 100% los valiosos clave del juego.\n\nLa recomendación es hacer el robo en dos corridas separadas, que lo hacen más fácil. Además, hay un truco para escapar de la policía bajo el agua sin perder el dinero.",
+   "pasos": [
+    "Robar el banco en dos corridas separadas.",
+    "Entrar por la entrada trasera secreta.",
+    "Acceder a la bóveda y saquear el botín.",
+    "Buscar la caja fuerte de oficina y abrirla con el código 9640.",
+    "Recolectar los billetes marcados.",
+    "Para escapar de la policía, huir bajo el agua."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Assalto ao banco Shorefront Ocean Beach",
+    "resumen": "Guia para assaltar o banco Shorefront Ocean Beach obtendo cerca de US$ 150.000 em butim, com acesso ao cofre, uma entrada traseira secreta e um truque para escapar da polícia debaixo d'água. Inclui um código de cofre.",
+    "detalle": "O banco Shorefront Ocean Beach pode ser assaltado para conseguir cerca de US$ 150.000 em butim, com acesso ao cofre, uma entrada traseira secreta e um cofre de escritório com código. Segundo o guia, também permite completar 100% os valiosos itens-chave do jogo.\n\nA recomendação é fazer o assalto em duas partidas separadas, o que facilita bastante. Além disso, há um truque para escapar da polícia debaixo d'água sem perder o dinheiro.",
+    "pasos": [
+     "Assaltar o banco em duas partidas separadas.",
+     "Entrar pela entrada traseira secreta.",
+     "Acessar o cofre e saquear o butim.",
+     "Procurar o cofre de escritório e abri-lo com o código 9640.",
+     "Recolher as notas marcadas.",
+     "Para escapar da polícia, fugir debaixo d'água."
+    ],
+    "src": "ef617f2474"
+   },
+   "en": {
+    "titulo": "Shorefront Ocean Beach bank robbery",
+    "resumen": "A guide to robbing the Shorefront Ocean Beach bank for around $150,000 in loot, with vault access, a secret back entrance and a trick to escape the police underwater. Includes a safe code.",
+    "detalle": "The Shorefront Ocean Beach bank can be robbed for around $150,000 in loot, with vault access, a secret back entrance and an office safe with a code. According to the guide, it also lets you complete the valuable keys in the game at 100%.\n\nThe recommendation is to do the robbery in two separate runs, which makes it easier. There is also a trick to escape the police underwater without losing the money.",
+    "pasos": [
+     "Rob the bank in two separate runs.",
+     "Enter through the secret back entrance.",
+     "Access the vault and loot the haul.",
+     "Find the office safe and open it with the code 9640.",
+     "Collect the marked bills.",
+     "To escape the police, run away underwater."
+    ],
+    "src": "ef617f2474"
+   },
+   "slug": "robo-al-banco-de-shorefront-ocean-beach-50fc0"
+  },
+  {
    "id": "yt:W4jB127Q_vg",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=W4jB127Q_vg",
@@ -434,8 +692,8 @@
     "Atravesar las cuevas oscuras con el cuchillo explorador.",
     "Llegar al final de la cueva, donde está el meteorito."
    ],
-   "region": "Emerald River",
-   "macro": "Port Gellhorn",
+   "region": "",
+   "macro": "",
    "pt": {
     "titulo": "Caverna submarina com meteorito em Emerald River",
     "resumen": "Há uma caverna submarina escondida embaixo de uma cabana de mergulho em Emerald River, com um meteorito no fim. Para chegar, é preciso mergulhar e atravessar a caverna usando uma faca de exploração.",
@@ -1144,7 +1402,17 @@
     ],
     "src": "9fd0b50ab3"
    },
-   "slug": "isla-fuera-del-mapa-cerca-de-watson-bay-85ceb"
+   "slug": "isla-fuera-del-mapa-cerca-de-watson-bay-85ceb",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=lIl1oNZCZeM",
+     "video_id": "lIl1oNZCZeM",
+     "author": "ItsJaruba",
+     "popularity": 7723,
+     "published_at": "2026-12-21T17:30:32Z"
+    }
+   ]
   },
   {
    "id": "yt:-ymynh5Ng80",
@@ -26823,248 +27091,6 @@
     "src": "04667160f4"
    },
    "slug": "cinco-autos-secretos-parte-2-7ebee"
-  },
-  {
-   "id": "yt:kDpd9xJ4wi4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=kDpd9xJ4wi4",
-   "video_id": "kDpd9xJ4wi4",
-   "author": "ChazSG",
-   "published_at": "2026-11-28T14:00:15Z",
-   "title_original": "3 Secret Cars Hidden in Containers in GTA 6 (No Trackers) 🚗",
-   "popularity": 19706,
-   "thumbnail": "https://i.ytimg.com/vi/kDpd9xJ4wi4/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres autos secretos en contenedores SCOOP",
-   "resumen": "Tres autos con envoltorios personalizados están encerrados en contenedores SCOOP y no tienen rastreadores. Para abrirlos hay que terminar antes la misión Meet the Heders (capítulo 3) y conseguir la herramienta de corte.",
-   "zona": "Capri (Elegy), Port Gellhorn (Cypher), Port Vice City (Emerus)",
-   "como_conseguirlo": "Terminar Meet the Heders para obtener la Cut-Off Tool. Elegy: en la obra de Capri, mover el baño portátil con la excavadora y cortar el candado. Burning Cypher: en el contenedor frente al Copperhead en Port Gellhorn. Black Widow Emerus: en el contenedor junto a un auto de seguridad en Port Vice City, entrando desde Ocean Beach Marina (nadar, subir la escalera y saltar la reja). Registrarlos en Pay 'n' Spray para conservarlos; no venderlos.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Hay tres autos con envoltorios personalizados encerrados en contenedores SCOOP, y ninguno tiene rastreadores. Para abrirlos hay que terminar antes la misión Meet the Heders (capítulo 3) y conseguir la Cut-Off Tool.\n\nLos tres están en zonas distintas: el '90 Elegy en una obra de Capri, el Burning Cypher en Port Gellhorn y el Black Widow Emerus en Port Vice City. Para el Emerus, la descripción sugiere entrar desde Ocean Beach Marina.\n\nPara conservarlos, hay que registrarlos en Pay 'n' Spray. No conviene venderlos, porque no vuelven.",
-   "pasos": [
-    "Terminar la misión Meet the Heders (capítulo 3) para obtener la Cut-Off Tool.",
-    "Elegy: en la obra de Capri, mover el baño portátil con la excavadora y cortar el candado del contenedor.",
-    "Burning Cypher: buscar el contenedor frente al Copperhead en Port Gellhorn.",
-    "Black Widow Emerus: ir al contenedor junto a un auto de seguridad en Port Vice City, entrando desde Ocean Beach Marina (nadar, subir la escalera y saltar la reja).",
-    "Registrar los autos en Pay 'n' Spray para conservarlos."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Três carros secretos em contêineres SCOOP",
-    "resumen": "Três carros com envelopamentos personalizados estão trancados em contêineres SCOOP e não têm rastreadores. Para abri-los é preciso terminar antes a missão Meet the Heders (capítulo 3) e conseguir a ferramenta de corte.",
-    "detalle": "Há três carros com envelopamentos personalizados trancados em contêineres SCOOP, e nenhum tem rastreadores. Para abri-los é preciso terminar antes a missão Meet the Heders (capítulo 3) e conseguir a Cut-Off Tool.\n\nOs três estão em áreas diferentes: o '90 Elegy em uma obra em Capri, o Burning Cypher em Port Gellhorn e o Black Widow Emerus em Port Vice City. Para o Emerus, a descrição sugere entrar por Ocean Beach Marina.\n\nPara mantê-los, é preciso registrá-los no Pay 'n' Spray. Não convém vendê-los, porque eles não voltam.",
-    "pasos": [
-     "Terminar a missão Meet the Heders (capítulo 3) para obter a Cut-Off Tool.",
-     "Elegy: na obra em Capri, mover o banheiro portátil com a escavadeira e cortar o cadeado do contêiner.",
-     "Burning Cypher: procurar o contêiner em frente ao Copperhead em Port Gellhorn.",
-     "Black Widow Emerus: ir ao contêiner ao lado de um carro de segurança em Port Vice City, entrando por Ocean Beach Marina (nadar, subir a escada e pular a grade).",
-     "Registrar os carros no Pay 'n' Spray para mantê-los."
-    ],
-    "src": "abe2d71e0e"
-   },
-   "en": {
-    "titulo": "Three secret cars in SCOOP containers",
-    "resumen": "Three cars with custom wraps are locked in SCOOP containers and have no trackers. To open them, you must first finish the mission Meet the Heders (chapter 3) and get the cutting tool.",
-    "detalle": "There are three cars with custom wraps locked in SCOOP containers, and none of them have trackers. To open them, you must first finish the mission Meet the Heders (chapter 3) and get the Cut-Off Tool.\n\nAll three are in different areas: the '90 Elegy at a Capri construction site, the Burning Cypher in Port Gellhorn and the Black Widow Emerus in Port Vice City. For the Emerus, the description suggests entering from Ocean Beach Marina.\n\nTo keep them, you need to register them at Pay 'n' Spray. It's not advisable to sell them, because they won't come back.",
-    "pasos": [
-     "Finish the mission Meet the Heders (chapter 3) to get the Cut-Off Tool.",
-     "Elegy: at the Capri construction site, move the portable toilet with the excavator and cut the container's padlock.",
-     "Burning Cypher: look for the container in front of the Copperhead in Port Gellhorn.",
-     "Black Widow Emerus: go to the container next to a security car in Port Vice City, entering from Ocean Beach Marina (swim, climb the ladder and jump the fence).",
-     "Register the cars at Pay 'n' Spray to keep them."
-    ],
-    "src": "abe2d71e0e"
-   },
-   "slug": "tres-autos-secretos-en-contenedores-scoop-7b06d"
-  },
-  {
-   "id": "yt:A-E6x6IGOFs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=A-E6x6IGOFs",
-   "video_id": "A-E6x6IGOFs",
-   "author": "ShadowGaming",
-   "published_at": "2026-11-28T12:30:01Z",
-   "title_original": "Paul Walker's Secret Car Location in GTA 6! 💚🏎️ #gta6",
-   "popularity": 2552,
-   "thumbnail": "https://i.ytimg.com/vi/A-E6x6IGOFs/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Autos secretos en Leonida: muscle car, Eclipse y hot-rod",
-   "resumen": "Tres autos escondidos: un muscle car personalizado en Mariana County, un Mitsubishi Eclipse en un garaje de Vespuchi Island de noche y un hot-rod eléctrico en Penn March Isle.",
-   "zona": "Mariana County (Surfside Drive); Vespuchi Island (de noche); Penn March Isle",
-   "como_conseguirlo": "Mariana County: ir a la casa costera de Surfside Drive. Vespuchi Island: de noche, pasar la SUV Baller violeta y levantar la puerta del garaje. Penn March Isle: correr por el jardín de la mansión y abrir el garaje.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra tres autos escondidos en Leonida: un muscle car personalizado en Mariana County, un Mitsubishi Eclipse en un garaje de Vespuchi Island de noche y un hot-rod eléctrico en Penn March Isle.\n\nCada uno se consigue en un lugar distinto del mapa, por lo que conviene seguir los pasos de cada zona.",
-   "pasos": [
-    "En Mariana County, ir a la casa costera de Surfside Drive para encontrar el muscle car.",
-    "En Vespuchi Island, de noche, pasar la SUV Baller violeta y levantar la puerta del garaje para encontrar el Mitsubishi Eclipse.",
-    "En Penn March Isle, correr por el jardín de la mansión y abrir el garaje para encontrar el hot-rod eléctrico."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Carros secretos em Leonida: muscle car, Eclipse e hot-rod",
-    "resumen": "Três carros escondidos: um muscle car personalizado no Mariana County, um Mitsubishi Eclipse em uma garagem da Vespuchi Island à noite e um hot-rod elétrico na Penn March Isle.",
-    "detalle": "O vídeo mostra três carros escondidos em Leonida: um muscle car personalizado no Mariana County, um Mitsubishi Eclipse em uma garagem da Vespuchi Island à noite e um hot-rod elétrico na Penn March Isle.\n\nCada um é obtido em um lugar diferente do mapa, então vale seguir os passos de cada região.",
-    "pasos": [
-     "No Mariana County, ir até a casa costeira da Surfside Drive para encontrar o muscle car.",
-     "Na Vespuchi Island, à noite, passar pelo SUV Baller roxo e levantar a porta da garagem para encontrar o Mitsubishi Eclipse.",
-     "Na Penn March Isle, correr pelo jardim da mansão e abrir a garagem para encontrar o hot-rod elétrico."
-    ],
-    "src": "e1aa63882e"
-   },
-   "en": {
-    "titulo": "Secret Cars in Leonida: Muscle Car, Eclipse and Hot-Rod",
-    "resumen": "Three hidden cars: a custom muscle car in Mariana County, a Mitsubishi Eclipse in a Vespuchi Island garage at night, and an electric hot-rod in Penn March Isle.",
-    "detalle": "The video shows three hidden cars in Leonida: a custom muscle car in Mariana County, a Mitsubishi Eclipse in a Vespuchi Island garage at night, and an electric hot-rod in Penn March Isle.\n\nEach one is obtained in a different place on the map, so it's worth following the steps for each area.",
-    "pasos": [
-     "In Mariana County, go to the coastal house on Surfside Drive to find the muscle car.",
-     "On Vespuchi Island, at night, drive past the purple Baller SUV and lift the garage door to find the Mitsubishi Eclipse.",
-     "In Penn March Isle, run through the mansion's garden and open the garage to find the electric hot-rod."
-    ],
-    "src": "e1aa63882e"
-   },
-   "slug": "autos-secretos-en-leonida-muscle-car-eclipse-y-hot-rod-ea73e"
-  },
-  {
-   "id": "yt:p123weUMosQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=p123weUMosQ",
-   "video_id": "p123weUMosQ",
-   "author": "GTA 6 Secretos",
-   "published_at": "2026-11-28T11:00:36Z",
-   "title_original": "5 TRUCOS de GTA 6 que nadie te cuenta 🤫 (úsalos YA)",
-   "popularity": 3879,
-   "thumbnail": "https://i.ytimg.com/vi/p123weUMosQ/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Trucos útiles para ahorrar tiempo",
-   "resumen": "Lista de mecánicas: el modo Foco permite ver enemigos a través de paredes y muestra el dinero en verde, cambiar de personaje funciona como viaje rápido barato, escanear un coche antes de robarlo y esconder dinero bajo el piso del cuarto de Jason. También advierte no robar bancos al principio.",
-   "zona": "Cuarto de Jason",
-   "como_conseguirlo": "Esconder dinero: usá el piso del cuarto de Jason. Viaje rápido: cambiá de personaje. Escaneo: escaneá el coche antes de robarlo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Recopilación de trucos y mecánicas útiles para ahorrar tiempo en GTA 6. Entre ellos están el modo Foco, que permite ver enemigos a través de paredes y muestra el dinero en verde, y cambiar de personaje, que funciona como un viaje rápido barato.\n\nTambién se menciona que podés escanear un coche antes de robarlo y esconder dinero bajo el piso del cuarto de Jason. El video advierte que no conviene robar bancos al principio del juego.",
-   "pasos": [
-    "Para esconder dinero, usá el piso del cuarto de Jason.",
-    "Para hacer un viaje rápido barato, cambiá de personaje.",
-    "Para escanear un coche, escaneálo antes de robarlo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Dicas úteis para economizar tempo",
-    "resumen": "Lista de mecânicas: o modo Foco permite ver inimigos através das paredes e mostra o dinheiro em verde, trocar de personagem funciona como uma viagem rápida barata, escanear um carro antes de roubá-lo e esconder dinheiro embaixo do piso do quarto do Jason. Também alerta para não roubar bancos no começo.",
-    "detalle": "Compilação de dicas e mecânicas úteis para economizar tempo no GTA 6. Entre elas estão o modo Foco, que permite ver inimigos através das paredes e mostra o dinheiro em verde, e trocar de personagem, que funciona como uma viagem rápida barata.\n\nTambém é mencionado que você pode escanear um carro antes de roubá-lo e esconder dinheiro embaixo do piso do quarto do Jason. O vídeo alerta que não convém roubar bancos no início do jogo.",
-    "pasos": [
-     "Para esconder dinheiro, use o piso do quarto do Jason.",
-     "Para fazer uma viagem rápida barata, troque de personagem.",
-     "Para escanear um carro, escaneie-o antes de roubá-lo."
-    ],
-    "src": "12b2f605b6"
-   },
-   "en": {
-    "titulo": "Useful tricks to save time",
-    "resumen": "A list of mechanics: Focus mode lets you see enemies through walls and shows money in green, switching characters works as a cheap fast travel, scanning a car before stealing it, and hiding money under the floor of Jason's room. It also warns against robbing banks at the start.",
-    "detalle": "A collection of useful tricks and mechanics for saving time in GTA 6. These include Focus mode, which lets you see enemies through walls and shows money in green, and switching characters, which works as a cheap fast travel.\n\nIt also mentions that you can scan a car before stealing it and hide money under the floor of Jason's room. The video warns that it's best not to rob banks at the start of the game.",
-    "pasos": [
-     "To hide money, use the floor of Jason's room.",
-     "For cheap fast travel, switch characters.",
-     "To scan a car, scan it before stealing it."
-    ],
-    "src": "12b2f605b6"
-   },
-   "slug": "trucos-utiles-para-ahorrar-tiempo-312b9"
-  },
-  {
-   "id": "yt:s2hwnuvqofw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=s2hwnuvqofw",
-   "video_id": "s2hwnuvqofw",
-   "author": "dkdynamite",
-   "published_at": "2026-11-28T09:02:36Z",
-   "title_original": "ALL CONTAINER CARS in GTA 6 and How To Find Them... (BEST LOCATIONS)",
-   "popularity": 9203,
-   "thumbnail": "https://i.ytimg.com/vi/s2hwnuvqofw/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Todos los autos contenedor y dónde encontrarlos",
-   "resumen": "Guía de ubicaciones de los autos de contenedor en GTA 6. El texto de la publicación no incluye los detalles de cada ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Todos os carros em contêineres e onde encontrá-los",
-    "resumen": "Guia com as localizações dos carros em contêineres no GTA 6. O texto da publicação não inclui os detalhes de cada localização.",
-    "detalle": "",
-    "pasos": [],
-    "src": "38a5ac83d9"
-   },
-   "en": {
-    "titulo": "All container cars and where to find them",
-    "resumen": "Guide to the locations of container cars in GTA 6. The text of the post does not include details for each location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "38a5ac83d9"
-   },
-   "slug": "todos-los-autos-contenedor-y-donde-encontrarlos-8eb86"
-  },
-  {
-   "id": "yt:snX_EBsofQU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=snX_EBsofQU",
-   "video_id": "snX_EBsofQU",
-   "author": "Robbin Rams",
-   "published_at": "2026-11-28T07:13:56Z",
-   "title_original": "How to Get The Secret Meteorite in GTA 6 (Easter Egg)",
-   "popularity": 8029,
-   "thumbnail": "https://i.ytimg.com/vi/snX_EBsofQU/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Meteorito secreto en Sands of Time",
-   "resumen": "Un meteorito coleccionable que se obtiene de una mujer en la playa cercana al geriátrico Sands of Time; según el video, la mujer es una anciana rejuvenecida por el meteorito.",
-   "zona": "Sands of Time (geriátrico) y playa cercana",
-   "como_conseguirlo": "Ir a la playa cercana al geriátrico Sands of Time, encontrar a la mujer con el meteorito y obtenerlo.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un meteorito coleccionable que, según el video, rejuvenece a quien lo tiene. Se consigue con una mujer que está en la playa cercana al geriátrico Sands of Time. Según la descripción, la mujer es una anciana del geriátrico que fue rejuvenecida por el meteorito.",
-   "pasos": [
-    "Ir al geriátrico Sands of Time.",
-    "Bajar a la playa cercana.",
-    "Encontrar a la mujer que tiene el meteorito.",
-    "Obtener el meteorito."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Meteorito secreto em Sands of Time",
-    "resumen": "Um meteorito colecionável que é obtido com uma mulher na praia próxima ao asilo Sands of Time; segundo o vídeo, a mulher é uma idosa rejuvenescida pelo meteorito.",
-    "detalle": "Um meteorito colecionável que, segundo o vídeo, rejuvenesce quem o possui. Ele é obtido com uma mulher que está na praia próxima ao asilo Sands of Time. Segundo a descrição, a mulher é uma idosa do asilo que foi rejuvenescida pelo meteorito.",
-    "pasos": [
-     "Ir ao asilo Sands of Time.",
-     "Descer até a praia próxima.",
-     "Encontrar a mulher que tem o meteorito.",
-     "Obter o meteorito."
-    ],
-    "src": "ad40bf8e07"
-   },
-   "en": {
-    "titulo": "Secret meteorite at Sands of Time",
-    "resumen": "A collectible meteorite obtained from a woman on the beach near the Sands of Time retirement home; according to the video, the woman is an elderly woman rejuvenated by the meteorite.",
-    "detalle": "A collectible meteorite that, according to the video, rejuvenates whoever holds it. It is obtained from a woman on the beach near the Sands of Time retirement home. According to the description, the woman is an elderly resident of the home who was rejuvenated by the meteorite.",
-    "pasos": [
-     "Go to the Sands of Time retirement home.",
-     "Head down to the nearby beach.",
-     "Find the woman who has the meteorite.",
-     "Obtain the meteorite."
-    ],
-    "src": "ad40bf8e07"
-   },
-   "slug": "meteorito-secreto-en-sands-of-time-9fd3c"
   }
  ]
 }
