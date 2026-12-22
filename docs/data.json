@@ -1,7 +1,206 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-22T15:53:07Z",
+ "updated_at": "2026-12-22T21:27:53Z",
  "entries": [
+  {
+   "id": "yt:SNv0pGKecsE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=SNv0pGKecsE",
+   "video_id": "SNv0pGKecsE",
+   "author": "ViceVision",
+   "published_at": "2026-12-22T13:00:33Z",
+   "title_original": "Everything Hidden at GTA 6's Dino Golf #gta6",
+   "popularity": 5890,
+   "thumbnail": "https://i.ytimg.com/vi/SNv0pGKecsE/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Secretos en Dino Golf",
+   "resumen": "En el Dino Golf cerrado hay un Curiosity que escanear con Waink, se pueden jugar los 18 hoyos gratis y hay objetos coleccionables como una revista, una gorra y una tarjeta de Mateo Caballero.",
+   "zona": "Dino Golf, en Kelly County, a las afueras de Frogswater",
+   "como_conseguirlo": "Escanear el cartel grande con Waink, jugar los 18 hoyos, tomar la revista de tatuajes en la mesa del patio, la gorra sobre el triceratops y la tarjeta en las jaulas de bateo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Dino Golf es un campo de golf cerrado desde hace años, ubicado en Kelly County, a las afueras de Frogswater. Ahí se pueden jugar los 18 hoyos gratis y hay varios coleccionables.\n\nLos objetos mencionados son una revista de tatuajes, una gorra de Dino Golf y una tarjeta firmada de Mateo Caballero. También hay un Curiosity que se obtiene escaneando el cartel grande con Waink.",
+   "pasos": [
+    "Escanear el cartel grande del Dino Golf con Waink para obtener un Curiosity.",
+    "Jugar los 18 hoyos del campo.",
+    "Tomar la revista Tee'd Off Dino en la mesa del patio.",
+    "Tomar la gorra de Dino Golf que está sobre el triceratops.",
+    "Buscar la tarjeta firmada de Mateo Caballero en las jaulas de bateo de atrás."
+   ],
+   "region": "Kelly County",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Segredos no Dino Golf",
+    "resumen": "No Dino Golf fechado há um Curiosity para escanear com Waink, é possível jogar os 18 buracos de graça e há colecionáveis como uma revista, um boné e um cartão de Mateo Caballero.",
+    "detalle": "Dino Golf é um campo de golfe fechado há anos, localizado em Kelly County, nos arredores de Frogswater. Ali é possível jogar os 18 buracos de graça e há vários colecionáveis.\n\nOs objetos mencionados são uma revista de tatuagens, um boné do Dino Golf e um cartão autografado de Mateo Caballero. Também há um Curiosity que se obtém escaneando o cartaz grande com Waink.",
+    "pasos": [
+     "Escanear o cartaz grande do Dino Golf com Waink para obter um Curiosity.",
+     "Jogar os 18 buracos do campo.",
+     "Pegar a revista Tee'd Off Dino na mesa do pátio.",
+     "Pegar o boné do Dino Golf que está em cima do triceratops.",
+     "Procurar o cartão autografado de Mateo Caballero nas gaiolas de rebatidas dos fundos."
+    ],
+    "src": "0097456b4a"
+   },
+   "en": {
+    "titulo": "Secrets at Dino Golf",
+    "resumen": "At the closed Dino Golf there is a Curiosity to scan with Waink, you can play the 18 holes for free, and there are collectibles such as a magazine, a cap and a card from Mateo Caballero.",
+    "detalle": "Dino Golf is a golf course that has been closed for years, located in Kelly County, on the outskirts of Frogswater. You can play all 18 holes there for free, and there are several collectibles.\n\nThe items mentioned are a tattoo magazine, a Dino Golf cap and a signed card from Mateo Caballero. There is also a Curiosity that you get by scanning the large sign with Waink.",
+    "pasos": [
+     "Scan the large Dino Golf sign with Waink to get a Curiosity.",
+     "Play the 18 holes of the course.",
+     "Take the Tee'd Off Dino magazine from the table on the patio.",
+     "Take the Dino Golf cap sitting on the triceratops.",
+     "Look for the signed Mateo Caballero card in the batting cages at the back."
+    ],
+    "src": "0097456b4a"
+   },
+   "slug": "secretos-en-dino-golf-99941"
+  },
+  {
+   "id": "yt:0g4irOCXZmA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0g4irOCXZmA",
+   "video_id": "0g4irOCXZmA",
+   "author": "SlurpTech",
+   "published_at": "2026-12-22T13:00:12Z",
+   "title_original": "How to Find the Dexter Easter Egg in GTA 6",
+   "popularity": 14321,
+   "thumbnail": "https://i.ytimg.com/vi/0g4irOCXZmA/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias a Dexter",
+   "resumen": "Edificio de departamentos llamado Trinity Apartments con un kit de asesino en el techo (cuchillo y una aguja tipo M99) y un bote en los muelles parecido al de la serie.",
+   "zona": "Trinity Apartments, cerca de los muelles",
+   "como_conseguirlo": "Ir al edificio Trinity Apartments, subir al techo para encontrar el kit; bajar a los muelles cercanos para encontrar el bote.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=L1FBxgWLrBc",
+     "video_id": "L1FBxgWLrBc",
+     "author": "GTAlert",
+     "popularity": 2244,
+     "published_at": "2026-12-14T07:00:08Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Hay varias referencias a la serie Dexter. El edificio de departamentos se llama Trinity Apartments, en alusión al Trinity Killer, y su diseño coincide con el de la serie.\n\nEn el techo hay un kit de asesino parecido al de Dexter, con un cuchillo y una aguja tipo M99. En los muelles cercanos hay un bote que se parece al de la serie.",
+   "pasos": [
+    "Ir al edificio Trinity Apartments y subir al techo para encontrar el kit.",
+    "Bajar a los muelles cercanos para encontrar el bote."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Referências a Dexter",
+    "resumen": "Prédio de apartamentos chamado Trinity Apartments com um kit de assassino no telhado (faca e uma seringa tipo M99) e um barco nos píeres parecido com o da série.",
+    "detalle": "Há várias referências à série Dexter. O prédio de apartamentos se chama Trinity Apartments, em alusão ao Trinity Killer, e seu design coincide com o da série.\n\nNo telhado há um kit de assassino parecido com o de Dexter, com uma faca e uma seringa tipo M99. Nos píeres próximos há um barco que lembra o da série.",
+    "pasos": [
+     "Ir ao prédio Trinity Apartments e subir ao telhado para encontrar o kit.",
+     "Descer aos píeres próximos para encontrar o barco."
+    ],
+    "src": "b4c114add1"
+   },
+   "en": {
+    "titulo": "Dexter references",
+    "resumen": "An apartment building called Trinity Apartments with a killer kit on the roof (a knife and an M99-style needle) and a boat at the docks similar to the one from the series.",
+    "detalle": "There are several references to the Dexter series. The apartment building is called Trinity Apartments, a nod to the Trinity Killer, and its design matches the series.\n\nOn the roof there is a killer kit similar to Dexter's, with a knife and an M99-style needle. At the nearby docks there is a boat that resembles the one from the series.",
+    "pasos": [
+     "Go to the Trinity Apartments building and head up to the roof to find the kit.",
+     "Go down to the nearby docks to find the boat."
+    ],
+    "src": "b4c114add1"
+   },
+   "slug": "referencias-a-dexter-6d994"
+  },
+  {
+   "id": "yt:Jez0L66mJoQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Jez0L66mJoQ",
+   "video_id": "Jez0L66mJoQ",
+   "author": "ZakkTheRipperTTV",
+   "published_at": "2026-12-22T12:45:07Z",
+   "title_original": "GTA 6 Vice Squad Easter Egg",
+   "popularity": 5640,
+   "thumbnail": "https://i.ytimg.com/vi/Jez0L66mJoQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Caja con dinero en el Shelby Hotel",
+   "resumen": "En el techo del Shelby Hotel hay una caja con $1000, una foto de dos policías y una nota sobre una redada a la banda Gonzales.",
+   "zona": "Shelby Hotel, Ocean Beach",
+   "como_conseguirlo": "Saltar la reja, subir por las escaleras al techo y mirar detrás del cartel.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En el techo del Shelby Hotel, en Ocean Beach, hay una caja con $1000. Junto a ella hay una foto de dos policías, Reggie y Don, y una nota sobre una redada a la banda Gonzales.\n\nEl video cuenta que la Vice Squad hizo esa redada en los 80 y que la evidencia desapareció. Según la descripción, una placa en la estación de policía de Vice City dice que la investigación duró cinco años sin resolverse.",
+   "pasos": [
+    "Saltar la reja del Shelby Hotel.",
+    "Subir por las escaleras hasta el techo.",
+    "Mirar detrás del cartel para encontrar la caja con $1000."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Caixa com dinheiro no Shelby Hotel",
+    "resumen": "No telhado do Shelby Hotel há uma caixa com $1000, uma foto de dois policiais e um bilhete sobre uma batida na gangue Gonzales.",
+    "detalle": "No telhado do Shelby Hotel, em Ocean Beach, há uma caixa com $1000. Ao lado dela há uma foto de dois policiais, Reggie e Don, e um bilhete sobre uma batida na gangue Gonzales.\n\nO vídeo conta que a Vice Squad fez essa batida nos anos 80 e que as provas desapareceram. Segundo a descrição, uma placa na delegacia de Vice City diz que a investigação durou cinco anos sem ser resolvida.",
+    "pasos": [
+     "Pular a grade do Shelby Hotel.",
+     "Subir pelas escadas até o telhado.",
+     "Olhar atrás do letreiro para encontrar a caixa com $1000."
+    ],
+    "src": "cea1d7aeea"
+   },
+   "en": {
+    "titulo": "Cash box at the Shelby Hotel",
+    "resumen": "On the roof of the Shelby Hotel there is a box with $1000, a photo of two cops and a note about a raid on the Gonzales gang.",
+    "detalle": "On the roof of the Shelby Hotel, in Ocean Beach, there is a box with $1000. Next to it there is a photo of two cops, Reggie and Don, and a note about a raid on the Gonzales gang.\n\nThe video explains that the Vice Squad carried out that raid in the 80s and the evidence disappeared. According to the description, a plaque at the Vice City police station says the investigation lasted five years without being solved.",
+    "pasos": [
+     "Jump the fence at the Shelby Hotel.",
+     "Climb the stairs to the roof.",
+     "Look behind the sign to find the box with $1000."
+    ],
+    "src": "cea1d7aeea"
+   },
+   "slug": "caja-con-dinero-en-el-shelby-hotel-e399e"
+  },
+  {
+   "id": "yt:l0s0pYR8cd8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=l0s0pYR8cd8",
+   "video_id": "l0s0pYR8cd8",
+   "author": "DIEZ",
+   "published_at": "2026-12-22T10:00:58Z",
+   "title_original": "The BEST Getaway Car in GTA 6 Is This Zorusso Build! 🚔💨",
+   "popularity": 8599,
+   "thumbnail": "https://i.ytimg.com/vi/l0s0pYR8cd8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto de escape Zorusso",
+   "resumen": "Muestra una configuración del Zorusso como auto de escape, rápido y blindado. La descripción no dice dónde conseguirlo ni qué mejoras tiene.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra una configuración del Zorusso como auto de escape, que es rápido y blindado. La descripción no dice dónde conseguirlo ni qué mejoras tiene.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carro de fuga Zorusso",
+    "resumen": "Mostra uma configuração do Zorusso como carro de fuga, rápido e blindado. A descrição não diz onde consegui-lo nem quais melhorias ele tem.",
+    "detalle": "O vídeo mostra uma configuração do Zorusso como carro de fuga, que é rápido e blindado. A descrição não diz onde consegui-lo nem quais melhorias ele tem.",
+    "pasos": [],
+    "src": "dd7e2989f3"
+   },
+   "en": {
+    "titulo": "Zorusso getaway car",
+    "resumen": "Shows a Zorusso setup as a getaway car, fast and armored. The description does not say where to get it or what upgrades it has.",
+    "detalle": "The video shows a Zorusso setup as a getaway car, which is fast and armored. The description does not say where to get it or what upgrades it has.",
+    "pasos": [],
+    "src": "dd7e2989f3"
+   },
+   "slug": "auto-de-escape-zorusso-fa1d2"
+  },
   {
    "id": "yt:I13EBo9roYY",
    "source": "youtube",
@@ -172,6 +371,111 @@
    "slug": "moto-oculta-en-contenedor-ecd22"
   },
   {
+   "id": "yt:rqg9yF613Gk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=rqg9yF613Gk",
+   "video_id": "rqg9yF613Gk",
+   "author": "House of GTA 6",
+   "published_at": "2026-12-22T01:18:13Z",
+   "title_original": "Hidden Prison ESCAPE tunnel in #GTA6 🤯",
+   "popularity": 6472,
+   "thumbnail": "https://i.ytimg.com/vi/rqg9yF613Gk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Túnel de escape de la prisión y auto gratis",
+   "resumen": "Un túnel bajo un granero al norte de la prisión lleva a un auto gratis, el Emancipator Stallion, con vidrios y neumáticos antibala. En el camino se obtiene una pistola única, la Convict Kalinga .50, y hay un código de garaje en una tarjeta.",
+   "zona": "Granero rojo al norte de Leonida State Prison; granja en Frogswater, al oeste de Ambrosia",
+   "como_conseguirlo": "Ir solo con Jason o solo con Lucia al granero rojo, abrir la puerta lateral, mirar los planos, bajar por el agujero y seguir el túnel. Disparar las tablas desde abajo y subir la escalera. Tomar la tarjeta de Auto Repair del prisionero y dar vuelta el código 120113. Ir a la granja en Frogswater, usar el teclado junto a la puerta lateral del garaje y se obtiene el auto; el registro cuesta unos $10.650 en el Pay 'n' Spray de Ambrosia.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Un túnel escondido bajo un granero rojo al norte de Leonida State Prison lleva a un auto gratis, el Emancipator Stallion, que tiene vidrios y neumáticos antibala. En el recorrido también se obtiene una pistola única, la Convict Kalinga .50, que se puede conservar.\n\nEl auto está en una granja en Frogswater, al oeste de Ambrosia. Según el video, el teclado junto a la puerta lateral del garaje abre el acceso con el código de una tarjeta de Auto Repair. El registro cuesta unos $10.650 en el Pay 'n' Spray de Ambrosia, que queda cerca. El auto tiene alarma pero no rastreador.",
+   "pasos": [
+    "Ir solo con Jason o solo con Lucia al granero rojo al norte de Leonida State Prison y abrir la puerta lateral.",
+    "Mirar los planos de escape, bajar por el agujero del piso y seguir el túnel.",
+    "Disparar las tablas desde abajo y subir la escalera.",
+    "Tomar la tarjeta de Auto Repair del prisionero y dar vuelta el código 120113.",
+    "Ir a la granja en Frogswater, al oeste de Ambrosia, y usar el teclado junto a la puerta lateral del garaje.",
+    "Registrar el auto en el Pay 'n' Spray de Ambrosia por unos $10.650."
+   ],
+   "region": "Ambrosia",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Túnel de fuga da prisão e carro grátis",
+    "resumen": "Um túnel sob um celeiro ao norte da prisão leva a um carro grátis, o Emancipator Stallion, com vidros e pneus à prova de balas. No caminho também se obtém uma pistola única, a Convict Kalinga .50, e há um código de garagem em um cartão.",
+    "detalle": "Um túnel escondido sob um celeiro vermelho ao norte de Leonida State Prison leva a um carro grátis, o Emancipator Stallion, que tem vidros e pneus à prova de balas. No percurso também se obtém uma pistola única, a Convict Kalinga .50, que pode ser mantida.\n\nO carro está em uma fazenda em Frogswater, a oeste de Ambrosia. Segundo o vídeo, o teclado ao lado da porta lateral da garagem abre o acesso com o código de um cartão da Auto Repair. O registro custa cerca de $10.650 no Pay 'n' Spray de Ambrosia, que fica perto. O carro tem alarme, mas não tem rastreador.",
+    "pasos": [
+     "Ir somente com Jason ou somente com Lucia ao celeiro vermelho ao norte de Leonida State Prison e abrir a porta lateral.",
+     "Olhar as plantas de fuga, descer pelo buraco no chão e seguir o túnel.",
+     "Atirar nas tábuas por baixo e subir a escada.",
+     "Pegar o cartão da Auto Repair do prisioneiro e girar o código 120113.",
+     "Ir à fazenda em Frogswater, a oeste de Ambrosia, e usar o teclado ao lado da porta lateral da garagem.",
+     "Registrar o carro no Pay 'n' Spray de Ambrosia por cerca de $10.650."
+    ],
+    "src": "d92c9c8802"
+   },
+   "en": {
+    "titulo": "Prison escape tunnel and free car",
+    "resumen": "A tunnel under a barn north of the prison leads to a free car, the Emancipator Stallion, with bulletproof glass and tires. Along the way you get a unique pistol, the Convict Kalinga .50, and there is a garage code on a card.",
+    "detalle": "A hidden tunnel under a red barn north of Leonida State Prison leads to a free car, the Emancipator Stallion, which has bulletproof glass and tires. Along the route you also get a unique pistol, the Convict Kalinga .50, which you can keep.\n\nThe car is on a farm in Frogswater, west of Ambrosia. According to the video, the keypad next to the garage side door opens access with the code from an Auto Repair card. Registering the car costs about $10,650 at the Pay 'n' Spray in Ambrosia, which is nearby. The car has an alarm but no tracker.",
+    "pasos": [
+     "Go alone with Jason or alone with Lucia to the red barn north of Leonida State Prison and open the side door.",
+     "Look at the escape plans, go down the hole in the floor and follow the tunnel.",
+     "Shoot the boards from below and climb the ladder.",
+     "Take the Auto Repair card from the prisoner and flip the code 120113.",
+     "Go to the farm in Frogswater, west of Ambrosia, and use the keypad next to the garage side door.",
+     "Register the car at the Pay 'n' Spray in Ambrosia for about $10,650."
+    ],
+    "src": "d92c9c8802"
+   },
+   "slug": "tunel-de-escape-de-la-prision-y-auto-gratis-7bd61"
+  },
+  {
+   "id": "yt:cDC34hkwEOU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=cDC34hkwEOU",
+   "video_id": "cDC34hkwEOU",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-22T01:01:07Z",
+   "title_original": "GTA 6: The Vault Club Secret Easter Egg Found! (GTA 6 The Vault Mystery)",
+   "popularity": 17393,
+   "thumbnail": "https://i.ytimg.com/vi/cDC34hkwEOU/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Mensaje secreto y póster en The Vault",
+   "resumen": "En las escaleras del club The Vault hay un mensaje inquietante y un póster con la palabra SECRET. El video especula sobre su significado, pero no muestra una recompensa concreta.",
+   "zona": "The Vault (club)",
+   "como_conseguirlo": "Buscar el mensaje en las escaleras del club The Vault y el póster con la palabra SECRET dentro del local.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En las escaleras del club The Vault hay un mensaje inquietante: \"This is the end of everything and there is no more turning back.\" Dentro del local hay un póster con la palabra SECRET.\n\nEl video especula sobre qué significa, pero no muestra una recompensa concreta.",
+   "pasos": [
+    "Buscar el mensaje en las escaleras del club The Vault.",
+    "Buscar el póster con la palabra SECRET dentro del local."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Mensagem secreta e pôster no The Vault",
+    "resumen": "Nas escadas do clube The Vault há uma mensagem inquietante e um pôster com a palavra SECRET. O vídeo especula sobre o seu significado, mas não mostra uma recompensa concreta.",
+    "detalle": "Nas escadas do clube The Vault há uma mensagem inquietante: \"This is the end of everything and there is no more turning back.\" Dentro do local há um pôster com a palavra SECRET.\n\nO vídeo especula sobre o que significa, mas não mostra uma recompensa concreta.",
+    "pasos": [
+     "Procurar a mensagem nas escadas do clube The Vault.",
+     "Procurar o pôster com a palavra SECRET dentro do local."
+    ],
+    "src": "f7794e7456"
+   },
+   "en": {
+    "titulo": "Secret message and poster at The Vault",
+    "resumen": "On the stairs of The Vault club there is an unsettling message and a poster with the word SECRET. The video speculates about its meaning but does not show a concrete reward.",
+    "detalle": "On the stairs of The Vault club there is an unsettling message: \"This is the end of everything and there is no more turning back.\" Inside the venue there is a poster with the word SECRET.\n\nThe video speculates about what it means, but does not show a concrete reward.",
+    "pasos": [
+     "Find the message on the stairs of The Vault club.",
+     "Find the poster with the word SECRET inside the venue."
+    ],
+    "src": "f7794e7456"
+   },
+   "slug": "mensaje-secreto-y-poster-en-the-vault-5a9e1"
+  },
+  {
    "id": "yt:zU6QiuYxvQI",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=zU6QiuYxvQI",
@@ -276,6 +580,43 @@
    "slug": "cinco-lugares-submarinos-f1ce5"
   },
   {
+   "id": "yt:ef2348BOXtQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ef2348BOXtQ",
+   "video_id": "ef2348BOXtQ",
+   "author": "MrDalekJD",
+   "published_at": "2026-12-22T00:05:12Z",
+   "title_original": "Go To This SECRET GARAGE in GTA 6 For ULTRA RARE QUADBIKE - Nagasaki Street Blazer With NITROUS!",
+   "popularity": 4608,
+   "thumbnail": "https://i.ytimg.com/vi/ef2348BOXtQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cuatriciclo raro en garaje secreto",
+   "resumen": "El video indica un garaje secreto donde se consigue un cuatriciclo muy raro, un Nagasaki Street Blazer con óxido nitroso. No detalla la ubicación en la descripción.",
+   "zona": "Garaje secreto (no especificado)",
+   "como_conseguirlo": "Ir al garaje secreto mostrado en el video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Quadriciclo raro em garagem secreta",
+    "resumen": "O vídeo indica uma garagem secreta onde se consegue um quadriciclo muito raro, um Nagasaki Street Blazer com óxido nitroso. Não detalha a localização na descrição.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e5b335602a"
+   },
+   "en": {
+    "titulo": "Rare quad in a secret garage",
+    "resumen": "The video points to a secret garage where you can get a very rare quad, a Nagasaki Street Blazer with nitrous oxide. It does not detail the location in the description.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e5b335602a"
+   },
+   "slug": "cuatriciclo-raro-en-garaje-secreto-30d05"
+  },
+  {
    "id": "yt:O8Pc5dLCrTI",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=O8Pc5dLCrTI",
@@ -339,6 +680,95 @@
     "src": "e96cbcf9c3"
    },
    "slug": "garaje-secreto-con-autos-sin-rastreador-09417"
+  },
+  {
+   "id": "yt:2YRQzx5PB_c",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2YRQzx5PB_c",
+   "video_id": "2YRQzx5PB_c",
+   "author": "Built.",
+   "published_at": "2026-12-21T23:25:15Z",
+   "title_original": "Inside GTA 6's Hidden City",
+   "popularity": 6493,
+   "thumbnail": "https://i.ytimg.com/vi/2YRQzx5PB_c/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Ciudad oculta dentro de un minijuego",
+   "resumen": "Recorrido a pie por una ciudad que se ve solo desde arriba en un minijuego, con gasolinera, estación de subte, campamento de cuarentena, torre y techo. El video aclara que el escenario tiene límites visibles.",
+   "zona": "Minijuego Street Trash III: Dezombifier",
+   "como_conseguirlo": "Jugar el minijuego y bajar a la calle con Jason para recorrer la zona.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay una ciudad escondida dentro de un minijuego de GTA 6, a la que normalmente solo se ve desde arriba. En el video, Jason baja a la calle y recorre la zona, donde aparecen una gasolinera, una estación de subte, un campamento de cuarentena, una torre y un techo.\n\nEl video aclara que el escenario tiene límites visibles, es decir, la ciudad no sigue más allá de cierto punto.",
+   "pasos": [
+    "Jugar el minijuego Street Trash III: Dezombifier.",
+    "Bajar a la calle con Jason para recorrer la zona."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cidade oculta dentro de um minijogo",
+    "resumen": "Percurso a pé por uma cidade que só se vê de cima em um minijogo, com posto de gasolina, estação de metrô, acampamento de quarentena, torre e telhado. O vídeo esclarece que o cenário tem limites visíveis.",
+    "detalle": "Há uma cidade escondida dentro de um minijogo de GTA 6, da qual normalmente só se vê a parte de cima. No vídeo, Jason desce à rua e percorre a área, onde aparecem um posto de gasolina, uma estação de metrô, um acampamento de quarentena, uma torre e um telhado.\n\nO vídeo esclarece que o cenário tem limites visíveis, ou seja, a cidade não continua além de certo ponto.",
+    "pasos": [
+     "Jogar o minijogo Street Trash III: Dezombifier.",
+     "Descer à rua com Jason para percorrer a área."
+    ],
+    "src": "f40220f3b6"
+   },
+   "en": {
+    "titulo": "Hidden city inside a minigame",
+    "resumen": "On-foot tour of a city that is only seen from above in a minigame, with a gas station, subway station, quarantine camp, tower and rooftop. The video clarifies that the setting has visible limits.",
+    "detalle": "There is a hidden city inside a GTA 6 minigame, which you normally only see from above. In the video, Jason goes down to the street and explores the area, where a gas station, a subway station, a quarantine camp, a tower and a rooftop appear.\n\nThe video clarifies that the setting has visible limits, meaning the city does not continue beyond a certain point.",
+    "pasos": [
+     "Play the Street Trash III: Dezombifier minigame.",
+     "Go down to the street with Jason to explore the area."
+    ],
+    "src": "f40220f3b6"
+   },
+   "slug": "ciudad-oculta-dentro-de-un-minijuego-e9688"
+  },
+  {
+   "id": "yt:iioZdleifTY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=iioZdleifTY",
+   "video_id": "iioZdleifTY",
+   "author": "AllCity LiveTV",
+   "published_at": "2026-12-21T23:20:27Z",
+   "title_original": "GTA 6 – I Can't Believe THIS Was Hiding in Here!",
+   "popularity": 11247,
+   "thumbnail": "https://i.ytimg.com/vi/iioZdleifTY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Moto rara escondida en un contenedor",
+   "resumen": "Según el creador, una de las tres mejores motos del juego aparece dentro de un contenedor en una obra en construcción. Es un hallazgo raro que requiere revisar contenedores.",
+   "zona": "Obra en construcción (zona no especificada)",
+   "como_conseguirlo": "Buscar contenedores en una obra en construcción al azar y revisarlos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el creador, una de las tres mejores motos del juego aparece dentro de un contenedor en una obra en construcción. El hallazgo es raro y requiere revisar contenedores al azar, ya que la descripción no indica la zona exacta.",
+   "pasos": [
+    "Buscar obras en construcción y revisar los contenedores al azar."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Moto rara escondida em um contêiner",
+    "resumen": "Segundo o criador, uma das três melhores motos do jogo aparece dentro de um contêiner em uma obra em construção. É uma descoberta rara que exige revisar contêineres.",
+    "detalle": "Segundo o criador, uma das três melhores motos do jogo aparece dentro de um contêiner em uma obra em construção. A descoberta é rara e exige revisar contêineres aleatoriamente, já que a descrição não indica a área exata.",
+    "pasos": [
+     "Procurar obras em construção e revisar os contêineres aleatoriamente."
+    ],
+    "src": "8501982426"
+   },
+   "en": {
+    "titulo": "Rare bike hidden in a container",
+    "resumen": "According to the creator, one of the three best bikes in the game appears inside a container at a construction site. It is a rare find that requires checking containers.",
+    "detalle": "According to the creator, one of the three best bikes in the game appears inside a container at a construction site. The find is rare and requires checking containers at random, since the description does not indicate the exact area.",
+    "pasos": [
+     "Look for construction sites and check the containers at random."
+    ],
+    "src": "8501982426"
+   },
+   "slug": "moto-rara-escondida-en-un-contenedor-a8a03"
   },
   {
    "id": "yt:BWpmRodR1Dg",
@@ -450,6 +880,43 @@
     "src": "ce79deaeb8"
    },
    "slug": "cinco-truffade-thrax-secretos-3f4a1"
+  },
+  {
+   "id": "yt:MwIltYr71hk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=MwIltYr71hk",
+   "video_id": "MwIltYr71hk",
+   "author": "Jelly",
+   "published_at": "2026-12-21T22:00:27Z",
+   "title_original": "I Found A SECRET SUNKEN SUPERCAR and RESTORED It In GTA 6",
+   "popularity": 87747,
+   "thumbnail": "https://i.ytimg.com/vi/MwIltYr71hk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Superauto hundido restaurado",
+   "resumen": "El video muestra un supercar escondido bajo el agua que el creador encontró y restauró. La descripción no da ubicación ni pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra un supercar escondido bajo el agua que el creador encontró y restauró. La descripción no da ubicación ni pasos para conseguirlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Superesportivo afundado restaurado",
+    "resumen": "O vídeo mostra um supercarro escondido debaixo d'água que o criador encontrou e restaurou. A descrição não dá localização nem passos.",
+    "detalle": "O vídeo mostra um supercarro escondido debaixo d'água que o criador encontrou e restaurou. A descrição não dá localização nem passos para consegui-lo.",
+    "pasos": [],
+    "src": "461e2e2efe"
+   },
+   "en": {
+    "titulo": "Restored sunken supercar",
+    "resumen": "The video shows a supercar hidden underwater that the creator found and restored. The description gives no location or steps.",
+    "detalle": "The video shows a supercar hidden underwater that the creator found and restored. The description gives no location or steps to get it.",
+    "pasos": [],
+    "src": "461e2e2efe"
+   },
+   "slug": "superauto-hundido-restaurado-158bc"
   },
   {
    "id": "yt:saEB4s7X-OU",
@@ -10097,55 +10564,6 @@
     "src": "703e656a17"
    },
    "slug": "nueve-escondites-y-operaciones-ilegales-bf72f"
-  },
-  {
-   "id": "yt:L1FBxgWLrBc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=L1FBxgWLrBc",
-   "video_id": "L1FBxgWLrBc",
-   "author": "GTAlert",
-   "published_at": "2026-12-14T07:00:08Z",
-   "title_original": "Dexter's Kill Room Is in GTA 6",
-   "popularity": 2244,
-   "thumbnail": "https://i.ytimg.com/vi/L1FBxgWLrBc/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencias a Dexter en GTA 6",
-   "resumen": "Referencias a Dexter Morgan: su apartamento en Trinity Apartments de Washington Island, un kit de asesino en el techo, una sala de asesinatos en Surfside Drive y un bote que se puede robar. La fuente indica que Rockstar no comentó oficialmente.",
-   "zona": "Trinity Apartments (Washington Island); Surfside Drive",
-   "como_conseguirlo": "Buscar el apartamento de Dexter en Trinity Apartments, revisar el techo para el kit y visitar la sala de asesinatos en Surfside Drive.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Referencias a Dexter Morgan en GTA 6: su apartamento en Trinity Apartments (Washington Island), un kit de asesino en el techo, una sala de asesinatos envuelta en plástico en Surfside Drive y un bote que se puede robar.\n\nLa fuente indica que Rockstar no comentó oficialmente la referencia. El video es de un canal de fans no oficial.",
-   "pasos": [
-    "Buscar el apartamento de Dexter en Trinity Apartments",
-    "Revisar el techo para encontrar el kit de asesino",
-    "Visitar la sala de asesinatos en Surfside Drive"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Referências a Dexter no GTA 6",
-    "resumen": "Referências a Dexter Morgan: seu apartamento no Trinity Apartments de Washington Island, um kit de assassino no telhado, uma sala de assassinatos em Surfside Drive e um barco que pode ser roubado. A fonte indica que a Rockstar não comentou oficialmente.",
-    "detalle": "Referências a Dexter Morgan no GTA 6: seu apartamento no Trinity Apartments (Washington Island), um kit de assassino no telhado, uma sala de assassinatos envolta em plástico em Surfside Drive e um barco que pode ser roubado.\n\nA fonte indica que a Rockstar não comentou oficialmente a referência. O vídeo é de um canal de fãs não oficial.",
-    "pasos": [
-     "Procurar o apartamento de Dexter no Trinity Apartments",
-     "Verificar o telhado para encontrar o kit de assassino",
-     "Visitar a sala de assassinatos em Surfside Drive"
-    ],
-    "src": "4c2eda42c7"
-   },
-   "en": {
-    "titulo": "Dexter References in GTA 6",
-    "resumen": "References to Dexter Morgan: his apartment in the Trinity Apartments on Washington Island, a kill kit on the roof, a murder room on Surfside Drive and a boat that can be stolen. The source says Rockstar did not officially comment.",
-    "detalle": "Dexter Morgan references in GTA 6: his apartment in the Trinity Apartments (Washington Island), a kill kit on the roof, a murder room wrapped in plastic on Surfside Drive and a boat that can be stolen.\n\nThe source says Rockstar did not officially comment on the reference. The video is from an unofficial fan channel.",
-    "pasos": [
-     "Find Dexter's apartment in the Trinity Apartments",
-     "Check the roof to find the kill kit",
-     "Visit the murder room on Surfside Drive"
-    ],
-    "src": "4c2eda42c7"
-   },
-   "slug": "referencias-a-dexter-en-gta-6-70ffa"
   },
   {
    "id": "yt:Q28R-2Kac8o",
@@ -26823,388 +27241,6 @@
     "src": "2f568971c2"
    },
    "slug": "mclaren-senna-secreto-en-los-muelles-1117a"
-  },
-  {
-   "id": "yt:uzOZvY9ChYA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=uzOZvY9ChYA",
-   "video_id": "uzOZvY9ChYA",
-   "author": "sikooir ",
-   "published_at": "2026-11-29T01:00:11Z",
-   "title_original": "10 RAHASIA & EASTER EGG GTA 6 PALING GILA! ADA ORCA PEMAKAN MANUSIA?! (PART 3)",
-   "popularity": 21756,
-   "thumbnail": "https://i.ytimg.com/vi/uzOZvY9ChYA/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Diez secretos y easter eggs (parte 3)",
-   "resumen": "Lista de easter eggs como el buey Jumbo en un minimercado, un Orca, un Kraken aplastado por un barco, un bunker presidencial y un Skyline de Paul Walker. El texto no da ubicaciones ni pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Lista de easter eggs del juego, entre ellos el buey Jumbo en un minimercado, un Orca, un Kraken aplastado por un barco, un bunker presidencial y un Skyline de Paul Walker. Los datos no dan ubicaciones ni pasos para encontrarlos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Dez segredos e easter eggs (parte 3)",
-    "resumen": "Lista de easter eggs como o boi Jumbo em uma loja de conveniência, um Orca, um Kraken esmagado por um navio, um bunker presidencial e um Skyline de Paul Walker. O texto não dá localizações nem passos.",
-    "detalle": "Lista de easter eggs do jogo, entre eles o boi Jumbo em uma loja de conveniência, um Orca, um Kraken esmagado por um navio, um bunker presidencial e um Skyline de Paul Walker. Os dados não dão localizações nem passos para encontrá-los.",
-    "pasos": [],
-    "src": "50f84cbbad"
-   },
-   "en": {
-    "titulo": "Ten secrets and easter eggs (part 3)",
-    "resumen": "A list of easter eggs such as the ox Jumbo in a convenience store, an Orca, a Kraken crushed by a ship, a presidential bunker and a Paul Walker Skyline. The text gives no locations or steps.",
-    "detalle": "A list of the game's easter eggs, including the ox Jumbo in a convenience store, an Orca, a Kraken crushed by a ship, a presidential bunker and a Paul Walker Skyline. The data gives no locations or steps for finding them.",
-    "pasos": [],
-    "src": "50f84cbbad"
-   },
-   "slug": "diez-secretos-y-easter-eggs-parte-3-9990e"
-  },
-  {
-   "id": "yt:_t7h9K2dEhI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=_t7h9K2dEhI",
-   "video_id": "_t7h9K2dEhI",
-   "author": "H2ODelirious",
-   "published_at": "2026-11-28T22:46:45Z",
-   "title_original": "GTA 6 - CELLERICA'S SECRET IS CRAZY! - EPISODE 9",
-   "popularity": 47833,
-   "thumbnail": "https://i.ytimg.com/vi/_t7h9K2dEhI/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Secreto de Cellerica: garaje y atraco",
-   "resumen": "Episodio con una misión oculta que incluye desbloquear un garaje misterioso, obtener un vehículo nuevo y robar un hypercar. La descripción no explica los pasos exactos.",
-   "zona": "Cellerica",
-   "como_conseguirlo": "Seguir la secuencia del episodio: desbloquear el garaje misterioso, reclamar el vehículo y completar el atraco a la joyería.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una misión oculta en Cellerica que incluye desbloquear un garaje misterioso, obtener un vehículo nuevo y robar un hypercar. El episodio muestra un atraco a una joyería, un duelo en la autopista y una reunión con Raul, pero la descripción no explica los pasos exactos.",
-   "pasos": [
-    "Desbloquear el garaje misterioso.",
-    "Reclamar el vehículo nuevo.",
-    "Completar el atraco a la joyería."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Segredo de Cellerica: garagem e assalto",
-    "resumen": "Episódio com uma missão oculta que inclui desbloquear uma garagem misteriosa, pegar um veículo novo e roubar um hypercar. A descrição não explica os passos exatos.",
-    "detalle": "É uma missão oculta em Cellerica que inclui desbloquear uma garagem misteriosa, pegar um veículo novo e roubar um hypercar. O episódio mostra um assalto a uma joalheria, um duelo na rodovia e um encontro com Raul, mas a descrição não explica os passos exatos.",
-    "pasos": [
-     "Desbloquear a garagem misteriosa.",
-     "Resgatar o veículo novo.",
-     "Completar o assalto à joalheria."
-    ],
-    "src": "a43af322a6"
-   },
-   "en": {
-    "titulo": "Cellerica secret: garage and heist",
-    "resumen": "An episode featuring a hidden mission that includes unlocking a mysterious garage, obtaining a new vehicle and stealing a hypercar. The description does not explain the exact steps.",
-    "detalle": "This is a hidden mission in Cellerica that includes unlocking a mysterious garage, obtaining a new vehicle and stealing a hypercar. The episode shows a jewelry store robbery, a highway duel and a meeting with Raul, but the description does not explain the exact steps.",
-    "pasos": [
-     "Unlock the mysterious garage.",
-     "Claim the new vehicle.",
-     "Complete the jewelry store heist."
-    ],
-    "src": "a43af322a6"
-   },
-   "slug": "secreto-de-cellerica-garaje-y-atraco-21725"
-  },
-  {
-   "id": "yt:1uJxY5w03hs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=1uJxY5w03hs",
-   "video_id": "1uJxY5w03hs",
-   "author": "Millzaa",
-   "published_at": "2026-11-28T20:11:40Z",
-   "title_original": "Get INSANELY RICH Early in GTA 6 With THESE 4 SECRET Money Spots + Legendary Guns",
-   "popularity": 28563,
-   "thumbnail": "https://i.ytimg.com/vi/1uJxY5w03hs/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Cuatro puntos de botín secretos al inicio",
-   "resumen": "Ruta temprana con cuatro puntos de botín que dan armas legendarias, cartas coleccionables, relojes de lujo y una droga experimental que aumenta la vida máxima. Tres de ellos están a menos de 100 yardas entre sí.",
-   "zona": "",
-   "como_conseguirlo": "Seguir la ruta de cuatro puntos indicada en el video, con marcas en 00:28, 07:10, 11:00 y 14:28.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una ruta temprana con cuatro puntos de botín. Dan armas legendarias, cartas coleccionables, relojes de lujo y una droga experimental que aumenta la vida máxima. Tres de los cuatro puntos están a menos de 100 yardas entre sí.",
-   "pasos": [
-    "Primer punto (00:28 del video): consigue el aumento de vida máxima.",
-    "Segundo punto (07:10 del video).",
-    "Tercer punto (11:00 del video).",
-    "Cuarto punto (14:28 del video): hay una bicicleta destacada."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Quatro pontos de saque secretos no início",
-    "resumen": "Rota inicial com quatro pontos de saque que dão armas lendárias, cartas colecionáveis, relógios de luxo e uma droga experimental que aumenta a vida máxima. Três deles estão a menos de 100 jardas entre si.",
-    "detalle": "É uma rota inicial com quatro pontos de saque. Eles dão armas lendárias, cartas colecionáveis, relógios de luxo e uma droga experimental que aumenta a vida máxima. Três dos quatro pontos estão a menos de 100 jardas entre si.",
-    "pasos": [
-     "Primeiro ponto (00:28 do vídeo): pegue o aumento de vida máxima.",
-     "Segundo ponto (07:10 do vídeo).",
-     "Terceiro ponto (11:00 do vídeo).",
-     "Quarto ponto (14:28 do vídeo): há uma bicicleta em destaque."
-    ],
-    "src": "294f51f514"
-   },
-   "en": {
-    "titulo": "Four secret loot spots at the start",
-    "resumen": "An early route with four loot spots that grant legendary weapons, collectible cards, luxury watches and an experimental drug that increases maximum health. Three of them are within 100 yards of each other.",
-    "detalle": "This is an early route with four loot spots. They grant legendary weapons, collectible cards, luxury watches and an experimental drug that increases maximum health. Three of the four spots are within 100 yards of each other.",
-    "pasos": [
-     "First spot (video time 00:28): get the maximum health boost.",
-     "Second spot (video time 07:10).",
-     "Third spot (video time 11:00).",
-     "Fourth spot (video time 14:28): there is a standout bicycle."
-    ],
-    "src": "294f51f514"
-   },
-   "slug": "cuatro-puntos-de-botin-secretos-al-inicio-baa86"
-  },
-  {
-   "id": "yt:EQ2HKyjnNxM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=EQ2HKyjnNxM",
-   "video_id": "EQ2HKyjnNxM",
-   "author": "jUStZolo",
-   "published_at": "2026-11-28T20:05:26Z",
-   "title_original": "I Accidentally Found A GTA 6 Easter Egg While FISHING...",
-   "popularity": 2873,
-   "thumbnail": "https://i.ytimg.com/vi/EQ2HKyjnNxM/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg encontrado pescando",
-   "resumen": "Un creador dice haber encontrado un easter egg mientras pescaba, aunque no detalla qué es ni dónde.",
-   "zona": "",
-   "como_conseguirlo": "Pescar en el juego; el video muestra el hallazgo pero el texto no da pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg encontrado pescando",
-    "resumen": "Um criador diz ter encontrado um easter egg enquanto pescava, embora não detalhe o que é nem onde.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1baba5fbd5"
-   },
-   "en": {
-    "titulo": "Easter Egg Found While Fishing",
-    "resumen": "A creator says they found an easter egg while fishing, though they don't detail what it is or where.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1baba5fbd5"
-   },
-   "slug": "easter-egg-encontrado-pescando-29931"
-  },
-  {
-   "id": "yt:0ikb_l7H47Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0ikb_l7H47Y",
-   "video_id": "0ikb_l7H47Y",
-   "author": "Dr Mod",
-   "published_at": "2026-11-28T19:35:04Z",
-   "title_original": "I Explored Every Remote Island in GTA 6",
-   "popularity": 246228,
-   "thumbnail": "https://i.ytimg.com/vi/0ikb_l7H47Y/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Exploración de las islas remotas del mapa",
-   "resumen": "Recorrido por islas alejadas de Leonida, desde las Leonida Keys hasta islas al norte del monte Kalaga, con restos abandonados y easter eggs. La descripción no detalla ubicaciones puntuales.",
-   "zona": "Leonida Keys e islas del norte, más allá del monte Kalaga",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Exploração das ilhas remotas do mapa",
-    "resumen": "Percurso por ilhas afastadas de Leonida, desde as Leonida Keys até ilhas ao norte do monte Kalaga, com restos abandonados e easter eggs. A descrição não detalha localizações específicas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "16b47d51ca"
-   },
-   "en": {
-    "titulo": "Exploring the remote islands of the map",
-    "resumen": "A tour of islands far from Leonida, from the Leonida Keys to islands north of Mount Kalaga, with abandoned wrecks and easter eggs. The description does not detail specific locations.",
-    "detalle": "",
-    "pasos": [],
-    "src": "16b47d51ca"
-   },
-   "slug": "exploracion-de-las-islas-remotas-del-mapa-6098b"
-  },
-  {
-   "id": "yt:QWBMkKIUSis",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=QWBMkKIUSis",
-   "video_id": "QWBMkKIUSis",
-   "author": "GAMESgg",
-   "published_at": "2026-11-28T19:02:37Z",
-   "title_original": "GTA 6 Never Tells You These Things",
-   "popularity": 16900,
-   "thumbnail": "https://i.ytimg.com/vi/QWBMkKIUSis/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Radio a pie y estaciones ocultas",
-   "resumen": "Menciona que se puede escuchar la radio a pie, dos estaciones ocultas, combustible y un trofeo secreto de Banshee. La descripción es muy breve y no detalla cómo hacerlo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el resumen, se puede escuchar la radio a pie, hay dos estaciones ocultas, combustible y un trofeo secreto de Banshee. La descripción es muy breve y no explica cómo hacerlo.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Rádio a pé e estações ocultas",
-    "resumen": "Menciona que é possível ouvir o rádio a pé, duas estações ocultas, combustível e um troféu secreto do Banshee. A descrição é muito breve e não detalha como fazer.",
-    "detalle": "De acordo com o resumo, é possível ouvir o rádio a pé, há duas estações ocultas, combustível e um troféu secreto do Banshee. A descrição é muito breve e não explica como fazer.",
-    "pasos": [],
-    "src": "4dd3d5fdef"
-   },
-   "en": {
-    "titulo": "Radio on Foot and Hidden Stations",
-    "resumen": "Mentions that you can listen to the radio on foot, two hidden stations, fuel, and a secret Banshee trophy. The description is very brief and doesn't explain how to do it.",
-    "detalle": "According to the summary, you can listen to the radio on foot, there are two hidden stations, fuel, and a secret Banshee trophy. The description is very brief and doesn't explain how to do it.",
-    "pasos": [],
-    "src": "4dd3d5fdef"
-   },
-   "slug": "radio-a-pie-y-estaciones-ocultas-bda46"
-  },
-  {
-   "id": "yt:0HUn-EwbC-o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0HUn-EwbC-o",
-   "video_id": "0HUn-EwbC-o",
-   "author": "ZoneX",
-   "published_at": "2026-11-28T19:00:28Z",
-   "title_original": "Raul Left His Classic Car Behind In GTA 6 (And You Can Keep It)",
-   "popularity": 2245,
-   "thumbnail": "https://i.ytimg.com/vi/0HUn-EwbC-o/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Coquette Classic de Raul en Ocean Beach",
-   "resumen": "El auto '64 Invetero Coquette que Raul personalizó está en un marina de Ocean Beach y se puede quedar registrándolo por 8.750 dólares en un Pay and Spray.",
-   "zona": "Ocean Beach, marina",
-   "como_conseguirlo": "Ir al marina de Ocean Beach, llevar el auto a un Pay and Spray y registrarlo por 8.750 dólares.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El '64 Invetero Coquette que Raul personalizó está en un marina de Ocean Beach. Se puede quedar registrándolo por 8.750 dólares en un Pay and Spray.\n\nAl registrarlo, el auto deja de ser de Raul y pasa a llevar el nombre del personaje que lo registra.",
-   "pasos": [
-    "Ir al marina de Ocean Beach.",
-    "Llevar el auto a un Pay and Spray.",
-    "Registrarlo por 8.750 dólares."
-   ],
-   "region": "Ocean Beach",
-   "macro": "Vice Beach",
-   "pt": {
-    "titulo": "Coquette Classic da Raul em Ocean Beach",
-    "resumen": "O '64 Invetero Coquette que a Raul personalizou está numa marina em Ocean Beach, e dá para ficar com ele registrando-o por 8.750 dólares num Pay and Spray.",
-    "detalle": "O '64 Invetero Coquette que a Raul personalizou está numa marina em Ocean Beach. Dá para ficar com ele registrando-o por 8.750 dólares num Pay and Spray.\n\nAo ser registrado, o carro deixa de ser da Raul e passa a ter o nome do personagem que o registrou.",
-    "pasos": [
-     "Ir até a marina de Ocean Beach.",
-     "Levar o carro até um Pay and Spray.",
-     "Registrá-lo por 8.750 dólares."
-    ],
-    "src": "5232aea842"
-   },
-   "en": {
-    "titulo": "Raul's Coquette Classic in Ocean Beach",
-    "resumen": "The '64 Invetero Coquette that Raul customized is at an Ocean Beach marina, and it can be kept by registering it for $8,750 at a Pay and Spray.",
-    "detalle": "The '64 Invetero Coquette that Raul customized is at an Ocean Beach marina. You can keep it by registering it for $8,750 at a Pay and Spray.\n\nOnce registered, the car stops belonging to Raul and takes on the name of the character who registers it.",
-    "pasos": [
-     "Go to the Ocean Beach marina.",
-     "Take the car to a Pay and Spray.",
-     "Register it for $8,750."
-    ],
-    "src": "5232aea842"
-   },
-   "slug": "coquette-classic-de-raul-en-ocean-beach-aa09b"
-  },
-  {
-   "id": "yt:2F77HcKtf-o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2F77HcKtf-o",
-   "video_id": "2F77HcKtf-o",
-   "author": "Doublelag GTA6",
-   "published_at": "2026-11-28T19:00:06Z",
-   "title_original": "🚤¿UN VEHÍCULO SECRETO OXIDADO EN LA ORILLA EN GTA 6?🚤 #gta6 #gtavi #gta",
-   "popularity": 13444,
-   "thumbnail": "https://i.ytimg.com/vi/2F77HcKtf-o/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Barco oxidado con botín en los manglares",
-   "resumen": "Muestra un barco pintado para parecer un vehículo oculto entre los manglares, que tiene botín adentro. Es un hallazgo visual, aunque la descripción no aclara cómo acceder al botín.",
-   "zona": "Manglares",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hallazgo visual: un barco pintado para parecer un vehículo oculto entre los manglares, que tiene botín adentro. La descripción no aclara cómo acceder al botín.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Barco enferrujado com saque nos manguezais",
-    "resumen": "Mostra um barco pintado para parecer um veículo oculto entre os manguezais, que tem saque dentro. É uma descoberta visual, embora a descrição não esclareça como acessar o saque.",
-    "detalle": "Descoberta visual: um barco pintado para parecer um veículo oculto entre os manguezais, que tem saque dentro. A descrição não esclarece como acessar o saque.",
-    "pasos": [],
-    "src": "df1ef79f0f"
-   },
-   "en": {
-    "titulo": "Rusty Boat With Loot in the Mangroves",
-    "resumen": "Shows a boat painted to look like a hidden vehicle among the mangroves, with loot inside. It's a visual find, though the description doesn't clarify how to access the loot.",
-    "detalle": "Visual find: a boat painted to look like a hidden vehicle among the mangroves, with loot inside. The description doesn't clarify how to access the loot.",
-    "pasos": [],
-    "src": "df1ef79f0f"
-   },
-   "slug": "barco-oxidado-con-botin-en-los-manglares-b673a"
-  },
-  {
-   "id": "yt:Q3q919UlbIg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Q3q919UlbIg",
-   "video_id": "Q3q919UlbIg",
-   "author": "Robbin Rams",
-   "published_at": "2026-11-28T18:49:53Z",
-   "title_original": "DEAD BUNGEE JUMPER EASTER EGG IN GTA 6",
-   "popularity": 2130,
-   "thumbnail": "https://i.ytimg.com/vi/Q3q919UlbIg/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Bungee jumper muerto en el puente verde de Capri",
-   "resumen": "Un easter egg en Capri: en el puente verde hay un saltador de bungee muerto, una escena macabra escondida. El video muestra dónde encontrarla.",
-   "zona": "Capri, puente verde",
-   "como_conseguirlo": "Manejar por Capri hasta el puente verde y revisar la zona donde se encuentra el saltador de bungee.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el puente verde de Capri hay un saltador de bungee muerto, una escena macabra escondida en el juego. El video muestra dónde encontrarla con detalle.",
-   "pasos": [
-    "Manejar por Capri hasta el puente verde.",
-    "Revisar la zona donde se encuentra el saltador de bungee."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Motoqueiro... bungee jumper morto na ponte verde de Capri",
-    "resumen": "Um easter egg em Capri: na ponte verde há um bungee jumper morto, uma cena macabra escondida. O vídeo mostra onde encontrá-la.",
-    "detalle": "Na ponte verde de Capri há um bungee jumper morto, uma cena macabra escondida no jogo. O vídeo mostra onde encontrá-la em detalhes.",
-    "pasos": [
-     "Dirigir por Capri até a ponte verde.",
-     "Verificar a área onde está o bungee jumper."
-    ],
-    "src": "a2a0c3de7b"
-   },
-   "en": {
-    "titulo": "Dead Bungee Jumper on the Green Bridge in Capri",
-    "resumen": "An easter egg in Capri: on the green bridge there is a dead bungee jumper, a hidden macabre scene. The video shows where to find it.",
-    "detalle": "On the green bridge in Capri there is a dead bungee jumper, a macabre scene hidden in the game. The video shows where to find it in detail.",
-    "pasos": [
-     "Drive through Capri to the green bridge.",
-     "Check the area where the bungee jumper is located."
-    ],
-    "src": "a2a0c3de7b"
-   },
-   "slug": "bungee-jumper-muerto-en-el-puente-verde-de-capri-c0167"
   }
  ]
 }
