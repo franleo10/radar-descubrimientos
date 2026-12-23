@@ -1,7 +1,81 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-23T02:18:51Z",
+ "updated_at": "2026-12-23T11:28:55Z",
  "entries": [
+  {
+   "id": "yt:jLgzB6MTXQo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=jLgzB6MTXQo",
+   "video_id": "jLgzB6MTXQo",
+   "author": "Harry17P",
+   "published_at": "2026-12-23T01:43:15Z",
+   "title_original": "4 Spots You Missed After Finishing Chapter 1!",
+   "popularity": 17717,
+   "thumbnail": "https://i.ytimg.com/vi/jLgzB6MTXQo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "4 lugares que se pasan tras el capítulo 1",
+   "resumen": "Lista cuatro lugares secretos para revisar después de terminar el capítulo 1, con el auto original de Jason, la pistola de Brian, el escondite de Donnie y una carta coleccionable.",
+   "zona": "",
+   "como_conseguirlo": "Volver a los lugares después de terminar el capítulo 1 para recoger las recompensas.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "4 lugares para visitar após o capítulo 1",
+    "resumen": "Lista quatro lugares secretos para checar depois de terminar o capítulo 1, com o carro original do Jason, a pistola do Brian, o esconderijo do Donnie e uma carta colecionável.",
+    "detalle": "",
+    "pasos": [],
+    "src": "15f276df42"
+   },
+   "en": {
+    "titulo": "4 Places to Check After Chapter 1",
+    "resumen": "Lists four secret places to check after finishing Chapter 1, including Jason's original car, Brian's pistol, Donnie's hideout and a collectible letter.",
+    "detalle": "",
+    "pasos": [],
+    "src": "15f276df42"
+   },
+   "slug": "4-lugares-que-se-pasan-tras-el-capitulo-1-58c6c"
+  },
+  {
+   "id": "yt:WOaJ_2xAEsw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WOaJ_2xAEsw",
+   "video_id": "WOaJ_2xAEsw",
+   "author": "비류천무",
+   "published_at": "2026-12-23T00:58:39Z",
+   "title_original": "[GTA 6] 숨겨진 아스팔트 최강자 '골드 비텔로' 입수 & 풀튜닝 가이드 (vs 단테 비텔로)",
+   "popularity": 22350,
+   "thumbnail": "https://i.ytimg.com/vi/WOaJ_2xAEsw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Bitelo dorado escondido y tuning completo",
+   "resumen": "Guía en coreano para conseguir el Bitelo dorado, con tuning completo y comparación con el Dante Bitelo. Solo se ven los capítulos, sin pasos detallados.",
+   "zona": "",
+   "como_conseguirlo": "Seguir la guía del video (pasos en los capítulos 'Método de obtención').",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bitelo dourado escondido e tuning completo",
+    "resumen": "Guia em coreano para conseguir o Bitelo dourado, com tuning completo e comparação com o Dante Bitelo. Só aparecem os capítulos, sem passos detalhados.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1cb69668f2"
+   },
+   "en": {
+    "titulo": "Hidden Gold Bitelo and Full Tuning",
+    "resumen": "Korean-language guide on how to get the Gold Bitelo, with full tuning and a comparison with the Dante Bitelo. Only the chapters are shown, with no detailed steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1cb69668f2"
+   },
+   "slug": "bitelo-dorado-escondido-y-tuning-completo-898aa"
+  },
   {
    "id": "yt:aW-R8d2mpTk",
    "source": "youtube",
@@ -90,6 +164,43 @@
     "src": "8e8c2f6c5a"
    },
    "slug": "robo-a-bovedas-de-bancos-en-solitario-a25c3"
+  },
+  {
+   "id": "yt:Ve4GJoztjrc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ve4GJoztjrc",
+   "video_id": "Ve4GJoztjrc",
+   "author": "Millzaa",
+   "published_at": "2026-12-22T21:29:15Z",
+   "title_original": "2 SECRET LOOT SPOTS WITH NO FIGHTING IN GTA 6! $10,000+ in Cash, Rare Car & Collectable Card🔥 #gta6",
+   "popularity": 2282,
+   "thumbnail": "https://i.ytimg.com/vi/Ve4GJoztjrc/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Dos botines secretos sin pelear",
+   "resumen": "Según el título, hay dos lugares secretos donde conseguir más de 10.000 dólares, un auto raro y una carta coleccionable sin tener que pelear.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Dois esconderijos secretos sem lutar",
+    "resumen": "Segundo o título, há dois locais secretos onde conseguir mais de 10.000 dólares, um carro raro e uma carta colecionável sem precisar lutar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1eebb73823"
+   },
+   "en": {
+    "titulo": "Two Secret Stashes Without Fighting",
+    "resumen": "According to the title, there are two secret places to get over $10,000, a rare car and a collectible letter without having to fight.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1eebb73823"
+   },
+   "slug": "dos-botines-secretos-sin-pelear-829cb"
   },
   {
    "id": "yt:7SKiyVxcg6I",
@@ -311,6 +422,62 @@
    "slug": "secretos-en-la-isla-dalton-fb3cb"
   },
   {
+   "id": "yt:7i4RJn6sUxU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7i4RJn6sUxU",
+   "video_id": "7i4RJn6sUxU",
+   "author": "GTA 6 Facts",
+   "published_at": "2026-12-22T17:00:29Z",
+   "title_original": "DON'T Finish Chapter 1 In GTA 6 Before You Do This 💸 #gta6",
+   "popularity": 2244,
+   "thumbnail": "https://i.ytimg.com/vi/7i4RJn6sUxU/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Ahorro con BuckMe antes de terminar el Capítulo 1",
+   "resumen": "Explica que al terminar la misión Tourist Trap se pierde el efectivo, pero se puede depositar en un cajero o pasar hasta 5000 dólares a Family Savings en la app BuckMe. También menciona recuperar 5000 dólares de la casa de Jason en Key Lento.",
+   "zona": "Cajero automático; casa quemada de Jason en Key Lento",
+   "como_conseguirlo": "Depositar el efectivo en un cajero; abrir la app BuckMe y pasar hasta 5000 dólares a Family Savings; en Capítulo 2, volver a la casa de Jason en Key Lento y abrir el piso del dormitorio para recuperar los 5000 dólares.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Al terminar la misión Tourist Trap, que es la última del Capítulo 1, se pierden el efectivo de bolsillo, el saldo de la cuenta BuckMe y el dinero escondido bajo el piso de la casa de Jason.\n\nPara evitar perder el efectivo, conviene depositarlo en un cajero automático antes de terminar la misión. También se puede abrir la app BuckMe y pasar hasta 5000 dólares a Family Savings. Según el video, ese dinero se mantiene al avanzar, pero no se puede retirar nunca.\n\nSi ya estás en el Capítulo 2, podés volver a la casa quemada de Jason en Key Lento. Hay policías patrullando la zona, así que conviene evitar que te vean. Al abrir el piso del dormitorio se recuperan los 5000 dólares del fondo de emergencia.",
+   "pasos": [
+    "Depositar el efectivo en un cajero automático antes de terminar Tourist Trap",
+    "Abrir la app BuckMe y pasar hasta 5000 dólares a Family Savings",
+    "Si ya estás en el Capítulo 2, volver a la casa quemada de Jason en Key Lento",
+    "Evitar la vista de la policía que patrulla la zona",
+    "Abrir el piso del dormitorio para recuperar los 5000 dólares"
+   ],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Economize com o BuckMe antes de terminar o Capítulo 1",
+    "resumen": "Explica que ao terminar a missão Tourist Trap o dinheiro em espécie é perdido, mas é possível depositá-lo em um caixa eletrônico ou transferir até 5000 dólares para a Family Savings no app BuckMe. Também menciona recuperar 5000 dólares da casa do Jason em Key Lento.",
+    "detalle": "Ao terminar a missão Tourist Trap, que é a última do Capítulo 1, perdem-se o dinheiro em espécie, o saldo da conta BuckMe e o dinheiro escondido sob o piso da casa do Jason.\n\nPara evitar perder o dinheiro em espécie, convém depositá-lo em um caixa eletrônico antes de terminar a missão. Também é possível abrir o app BuckMe e transferir até 5000 dólares para a Family Savings. Segundo o vídeo, esse dinheiro se mantém ao avançar, mas nunca pode ser retirado.\n\nSe você já estiver no Capítulo 2, pode voltar à casa queimada do Jason em Key Lento. Há policiais patrulhando a área, então convém evitar que te vejam. Ao abrir o piso do quarto, recuperam-se os 5000 dólares do fundo de emergência.",
+    "pasos": [
+     "Depositar o dinheiro em espécie em um caixa eletrônico antes de terminar Tourist Trap",
+     "Abrir o app BuckMe e transferir até 5000 dólares para a Family Savings",
+     "Se você já estiver no Capítulo 2, voltar à casa queimada do Jason em Key Lento",
+     "Evitar ser visto pela polícia que patrulha a área",
+     "Abrir o piso do quarto para recuperar os 5000 dólares"
+    ],
+    "src": "4ec5ffca1b"
+   },
+   "en": {
+    "titulo": "Saving with BuckMe Before Finishing Chapter 1",
+    "resumen": "Explains that finishing the Tourist Trap mission causes you to lose cash, but you can deposit it at an ATM or transfer up to $5,000 to Family Savings in the BuckMe app. It also mentions recovering $5,000 from Jason's house in Leonida Keys.",
+    "detalle": "When you finish the Tourist Trap mission, which is the last one in Chapter 1, you lose the cash in your pockets, the balance in your BuckMe account and the money hidden under the floor of Jason's house.\n\nTo avoid losing your cash, it's best to deposit it at an ATM before finishing the mission. You can also open the BuckMe app and transfer up to $5,000 to Family Savings. According to the video, that money stays with you as you progress, but it can never be withdrawn.\n\nIf you're already in Chapter 2, you can go back to Jason's burned-out house in Leonida Keys. Police are patrolling the area, so try to avoid being seen. Opening the bedroom floor recovers the $5,000 from the emergency fund.",
+    "pasos": [
+     "Deposit the cash at an ATM before finishing Tourist Trap",
+     "Open the BuckMe app and transfer up to $5,000 to Family Savings",
+     "If you're already in Chapter 2, go back to Jason's burned-out house in Leonida Keys",
+     "Avoid the sight of the police patrolling the area",
+     "Open the bedroom floor to recover the $5,000"
+    ],
+    "src": "4ec5ffca1b"
+   },
+   "slug": "ahorro-con-buckme-antes-de-terminar-el-capitulo-1-f31c7"
+  },
+  {
    "id": "yt:7VHUrvG_3Lc",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=7VHUrvG_3Lc",
@@ -358,6 +525,44 @@
     "src": "af7923a7fc"
    },
    "slug": "autopista-que-toca-una-melodia-63bff"
+  },
+  {
+   "id": "yt:APECtC6I45s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=APECtC6I45s",
+   "video_id": "APECtC6I45s",
+   "author": "HELLOO",
+   "published_at": "2026-12-22T16:42:36Z",
+   "title_original": "How to Get the Full Carbon Fiber Nissan Skyline R32 in GTA 6",
+   "popularity": 6267,
+   "thumbnail": "https://i.ytimg.com/vi/APECtC6I45s/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Nissan Skyline R32 de fibra de carbono",
+   "resumen": "Muestra dónde encontró el Drifter Elegy en Gellhorn Raceway y cómo convertirlo en una versión completa de fibra de carbono.",
+   "zona": "Gellhorn Raceway",
+   "como_conseguirlo": "Encontrar el Drifter Elegy en Gellhorn Raceway y personalizarlo a fibra de carbono completa (pasos exactos en el video).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra dónde encontró el Drifter Elegy en Gellhorn Raceway y cómo convertirlo en una versión Nissan Skyline R32 con fibra de carbono completa.",
+   "pasos": [],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Nissan Skyline R32 de fibra de carbono",
+    "resumen": "Mostra onde encontrou o Drifter Elegy na Gellhorn Raceway e como transformá-lo em uma versão totalmente de fibra de carbono.",
+    "detalle": "O vídeo mostra onde encontrou o Drifter Elegy na Gellhorn Raceway e como transformá-lo em uma versão Nissan Skyline R32 com fibra de carbono completa.",
+    "pasos": [],
+    "src": "d0e738286d"
+   },
+   "en": {
+    "titulo": "Carbon Fiber Nissan Skyline R32",
+    "resumen": "Shows where to find the Drifter Elegy at Gellhorn Raceway and how to turn it into a full carbon fiber version.",
+    "detalle": "The video shows where to find the Drifter Elegy at Gellhorn Raceway and how to turn it into a Nissan Skyline R32 with full carbon fiber.",
+    "pasos": [],
+    "src": "d0e738286d"
+   },
+   "slug": "nissan-skyline-r32-de-fibra-de-carbono-a9939"
   },
   {
    "id": "yt:3mviaSlgVgA",
@@ -449,6 +654,98 @@
    "slug": "cuarto-secreto-en-tienda-de-ropa-83b00"
   },
   {
+   "id": "yt:xEZ8XxMsKRk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xEZ8XxMsKRk",
+   "video_id": "xEZ8XxMsKRk",
+   "author": "XxSpartan007",
+   "published_at": "2026-12-22T16:00:30Z",
+   "title_original": "GTA 6 Assassin Nipper .38 Location | Secret Silenced Pistol | Secrets & Discoveries",
+   "popularity": 2890,
+   "thumbnail": "https://i.ytimg.com/vi/xEZ8XxMsKRk/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Pistola silenciada Assassin Nipper .38",
+   "resumen": "Es una pistola Scorpio con silenciador, 8 balas y sin personalización, escondida en un naufragio de Permit Keys. Se obtiene gratis siguiendo los pasos indicados.",
+   "zona": "Permit Keys, sudeste, al este de Mile Zero Air Station",
+   "como_conseguirlo": "Viajar a la isla del sudeste de Permit Keys, ubicar el naufragio en la costa, subir al bote hundido, encontrar la escotilla oculta en la cubierta y abrirla para tomar el arma.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es una pistola Assassin Nipper .38, una Scorpio con silenciador, 8 balas y sin posibilidad de personalizarla. Está escondida dentro de un naufragio en el sudeste de Permit Keys, al este de Mile Zero Air Station, y se consigue gratis.\n\nPara encontrarla hay que viajar a la isla del sudeste, ubicar el barco hundido sobre la costa, subirse a él y abrir la escotilla oculta en la cubierta.",
+   "pasos": [
+    "Viajar a la isla del sudeste de Permit Keys.",
+    "Ubicar el naufragio sobre la costa, al este de Mile Zero Air Station.",
+    "Subirse al bote hundido.",
+    "Encontrar la escotilla oculta en la cubierta.",
+    "Abrir la escotilla y tomar la Assassin Nipper .38."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Pistola silenciada Assassin Nipper .38",
+    "resumen": "É uma pistola Scorpio com silenciador, 8 balas e sem personalização, escondida em um naufrágio em Permit Keys. Pode ser obtida de graça seguindo os passos indicados.",
+    "detalle": "É uma pistola Assassin Nipper .38, uma Scorpio com silenciador, 8 balas e sem possibilidade de personalização. Ela está escondida dentro de um naufrágio no sudeste de Permit Keys, a leste de Mile Zero Air Station, e pode ser conseguida de graça.\n\nPara encontrá-la, é preciso viajar para a ilha do sudeste, localizar o barco afundado na costa, subir nele e abrir a escotilha escondida no convés.",
+    "pasos": [
+     "Viajar para a ilha do sudeste de Permit Keys.",
+     "Localizar o naufrágio na costa, a leste de Mile Zero Air Station.",
+     "Subir no barco afundado.",
+     "Encontrar a escotilha escondida no convés.",
+     "Abrir a escotilha e pegar a Assassin Nipper .38."
+    ],
+    "src": "15d91df556"
+   },
+   "en": {
+    "titulo": "Assassin Nipper .38 Silenced Pistol",
+    "resumen": "A silenced Scorpio pistol with 8 rounds and no customization options, hidden inside a shipwreck in Permit Keys. It can be obtained for free by following the steps provided.",
+    "detalle": "It's an Assassin Nipper .38 pistol, a Scorpio with a silencer, 8 rounds and no option to customize it. It's hidden inside a shipwreck in the southeast of Permit Keys, east of Mile Zero Air Station, and it can be obtained for free.\n\nTo find it, travel to the southeast island, locate the sunken ship off the coast, board it and open the hidden hatch on the deck.",
+    "pasos": [
+     "Travel to the southeast island of Permit Keys.",
+     "Locate the shipwreck off the coast, east of Mile Zero Air Station.",
+     "Board the sunken boat.",
+     "Find the hidden hatch on the deck.",
+     "Open the hatch and take the Assassin Nipper .38."
+    ],
+    "src": "15d91df556"
+   },
+   "slug": "pistola-silenciada-assassin-nipper-38-0bcde"
+  },
+  {
+   "id": "yt:sgnHLBpxIBU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sgnHLBpxIBU",
+   "video_id": "sgnHLBpxIBU",
+   "author": "BLA 1420",
+   "published_at": "2026-12-22T15:00:34Z",
+   "title_original": "GTA 6 - Les 13 MEILLEURES MOTOS du Jeu ! Emplacements SECRETS & Modèles Uniques",
+   "popularity": 11796,
+   "thumbnail": "https://i.ytimg.com/vi/sgnHLBpxIBU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "13 motos destacadas con modelos únicos",
+   "resumen": "Video en francés que presenta 13 motos con modelos únicos y raros, mostradas en un índice con marcas de tiempo. El texto no detalla las ubicaciones secretas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "13 motos destacadas com modelos únicos",
+    "resumen": "Vídeo em francês que apresenta 13 motos com modelos únicos e raros, mostradas em um índice com marcas de tempo. O texto não detalha as localizações secretas.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d7faf8734f"
+   },
+   "en": {
+    "titulo": "13 Standout Motorcycles with Unique Models",
+    "resumen": "French-language video showcasing 13 motorcycles with unique and rare models, displayed in an index with timestamps. The text does not detail the secret locations.",
+    "detalle": "",
+    "pasos": [],
+    "src": "d7faf8734f"
+   },
+   "slug": "13-motos-destacadas-con-modelos-unicos-ce1e8"
+  },
+  {
    "id": "yt:4A8xMK3-tIc",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=4A8xMK3-tIc",
@@ -484,6 +781,89 @@
     "src": "6ed74fe882"
    },
    "slug": "cueva-secreta-bajo-emerald-springs-5bbfa"
+  },
+  {
+   "id": "yt:kTWxrKFZIjA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kTWxrKFZIjA",
+   "video_id": "kTWxrKFZIjA",
+   "author": "GTA Cheats Pro",
+   "published_at": "2026-12-22T13:34:11Z",
+   "title_original": "How to Get the Gold Tempesta for Free in GTA 6 (2 Secret Locations You Didn't Know) #gta6 #shorts",
+   "popularity": 2574,
+   "thumbnail": "https://i.ytimg.com/vi/kTWxrKFZIjA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tempesta dorada y Tempesta Valiant en ubicaciones secretas",
+   "resumen": "Indica dos ubicaciones para conseguir Tempesta: una versión Gold Rush en Crimson Palms y una Valiant frente a la escalinata del Vice Museum of Art.",
+   "zona": "Crimson Palms, Washington Beach; Vice Museum of Art",
+   "como_conseguirlo": "Gold Rush Tempesta en Crimson Palms, Washington Beach. Valiant Tempesta frente a la escalinata del Vice Museum of Art.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay dos Tempesta en ubicaciones secretas: una versión Gold Rush en Crimson Palms, Washington Beach, y una Valiant frente a la escalinata del Vice Museum of Art.",
+   "pasos": [
+    "Gold Rush Tempesta: buscarla en Crimson Palms, Washington Beach.",
+    "Valiant Tempesta: buscarla en el Vice Museum of Art, junto a la escalinata frontal."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Tempesta dourada e Tempesta Valiant em locais secretos",
+    "resumen": "Indica dois locais para conseguir a Tempesta: uma versão Gold Rush em Crimson Palms e uma Valiant em frente à escadaria do Vice Museum of Art.",
+    "detalle": "Há duas Tempesta em locais secretos: uma versão Gold Rush em Crimson Palms, Washington Beach, e uma Valiant em frente à escadaria do Vice Museum of Art.",
+    "pasos": [
+     "Tempesta Gold Rush: procurá-la em Crimson Palms, Washington Beach.",
+     "Tempesta Valiant: procurá-la no Vice Museum of Art, junto à escadaria frontal."
+    ],
+    "src": "f25b94c715"
+   },
+   "en": {
+    "titulo": "Golden Tempesta and Valiant Tempesta in Secret Locations",
+    "resumen": "Gives two locations to get a Tempesta: a Gold Rush version in Crimson Palms and a Valiant in front of the steps of the Vice Museum of Art.",
+    "detalle": "There are two Tempestas in secret locations: a Gold Rush version in Crimson Palms, Washington Beach, and a Valiant in front of the steps of the Vice Museum of Art.",
+    "pasos": [
+     "Gold Rush Tempesta: look for it in Crimson Palms, Washington Beach.",
+     "Valiant Tempesta: look for it at the Vice Museum of Art, next to the front steps."
+    ],
+    "src": "f25b94c715"
+   },
+   "slug": "tempesta-dorada-y-tempesta-valiant-en-ubicaciones-secretas-5599f"
+  },
+  {
+   "id": "yt:LMr5f8GwBAg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=LMr5f8GwBAg",
+   "video_id": "LMr5f8GwBAg",
+   "author": "GriMzvX",
+   "published_at": "2026-12-22T13:31:37Z",
+   "title_original": "How to Get the ONLY Bulletproof Tire Motorcycle in GTA 6! 🏍️🔥",
+   "popularity": 2652,
+   "thumbnail": "https://i.ytimg.com/vi/LMr5f8GwBAg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Moto con neumáticos blindados",
+   "resumen": "Video que muestra cómo obtener una moto con neumáticos a prueba de balas. La descripción no detalla los pasos.",
+   "zona": "",
+   "como_conseguirlo": "Seguir los pasos del video (no detallados en la descripción).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Moto com pneus blindados",
+    "resumen": "Vídeo que mostra como obter uma moto com pneus à prova de balas. A descrição não detalha os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8424a2873c"
+   },
+   "en": {
+    "titulo": "Motorcycle with Armored Tires",
+    "resumen": "Video showing how to get a motorcycle with bulletproof tires. The description does not detail the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8424a2873c"
+   },
+   "slug": "moto-con-neumaticos-blindados-a8e2c"
   },
   {
    "id": "yt:tFc1301gAmE",
@@ -16028,7 +16408,17 @@
     ],
     "src": "3cf2946539"
    },
-   "slug": "moto-de-franklin-oculta-en-key-lento-72961"
+   "slug": "moto-de-franklin-oculta-en-key-lento-72961",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=BHIWq7EquPw",
+     "video_id": "BHIWq7EquPw",
+     "author": "HELLOO",
+     "popularity": 2829,
+     "published_at": "2026-12-22T15:10:04Z"
+    }
+   ]
   },
   {
    "id": "yt:uNrNiCgGG7w",
@@ -26837,429 +27227,6 @@
     "src": "a2d58479ad"
    },
    "slug": "donk-secreto-willard-lasso-de-1990-c3348"
-  },
-  {
-   "id": "yt:uaIY5pjhpsg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=uaIY5pjhpsg",
-   "video_id": "uaIY5pjhpsg",
-   "author": "LunarGaming",
-   "published_at": "2026-11-29T18:00:29Z",
-   "title_original": "GTA 6 - How To Get The Ocelot Jugular For Randy's Wish List (Spawn Location)",
-   "popularity": 3267,
-   "thumbnail": "https://i.ytimg.com/vi/uaIY5pjhpsg/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Ocelot Jugular para la lista de deseos de Randy",
-   "resumen": "Una guía muestra dónde aparece el Ocelot Jugular y cómo robarlo y entregárselo a Randy para completar su lista de deseos.",
-   "zona": "",
-   "como_conseguirlo": "Ubicar el Ocelot Jugular, robarlo y entregárselo a Randy (los pasos específicos están en el video).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Una guía muestra dónde aparece el Ocelot Jugular y cómo robarlo para completar la lista de deseos de Randy. El video explica la ubicación de aparición del vehículo y cómo entregárselo a Randy para cumplir el objetivo de robo de autos de su lista.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Ocelot Jugular para a lista de desejos de Randy",
-    "resumen": "Um guia mostra onde aparece o Ocelot Jugular e como roubá-lo e entregá-lo a Randy para completar a lista de desejos dele.",
-    "detalle": "Um guia mostra onde aparece o Ocelot Jugular e como roubá-lo para completar a lista de desejos de Randy. O vídeo explica o local de aparição do veículo e como entregá-lo a Randy para cumprir o objetivo de roubo de carros da lista dele.",
-    "pasos": [],
-    "src": "874ca0af7d"
-   },
-   "en": {
-    "titulo": "Ocelot Jugular for Randy's Wish List",
-    "resumen": "A guide shows where the Ocelot Jugular appears and how to steal it and deliver it to Randy to complete his wish list.",
-    "detalle": "A guide shows where the Ocelot Jugular appears and how to steal it to complete Randy's wish list. The video explains the vehicle's spawn location and how to deliver it to Randy to meet the car theft objective on his list.",
-    "pasos": [],
-    "src": "874ca0af7d"
-   },
-   "slug": "ocelot-jugular-para-la-lista-de-deseos-de-randy-ff0a5"
-  },
-  {
-   "id": "yt:mn-mUkaLHnA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=mn-mUkaLHnA",
-   "video_id": "mn-mUkaLHnA",
-   "author": "Dyce",
-   "published_at": "2026-11-29T18:00:17Z",
-   "title_original": "Randy's 7 Secret Cars in GTA 6 (All Locations)",
-   "popularity": 3842,
-   "thumbnail": "https://i.ytimg.com/vi/mn-mUkaLHnA/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "7 autos secretos de la lista de deseos de Randy",
-   "resumen": "La lista de deseos de Randy incluye siete autos que el mapa no muestra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax. El video indica dónde encontrar cada uno.",
-   "zona": "",
-   "como_conseguirlo": "Completar la lista de deseos de Randy con los siete autos indicados; el video muestra la ubicación de cada uno.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La lista de deseos de Randy incluye siete autos que el mapa no muestra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax.\n\nEl video indica dónde encontrar cada uno.",
-   "pasos": [
-    "Completar la lista de deseos de Randy con los siete autos: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular y Thrax",
-    "Ubicar cada auto siguiendo las indicaciones del video"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "7 carros secretos da lista de desejos do Randy",
-    "resumen": "A lista de desejos do Randy inclui sete carros que o mapa não mostra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax. O vídeo indica onde encontrar cada um.",
-    "detalle": "A lista de desejos do Randy inclui sete carros que o mapa não mostra: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax.\n\nO vídeo indica onde encontrar cada um.",
-    "pasos": [
-     "Completar a lista de desejos do Randy com os sete carros: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular e Thrax",
-     "Localizar cada carro seguindo as indicações do vídeo"
-    ],
-    "src": "5e3f7e23db"
-   },
-   "en": {
-    "titulo": "7 secret cars from Randy's wishlist",
-    "resumen": "Randy's wishlist includes seven cars that the map does not show: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax. The video indicates where to find each one.",
-    "detalle": "Randy's wishlist includes seven cars that the map does not show: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax.\n\nThe video indicates where to find each one.",
-    "pasos": [
-     "Complete Randy's wishlist with the seven cars: Baller ST-D, Pegassi Toros, Dubsta, Windsor Drop, Jubilee, Jugular, and Thrax",
-     "Locate each car following the directions in the video"
-    ],
-    "src": "5e3f7e23db"
-   },
-   "slug": "7-autos-secretos-de-la-lista-de-deseos-de-randy-d7842"
-  },
-  {
-   "id": "yt:bQ1UsVzbr9g",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=bQ1UsVzbr9g",
-   "video_id": "bQ1UsVzbr9g",
-   "author": "JZ3REP",
-   "published_at": "2026-11-29T17:46:43Z",
-   "title_original": "GTA 6: CONSIGUE LA PRINCIPE BURNISHED ALVINO - UBICACIÓN EXACTA",
-   "popularity": 16878,
-   "thumbnail": "https://i.ytimg.com/vi/bQ1UsVzbr9g/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Príncipe Burnished Alvino: cómo conseguirla",
-   "resumen": "Según la publicación, la Príncipe Burnished Alvino modificada se puede robar sin eliminar guardias y registrarla como vehículo personal por unos $9.000.",
-   "zona": "",
-   "como_conseguirlo": "Robarla sin eliminar a ningún guardia y registrarla como vehículo personal por unos $9.000. La ubicación exacta se muestra en el video, no en el texto.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Robar la Príncipe Burnished Alvino modificada sin eliminar a ningún guardia",
-    "Registrarla como vehículo personal por unos $9.000"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Príncipe Burnished Alvino: como conseguir",
-    "resumen": "Segundo a publicação, o Príncipe Burnished Alvino modificado pode ser roubado sem eliminar guardas e registrado como veículo pessoal por cerca de $9.000.",
-    "detalle": "",
-    "pasos": [
-     "Roubar o Príncipe Burnished Alvino modificado sem eliminar nenhum guarda",
-     "Registrá-lo como veículo pessoal por cerca de $9.000"
-    ],
-    "src": "4c986c7238"
-   },
-   "en": {
-    "titulo": "Prince Burnished Alvino: How to Get It",
-    "resumen": "According to the post, the modified Prince Burnished Alvino can be stolen without killing guards and registered as a personal vehicle for about $9,000.",
-    "detalle": "",
-    "pasos": [
-     "Steal the modified Prince Burnished Alvino without killing any guards",
-     "Register it as a personal vehicle for about $9,000"
-    ],
-    "src": "4c986c7238"
-   },
-   "slug": "principe-burnished-alvino-como-conseguirla-500fd",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ifxSdq1AZHE",
-     "video_id": "ifxSdq1AZHE",
-     "author": "Jay Dunna ",
-     "popularity": 14411,
-     "published_at": "2026-12-06T04:56:56Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:NP02EJWbOn8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=NP02EJWbOn8",
-   "video_id": "NP02EJWbOn8",
-   "author": "Legacy Gaming",
-   "published_at": "2026-11-29T17:43:50Z",
-   "title_original": "10 Secret Weapons You NEED To Find in GTA 6 (Legendary Guide)",
-   "popularity": 13484,
-   "thumbnail": "https://i.ytimg.com/vi/NP02EJWbOn8/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "10 armas legendarias difíciles de encontrar",
-   "resumen": "Video que recorre 10 armas legendarias poco visibles, como Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 y Kolt & Associates Vatra, con su ubicación y estadísticas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "10 armas lendárias difíceis de encontrar",
-    "resumen": "Vídeo que percorre 10 armas lendárias pouco visíveis, como Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 e Kolt & Associates Vatra, com sua localização e estatísticas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "02b6dfc2b9"
-   },
-   "en": {
-    "titulo": "10 Hard-to-Find Legendary Weapons",
-    "resumen": "A video going through 10 little-seen legendary weapons, such as the Smuggler Gorse 425, Assassin Nipper 38, Gun Nut SMS-01 and Kolt & Associates Vatra, with their locations and stats.",
-    "detalle": "",
-    "pasos": [],
-    "src": "02b6dfc2b9"
-   },
-   "slug": "10-armas-legendarias-dificiles-de-encontrar-8445a"
-  },
-  {
-   "id": "yt:HE-FePH7CVc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=HE-FePH7CVc",
-   "video_id": "HE-FePH7CVc",
-   "author": "lowbitt",
-   "published_at": "2026-11-29T16:15:28Z",
-   "title_original": "El BÚNKER SECRETO del presidente en GTA 6",
-   "popularity": 2052,
-   "thumbnail": "https://i.ytimg.com/vi/HE-FePH7CVc/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Búnker secreto del presidente en Sharktooth Island",
-   "resumen": "Un búnker oculto en Sharktooth Island con una caja fuerte que, según el video, da la pistola 1922 de Russo, un arma única. El video menciona un segundo búnker con un tanque, pero no lo muestra.",
-   "zona": "Sharktooth Island",
-   "como_conseguirlo": "Buscar la puerta llena de grafitis, ingresar el código 010317, llegar al despacho y abrir la caja fuerte con el código 2975.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un búnker secreto del presidente Joe Russo en Sharktooth Island, relacionado con una nota del agente Trogon que menciona la descripción del video.\n\nEn el búnker hay una caja fuerte que, según el video, da la pistola 1922 de Russo, un arma única. Para llegar a ella hay que usar dos códigos: el de la puerta y el de la caja fuerte. Según la descripción, el código de la puerta corresponde al cumpleaños de Russo.\n\nEl video también menciona un segundo búnker que esconde un tanque, pero no lo muestra.",
-   "pasos": [
-    "Buscar la puerta llena de grafitis en Sharktooth Island.",
-    "Ingresar el código 010317 en la puerta.",
-    "Entrar hasta el despacho.",
-    "Abrir la caja fuerte con el código 2975 para obtener la pistola 1922 de Russo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Bunker secreto do presidente em Sharktooth Island",
-    "resumen": "Um bunker escondido em Sharktooth Island com um cofre que, segundo o vídeo, dá a pistola 1922 de Russo, uma arma única. O vídeo menciona um segundo bunker com um tanque, mas não o mostra.",
-    "detalle": "Um bunker secreto do presidente Joe Russo em Sharktooth Island, relacionado a uma nota do agente Trogon que menciona a descrição do vídeo.\n\nNo bunker há um cofre que, segundo o vídeo, dá a pistola 1922 de Russo, uma arma única. Para chegar até ele é preciso usar dois códigos: o da porta e o do cofre. Segundo a descrição, o código da porta corresponde ao aniversário de Russo.\n\nO vídeo também menciona um segundo bunker que esconde um tanque, mas não o mostra.",
-    "pasos": [
-     "Procurar a porta cheia de grafites em Sharktooth Island.",
-     "Digitar o código 010317 na porta.",
-     "Entrar até o escritório.",
-     "Abrir o cofre com o código 2975 para pegar a pistola 1922 de Russo."
-    ],
-    "src": "8e59d51104"
-   },
-   "en": {
-    "titulo": "President's Secret Bunker on Sharktooth Island",
-    "resumen": "A hidden bunker on Sharktooth Island with a safe that, according to the video, gives Russo's 1922 pistol, a unique weapon. The video mentions a second bunker with a tank, but does not show it.",
-    "detalle": "A secret bunker belonging to President Joe Russo on Sharktooth Island, tied to a note from Agent Trogon that is mentioned in the video description.\n\nInside the bunker is a safe that, according to the video, gives Russo's 1922 pistol, a unique weapon. To get to it, you need two codes: one for the door and one for the safe. According to the description, the door code corresponds to Russo's birthday.\n\nThe video also mentions a second bunker that hides a tank, but does not show it.",
-    "pasos": [
-     "Find the graffiti-covered door on Sharktooth Island.",
-     "Enter the code 010317 on the door.",
-     "Go inside to the office.",
-     "Open the safe with the code 2975 to get Russo's 1922 pistol."
-    ],
-    "src": "8e59d51104"
-   },
-   "slug": "bunker-secreto-del-presidente-en-sharktooth-island-58534",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=2kE9GZ-u13M",
-     "video_id": "2kE9GZ-u13M",
-     "author": "YugioGG",
-     "popularity": 2013,
-     "published_at": "2026-12-07T19:00:21Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:-z4SyskNdHw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=-z4SyskNdHw",
-   "video_id": "-z4SyskNdHw",
-   "author": "DZ",
-   "published_at": "2026-11-29T16:00:35Z",
-   "title_original": "Hidden Locations Luxury Watches in GTA 6 #gta6",
-   "popularity": 9040,
-   "thumbnail": "https://i.ytimg.com/vi/-z4SyskNdHw/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Lugar oculto con relojes de lujo",
-   "resumen": "Según el video, en un punto secreto aparecen gratis dos relojes de lujo: un AP Royal Oak esmeralda y un Rolex Day-Date con diamantes.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Local oculto com relógios de luxo",
-    "resumen": "Segundo o vídeo, em um ponto secreto aparecem de graça dois relógios de luxo: um AP Royal Oak esmeralda e um Rolex Day-Date com diamantes.",
-    "detalle": "",
-    "pasos": [],
-    "src": "4a11d78d66"
-   },
-   "en": {
-    "titulo": "Hidden Spot with Luxury Watches",
-    "resumen": "According to the video, at a secret spot two luxury watches appear for free: an emerald AP Royal Oak and a diamond-set Rolex Day-Date.",
-    "detalle": "",
-    "pasos": [],
-    "src": "4a11d78d66"
-   },
-   "slug": "lugar-oculto-con-relojes-de-lujo-7def5"
-  },
-  {
-   "id": "yt:vs0Nxo20Lnk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=vs0Nxo20Lnk",
-   "video_id": "vs0Nxo20Lnk",
-   "author": "LOOKY",
-   "published_at": "2026-11-29T16:00:00Z",
-   "title_original": "GTA 6 : 16 véhicules complément FOU et insolite ! (localisation)",
-   "popularity": 8993,
-   "thumbnail": "https://i.ytimg.com/vi/vs0Nxo20Lnk/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "16 vehículos ocultos en GTA 6",
-   "resumen": "Recopilación de vehículos insólitos y prototipos escondidos, incluidos algunos en los pantanos, según la descripción. El texto no detalla los vehículos concretos ni los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "16 veículos escondidos no GTA 6",
-    "resumen": "Compilação de veículos incomuns e protótipos escondidos, incluindo alguns nos pântanos, segundo a descrição. O texto não detalha os veículos específicos nem os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d976c69f59"
-   },
-   "en": {
-    "titulo": "16 hidden vehicles in GTA 6",
-    "resumen": "A compilation of unusual vehicles and hidden prototypes, including some in the swamps, according to the description. The text does not detail the specific vehicles or the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d976c69f59"
-   },
-   "slug": "16-vehiculos-ocultos-en-gta-6-d252f"
-  },
-  {
-   "id": "yt:W546cqClmfc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=W546cqClmfc",
-   "video_id": "W546cqClmfc",
-   "author": "Vice City @ 6",
-   "published_at": "2026-11-29T15:35:38Z",
-   "title_original": "GTA 6 Best Money Method, Chapter 5: Follow the Truck to a $144,000 Vault",
-   "popularity": 2705,
-   "thumbnail": "https://i.ytimg.com/vi/W546cqClmfc/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robo al camión blindado con dinero marcado",
-   "resumen": "Tras completar la misión opcional de Yasmani al final del capítulo 4, se puede seguir al camión blindado hasta un banco y entrar a la bóveda detrás del guardia. El dinero son billetes marcados que solo se pueden vender con el Dye Pack Jammer.",
-   "zona": "Café Orquídea y banco principal",
-   "como_conseguirlo": "Completar la misión opcional de Yasmani 'That's Where The Money Is' al final del capítulo 4, esperar en el Café Orquídea a la camioneta de seguridad, seguirla hasta el banco, entrar a la bóveda detrás del guardia y robarla. Conseguir antes el Dye Pack Jammer (Credit Check, capítulo 3) para vender el dinero marcado.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un método de dinero que se activa en el capítulo 5. El botín sale de un camión blindado que se puede seguir hasta un banco, donde el guardia lleva el dinero a la bóveda, que queda abierta por un rato.\n\nEl efecto es que el dinero son billetes marcados. Los compradores comunes no los compran hasta que se consiga el Dye Pack Jammer, que se obtiene con Credit Check en el capítulo 3. Según la descripción, Yasmani es quien paga más por ese dinero.\n\nAl robar la bóveda aparecen cuatro estrellas de búsqueda desde el primer momento.",
-   "pasos": [
-    "Completar la misión opcional de Yasmani \"That's Where The Money Is\" al final del capítulo 4.",
-    "Esperar en el Café Orquídea a que llegue la camioneta de seguridad.",
-    "Seguir al camión blindado hasta el banco y entrar a la bóveda detrás del guardia.",
-    "Robar el dinero marcado y venderlo con el Dye Pack Jammer (conseguido con Credit Check, capítulo 3)."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubo ao carro-forte com dinheiro marcado",
-    "resumen": "Depois de completar a missão opcional do Yasmani no final do capítulo 4, dá para seguir o carro-forte até um banco e entrar no cofre atrás do guarda. O dinheiro são notas marcadas que só podem ser vendidas com o Dye Pack Jammer.",
-    "detalle": "É um método de dinheiro que é ativado no capítulo 5. O saque sai de um carro-forte que pode ser seguido até um banco, onde o guarda leva o dinheiro para o cofre, que fica aberto por um tempo.\n\nO efeito é que o dinheiro são notas marcadas. Os compradores comuns não compram até que se consiga o Dye Pack Jammer, que é obtido com Credit Check no capítulo 3. Segundo a descrição, o Yasmani é quem paga mais por esse dinheiro.\n\nAo roubar o cofre, aparecem quatro estrelas de busca desde o primeiro momento.",
-    "pasos": [
-     "Completar a missão opcional do Yasmani \"That's Where The Money Is\" no final do capítulo 4.",
-     "Esperar no Café Orquídea até que chegue a van de segurança.",
-     "Seguir o carro-forte até o banco e entrar no cofre atrás do guarda.",
-     "Roubar o dinheiro marcado e vendê-lo com o Dye Pack Jammer (conseguido com Credit Check, capítulo 3)."
-    ],
-    "src": "fded2c6687"
-   },
-   "en": {
-    "titulo": "Armored Truck Heist with Marked Money",
-    "resumen": "After completing Yasmani's optional mission at the end of Chapter 4, you can follow the armored truck to a bank and enter the vault behind the guard. The money is marked bills that can only be sold with the Dye Pack Jammer.",
-    "detalle": "This is a money method that becomes available in Chapter 5. The loot comes from an armored truck that can be followed to a bank, where the guard takes the money to the vault, which stays open for a while.\n\nThe effect is that the money is marked bills. Regular buyers won't purchase them until you get the Dye Pack Jammer, which is obtained with Credit Check in Chapter 3. According to the description, Yasmani is the one who pays the most for this money.\n\nWhen you rob the vault, four wanted stars appear right away.",
-    "pasos": [
-     "Complete Yasmani's optional mission \"That's Where The Money Is\" at the end of Chapter 4.",
-     "Wait at Café Orquídea for the security van to arrive.",
-     "Follow the armored truck to the bank and enter the vault behind the guard.",
-     "Steal the marked money and sell it with the Dye Pack Jammer (obtained with Credit Check, Chapter 3)."
-    ],
-    "src": "fded2c6687"
-   },
-   "slug": "robo-al-camion-blindado-con-dinero-marcado-65d18",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=zDnwapju6BA",
-     "video_id": "zDnwapju6BA",
-     "author": "ChazSG",
-     "popularity": 2564,
-     "published_at": "2026-12-06T17:00:28Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:4LyjEBNjVD8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=4LyjEBNjVD8",
-   "video_id": "4LyjEBNjVD8",
-   "author": "Player's Almanac",
-   "published_at": "2026-11-29T15:00:13Z",
-   "title_original": "GTA 6 Cars You Can't Get Back If You Sell Them",
-   "popularity": 6805,
-   "thumbnail": "https://i.ytimg.com/vi/4LyjEBNjVD8/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Autos que no conviene vender en GTA 6",
-   "resumen": "Tres autos únicos que se pierden si se venden: el Maibatsu Penumbra FF de Vespucci Island, el Royal Ruby Emerus y el Charred Toros. Las correcciones del video indican que la pintura puede restaurarse en un taller de mods y que la recuperación al vender es incierta.",
-   "zona": "Vespucci Island",
-   "como_conseguirlo": "Ubicar los autos en un garaje de Vespucci Island y no venderlos; si se pinta el Charred Toros, restaurar la pintura con la opción 'Restore paint job' de un taller de mods tras registrarlo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay tres autos únicos que se pierden si los vendés: el Maibatsu Penumbra FF (el auto de Fast and Furious), el Royal Ruby Emerus y el Charred Toros, el amarillo que se vuelve negro. Los tres están en Vespucci Island.\n\nEl Penumbra FF y el Emerus están en un garaje de la isla. El Penumbra FF se vende por unos 1.200 dólares y repintarlo elimina la librea de la película. El Emerus se vende por 33.000 dólares, pero es único.\n\nLas correcciones del video indican que la pintura del Charred Toros puede restaurarse después de registrarlo, con la opción 'Restore paint job' de un taller de mods. Sobre la recuperación al vender, el video dice que no está comprobada.",
-   "pasos": [
-    "Ubicar los autos en un garaje de Vespucci Island",
-    "No vender el Maibatsu Penumbra FF, el Royal Ruby Emerus ni el Charred Toros",
-    "Si pintás el Charred Toros, registrarlo y usar 'Restore paint job' en un taller de mods para recuperar la pintura original"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Carros que não vale a pena vender no GTA 6",
-    "resumen": "Três carros únicos que se perdem se forem vendidos: o Maibatsu Penumbra FF de Vespucci Island, o Royal Ruby Emerus e o Charred Toros. As correções do vídeo indicam que a pintura pode ser restaurada em uma oficina de mods e que a recuperação ao vender não é garantida.",
-    "detalle": "Há três carros únicos que se perdem se você vendê-los: o Maibatsu Penumbra FF (o carro de Fast and Furious), o Royal Ruby Emerus e o Charred Toros, o amarelo que vira preto. Os três estão em Vespucci Island.\n\nO Penumbra FF e o Emerus estão em uma garagem da ilha. O Penumbra FF é vendido por cerca de 1.200 dólares, e repintá-lo elimina a pintura do filme. O Emerus é vendido por 33.000 dólares, mas é único.\n\nAs correções do vídeo indicam que a pintura do Charred Toros pode ser restaurada depois de registrá-lo, com a opção 'Restore paint job' em uma oficina de mods. Sobre a recuperação ao vender, o vídeo diz que não foi comprovada.",
-    "pasos": [
-     "Localizar os carros em uma garagem de Vespucci Island",
-     "Não vender o Maibatsu Penumbra FF, o Royal Ruby Emerus nem o Charred Toros",
-     "Se você pintar o Charred Toros, registrá-lo e usar 'Restore paint job' em uma oficina de mods para recuperar a pintura original"
-    ],
-    "src": "6d44793cbd"
-   },
-   "en": {
-    "titulo": "Cars you shouldn't sell in GTA 6",
-    "resumen": "Three unique cars are lost if sold: the Maibatsu Penumbra FF from Vespucci Island, the Royal Ruby Emerus, and the Charred Toros. The video's corrections indicate the paint can be restored at a mod shop, and that the recovery when selling is uncertain.",
-    "detalle": "There are three unique cars that you lose if you sell them: the Maibatsu Penumbra FF (the Fast and Furious car), the Royal Ruby Emerus, and the Charred Toros, the yellow one that turns black. All three are on Vespucci Island.\n\nThe Penumbra FF and the Emerus are in a garage on the island. The Penumbra FF sells for about $1,200, and repainting it removes the movie livery. The Emerus sells for $33,000, but it is unique.\n\nThe video's corrections indicate that the Charred Toros' paint can be restored after registering it, using the 'Restore paint job' option at a mod shop. Regarding recovery when selling, the video says it has not been verified.",
-    "pasos": [
-     "Locate the cars in a garage on Vespucci Island",
-     "Don't sell the Maibatsu Penumbra FF, the Royal Ruby Emerus, or the Charred Toros",
-     "If you repaint the Charred Toros, register it and use 'Restore paint job' at a mod shop to recover the original paint"
-    ],
-    "src": "6d44793cbd"
-   },
-   "slug": "autos-que-no-conviene-vender-en-gta-6-74b5b"
   }
  ]
 }
