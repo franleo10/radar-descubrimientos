@@ -1,7 +1,163 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-23T11:28:55Z",
+ "updated_at": "2026-12-23T18:59:32Z",
  "entries": [
+  {
+   "id": "yt:vVd73clQk7A",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=vVd73clQk7A",
+   "video_id": "vVd73clQk7A",
+   "author": "LunarGaming",
+   "published_at": "2026-12-23T12:00:12Z",
+   "title_original": "GTA 6 - 7 Best Places To Rob For Money (Highest Paying Robberies)",
+   "popularity": 2058,
+   "thumbnail": "https://i.ytimg.com/vi/vVd73clQk7A/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Los 7 robos que más dinero dan",
+   "resumen": "Guía de los atracos ilegales de mayor pago antes de desbloquear las bóvedas del banco en el capítulo 4. Algunos dan vehículos únicos y drogas valiosas que se pueden vender.",
+   "zona": "Kingpin Bowling, Casa Guardia, M7 Weed Grow, Carter Mining Boathouse, Sunrise RV Park, Brooks Boatworks, La Cascara Motel",
+   "como_conseguirlo": "Ir a cada una de las ubicaciones listadas y completar el robo; vender la droga a Tyrone para ganar más dinero.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Son siete atracos ilegales de mayor pago disponibles antes de desbloquear las bóvedas del banco en el capítulo 4. Algunos dan botín valioso, drogas y vehículos únicos.\n\nLa descripción indica que los pagos se calculan sin vender los vehículos únicos, así que se pueden conservar. Las drogas obtenidas se pueden vender a Tyrone para ganar más dinero.",
+   "pasos": [
+    "Completar el robo en Kingpin Bowling.",
+    "Completar el robo en Casa Guardia.",
+    "Completar el robo en M7 Weed Grow.",
+    "Completar el robo en Carter Mining Boathouse.",
+    "Completar el robo en Sunrise RV Park.",
+    "Completar el robo en Brooks Boatworks.",
+    "Completar el robo en La Cascara Motel.",
+    "Vender la droga obtenida a Tyrone para ganar más dinero."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Os 7 assaltos que mais rendem dinheiro",
+    "resumen": "Guia dos assaltos ilegais de maior pagamento disponíveis antes de desbloquear os cofres do banco no capítulo 4. Alguns dão veículos únicos e drogas valiosas que podem ser vendidas.",
+    "detalle": "São sete assaltos ilegais de maior pagamento disponíveis antes de desbloquear os cofres do banco no capítulo 4. Alguns rendem saques valiosos, drogas e veículos únicos.\n\nA descrição indica que os pagamentos são calculados sem vender os veículos únicos, então é possível ficar com eles. As drogas obtidas podem ser vendidas para Tyrone para ganhar mais dinheiro.",
+    "pasos": [
+     "Completar o assalto no Kingpin Bowling.",
+     "Completar o assalto na Casa Guardia.",
+     "Completar o assalto no M7 Weed Grow.",
+     "Completar o assalto no Carter Mining Boathouse.",
+     "Completar o assalto no Sunrise RV Park.",
+     "Completar o assalto no Brooks Boatworks.",
+     "Completar o assalto no La Cascara Motel.",
+     "Vender a droga obtida para Tyrone para ganhar mais dinheiro."
+    ],
+    "src": "e1c1b053ae"
+   },
+   "en": {
+    "titulo": "The 7 Highest-Paying Heists",
+    "resumen": "Guide to the highest-paying illegal heists available before the bank vaults unlock in Chapter 4. Some give unique vehicles and valuable drugs that can be sold.",
+    "detalle": "These are seven of the highest-paying illegal heists available before the bank vaults unlock in Chapter 4. Some give valuable loot, drugs, and unique vehicles.\n\nThe description notes that payouts are calculated without selling the unique vehicles, so they can be kept. The drugs obtained can be sold to Tyrone to earn more money.",
+    "pasos": [
+     "Complete the heist at Kingpin Bowling.",
+     "Complete the heist at Casa Guardia.",
+     "Complete the heist at M7 Weed Grow.",
+     "Complete the heist at Carter Mining Boathouse.",
+     "Complete the heist at Sunrise RV Park.",
+     "Complete the heist at Brooks Boatworks.",
+     "Complete the heist at La Cascara Motel.",
+     "Sell the obtained drugs to Tyrone to earn more money."
+    ],
+    "src": "e1c1b053ae"
+   },
+   "slug": "los-7-robos-que-mas-dinero-dan-c2d25"
+  },
+  {
+   "id": "yt:eEb_BFUlTfM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=eEb_BFUlTfM",
+   "video_id": "eEb_BFUlTfM",
+   "author": "Fateh2r Gaming",
+   "published_at": "2026-12-23T11:01:07Z",
+   "title_original": "How to Rob ATMs in GTA 6 With No Wanted Stars! #gta6 #gtavi #shorts",
+   "popularity": 3215,
+   "thumbnail": "https://i.ytimg.com/vi/eEb_BFUlTfM/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robar cajeros automáticos sin estrellas de búsqueda",
+   "resumen": "Truco para sacar un cajero entero de la pared con un guinche sin llamar a la policía. El compañero arrastra el cajero mientras el jugador se aleja en otro vehículo.",
+   "zona": "",
+   "como_conseguirlo": "Usar un vehículo con guinche y enganchar el cajero; elegir la opción Wait Here; decirle al compañero que siga con el vehículo enganchado para arrancar el cajero; después recoger el dinero que cae.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un truco para robar un cajero automático sin estrellas de búsqueda. Se saca el cajero entero de la pared con un vehículo con guinche y un compañero.\n\nEl compañero arrastra el cajero enganchado mientras el jugador se aleja en otro vehículo. Cuando cae el dinero, se recoge sin tener que enfrentar una persecución policial.",
+   "pasos": [
+    "Usar un vehículo con guinche y enganchar el cajero.",
+    "Elegir la opción Wait Here.",
+    "Decirle al compañero que siga con el vehículo enganchado para arrancar el cajero.",
+    "Alejarse en otro vehículo mientras el cajero es arrancado de la pared.",
+    "Recoger el dinero que cae."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Roubar caixas eletrônicos sem estrelas de busca",
+    "resumen": "Truque para arrancar um caixa eletrônico inteiro da parede com um guincho, sem chamar a polícia. O parceiro arrasta o caixa enquanto o jogador se afasta em outro veículo.",
+    "detalle": "É um truque para roubar um caixa eletrônico sem estrelas de busca. Arranca-se o caixa inteiro da parede com um veículo com guincho e um parceiro.\n\nO parceiro arrasta o caixa engatado enquanto o jogador se afasta em outro veículo. Quando o dinheiro cai, é recolhido sem enfrentar uma perseguição policial.",
+    "pasos": [
+     "Usar um veículo com guincho e engatar o caixa eletrônico.",
+     "Escolher a opção Wait Here.",
+     "Dizer ao parceiro para seguir com o veículo engatado para arrancar o caixa.",
+     "Afastar-se em outro veículo enquanto o caixa é arrancado da parede.",
+     "Recolher o dinheiro que cai."
+    ],
+    "src": "6cd3e7f3b5"
+   },
+   "en": {
+    "titulo": "Stealing ATMs Without Wanted Stars",
+    "resumen": "A trick to pull an entire ATM out of the wall with a tow truck without calling the police. The partner drags the ATM while the player drives away in another vehicle.",
+    "detalle": "This is a trick to steal an ATM without wanted stars. The whole ATM is pulled out of the wall using a tow vehicle and a partner.\n\nThe partner drags the hooked ATM while the player drives away in another vehicle. When the money drops, it is picked up without facing a police chase.",
+    "pasos": [
+     "Use a tow vehicle and hook the ATM.",
+     "Choose the Wait Here option.",
+     "Tell your partner to keep driving the hooked vehicle to rip out the ATM.",
+     "Drive away in another vehicle while the ATM is pulled from the wall.",
+     "Collect the money that falls out."
+    ],
+    "src": "6cd3e7f3b5"
+   },
+   "slug": "robar-cajeros-automaticos-sin-estrellas-de-busqueda-5ebc4"
+  },
+  {
+   "id": "yt:AImICLNMOEM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=AImICLNMOEM",
+   "video_id": "AImICLNMOEM",
+   "author": "Vin's",
+   "published_at": "2026-12-23T09:00:01Z",
+   "title_original": "GTA 6: REVENEZ ici TUER L'ALLIGATOR pour RÉCUPÉRER L'ARME en OR de MONTY",
+   "popularity": 5314,
+   "thumbnail": "https://i.ytimg.com/vi/AImICLNMOEM/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Arma de oro de Monty tras matar al caimán",
+   "resumen": "Según el título, hay que matar a un caimán para recuperar el arma de oro de Monty. La descripción no trae más detalles.",
+   "zona": "",
+   "como_conseguirlo": "Según el título: ir al lugar del caimán, matarlo y recuperar el arma de oro de Monty. El texto no da pasos concretos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Arma de ouro do Monty após matar o jacaré",
+    "resumen": "Segundo o título, é preciso matar um jacaré para recuperar a arma de ouro do Monty. A descrição não traz mais detalhes.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e8fbe18ed0"
+   },
+   "en": {
+    "titulo": "Monty's Gold Gun After Killing the Gator",
+    "resumen": "According to the title, you need to kill a gator to recover Monty's gold gun. The description has no further details.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e8fbe18ed0"
+   },
+   "slug": "arma-de-oro-de-monty-tras-matar-al-caiman-141f1"
+  },
   {
    "id": "yt:jLgzB6MTXQo",
    "source": "youtube",
@@ -75,6 +231,93 @@
     "src": "1cb69668f2"
    },
    "slug": "bitelo-dorado-escondido-y-tuning-completo-898aa"
+  },
+  {
+   "id": "yt:OU8rFYma1js",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=OU8rFYma1js",
+   "video_id": "OU8rFYma1js",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-23T00:00:29Z",
+   "title_original": "GTA 6 SECRET Airport Bike Location – Dogfight FCR! ✈️ #gta6  #shorts",
+   "popularity": 7119,
+   "thumbnail": "https://i.ytimg.com/vi/OU8rFYma1js/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Motocicleta Übermacht Dogfight FCR en el aeropuerto",
+   "resumen": "Una moto rara Übermacht Dogfight FCR está escondida en el garaje de una escuela de vuelo en el aeropuerto de Vice City.",
+   "zona": "Vice City International Airport",
+   "como_conseguirlo": "Ir a la escuela de vuelo del aeropuerto de Vice City, abrir la puerta corrediza del garaje y recoger la moto.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "La Übermacht Dogfight FCR es una moto rara de la categoría Retro Standout Vehicles, con una pintura de estilo aviación de época y aspecto de café racer.\n\nEstá escondida dentro del garaje de una escuela de vuelo en el Aeropuerto Internacional de Vice City. Según el video, tiene velocidad 6.3/10 y aceleración 7.7/10.",
+   "pasos": [
+    "Ir a la escuela de vuelo del Aeropuerto Internacional de Vice City.",
+    "Abrir la puerta corrediza del garaje.",
+    "Encontrar y recoger la Übermacht Dogfight FCR."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Motocicleta Übermacht Dogfight FCR no aeroporto",
+    "resumen": "Uma moto rara Übermacht Dogfight FCR está escondida na garagem de uma escola de voo no aeroporto de Vice City.",
+    "detalle": "A Übermacht Dogfight FCR é uma moto rara da categoria Retro Standout Vehicles, com pintura em estilo aviação de época e visual de café racer.\n\nEla está escondida dentro da garagem de uma escola de voo no Aeroporto Internacional de Vice City. Segundo o vídeo, tem velocidade 6.3/10 e aceleração 7.7/10.",
+    "pasos": [
+     "Ir até a escola de voo do Aeroporto Internacional de Vice City.",
+     "Abrir a porta de correr da garagem.",
+     "Encontrar e pegar a Übermacht Dogfight FCR."
+    ],
+    "src": "d14af326f1"
+   },
+   "en": {
+    "titulo": "Übermacht Dogfight FCR Motorcycle at the Airport",
+    "resumen": "A rare Übermacht Dogfight FCR motorcycle is hidden in a flight school garage at Vice City Airport.",
+    "detalle": "The Übermacht Dogfight FCR is a rare motorcycle in the Retro Standout Vehicles category, with a vintage aviation-style paint job and a café racer look.\n\nIt is hidden inside a flight school garage at Vice City International Airport. According to the video, it has a speed rating of 6.3/10 and an acceleration rating of 7.7/10.",
+    "pasos": [
+     "Go to the flight school at Vice City International Airport.",
+     "Open the garage's sliding door.",
+     "Find and collect the Übermacht Dogfight FCR."
+    ],
+    "src": "d14af326f1"
+   },
+   "slug": "motocicleta-ubermacht-dogfight-fcr-en-el-aeropuerto-a11b1"
+  },
+  {
+   "id": "yt:FY2Eki2xzV8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FY2Eki2xzV8",
+   "video_id": "FY2Eki2xzV8",
+   "author": "Arkay Gaming Tv ",
+   "published_at": "2026-12-23T00:00:14Z",
+   "title_original": "🔥 GTA 6 ESCONDE 120.000$ en un BARCO ABANDONADO (Ubicación Secreta)",
+   "popularity": 11077,
+   "thumbnail": "https://i.ytimg.com/vi/FY2Eki2xzV8/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Alijo de 120.000 dólares en un barco carguero",
+   "resumen": "Un carguero varado en Leonida tiene un alijo oculto con 120.000 dólares y un cromo coleccionable durante el modo historia.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Ir hasta el carguero varado siguiendo la guía del video y recoger el alijo oculto y el cromo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Esconderijo de US$ 120.000 em um navio cargueiro",
+    "resumen": "Um cargueiro encalhado em Leonida tem um esconderijo oculto com US$ 120.000 e um cromo colecionável durante o modo história.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c83c48b912"
+   },
+   "en": {
+    "titulo": "$120,000 Stash on a Cargo Ship",
+    "resumen": "A cargo ship stranded in Leonida has a hidden stash with $120,000 and a collectible card during the story mode.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c83c48b912"
+   },
+   "slug": "alijo-de-120-000-dolares-en-un-barco-carguero-8f60b"
   },
   {
    "id": "yt:aW-R8d2mpTk",
@@ -164,6 +407,61 @@
     "src": "8e8c2f6c5a"
    },
    "slug": "robo-a-bovedas-de-bancos-en-solitario-a25c3"
+  },
+  {
+   "id": "yt:0MZPPq-QCfI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0MZPPq-QCfI",
+   "video_id": "0MZPPq-QCfI",
+   "author": "MinMax Gaming",
+   "published_at": "2026-12-22T22:02:06Z",
+   "title_original": "How to Rob the 5 Most Profitable Gang Hideouts in GTA 6 (Solo, 100% Stealth)",
+   "popularity": 3134,
+   "thumbnail": "https://i.ytimg.com/vi/0MZPPq-QCfI/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Los 5 escondites de pandillas más rentables",
+   "resumen": "Video que muestra cómo robar cinco escondites de pandillas con sigilo, indicando cuánto dinero da cada uno. Es una forma de ganar dinero dentro del juego.",
+   "zona": "Vespucci Mansion, Casa Guardia, La Cascara Motel, Brooks Boatworks, Industrial Weed Grow",
+   "como_conseguirlo": "Entrar a cada escondite sin ser detectado y recolectar el botín y los objetos de valor.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video muestra cómo robar cinco escondites de pandillas de forma sigilosa, jugando en solitario, para conseguir la mayor cantidad de dinero posible.\n\nLos escondites son Vespucci Mansion (58.500 $), Casa Guardia (68.500 $), La Cascara Motel (50.500 $), Brooks Boatworks (37.500 $) e Industrial Weed Grow (43.400 $), según los montos indicados en la descripción.",
+   "pasos": [
+    "Entrar a Vespucci Mansion sin ser detectado y recolectar el botín y los objetos de valor (58.500 $).",
+    "Entrar a Casa Guardia sin ser detectado y recolectar el botín y los objetos de valor (68.500 $).",
+    "Entrar a La Cascara Motel sin ser detectado y recolectar el botín y los objetos de valor (50.500 $).",
+    "Entrar a Brooks Boatworks sin ser detectado y recolectar el botín y los objetos de valor (37.500 $).",
+    "Entrar a Industrial Weed Grow sin ser detectado y recolectar el botín y los objetos de valor (43.400 $)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Os 5 esconderijos de gangues mais lucrativos",
+    "resumen": "Vídeo que mostra como roubar cinco esconderijos de gangues de forma furtiva, indicando quanto dinheiro cada um rende. É uma forma de ganhar dinheiro dentro do jogo.",
+    "detalle": "O vídeo mostra como roubar cinco esconderijos de gangues de forma furtiva, jogando sozinho, para conseguir a maior quantia possível de dinheiro.\n\nOs esconderijos são Vespucci Mansion (US$ 58.500), Casa Guardia (US$ 68.500), La Cascara Motel (US$ 50.500), Brooks Boatworks (US$ 37.500) e Industrial Weed Grow (US$ 43.400), segundo os valores indicados na descrição.",
+    "pasos": [
+     "Entrar na Vespucci Mansion sem ser detectado e recolher o saque e os objetos de valor (US$ 58.500).",
+     "Entrar na Casa Guardia sem ser detectado e recolher o saque e os objetos de valor (US$ 68.500).",
+     "Entrar no La Cascara Motel sem ser detectado e recolher o saque e os objetos de valor (US$ 50.500).",
+     "Entrar no Brooks Boatworks sem ser detectado e recolher o saque e os objetos de valor (US$ 37.500).",
+     "Entrar no Industrial Weed Grow sem ser detectado e recolher o saque e os objetos de valor (US$ 43.400)."
+    ],
+    "src": "43cf287c6f"
+   },
+   "en": {
+    "titulo": "The 5 Most Profitable Gang Hideouts",
+    "resumen": "Video showing how to stealthily rob five gang hideouts, with the amount of money each one pays. It is a way to earn money in the game.",
+    "detalle": "The video shows how to stealthily rob five gang hideouts, playing solo, to earn as much money as possible.\n\nThe hideouts are Vespucci Mansion ($58,500), Casa Guardia ($68,500), La Cascara Motel ($50,500), Brooks Boatworks ($37,500), and Industrial Weed Grow ($43,400), according to the amounts listed in the description.",
+    "pasos": [
+     "Enter Vespucci Mansion without being detected and collect the loot and valuables ($58,500).",
+     "Enter Casa Guardia without being detected and collect the loot and valuables ($68,500).",
+     "Enter La Cascara Motel without being detected and collect the loot and valuables ($50,500).",
+     "Enter Brooks Boatworks without being detected and collect the loot and valuables ($37,500).",
+     "Enter Industrial Weed Grow without being detected and collect the loot and valuables ($43,400)."
+    ],
+    "src": "43cf287c6f"
+   },
+   "slug": "los-5-escondites-de-pandillas-mas-rentables-1278d"
   },
   {
    "id": "yt:Ve4GJoztjrc",
@@ -26925,308 +27223,6 @@
     "src": "a838438317"
    },
    "slug": "mejores-decisiones-en-la-mision-de-halifax-e6746"
-  },
-  {
-   "id": "yt:0pEpwdSfOas",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0pEpwdSfOas",
-   "video_id": "0pEpwdSfOas",
-   "author": "Aiming4Gaming",
-   "published_at": "2026-11-29T21:17:08Z",
-   "title_original": "7 Secrets GTA 6 Does NOT Tell You!",
-   "popularity": 3077,
-   "thumbnail": "https://i.ytimg.com/vi/0pEpwdSfOas/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Siete mecánicas poco conocidas",
-   "resumen": "Lista de mecánicas ocultas: recuperar armas legendarias caídas, misiones secretas por Snapmatic, cambiar diseño de armas, lanchas más rápidas y Sea Sharks, mantener el motor encendido, piloto automático de lancha y cambiar de ropa para evitar reconocimiento policial.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Sete mecânicas pouco conhecidas",
-    "resumen": "Lista de mecânicas ocultas: recuperar armas lendárias caídas, missões secretas pelo Snapmatic, mudar o design das armas, lanchas mais rápidas e Sea Sharks, manter o motor ligado, piloto automático de lancha e trocar de roupa para evitar o reconhecimento policial.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f99b27736a"
-   },
-   "en": {
-    "titulo": "Seven Lesser-Known Mechanics",
-    "resumen": "A list of hidden mechanics: recovering dropped legendary weapons, secret Snapmatic missions, changing weapon designs, faster boats and Sea Sharks, keeping the engine running, boat autopilot, and changing clothes to avoid police recognition.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f99b27736a"
-   },
-   "slug": "siete-mecanicas-poco-conocidas-b4c45"
-  },
-  {
-   "id": "yt:-yc3MdLMPRU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=-yc3MdLMPRU",
-   "video_id": "-yc3MdLMPRU",
-   "author": "DPJ",
-   "published_at": "2026-11-29T21:13:43Z",
-   "title_original": "GTA 6 - 9 SECRET CARS Hidden Inside SCOOP Containers You DON'T Wanna Miss!",
-   "popularity": 7717,
-   "thumbnail": "https://i.ytimg.com/vi/-yc3MdLMPRU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "9 autos secretos en contenedores SCOOP",
-   "resumen": "Guía que muestra nueve autos ocultos dentro de contenedores SCOOP repartidos por el mapa, usando una herramienta de corte para abrirlos. El texto de la publicación es promocional y el detalle de cada ubicación no se ve completo en el texto.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Conseguir la Cut-Off Tool para abrir los contenedores SCOOP y ubicar cada auto según los capítulos del video (Maibatsu Blue Drake Penumbra, Annis Pixel Elegy GTR, Declasse Caliente Picador, entre otros).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La guía muestra nueve autos ocultos dentro de contenedores SCOOP repartidos por el mapa. Para abrirlos se necesita la Cut-Off Tool, cuya obtención también se explica en el video.\n\nEl video cubre estos autos: Maibatsu Blue Drake Penumbra, Annis Pixel Elegy GTR, Declasse Caliente Picador, BF Muckspreader Bandito, Bravado Bullion Gauntlet, Albany Cuban Hermes, Invetero Oubliette Coquette, Ubermacht Burning Cypher y Progen Black Widow Emerus. El texto de la publicación no detalla la ubicación de cada uno.",
-   "pasos": [
-    "Conseguir la Cut-Off Tool para abrir los contenedores SCOOP."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "9 carros secretos em contêineres SCOOP",
-    "resumen": "Guia que mostra nove carros escondidos dentro de contêineres SCOOP espalhados pelo mapa, usando uma ferramenta de corte para abri-los. O texto da publicação é promocional e o detalhe de cada localização não aparece completo no texto.",
-    "detalle": "O guia mostra nove carros escondidos dentro de contêineres SCOOP espalhados pelo mapa. Para abri-los é preciso a Cut-Off Tool, cuja obtenção também é explicada no vídeo.\n\nO vídeo cobre estes carros: Maibatsu Blue Drake Penumbra, Annis Pixel Elegy GTR, Declasse Caliente Picador, BF Muckspreader Bandito, Bravado Bullion Gauntlet, Albany Cuban Hermes, Invetero Oubliette Coquette, Ubermacht Burning Cypher e Progen Black Widow Emerus. O texto da publicação não detalha a localização de cada um.",
-    "pasos": [
-     "Conseguir a Cut-Off Tool para abrir os contêineres SCOOP."
-    ],
-    "src": "fc4a46d909"
-   },
-   "en": {
-    "titulo": "9 Secret Cars in SCOOP Containers",
-    "resumen": "A guide showing nine hidden cars inside SCOOP containers spread across the map, using a cutting tool to open them. The post text is promotional and the details of each location are not fully shown in the text.",
-    "detalle": "The guide shows nine hidden cars inside SCOOP containers spread across the map. To open them you need the Cut-Off Tool, whose acquisition is also explained in the video.\n\nThe video covers these cars: Maibatsu Blue Drake Penumbra, Annis Pixel Elegy GTR, Declasse Caliente Picador, BF Muckspreader Bandito, Bravado Bullion Gauntlet, Albany Cuban Hermes, Invetero Oubliette Coquette, Ubermacht Burning Cypher and Progen Black Widow Emerus. The post text does not detail the location of each one.",
-    "pasos": [
-     "Get the Cut-Off Tool to open the SCOOP containers."
-    ],
-    "src": "fc4a46d909"
-   },
-   "slug": "9-autos-secretos-en-contenedores-scoop-75272"
-  },
-  {
-   "id": "yt:U-_xJamRv64",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=U-_xJamRv64",
-   "video_id": "U-_xJamRv64",
-   "author": "Arekkz Gaming",
-   "published_at": "2026-11-29T21:00:23Z",
-   "title_original": "GTA 6 - How to Get a FREE Supercar & Secret Garage! (All 1010 Car Mural Locations)",
-   "popularity": 23273,
-   "thumbnail": "https://i.ytimg.com/vi/U-_xJamRv64/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Grotti 1010 Cheetah gratis y garaje secreto",
-   "resumen": "Completando el desafío de los murales del 1010 en Vice City se desbloquea el Grotti 1010 Cheetah y un garaje secreto con armero. La guía cubre la misión del Snapmatic y los 5 murales.",
-   "zona": "Vice City",
-   "como_conseguirlo": "Iniciar la misión secreta del Snapmatic, fotografiar correctamente los 5 murales del 1010 repartidos por Vice City (el 5/5 está en un tren pintado) y reclamar la recompensa, que incluye el auto y el garaje.",
-   "spoiler": true,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=I52-kVeQJKw",
-     "video_id": "I52-kVeQJKw",
-     "author": "Jay Dunna ",
-     "popularity": 9476,
-     "published_at": "2026-12-08T05:11:42Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=tFrvuW1DB4I",
-     "video_id": "tFrvuW1DB4I",
-     "author": "DarnellBros",
-     "popularity": 5911,
-     "published_at": "2026-12-10T13:00:08Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=059Yvvdcc1s",
-     "video_id": "059Yvvdcc1s",
-     "author": "SNIR",
-     "popularity": 5685,
-     "published_at": "2026-11-27T17:00:29Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=dN2IB_Xll_U",
-     "video_id": "dN2IB_Xll_U",
-     "author": "Caspahz",
-     "popularity": 4483,
-     "published_at": "2026-11-23T07:50:58Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=WKA7PMJRmnY",
-     "video_id": "WKA7PMJRmnY",
-     "author": "Riot Clipping | GTA 6 News, Clips & Viral Moments",
-     "popularity": 3289,
-     "published_at": "2026-12-05T00:00:10Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=h2Wf4AMoEpg",
-     "video_id": "h2Wf4AMoEpg",
-     "author": "Jay Dunna ",
-     "popularity": 2946,
-     "published_at": "2026-12-08T04:40:10Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "El Grotti 1010 Cheetah es un auto personalizado que se consigue gratis al completar el desafío de los murales del 1010, que se activa con una misión secreta del Snapmatic.\n\nLos cinco murales del 1010 están repartidos por Vice City, y el quinto está en un tren pintado. Hay que fotografiarlos correctamente para completar el desafío.\n\nAl terminar, la recompensa incluye el auto y un garaje secreto con armero.",
-   "pasos": [
-    "Iniciar la misión secreta del Snapmatic",
-    "Fotografiar correctamente los 5 murales del 1010 repartidos por Vice City (el 5/5 está en un tren pintado)",
-    "Reclamar la recompensa, que incluye el Grotti 1010 Cheetah y el garaje"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Grotti 1010 Cheetah grátis e garagem secreta",
-    "resumen": "Ao completar o desafio dos murais do 1010 em Vice City, desbloqueia-se o Grotti 1010 Cheetah e uma garagem secreta com armeiro. O guia cobre a missão do Snapmatic e os 5 murais.",
-    "detalle": "O Grotti 1010 Cheetah é um carro personalizado que se consegue grátis ao completar o desafio dos murais do 1010, que é ativado por uma missão secreta do Snapmatic.\n\nOs cinco murais do 1010 estão espalhados por Vice City, e o quinto fica em um trem pintado. É preciso fotografá-los corretamente para completar o desafio.\n\nAo terminar, a recompensa inclui o carro e uma garagem secreta com armeiro.",
-    "pasos": [
-     "Iniciar a missão secreta do Snapmatic",
-     "Fotografar corretamente os 5 murais do 1010 espalhados por Vice City (o 5/5 fica em um trem pintado)",
-     "Resgatar a recompensa, que inclui o Grotti 1010 Cheetah e a garagem"
-    ],
-    "src": "3cb869cf67"
-   },
-   "en": {
-    "titulo": "Free Grotti 1010 Cheetah and Secret Garage",
-    "resumen": "Completing the 1010 mural challenge in Vice City unlocks the Grotti 1010 Cheetah and a secret garage with a gunsmith. The guide covers the Snapmatic mission and the 5 murals.",
-    "detalle": "The Grotti 1010 Cheetah is a custom car that you can get for free by completing the 1010 mural challenge, which is triggered by a secret Snapmatic mission.\n\nThe five 1010 murals are spread across Vice City, and the fifth one is on a painted train. You have to photograph them correctly to complete the challenge.\n\nOnce finished, the reward includes the car and a secret garage with a gunsmith.",
-    "pasos": [
-     "Start the secret Snapmatic mission",
-     "Photograph all 5 of the 1010 murals spread across Vice City correctly (the 5/5 is on a painted train)",
-     "Claim the reward, which includes the Grotti 1010 Cheetah and the garage"
-    ],
-    "src": "3cb869cf67"
-   },
-   "slug": "grotti-1010-cheetah-gratis-y-garaje-secreto-7b13f"
-  },
-  {
-   "id": "yt:u3S_zjpg2-I",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=u3S_zjpg2-I",
-   "video_id": "u3S_zjpg2-I",
-   "author": "Spartan3319",
-   "published_at": "2026-11-29T20:59:55Z",
-   "title_original": "How to get a SECRET Anime Hypercar in GTA 6!",
-   "popularity": 5424,
-   "thumbnail": "https://i.ytimg.com/vi/u3S_zjpg2-I/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Hypercar secreto tipo anime",
-   "resumen": "Un hypercar oculto de estilo anime, descrito como uno de los autos más rápidos del juego. La descripción no detalla los pasos para conseguirlo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un hypercar oculto de estilo anime, que según el video es uno de los autos más rápidos del juego. La descripción no explica cómo conseguirlo.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Hypercar secreto estilo anime",
-    "resumen": "Um hypercar oculto de estilo anime, descrito como um dos carros mais rápidos do jogo. A descrição não detalha os passos para consegui-lo.",
-    "detalle": "Um hypercar oculto de estilo anime que, segundo o vídeo, é um dos carros mais rápidos do jogo. A descrição não explica como consegui-lo.",
-    "pasos": [],
-    "src": "9fedb81221"
-   },
-   "en": {
-    "titulo": "Secret Anime-Style Hypercar",
-    "resumen": "A hidden anime-style hypercar, described as one of the fastest cars in the game. The description does not detail the steps to get it.",
-    "detalle": "A hidden anime-style hypercar which, according to the video, is one of the fastest cars in the game. The description does not explain how to get it.",
-    "pasos": [],
-    "src": "9fedb81221"
-   },
-   "slug": "hypercar-secreto-tipo-anime-56de2"
-  },
-  {
-   "id": "yt:tj6NX3Q7AOM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=tj6NX3Q7AOM",
-   "video_id": "tj6NX3Q7AOM",
-   "author": "Zyro",
-   "published_at": "2026-11-29T20:00:16Z",
-   "title_original": "10 Secret Legendary Weapon Locations in GTA 6",
-   "popularity": 8299,
-   "thumbnail": "https://i.ytimg.com/vi/tj6NX3Q7AOM/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "10 armas legendarias secretas",
-   "resumen": "Video con una lista de diez armas legendarias o especiales con marca de tiempo para cada una, entre ellas la KVGA semiautomática y la Gold AK47. La descripción no explica las ubicaciones.",
-   "zona": "",
-   "como_conseguirlo": "Seguir las marcas de tiempo del video para cada arma; el texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video presenta una lista de diez armas legendarias o especiales, con una marca de tiempo para cada una, entre ellas la KVGA semiautomática y la Gold AK47. La descripción no explica dónde están las ubicaciones ni cómo conseguirlas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "10 armas lendárias secretas",
-    "resumen": "Vídeo com uma lista de dez armas lendárias ou especiais, com marcação de tempo para cada uma, entre elas a KVGA semiautomática e a Gold AK47. A descrição não explica as localizações.",
-    "detalle": "O vídeo apresenta uma lista de dez armas lendárias ou especiais, com uma marcação de tempo para cada uma, entre elas a KVGA semiautomática e a Gold AK47. A descrição não explica onde ficam as localizações nem como consegui-las.",
-    "pasos": [],
-    "src": "f0d8a075f7"
-   },
-   "en": {
-    "titulo": "10 Secret Legendary Weapons",
-    "resumen": "A video with a list of ten legendary or special weapons, with a timestamp for each, including the KVGA semi-automatic and the Gold AK47. The description does not explain the locations.",
-    "detalle": "The video presents a list of ten legendary or special weapons, with a timestamp for each, including the KVGA semi-automatic and the Gold AK47. The description does not explain where the locations are or how to obtain them.",
-    "pasos": [],
-    "src": "f0d8a075f7"
-   },
-   "slug": "10-armas-legendarias-secretas-722b7"
-  },
-  {
-   "id": "yt:onzBBjWv_Vk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=onzBBjWv_Vk",
-   "video_id": "onzBBjWv_Vk",
-   "author": "JZ3REP",
-   "published_at": "2026-11-29T19:58:26Z",
-   "title_original": "GTA 6: CONSIGUE un COCHE DONK SECRETO ya TUNEADO - UBICACIÓN EXACTA",
-   "popularity": 2820,
-   "thumbnail": "https://i.ytimg.com/vi/onzBBjWv_Vk/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Donk secreto: Willard Lasso de 1990",
-   "resumen": "Un Willard Lasso de 1990 con estilo donk se encuentra en una mansión custodiada por dos guardias y un perro. Se puede robar y registrar por $13.750.",
-   "zona": "Mansión con guardias y perro (zona no especificada)",
-   "como_conseguirlo": "Infiltrarse en la mansión custodiada, robar el Willard Lasso y registrarlo por $13.750.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un Willard Lasso de 1990 personalizado al estilo donk se encuentra en una mansión protegida por dos guardias y un perro. Según el video, se puede robar y registrar por $13.750.",
-   "pasos": [
-    "Infiltrarse en la mansión protegida por dos guardias y un perro.",
-    "Robar el Willard Lasso de 1990 estilo donk.",
-    "Registrar el vehículo por $13.750."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Donk secreto: Willard Lasso de 1990",
-    "resumen": "Um Willard Lasso de 1990 com estilo donk fica em uma mansão guardada por dois seguranças e um cachorro. Pode ser roubado e registrado por $13.750.",
-    "detalle": "Um Willard Lasso de 1990 personalizado no estilo donk fica em uma mansão protegida por dois seguranças e um cachorro. Segundo o vídeo, pode ser roubado e registrado por $13.750.",
-    "pasos": [
-     "Infiltrar-se na mansão protegida por dois seguranças e um cachorro.",
-     "Roubar o Willard Lasso de 1990 estilo donk.",
-     "Registrar o veículo por $13.750."
-    ],
-    "src": "a2d58479ad"
-   },
-   "en": {
-    "titulo": "Secret Donk: 1990 Willard Lasso",
-    "resumen": "A 1990 Willard Lasso in donk style is found in a mansion guarded by two guards and a dog. It can be stolen and registered for $13,750.",
-    "detalle": "A 1990 Willard Lasso customized in donk style is found in a mansion protected by two guards and a dog. According to the video, it can be stolen and registered for $13,750.",
-    "pasos": [
-     "Infiltrate the mansion guarded by two guards and a dog.",
-     "Steal the 1990 donk-style Willard Lasso.",
-     "Register the vehicle for $13,750."
-    ],
-    "src": "a2d58479ad"
-   },
-   "slug": "donk-secreto-willard-lasso-de-1990-c3348"
   }
  ]
 }
