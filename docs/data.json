@@ -1,7 +1,45 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-24T00:21:01Z",
+ "updated_at": "2026-12-24T08:50:51Z",
  "entries": [
+  {
+   "id": "yt:7t7nmnXEzQQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7t7nmnXEzQQ",
+   "video_id": "7t7nmnXEzQQ",
+   "author": "GTA GAMER 7",
+   "published_at": "2026-12-24T02:30:37Z",
+   "title_original": "2 Insane Hidden Secrets in GTA 6 You Need to See! 🔥#GTAVISecrets #GamingFacts",
+   "popularity": 14596,
+   "thumbnail": "https://i.ytimg.com/vi/7t7nmnXEzQQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "McLaren oculto en Ocean Beach sin rastreador",
+   "resumen": "Hay un McLaren escondido en Ocean Beach que no tiene rastreador. La publicación no explica cómo llegar a él.",
+   "zona": "Ocean Beach",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "McLaren escondido em Ocean Beach sem rastreador",
+    "resumen": "Há um McLaren escondido em Ocean Beach que não tem rastreador. A publicação não explica como chegar até ele.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6bafc22c90"
+   },
+   "en": {
+    "titulo": "Hidden McLaren in Ocean Beach Without a Tracker",
+    "resumen": "There is a McLaren hidden in Ocean Beach that has no tracker. The post does not explain how to reach it.",
+    "detalle": "",
+    "pasos": [],
+    "src": "6bafc22c90"
+   },
+   "slug": "mclaren-oculto-en-ocean-beach-sin-rastreador-067c5"
+  },
   {
    "id": "yt:CkP-5GQhhM0",
    "source": "youtube",
@@ -49,6 +87,96 @@
    "slug": "sirena-de-policia-oculta-en-el-sheriff-51639"
   },
   {
+   "id": "yt:30AwXGYrOgg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=30AwXGYrOgg",
+   "video_id": "30AwXGYrOgg",
+   "author": "DIEZ",
+   "published_at": "2026-12-23T20:11:50Z",
+   "title_original": "The CLEANEST 5 Minute Vault Heist in GTA 6!",
+   "popularity": 95778,
+   "thumbnail": "https://i.ytimg.com/vi/30AwXGYrOgg/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo rápido a bóvedas de banco",
+   "resumen": "Método para robar dos bóvedas de banco en unos cinco minutos usando una pistola de resorte (snap gun) y escapando limpio. El video explica los pasos.",
+   "zona": "Bancos (ver video)",
+   "como_conseguirlo": "Seguir los pasos del video: entrar a las dos bóvedas del banco, usar la snap gun y escapar sin ser detectado.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Assalto rápido a cofres de banco",
+    "resumen": "Método para roubar dois cofres de banco em uns cinco minutos usando uma pistola de mola (snap gun) e escapando limpo. O vídeo explica os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "90d0c9e021"
+   },
+   "en": {
+    "titulo": "Quick Bank Vault Robbery",
+    "resumen": "A method to rob two bank vaults in about five minutes using a snap gun and escape clean. The video explains the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "90d0c9e021"
+   },
+   "slug": "robo-rapido-a-bovedas-de-banco-c92f9"
+  },
+  {
+   "id": "yt:rtopNabIRsE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=rtopNabIRsE",
+   "video_id": "rtopNabIRsE",
+   "author": "Loaded XP",
+   "published_at": "2026-12-23T20:07:12Z",
+   "title_original": "GTA 6 Bugatti Location (No Tracker): Truffade Thrax in Hamlet",
+   "popularity": 3838,
+   "thumbnail": "https://i.ytimg.com/vi/rtopNabIRsE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Ubicación del Truffade Thrax (Bugatti) en Hamlet",
+   "resumen": "El Truffade Thrax, basado en el Bugatti Divo, aparece sobre un remolque en un depósito de contenedores junto al Boone Speedway, en Hamlet. Se puede vender a Randy en Leonida Auto World.",
+   "zona": "Hamlet, depósito de contenedores junto al Boone Speedway",
+   "como_conseguirlo": "Ir al depósito de contenedores junto al Boone Speedway en Hamlet y encontrar el remolque con el Truffade Thrax; si no aparece, guardar, cargar la partida y volver a revisar. Llevarlo junto con la camioneta que lo tira y venderlo a Randy en Leonida Auto World.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El Truffade Thrax, basado en el Bugatti Divo, aparece sobre un remolque en un depósito de contenedores junto al Boone Speedway, en Hamlet.\n\nSe puede vender a Randy en Leonida Auto World. Según el video, no tenía rastreador y el remolque ya estaba enganchado a una camioneta, así que se lo llevaron junto con el camión.\n\nSi no aparece, el video sugiere que puede hacer falta guardar, cargar la partida y volver a revisar; en el caso del creador, tardó algunas recargas.",
+   "pasos": [
+    "Ir al depósito de contenedores junto al Boone Speedway en Hamlet.",
+    "Encontrar el remolque con el Truffade Thrax. Si no aparece, guardar, cargar la partida y volver a revisar.",
+    "Llevarlo junto con la camioneta que lo tira.",
+    "Venderlo a Randy en Leonida Auto World."
+   ],
+   "region": "Hamlet",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Localização do Truffade Thrax (Bugatti) em Hamlet",
+    "resumen": "O Truffade Thrax, baseado no Bugatti Divo, aparece sobre um reboque em um depósito de contêineres ao lado do Boone Speedway, em Hamlet. Pode ser vendido para o Randy na Leonida Auto World.",
+    "detalle": "O Truffade Thrax, baseado no Bugatti Divo, aparece sobre um reboque em um depósito de contêineres ao lado do Boone Speedway, em Hamlet.\n\nPode ser vendido para o Randy na Leonida Auto World. Segundo o vídeo, ele não tinha rastreador e o reboque já estava engatado em uma caminhonete, então levaram tudo junto com o caminhão.\n\nSe não aparecer, o vídeo sugere que pode ser necessário salvar, carregar o jogo e verificar de novo; no caso do criador, levou algumas recargas.",
+    "pasos": [
+     "Ir ao depósito de contêineres ao lado do Boone Speedway em Hamlet.",
+     "Encontrar o reboque com o Truffade Thrax. Se não aparecer, salvar, carregar o jogo e verificar de novo.",
+     "Levá-lo junto com a caminhonete que o puxa.",
+     "Vendê-lo para o Randy na Leonida Auto World."
+    ],
+    "src": "3754a6222f"
+   },
+   "en": {
+    "titulo": "Truffade Thrax (Bugatti) Location in Hamlet",
+    "resumen": "The Truffade Thrax, based on the Bugatti Divo, appears on a trailer in a container yard next to Boone Speedway, in Hamlet. It can be sold to Randy at Leonida Auto World.",
+    "detalle": "The Truffade Thrax, based on the Bugatti Divo, appears on a trailer in a container yard next to Boone Speedway, in Hamlet.\n\nIt can be sold to Randy at Leonida Auto World. According to the video, it had no tracker and the trailer was already hitched to a pickup truck, so they took it along with the truck.\n\nIf it doesn't appear, the video suggests you may need to save, load the game, and check again; in the creator's case, it took a few reloads.",
+    "pasos": [
+     "Go to the container yard next to Boone Speedway in Hamlet.",
+     "Find the trailer with the Truffade Thrax. If it doesn't appear, save, load the game, and check again.",
+     "Take it along with the pickup truck pulling it.",
+     "Sell it to Randy at Leonida Auto World."
+    ],
+    "src": "3754a6222f"
+   },
+   "slug": "ubicacion-del-truffade-thrax-bugatti-en-hamlet-89b44"
+  },
+  {
    "id": "yt:007oqalk6aw",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=007oqalk6aw",
@@ -84,6 +212,117 @@
     "src": "6abbea7202"
    },
    "slug": "lugares-de-botin-ocultos-laboratorio-garaje-tallaloko-e-isla-64ce9"
+  },
+  {
+   "id": "yt:GS6kp0r4B4M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=GS6kp0r4B4M",
+   "video_id": "GS6kp0r4B4M",
+   "author": "NIXNE",
+   "published_at": "2026-12-23T19:02:19Z",
+   "title_original": "GTA 6 - 5 Hidden Things You Can do",
+   "popularity": 5374,
+   "thumbnail": "https://i.ytimg.com/vi/GS6kp0r4B4M/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cinco acciones ocultas con Jason y Lucia",
+   "resumen": "Se pueden tirar cigarrillos encendidos a los NPC, sostener la puerta del auto para la pareja, cambiar de mano la comida o bebida, brindar con vasos y hacer el dedo medio. La publicación no explica los controles.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cinco acciones ocultas que se pueden hacer como Jason y Lucia: tirar cigarrillos encendidos a los NPC, sostener la puerta del auto para la pareja, cambiar de mano la comida o bebida, brindar con vasos y hacer el dedo medio.\n\nLa publicación no explica los controles para realizarlas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco ações ocultas com Jason e Lucia",
+    "resumen": "Dá para jogar cigarros acesos nos NPCs, segurar a porta do carro para o casal, trocar de mão a comida ou bebida, brindar com copos e fazer o dedo do meio. A publicação não explica os controles.",
+    "detalle": "O vídeo mostra cinco ações ocultas que podem ser feitas como Jason e Lucia: jogar cigarros acesos nos NPCs, segurar a porta do carro para o casal, trocar de mão a comida ou bebida, brindar com copos e fazer o dedo do meio.\n\nA publicação não explica os controles para realizá-las.",
+    "pasos": [],
+    "src": "9ea154e58e"
+   },
+   "en": {
+    "titulo": "Five Hidden Actions with Jason and Lucia",
+    "resumen": "You can throw lit cigarettes at NPCs, hold the car door open for the couple, switch hands for food or drink, toast with glasses, and flip the middle finger. The post does not explain the controls.",
+    "detalle": "The video shows five hidden actions you can do as Jason and Lucia: throwing lit cigarettes at NPCs, holding the car door open for the couple, switching hands for food or drink, toasting with glasses, and flipping the middle finger.\n\nThe post does not explain the controls needed to perform them.",
+    "pasos": [],
+    "src": "9ea154e58e"
+   },
+   "slug": "cinco-acciones-ocultas-con-jason-y-lucia-3bce9"
+  },
+  {
+   "id": "yt:H9PTcxzR2jo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=H9PTcxzR2jo",
+   "video_id": "H9PTcxzR2jo",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-23T19:00:17Z",
+   "title_original": "How To Get INSIDE The SECRET RATFACE BASEMENT in GTA 6",
+   "popularity": 11983,
+   "thumbnail": "https://i.ytimg.com/vi/H9PTcxzR2jo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Sótano secreto de Ratface bajo la mansión de Dante Fresh",
+   "resumen": "Debajo de la mansión de Dante Fresh hay un sótano secreto de Ratface al que se accede rompiendo una pared con un glitch. El video muestra cómo hacerlo, pero el texto no detalla los pasos.",
+   "zona": "Mansión de Dante Fresh",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Debajo de la mansión de Dante Fresh hay un sótano secreto de Ratface que no debería ser accesible. Según la descripción, se llega con un glitch de rotura de pared, que funciona en el momento pero podría ser corregido por Rockstar en cualquier momento.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Porão secreto do Ratface embaixo da mansão de Dante Fresh",
+    "resumen": "Embaixo da mansão de Dante Fresh há um porão secreto do Ratface ao qual se acessa quebrando uma parede com um glitch. O vídeo mostra como fazer, mas o texto não detalha os passos.",
+    "detalle": "Embaixo da mansão de Dante Fresh há um porão secreto do Ratface que não deveria ser acessível. Segundo a descrição, chega-se com um glitch de quebra de parede, que funciona no momento, mas poderia ser corrigido pela Rockstar a qualquer momento.",
+    "pasos": [],
+    "src": "27cd696198"
+   },
+   "en": {
+    "titulo": "Ratface's Secret Basement Under Dante Fresh's Mansion",
+    "resumen": "Under Dante Fresh's mansion there is a secret Ratface basement that can be accessed by breaking a wall with a glitch. The video shows how to do it, but the text does not detail the steps.",
+    "detalle": "Under Dante Fresh's mansion there is a secret Ratface basement that shouldn't be accessible. According to the description, it is reached with a wall-breaking glitch, which works at the moment but could be fixed by Rockstar at any time.",
+    "pasos": [],
+    "src": "27cd696198"
+   },
+   "slug": "sotano-secreto-de-ratface-bajo-la-mansion-de-dante-fresh-fc355"
+  },
+  {
+   "id": "yt:u4ZTGcRT7JI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=u4ZTGcRT7JI",
+   "video_id": "u4ZTGcRT7JI",
+   "author": "GTA Unlocked",
+   "published_at": "2026-12-23T19:00:00Z",
+   "title_original": "GTA 6: SECRET Mechanics You Had NO IDEA Existed",
+   "popularity": 2349,
+   "thumbnail": "https://i.ytimg.com/vi/u4ZTGcRT7JI/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Mecánicas poco conocidas del juego",
+   "resumen": "El video recorre mecánicas como trucos de moto y jet ski, buceo secreto, mejora de snorkel, renombrar autos y robos con lista de verificación. Varias partes son especulativas y la publicación no explica cómo activarlas.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video recorre mecánicas poco conocidas como trucos de moto y jet ski, buceo secreto, mejora de snorkel, renombrar autos, robos con lista de verificación y disparos sincronizados, entre otras.\n\nVarias partes son especulativas y la publicación no explica cómo activarlas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mecânicas pouco conhecidas do jogo",
+    "resumen": "O vídeo mostra mecânicas como manobras de moto e jet ski, mergulho secreto, melhoria do snorkel, renomear carros e roubos com lista de verificação. Várias partes são especulativas e a publicação não explica como ativá-las.",
+    "detalle": "O vídeo mostra mecânicas pouco conhecidas como manobras de moto e jet ski, mergulho secreto, melhoria do snorkel, renomear carros, roubos com lista de verificação e tiros sincronizados, entre outras.\n\nVárias partes são especulativas e a publicação não explica como ativá-las.",
+    "pasos": [],
+    "src": "7cd54bbf28"
+   },
+   "en": {
+    "titulo": "Little-Known Game Mechanics",
+    "resumen": "The video covers mechanics such as bike and jet ski stunts, secret diving, snorkel upgrades, renaming cars, and heists with a checklist. Several parts are speculative, and the post does not explain how to activate them.",
+    "detalle": "The video covers little-known mechanics such as bike and jet ski stunts, secret diving, snorkel upgrades, renaming cars, heists with a checklist, and synchronized shooting, among others.\n\nSeveral parts are speculative, and the post does not explain how to activate them.",
+    "pasos": [],
+    "src": "7cd54bbf28"
+   },
+   "slug": "mecanicas-poco-conocidas-del-juego-6f05c"
   },
   {
    "id": "yt:T3943ARsfLI",
@@ -139,6 +378,43 @@
     "src": "1a1d0a2702"
    },
    "slug": "como-quedarse-con-el-mamba-gt-de-randy-61adc"
+  },
+  {
+   "id": "yt:78LtPoPSZgQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=78LtPoPSZgQ",
+   "video_id": "78LtPoPSZgQ",
+   "author": "3DJuegos",
+   "published_at": "2026-12-23T18:00:06Z",
+   "title_original": "100 DETALLES OCULTOS de GTA 6",
+   "popularity": 35014,
+   "thumbnail": "https://i.ytimg.com/vi/78LtPoPSZgQ/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "100 detalles ocultos del mundo de GTA 6",
+   "resumen": "Recopilación de curiosidades, easter eggs y referencias en Vice City y Leonida, incluyendo comportamiento de NPC y homenajes a otras obras.",
+   "zona": "Vice City y Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "100 detalhes ocultos do mundo do GTA 6",
+    "resumen": "Compilação de curiosidades, easter eggs e referências em Vice City e Leonida, incluindo comportamento de NPCs e homenagens a outras obras.",
+    "detalle": "",
+    "pasos": [],
+    "src": "cd2b3e559a"
+   },
+   "en": {
+    "titulo": "100 Hidden Details of the GTA 6 World",
+    "resumen": "A compilation of trivia, easter eggs and references in Vice City and Leonida, including NPC behavior and tributes to other works.",
+    "detalle": "",
+    "pasos": [],
+    "src": "cd2b3e559a"
+   },
+   "slug": "100-detalles-ocultos-del-mundo-de-gta-6-2c797"
   },
   {
    "id": "yt:eOxu15u2jw0",
@@ -274,6 +550,55 @@
    "slug": "insultar-a-un-robot-para-obtener-un-rolex-f4c24"
   },
   {
+   "id": "yt:tzhIdIo4NdA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tzhIdIo4NdA",
+   "video_id": "tzhIdIo4NdA",
+   "author": "Vice Map Hunter",
+   "published_at": "2026-12-23T17:00:27Z",
+   "title_original": "GTA 6 Secrets Nobody Told You #34 🤫",
+   "popularity": 17129,
+   "thumbnail": "https://i.ytimg.com/vi/tzhIdIo4NdA/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cinco secretos poco conocidos",
+   "resumen": "Incluye un escondite de la Brigada de Vicio detrás del cartel del Hotel Shelby con 1000 dólares y una foto, una carretera que suena como la musiquita del busca de GTA 3, una puerta azul en Bluegrass que se abre al cambiar entre Jason y Lucia, la señora del martillo en Hamlet y un traje de Ratman en un sótano de Starfish Island.",
+   "zona": "Ocean Beach, I-297 al sur de Millport, Bluegrass, Hamlet, Starfish Island",
+   "como_conseguirlo": "Detrás del cartel del Hotel Shelby en Ocean Beach. Cambiar repetidamente entre Jason y Lucia en un almacén de Bluegrass para abrir la puerta azul.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video reúne cinco secretos: un escondite de la Brigada de Vicio detrás del cartel del Hotel Shelby en Ocean Beach, con 1000 dólares y una foto de dos policías; una carretera al sur de Millport que suena como la musiquita del busca de GTA 3; una puerta azul en un almacén de Bluegrass que se abre al cambiar entre Jason y Lucia; la señora del martillo en un balcón de Hamlet; y un traje de Ratman en un sótano de una mansión en Starfish Island.\n\nLa descripción aclara que la puerta azul da acceso a un depósito con armas gratuitas.",
+   "pasos": [
+    "Ir a un almacén de Bluegrass",
+    "Cambiar repetidamente entre Jason y Lucia en ese almacén",
+    "La puerta azul se abre y adentro hay armas gratuitas"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco segredos pouco conhecidos",
+    "resumen": "Inclui um esconderijo da Brigada de Vice atrás do outdoor do Hotel Shelby com 1000 dólares e uma foto, uma estrada que toca a musiquinha do pager de GTA 3, uma porta azul em Bluegrass que se abre ao trocar entre Jason e Lucia, a senhora do martelo em Hamlet e um traje de Ratman em um porão da Starfish Island.",
+    "detalle": "O vídeo reúne cinco segredos: um esconderijo da Brigada de Vice atrás do outdoor do Hotel Shelby em Ocean Beach, com 1000 dólares e uma foto de dois policiais; uma estrada ao sul de Millport que toca a musiquinha do pager de GTA 3; uma porta azul em um galpão de Bluegrass que se abre ao trocar entre Jason e Lucia; a senhora do martelo em uma sacada de Hamlet; e um traje de Ratman em um porão de uma mansão na Starfish Island.\n\nA descrição esclarece que a porta azul dá acesso a um depósito com armas grátis.",
+    "pasos": [
+     "Ir a um galpão em Bluegrass",
+     "Trocar repetidamente entre Jason e Lucia nesse galpão",
+     "A porta azul se abre e lá dentro há armas grátis"
+    ],
+    "src": "3c1407fbf9"
+   },
+   "en": {
+    "titulo": "Five Little-Known Secrets",
+    "resumen": "Includes a Vice Squad stash behind the Hotel Shelby sign with $1,000 and a photo, a road that sounds like the GTA 3 pager tune, a blue door in Bluegrass that opens when switching between Jason and Lucia, the hammer lady in Hamlet, and a Ratman outfit in a basement on Starfish Island.",
+    "detalle": "The video covers five secrets: a Vice Squad stash behind the Hotel Shelby sign in Ocean Beach, with $1,000 and a photo of two cops; a road south of Millport that sounds like the GTA 3 pager tune; a blue door in a Bluegrass warehouse that opens when switching between Jason and Lucia; the hammer lady on a balcony in Hamlet; and a Ratman outfit in a basement of a mansion on Starfish Island.\n\nThe description clarifies that the blue door leads to a storage room with free weapons.",
+    "pasos": [
+     "Go to a warehouse in Bluegrass",
+     "Repeatedly switch between Jason and Lucia inside that warehouse",
+     "The blue door opens and inside there are free weapons"
+    ],
+    "src": "3c1407fbf9"
+   },
+   "slug": "cinco-secretos-poco-conocidos-a7eb9"
+  },
+  {
    "id": "yt:f174T826WBg",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=f174T826WBg",
@@ -378,6 +703,124 @@
     "src": "bf2082802b"
    },
    "slug": "5-prendas-ocultas-tacticas-e86cf"
+  },
+  {
+   "id": "yt:hSDAVxj9lds",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=hSDAVxj9lds",
+   "video_id": "hSDAVxj9lds",
+   "author": "JaeNow",
+   "published_at": "2026-12-23T16:31:19Z",
+   "title_original": "Did You Spot These 3 Easter Eggs in GTA 6? 👀",
+   "popularity": 6092,
+   "thumbnail": "https://i.ytimg.com/vi/hSDAVxj9lds/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Referencias a Breaking Bad en Leonida",
+   "resumen": "Hay referencias a Breaking Bad escondidas cerca de Ambrosia y de las carpas de control de plagas en Leonida. El video las explica, pero la publicación no dice cómo encontrarlas paso a paso.",
+   "zona": "Leonida, cerca de Ambrosia y de las carpas de control de plagas",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Ambrosia",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Referências a Breaking Bad em Leonida",
+    "resumen": "Há referências a Breaking Bad escondidas perto da Ambrosia e das tendas de controle de pragas em Leonida. O vídeo as explica, mas a publicação não diz como encontrá-las passo a passo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "303fe22448"
+   },
+   "en": {
+    "titulo": "Breaking Bad References in Leonida",
+    "resumen": "There are Breaking Bad references hidden near Ambrosia and the pest control tents in Leonida. The video explains them, but the post does not say how to find them step by step.",
+    "detalle": "",
+    "pasos": [],
+    "src": "303fe22448"
+   },
+   "slug": "referencias-a-breaking-bad-en-leonida-ac905"
+  },
+  {
+   "id": "yt:2eDQgXC01VQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2eDQgXC01VQ",
+   "video_id": "2eDQgXC01VQ",
+   "author": "HELLOO",
+   "published_at": "2026-12-23T16:29:26Z",
+   "title_original": "How to Find 3 SECRET Rare Pets Hidden in GTA 6",
+   "popularity": 2453,
+   "thumbnail": "https://i.ytimg.com/vi/2eDQgXC01VQ/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Mascotas raras: gato policía y caniches",
+   "resumen": "Se pueden encontrar un gato policía, Gertrude (un caniche leopardo rosa) y la caniche Diva. El video muestra dónde están, pero la publicación no da pasos detallados.",
+   "zona": "Capri; Salón Onyx",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Se pueden encontrar un gato policía, Gertrude (un caniche leopardo rosa) y la caniche Diva.\n\nGertrude y el gato policía se mencionan en Capri, mientras que la caniche Diva está en el Salón Onyx. La publicación no da pasos detallados para encontrarlos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Animais de estimação raros: gato policial e poodles",
+    "resumen": "Dá para encontrar um gato policial, a Gertrude (um poodle leopardo rosa) e a poodle Diva. O vídeo mostra onde eles estão, mas a publicação não dá passos detalhados.",
+    "detalle": "Dá para encontrar um gato policial, a Gertrude (um poodle leopardo rosa) e a poodle Diva.\n\nA Gertrude e o gato policial são mencionados em Capri, enquanto a poodle Diva está no Salão Onyx. A publicação não dá passos detalhados para encontrá-los.",
+    "pasos": [],
+    "src": "3043e18415"
+   },
+   "en": {
+    "titulo": "Rare Pets: Police Cat and Poodles",
+    "resumen": "You can find a police cat, Gertrude (a pink leopard poodle), and the poodle Diva. The video shows where they are, but the post does not give detailed steps.",
+    "detalle": "You can find a police cat, Gertrude (a pink leopard poodle), and the poodle Diva.\n\nGertrude and the police cat are mentioned in Capri, while the poodle Diva is in the Onyx Lounge. The post does not give detailed steps to find them.",
+    "pasos": [],
+    "src": "3043e18415"
+   },
+   "slug": "mascotas-raras-gato-policia-y-caniches-1c5a1"
+  },
+  {
+   "id": "yt:5b7eYmyHVg0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5b7eYmyHVg0",
+   "video_id": "5b7eYmyHVg0",
+   "author": "The Easter Egg Hunter",
+   "published_at": "2026-12-23T16:00:23Z",
+   "title_original": "The GTA 6 Psychic Who Sees \"Us\" and Screams! (Easter Egg)",
+   "popularity": 5850,
+   "thumbnail": "https://i.ytimg.com/vi/5b7eYmyHVg0/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "La psíquica Scarlet Sun rompe la cuarta pared",
+   "resumen": "Al visitar a la psíquica Scarlet Sun dos veces, ella rompe la cuarta pared y reacciona directamente al jugador. La publicación no detalla qué dice exactamente.",
+   "zona": "",
+   "como_conseguirlo": "Visitar a la psíquica Scarlet Sun dos veces.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La psíquica Scarlet Sun rompe la cuarta pared cuando la visitás dos veces. Al hacerlo, reacciona directamente al jugador.\n\nLa publicación no detalla qué dice exactamente ella en esa interacción.",
+   "pasos": [
+    "Visitar a la psíquica Scarlet Sun dos veces."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "A vidente Scarlet Sun quebra a quarta parede",
+    "resumen": "Ao visitar a vidente Scarlet Sun duas vezes, ela quebra a quarta parede e reage diretamente ao jogador. A publicação não detalha o que ela diz exatamente.",
+    "detalle": "A vidente Scarlet Sun quebra a quarta parede quando você a visita duas vezes. Ao fazer isso, ela reage diretamente ao jogador.\n\nA publicação não detalha o que ela diz exatamente nessa interação.",
+    "pasos": [
+     "Visitar a vidente Scarlet Sun duas vezes."
+    ],
+    "src": "ed03744029"
+   },
+   "en": {
+    "titulo": "Psychic Scarlet Sun Breaks the Fourth Wall",
+    "resumen": "When you visit psychic Scarlet Sun twice, she breaks the fourth wall and reacts directly to the player. The post does not detail exactly what she says.",
+    "detalle": "Psychic Scarlet Sun breaks the fourth wall when you visit her twice. When she does, she reacts directly to the player.\n\nThe post does not detail exactly what she says in that interaction.",
+    "pasos": [
+     "Visit psychic Scarlet Sun twice."
+    ],
+    "src": "ed03744029"
+   },
+   "slug": "la-psiquica-scarlet-sun-rompe-la-cuarta-pared-eb1e3"
   },
   {
    "id": "yt:1NiscOqHdQQ",
@@ -508,6 +951,148 @@
     "src": "0e7b8a2316"
    },
    "slug": "dragon-gate-furia-gratis-en-el-y-hotel-86d68"
+  },
+  {
+   "id": "yt:eo2VynKDefY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=eo2VynKDefY",
+   "video_id": "eo2VynKDefY",
+   "author": "GTA 6 Zone",
+   "published_at": "2026-12-23T13:00:06Z",
+   "title_original": "El coche MÁS BLINDADO de GTA 6: dónde está y su CÓDIGO 🛡️🚗",
+   "popularity": 43461,
+   "thumbnail": "https://i.ytimg.com/vi/eo2VynKDefY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "El auto más blindado de GTA 6",
+   "resumen": "Un vehículo con blindaje muy resistente que aguanta muchos disparos en el motor y las ruedas. Se menciona que hay tres formas de perder el blindaje, sin detallar cuál es el auto ni dónde está.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "O carro mais blindado do GTA 6",
+    "resumen": "Um veículo com blindagem muito resistente que aguenta muitos tiros no motor e nas rodas. Menciona-se que há três formas de perder a blindagem, sem detalhar qual é o carro nem onde ele está.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e804701739"
+   },
+   "en": {
+    "titulo": "The Most Armored Car in GTA 6",
+    "resumen": "A vehicle with very tough armor that withstands many shots to the engine and tires. It is mentioned that there are three ways to lose the armor, without specifying which car it is or where it is.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e804701739"
+   },
+   "slug": "el-auto-mas-blindado-de-gta-6-62697"
+  },
+  {
+   "id": "yt:FAI2oOix_qU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FAI2oOix_qU",
+   "video_id": "FAI2oOix_qU",
+   "author": "GTA Cheats Pro",
+   "published_at": "2026-12-23T12:38:42Z",
+   "title_original": "How to Get the Rare Revolver for Free in GTA 6 (2 Secret Locations You Didn't Know) #gta6 #shorts",
+   "popularity": 2948,
+   "thumbnail": "https://i.ytimg.com/vi/FAI2oOix_qU/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Revólver raro gratis en dos ubicaciones secretas",
+   "resumen": "Un video muestra dos armas que se pueden conseguir gratis: el revólver .38 de Lyle y la pistola 1922 de Martha. Se obtienen buscando en una chimenea de una cabaña y abriendo el baúl de un muscle car oxidado.",
+   "zona": "Cabaña al norte de Moreau; Bonanza",
+   "como_conseguirlo": "Cabaña al norte de Moreau: buscar en la chimenea para obtener el revólver .38 de Lyle. Bonanza: abrir el baúl del muscle car oxidado del cobertizo para obtener la pistola 1922 de Martha.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=vYiDVSy8GOc",
+     "video_id": "vYiDVSy8GOc",
+     "author": "Modo Bueno",
+     "popularity": 2825,
+     "published_at": "2026-12-17T21:15:31Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Hay dos armas que se pueden conseguir gratis: el revólver .38 de Lyle y la pistola 1922 de Martha.\n\nEl revólver de Lyle está en una cabaña al norte de Moreau, buscando en la chimenea. La pistola 1922 de Martha está en un cobertizo de Bonanza, abriendo el baúl de un muscle car oxidado.",
+   "pasos": [
+    "Cabaña al norte de Moreau: buscar en la chimenea para obtener el revólver .38 de Lyle.",
+    "Bonanza: abrir el baúl del muscle car oxidado del cobertizo para obtener la pistola 1922 de Martha."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Revólver raro grátis em dois locais secretos",
+    "resumen": "Um vídeo mostra duas armas que podem ser conseguidas de graça: o revólver .38 do Lyle e a pistola 1922 da Martha. Elas são obtidas procurando em uma lareira de uma cabana e abrindo o porta-malas de um muscle car enferrujado.",
+    "detalle": "Há duas armas que podem ser conseguidas de graça: o revólver .38 do Lyle e a pistola 1922 da Martha.\n\nO revólver do Lyle está em uma cabana ao norte de Moreau, procurando na lareira. A pistola 1922 da Martha está em um galpão de Bonanza, abrindo o porta-malas de um muscle car enferrujado.",
+    "pasos": [
+     "Cabana ao norte de Moreau: procurar na lareira para obter o revólver .38 do Lyle.",
+     "Bonanza: abrir o porta-malas do muscle car enferrujado do galpão para obter a pistola 1922 da Martha."
+    ],
+    "src": "2785a8603f"
+   },
+   "en": {
+    "titulo": "Rare Free Revolver from Two Secret Locations",
+    "resumen": "A video shows two weapons that can be obtained for free: Lyle's .38 revolver and Martha's 1922 pistol. They are found by searching a cabin fireplace and opening the trunk of a rusty muscle car.",
+    "detalle": "There are two weapons that can be obtained for free: Lyle's .38 revolver and Martha's 1922 pistol.\n\nLyle's revolver is in a cabin north of Moreau, searched in the fireplace. Martha's 1922 pistol is in a shed in Bonanza, by opening the trunk of a rusty muscle car.",
+    "pasos": [
+     "Cabin north of Moreau: search the fireplace to get Lyle's .38 revolver.",
+     "Bonanza: open the trunk of the rusty muscle car in the shed to get Martha's 1922 pistol."
+    ],
+    "src": "2785a8603f"
+   },
+   "slug": "revolver-raro-gratis-en-dos-ubicaciones-secretas-aa56a"
+  },
+  {
+   "id": "yt:cdB00dQPHuk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=cdB00dQPHuk",
+   "video_id": "cdB00dQPHuk",
+   "author": "阿將 Jonstyle",
+   "published_at": "2026-12-23T12:00:38Z",
+   "title_original": "GTA6 這3個秘密據點別錯過！隱藏錢袋、特殊霰彈槍與免費武器庫！｜Jonstyle阿將",
+   "popularity": 3027,
+   "thumbnail": "https://i.ytimg.com/vi/cdB00dQPHuk/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Tres escondites secretos con armas y botines",
+   "resumen": "Describe tres ubicaciones con dinero escondido, una escopeta Girardi Throttler Verro con pintura de llamas y una moto Western Searing Zombie Bobber, además de un almacén de armas gratis en Bluegrass.",
+   "zona": "Farm Fix y Bluegrass",
+   "como_conseguirlo": "En Farm Fix abrir la caja fuerte con la clave 2121 para obtener la escopeta y la moto; en Bluegrass hay un depósito con armas gratuitas (ver el video para la ruta).",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "En Farm Fix, abrir la caja fuerte con la clave 2121",
+    "Obtener la escopeta Girardi Throttler Verro con pintura de llamas y la moto Western Searing Zombie Bobber",
+    "En Bluegrass, buscar el depósito con armas gratuitas (ver el video para la ruta)"
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três esconderijos secretos com armas e saques",
+    "resumen": "Descreve três locais com dinheiro escondido, uma escopeta Girardi Throttler Verro com pintura de chamas e uma moto Western Searing Zombie Bobber, além de um galpão de armas grátis em Bluegrass.",
+    "detalle": "",
+    "pasos": [
+     "Em Farm Fix, abrir o cofre com a senha 2121",
+     "Pegar a escopeta Girardi Throttler Verro com pintura de chamas e a moto Western Searing Zombie Bobber",
+     "Em Bluegrass, procurar o depósito com armas grátis (veja o vídeo para o caminho)"
+    ],
+    "src": "3ce12ea0d5"
+   },
+   "en": {
+    "titulo": "Three Secret Stashes with Weapons and Loot",
+    "resumen": "Describes three locations with hidden money, a Girardi Throttler Verro shotgun with flame paint and a Western Searing Zombie Bobber motorcycle, plus a free weapons warehouse in Bluegrass.",
+    "detalle": "",
+    "pasos": [
+     "At Farm Fix, open the safe with the code 2121",
+     "Get the Girardi Throttler Verro shotgun with flame paint and the Western Searing Zombie Bobber motorcycle",
+     "In Bluegrass, look for the storage room with free weapons (see the video for the route)"
+    ],
+    "src": "3ce12ea0d5"
+   },
+   "slug": "tres-escondites-secretos-con-armas-y-botines-755c3"
   },
   {
    "id": "yt:vVd73clQk7A",
@@ -673,6 +1258,53 @@
     "src": "7a9bc768f3"
    },
    "slug": "yate-parecido-al-de-michael-frente-a-la-casa-de-jason-755dc"
+  },
+  {
+   "id": "yt:tEOqWIeyv1E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=tEOqWIeyv1E",
+   "video_id": "tEOqWIeyv1E",
+   "author": "Gaming Bit By Bit",
+   "published_at": "2026-12-23T11:00:10Z",
+   "title_original": "GTA 6: Dead Whale Hidden Loot Location – Meteorite & Stash in Gellhorn! #gta6 #shorts",
+   "popularity": 2409,
+   "thumbnail": "https://i.ytimg.com/vi/tEOqWIeyv1E/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Botín escondido junto a una ballena varada",
+   "resumen": "En la playa al sur de Gellhorn, cerca de una ballena varada, hay un meteorito y un alijo escondido. El video muestra la ubicación exacta.",
+   "zona": "Playa al sur de Gellhorn",
+   "como_conseguirlo": "Ir a la playa al sur de Gellhorn y buscar la ballena varada; los objetos están cerca (ver el video para la posición exacta).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En la playa al sur de Gellhorn, cerca de una ballena varada, hay un meteorito y un alijo escondido.\n\nEl video muestra la ubicación exacta de estos objetos, que no se detalla en la publicación.",
+   "pasos": [
+    "Ir a la playa al sur de Gellhorn y buscar la ballena varada.",
+    "Buscar los objetos cerca de la ballena; ver el video para la posición exacta."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Saque escondido perto de uma baleia encalhada",
+    "resumen": "Na praia ao sul de Gellhorn, perto de uma baleia encalhada, há um meteorito e um esconderijo com itens. O vídeo mostra a localização exata.",
+    "detalle": "Na praia ao sul de Gellhorn, perto de uma baleia encalhada, há um meteorito e um esconderijo com itens.\n\nO vídeo mostra a localização exata desses objetos, que não é detalhada na publicação.",
+    "pasos": [
+     "Ir à praia ao sul de Gellhorn e procurar a baleia encalhada.",
+     "Procurar os objetos perto da baleia; ver o vídeo para a posição exata."
+    ],
+    "src": "781d4c5999"
+   },
+   "en": {
+    "titulo": "Stash Hidden Next to a Beached Whale",
+    "resumen": "On the beach south of Gellhorn, near a beached whale, there is a meteorite and a hidden stash. The video shows the exact location.",
+    "detalle": "On the beach south of Gellhorn, near a beached whale, there is a meteorite and a hidden stash.\n\nThe video shows the exact location of these objects, which is not detailed in the post.",
+    "pasos": [
+     "Go to the beach south of Gellhorn and look for the beached whale.",
+     "Search for the objects near the whale; watch the video for the exact position."
+    ],
+    "src": "781d4c5999"
+   },
+   "slug": "botin-escondido-junto-a-una-ballena-varada-5e8d8"
   },
   {
    "id": "yt:Qg1lJ5974kY",
@@ -7956,61 +8588,6 @@
     "src": "6d793a9555"
    },
    "slug": "referencia-de-ninja-turtles-y-carta-ratstar-a52c6"
-  },
-  {
-   "id": "yt:vYiDVSy8GOc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=vYiDVSy8GOc",
-   "video_id": "vYiDVSy8GOc",
-   "author": "Modo Bueno",
-   "published_at": "2026-12-17T21:15:31Z",
-   "title_original": "Localização secreta: Onde achar Bonnie e Clyde no GTA 6 📍 #gta6 #dicas #easteregg",
-   "popularity": 2825,
-   "thumbnail": "https://i.ytimg.com/vi/vYiDVSy8GOc/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Itens de Martha y Lyle en Bonanza y Moreau",
-   "resumen": "Objetos vinculados a la pareja Martha y Lyle: un auto, armas y un álbum de recortes en una garaje de Bonanza, y una carta y una pistola en una casa de Moreau. La carta y las iniciales vienen de un relato no verificado, y el esqueleto del garaje solo se menciona.",
-   "zona": "Bonanza y Moreau, Leonida",
-   "como_conseguirlo": "Garaje abandonado en Bonanza (auto Declasse Vamos de Martha, álbum de recortes, revólver .38 de Lyle en el baúl). Casa en Moreau: carta coleccionable y pistola 1922 de Martha en la chimenea.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Son objetos vinculados a la pareja Martha y Lyle, inspirada en Bonnie y Clyde. Entre ellos hay un auto, dos armas, un álbum de recortes con notas de prensa y una carta de amor. La carta coleccionable y las iniciales grabadas en la pistola provienen de un relato del creador que no fue verificado. El video solo menciona un esqueleto en el garaje, sin mostrarlo.",
-   "pasos": [
-    "Ir al garaje abandonado en Bonanza",
-    "Buscar el auto Declasse Vamos de Martha y el álbum de recortes",
-    "Revisar el baúl del auto para encontrar el revólver .38 de Lyle",
-    "Ir a una casa en Moreau",
-    "Buscar la carta coleccionable y la pistola 1922 de Martha en la chimenea"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Itens de Martha e Lyle em Bonanza e Moreau",
-    "resumen": "Objetos ligados ao casal Martha e Lyle: um carro, armas e um álbum de recortes em uma garagem de Bonanza, e uma carta e uma pistola em uma casa de Moreau. A carta e as iniciais vêm de um relato não verificado, e o esqueleto da garagem só é mencionado.",
-    "detalle": "São objetos ligados ao casal Martha e Lyle, inspirado em Bonnie e Clyde. Entre eles há um carro, duas armas, um álbum de recortes com notas de imprensa e uma carta de amor. A carta colecionável e as iniciais gravadas na pistola vêm de um relato do criador que não foi verificado. O vídeo só menciona um esqueleto na garagem, sem mostrá-lo.",
-    "pasos": [
-     "Ir à garagem abandonada em Bonanza",
-     "Procurar o carro Declasse Vamos de Martha e o álbum de recortes",
-     "Revistar o porta-malas do carro para encontrar o revólver .38 de Lyle",
-     "Ir a uma casa em Moreau",
-     "Procurar a carta colecionável e a pistola 1922 de Martha na lareira"
-    ],
-    "src": "71f9d07495"
-   },
-   "en": {
-    "titulo": "Martha and Lyle Items in Bonanza and Moreau",
-    "resumen": "Items tied to the couple Martha and Lyle: a car, weapons and a scrapbook in a Bonanza garage, and a letter and a pistol in a Moreau house. The letter and the engravings come from an unverified story, and the garage skeleton is only mentioned.",
-    "detalle": "These are items tied to the couple Martha and Lyle, inspired by Bonnie and Clyde. Among them are a car, two weapons, a scrapbook with press clippings and a love letter. The collectible letter and the initials engraved on the pistol come from a story by the creator that has not been verified. The video only mentions a skeleton in the garage, without showing it.",
-    "pasos": [
-     "Go to the abandoned garage in Bonanza",
-     "Search for Martha's Declasse Vamos and the scrapbook",
-     "Check the car trunk to find Lyle's .38 revolver",
-     "Go to a house in Moreau",
-     "Search the fireplace for Martha's collectible letter and 1922 pistol"
-    ],
-    "src": "71f9d07495"
-   },
-   "slug": "itens-de-martha-y-lyle-en-bonanza-y-moreau-a9256"
   },
   {
    "id": "yt:s_30E6ghwvk",
@@ -26554,579 +27131,6 @@
     "src": "a08ae696ab"
    },
    "slug": "conseguir-el-bugatti-thrax-4eb73"
-  },
-  {
-   "id": "yt:RyqxUNN5Ftk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=RyqxUNN5Ftk",
-   "video_id": "RyqxUNN5Ftk",
-   "author": "Red Dead Boah",
-   "published_at": "2026-12-01T19:13:45Z",
-   "title_original": "Rockstar Really Hid This Easter Egg 💀 | GTA 6 #shorts",
-   "popularity": 22079,
-   "thumbnail": "https://i.ytimg.com/vi/RyqxUNN5Ftk/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Posible cameo de Sam Houser",
-   "resumen": "Un NPC llamado Sam se parece al cofundador de Rockstar, Sam Houser, y lleva una remera con el logo de Rockstar Games. El video lo plantea como posible cameo, sin confirmarlo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Possível cameo de Sam Houser",
-    "resumen": "Um NPC chamado Sam se parece com o cofundador da Rockstar, Sam Houser, e usa uma camiseta com o logo da Rockstar Games. O vídeo levanta a possibilidade de ser um cameo, sem confirmar.",
-    "detalle": "",
-    "pasos": [],
-    "src": "716155c893"
-   },
-   "en": {
-    "titulo": "Possible Sam Houser cameo",
-    "resumen": "An NPC named Sam looks like Rockstar co-founder Sam Houser and wears a shirt with the Rockstar Games logo. The video presents it as a possible cameo, without confirming it.",
-    "detalle": "",
-    "pasos": [],
-    "src": "716155c893"
-   },
-   "slug": "posible-cameo-de-sam-houser-5dec9"
-  },
-  {
-   "id": "yt:ZLG6TsGYrjU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ZLG6TsGYrjU",
-   "video_id": "ZLG6TsGYrjU",
-   "author": "MrBossFTW",
-   "published_at": "2026-12-01T19:11:03Z",
-   "title_original": "The Serial Killer Murder Mystery In GTA 6 Has A SECRET Ending That 99% Of Players Completely Missed!",
-   "popularity": 19682,
-   "thumbnail": "https://i.ytimg.com/vi/ZLG6TsGYrjU/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Final secreto del misterio del asesino en serie",
-   "resumen": "El video dice que el misterio del asesino en serie tiene un final oculto, con una cuarta foto y un cuerpo escondidos en la investigación, y un encuentro distinto si volvés a la cueva después de la misión. No detalla los pasos exactos.",
-   "zona": "Cueva del asesino",
-   "como_conseguirlo": "Según el video: completar el misterio como Jason y como Lucia, y volver a la cueva del asesino después de terminar la misión original.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video dice que el misterio del asesino en serie tiene un final secreto, con una cuarta foto inquietante y un cuerpo escondidos en la investigación. Ese final cambia según si completás el misterio como Jason y como Lucia.\n\nAdemás, el misterio no termina con la misión original: si volvés a la cueva del asesino después, hay más secretos, detalles ocultos y un encuentro distinto que cambia lo que se sabe sobre este asesino.",
-   "pasos": [
-    "Completar el misterio como Jason",
-    "Completar el misterio como Lucia",
-    "Volver a la cueva del asesino después de terminar la misión original"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Final secreto do mistério do assassino em série",
-    "resumen": "O vídeo diz que o mistério do assassino em série tem um final oculto, com uma quarta foto e um corpo escondidos na investigação, e um encontro diferente se você voltar à caverna depois da missão. Não detalha os passos exatos.",
-    "detalle": "O vídeo diz que o mistério do assassino em série tem um final secreto, com uma quarta foto perturbadora e um corpo escondidos na investigação. Esse final muda dependendo de você completar o mistério como Jason e como Lucia.\n\nALém disso, o mistério não termina com a missão original: se você voltar à caverna do assassino depois, há mais segredos, detalhes ocultos e um encontro diferente que muda o que se sabe sobre esse assassino.",
-    "pasos": [
-     "Completar o mistério como Jason",
-     "Completar o mistério como Lucia",
-     "Voltar à caverna do assassino depois de terminar a missão original"
-    ],
-    "src": "0c8e9d7101"
-   },
-   "en": {
-    "titulo": "Secret ending to the serial killer mystery",
-    "resumen": "The video says the serial killer mystery has a hidden ending, with a fourth photo and a body hidden within the investigation, and a different encounter if you return to the cave after the mission. It does not detail the exact steps.",
-    "detalle": "The video says the serial killer mystery has a secret ending, with a disturbing fourth photo and a body hidden within the investigation. That ending changes depending on whether you complete the mystery as Jason or as Lucia.\n\nAlso, the mystery does not end with the original mission: if you return to the killer's cave afterwards, there are more secrets, hidden details and a different encounter that changes what is known about this killer.",
-    "pasos": [
-     "Complete the mystery as Jason",
-     "Complete the mystery as Lucia",
-     "Return to the killer's cave after finishing the original mission"
-    ],
-    "src": "0c8e9d7101"
-   },
-   "slug": "final-secreto-del-misterio-del-asesino-en-serie-88aa5"
-  },
-  {
-   "id": "yt:b8ylwePbzxQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=b8ylwePbzxQ",
-   "video_id": "b8ylwePbzxQ",
-   "author": "GTA 6 Facts",
-   "published_at": "2026-12-01T19:00:09Z",
-   "title_original": "3 RARE Cars In GTA 6 Most Players Never Find 🚗🔥 (+ A $5,000 Card) #gta6",
-   "popularity": 5063,
-   "thumbnail": "https://i.ytimg.com/vi/b8ylwePbzxQ/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres autos raros",
-   "resumen": "Un short muestra un AMG personalizado en un contenedor de Vice Beach, un muscle car en un garaje de Ambrosia con una carta coleccionable de 5000 dólares y un Eclipse con nitro en la pista de Gellhorn.",
-   "zona": "Vice Beach; Ambrosia; Gellhorn",
-   "como_conseguirlo": "Buscar el contenedor en Vice Beach, el garaje en Ambrosia y la pista de Gellhorn según el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=_-Dt4DXmzmQ",
-     "video_id": "_-Dt4DXmzmQ",
-     "author": "Incitable",
-     "popularity": 2359,
-     "published_at": "2026-12-01T02:44:49Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três carros raros",
-    "resumen": "Um short mostra um AMG personalizado em um contêiner de Vice Beach, um muscle car em uma garagem de Ambrosia com um cartão colecionável de 5000 dólares e um Eclipse com nitro na pista de Gellhorn.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5825c78d65"
-   },
-   "en": {
-    "titulo": "Three rare cars",
-    "resumen": "A short shows a customized AMG in a Vice Beach container, a muscle car in an Ambrosia garage with a $5,000 collectible card, and an Eclipse with nitro on the Gellhorn track.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5825c78d65"
-   },
-   "slug": "tres-autos-raros-518b9"
-  },
-  {
-   "id": "yt:PMYQRCmAOtU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=PMYQRCmAOtU",
-   "video_id": "PMYQRCmAOtU",
-   "author": "Stract",
-   "published_at": "2026-12-01T18:38:02Z",
-   "title_original": "I Robbed Bank Vaults with a Secret Gold Pistol in GTA 6",
-   "popularity": 2511,
-   "thumbnail": "https://i.ytimg.com/vi/PMYQRCmAOtU/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Pistola dorada secreta para robar bóvedas",
-   "resumen": "Muestra el uso de una pistola dorada secreta para robar todas las bóvedas del juego con sigilo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Pistola dourada secreta para roubar cofres",
-    "resumen": "Mostra o uso de uma pistola dourada secreta para roubar todos os cofres do jogo de forma furtiva.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5e5c5b7727"
-   },
-   "en": {
-    "titulo": "Secret golden pistol for robbing vaults",
-    "resumen": "Shows the use of a secret golden pistol to rob all the vaults in the game with stealth.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5e5c5b7727"
-   },
-   "slug": "pistola-dorada-secreta-para-robar-bovedas-9542e"
-  },
-  {
-   "id": "yt:l6npnpoPecw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=l6npnpoPecw",
-   "video_id": "l6npnpoPecw",
-   "author": "Robbin Rams",
-   "published_at": "2026-12-01T18:36:33Z",
-   "title_original": "RDR2 Braithwaite Manor Found in GTA 6! (GTA 6 Easter Eggs & Secrets)",
-   "popularity": 9856,
-   "thumbnail": "https://i.ytimg.com/vi/l6npnpoPecw/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Casa Braithwaite en Capri",
-   "resumen": "El video afirma que la mansión Braithwaite de Red Dead Redemption 2 aparece en Capri, junto con un sombrero de Arthur Morgan escondido. La descripción no detalla cómo llegar a ellos.",
-   "zona": "Capri",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Casa Braithwaite em Capri",
-    "resumen": "O vídeo afirma que a mansão Braithwaite de Red Dead Redemption 2 aparece em Capri, junto com um chapéu de Arthur Morgan escondido. A descrição não detalha como chegar até eles.",
-    "detalle": "",
-    "pasos": [],
-    "src": "81847fa5a1"
-   },
-   "en": {
-    "titulo": "Braithwaite House in Capri",
-    "resumen": "The video claims the Braithwaite mansion from Red Dead Redemption 2 appears in Capri, along with a hidden Arthur Morgan hat. The description does not detail how to reach them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "81847fa5a1"
-   },
-   "slug": "casa-braithwaite-en-capri-3add3"
-  },
-  {
-   "id": "yt:o3iCa-g9IiM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=o3iCa-g9IiM",
-   "video_id": "o3iCa-g9IiM",
-   "author": "CYBEREYE",
-   "published_at": "2026-12-01T16:59:23Z",
-   "title_original": "WHERE TO FIND THIS UNIQUE WEAPON IN GTA 6!",
-   "popularity": 19959,
-   "thumbnail": "https://i.ytimg.com/vi/o3iCa-g9IiM/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Arma secreta del Shrewsbury Gun Nut",
-   "resumen": "Muestra cómo conseguir un arma legendaria asociada al SMS #01 del Shrewsbury Gun Nut.",
-   "zona": "Shrewsbury",
-   "como_conseguirlo": "Encontrar el SMS #01 del Shrewsbury Gun Nut y seguir sus pasos para obtener el arma.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Encontrar el SMS #01 del Shrewsbury Gun Nut",
-    "Seguir sus pasos para obtener el arma legendaria"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Arma secreta do Shrewsbury Gun Nut",
-    "resumen": "Mostra como conseguir uma arma lendária associada ao SMS #01 do Shrewsbury Gun Nut.",
-    "detalle": "",
-    "pasos": [
-     "Encontrar o SMS #01 do Shrewsbury Gun Nut",
-     "Seguir seus passos para obter a arma lendária"
-    ],
-    "src": "98f09c33cd"
-   },
-   "en": {
-    "titulo": "Shrewsbury Gun Nut secret weapon",
-    "resumen": "Shows how to get a legendary weapon associated with SMS #01 from the Shrewsbury Gun Nut.",
-    "detalle": "",
-    "pasos": [
-     "Find SMS #01 from the Shrewsbury Gun Nut",
-     "Follow its steps to obtain the legendary weapon"
-    ],
-    "src": "98f09c33cd"
-   },
-   "slug": "arma-secreta-del-shrewsbury-gun-nut-7f9a4"
-  },
-  {
-   "id": "yt:2VdF4gcbQko",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2VdF4gcbQko",
-   "video_id": "2VdF4gcbQko",
-   "author": "Swrve",
-   "published_at": "2026-12-01T16:45:14Z",
-   "title_original": "ALL JURASSIC PARK EASTER EGGS IN GRAND THEFT AUTO VI! (GTA 6)",
-   "popularity": 20160,
-   "thumbnail": "https://i.ytimg.com/vi/2VdF4gcbQko/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencias a Jurassic Park y dinosaurios",
-   "resumen": "Video que recopila referencias a Jurassic Park y dinosaurios dispersas por Leonida. La descripción no detalla cuáles son ni dónde están.",
-   "zona": "Leonida",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Referências a Jurassic Park e dinossauros",
-    "resumen": "Vídeo que reúne referências a Jurassic Park e dinossauros espalhadas por Leonida. A descrição não detalha quais são nem onde estão.",
-    "detalle": "",
-    "pasos": [],
-    "src": "808845cce4"
-   },
-   "en": {
-    "titulo": "Jurassic Park and dinosaur references",
-    "resumen": "Video compiling Jurassic Park and dinosaur references scattered across Leonida. The description does not detail what they are or where they are.",
-    "detalle": "",
-    "pasos": [],
-    "src": "808845cce4"
-   },
-   "slug": "referencias-a-jurassic-park-y-dinosaurios-1a896"
-  },
-  {
-   "id": "yt:Mgu7iLPpNDo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Mgu7iLPpNDo",
-   "video_id": "Mgu7iLPpNDo",
-   "author": "Raylo",
-   "published_at": "2026-12-01T16:43:01Z",
-   "title_original": "HIDDEN GTA 5 References in GTA 6",
-   "popularity": 16882,
-   "thumbnail": "https://i.ytimg.com/vi/Mgu7iLPpNDo/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencias de GTA 5 en GTA 6",
-   "resumen": "Cinco referencias a GTA 5 en GTA 6, como el bote de Michael en la casa de Jason, un instructor de yoga en una revista, una aparición radial de Steven Ogg y colores del rostro de personaje de GTA 5 en el dormitorio.",
-   "zona": "Casa de Jason",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Video que identifica cinco referencias a GTA 5 en GTA 6. Entre ellas: un bote que podría ser el robado por Michael y que aparece afuera de la casa de Jason, un instructor de yoga conocido en una revista de fitness de Jason, y una aparición radial de Steven Ogg, la voz de Trevor.\n\nTambién menciona que los colores para pintar el dormitorio de Jason se parecen a los del rueda de personajes de GTA 5.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Referências de GTA 5 em GTA 6",
-    "resumen": "Cinco referências a GTA 5 em GTA 6, como o barco de Michael na casa de Jason, um instrutor de ioga em uma revista, uma aparição de rádio de Steven Ogg e cores do rosto de personagem de GTA 5 no quarto.",
-    "detalle": "Vídeo que identifica cinco referências a GTA 5 em GTA 6. Entre elas: um barco que pode ser o roubado por Michael e que aparece do lado de fora da casa de Jason, um instrutor de ioga conhecido em uma revista de fitness de Jason, e uma aparição no rádio de Steven Ogg, a voz de Trevor.\n\nTambém menciona que as cores para pintar o quarto de Jason se parecem com as da roda de personagens de GTA 5.",
-    "pasos": [],
-    "src": "ca71f39186"
-   },
-   "en": {
-    "titulo": "GTA 5 references in GTA 6",
-    "resumen": "Five references to GTA 5 in GTA 6, such as Michael's boat outside Jason's house, a yoga instructor in a magazine, a radio appearance by Steven Ogg and GTA 5 character face colors in the bedroom.",
-    "detalle": "Video that identifies five references to GTA 5 in GTA 6. Among them: a boat that could be the one stolen by Michael, which appears outside Jason's house; a known yoga instructor in one of Jason's fitness magazines; and a radio appearance by Steven Ogg, the voice of Trevor.\n\nIt also notes that the colors for painting Jason's bedroom resemble those on the GTA 5 character wheel.",
-    "pasos": [],
-    "src": "ca71f39186"
-   },
-   "slug": "referencias-de-gta-5-en-gta-6-1cd12"
-  },
-  {
-   "id": "yt:ehTbDe3jSLQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ehTbDe3jSLQ",
-   "video_id": "ehTbDe3jSLQ",
-   "author": "IDzock",
-   "published_at": "2026-12-01T15:59:35Z",
-   "title_original": "Ich muss den PRÄSIDENTEN töten in GTA 6!! (Easter Egg)",
-   "popularity": 14734,
-   "thumbnail": "https://i.ytimg.com/vi/ehTbDe3jSLQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Bunker y el presidente en GTA 6",
-   "resumen": "El video muestra un supuesto easter egg en el que hay que entrar a un bunker y usar una viaje en el tiempo para eliminar al presidente. La descripción no indica la ubicación exacta.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Bunker e o presidente em GTA 6",
-    "resumen": "O vídeo mostra um suposto easter egg em que é preciso entrar em um bunker e usar uma viagem no tempo para eliminar o presidente. A descrição não indica a localização exata.",
-    "detalle": "",
-    "pasos": [],
-    "src": "7595d9277c"
-   },
-   "en": {
-    "titulo": "Bunker and the president in GTA 6",
-    "resumen": "The video shows an alleged easter egg in which you have to enter a bunker and use time travel to eliminate the president. The description does not indicate the exact location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "7595d9277c"
-   },
-   "slug": "bunker-y-el-presidente-en-gta-6-03f70"
-  },
-  {
-   "id": "yt:VkDSg328JKw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VkDSg328JKw",
-   "video_id": "VkDSg328JKw",
-   "author": "Fateh2r Gaming",
-   "published_at": "2026-12-01T14:55:19Z",
-   "title_original": "2 Legendary Auto Pistols You Missed in GTA 6 😳 #gta6 #gtavi #shorts",
-   "popularity": 2595,
-   "thumbnail": "https://i.ytimg.com/vi/VkDSg328JKw/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Dos pistolas automáticas legendarias",
-   "resumen": "Guía que muestra dónde encontrar la Guardian ES18 en Vice City y la PTT Youngins K17 cerca de Peacock Bay. No detalla los pasos exactos.",
-   "zona": "Vice City; Peacock Bay",
-   "como_conseguirlo": "Seguir la guía del video para ubicar cada arma en Vice City y cerca de Peacock Bay.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Duas pistolas automáticas lendárias",
-    "resumen": "Guia que mostra onde encontrar a Guardian ES18 em Vice City e a PTT Youngins K17 perto de Peacock Bay. Não detalha os passos exatos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b9512c15a5"
-   },
-   "en": {
-    "titulo": "Two legendary automatic pistols",
-    "resumen": "Guide showing where to find the Guardian ES18 in Vice City and the PTT Youngins K17 near Peacock Bay. It does not detail the exact steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b9512c15a5"
-   },
-   "slug": "dos-pistolas-automaticas-legendarias-ab0d5"
-  },
-  {
-   "id": "yt:PNEG4i6sxh0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=PNEG4i6sxh0",
-   "video_id": "PNEG4i6sxh0",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-12-01T14:00:30Z",
-   "title_original": "GTA 6 Secret Shipping Containers Are LOADED (Legendary Guns, Cash & a Rare Car!)",
-   "popularity": 27525,
-   "thumbnail": "https://i.ytimg.com/vi/PNEG4i6sxh0/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Contenedores secretos con armas, dinero y un auto",
-   "resumen": "Contenedores de carga escondidos que, según el video, tienen armas legendarias, dinero en efectivo y un muscle car raro. La descripción no detalla los pasos para abrirlos.",
-   "zona": "Barcos portacontenedores",
-   "como_conseguirlo": "Ver el video para ubicar y abrir los contenedores; el texto no da pasos concretos.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay contenedores de carga escondidos que, según el video, contienen armas legendarias, dinero en efectivo (la descripción habla de miles) y un muscle car raro.\n\nEl video recorre varios contenedores, entre ellos el dos y el tres, y muestra cómo sacar lo que hay adentro. El texto no da pasos concretos para abrirlos, así que hay que verlo en el video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Contêineres secretos com armas, dinheiro e um carro",
-    "resumen": "Contêineres de carga escondidos que, segundo o vídeo, têm armas lendárias, dinheiro em espécie e um muscle car raro. A descrição não detalha os passos para abri-los.",
-    "detalle": "Há contêineres de carga escondidos que, segundo o vídeo, contêm armas lendárias, dinheiro em espécie (a descrição fala em milhares) e um muscle car raro.\n\nO vídeo percorre vários contêineres, entre eles o dois e o três, e mostra como tirar o que há dentro. O texto não dá passos concretos para abri-los, então é preciso assistir ao vídeo.",
-    "pasos": [],
-    "src": "0fa591379f"
-   },
-   "en": {
-    "titulo": "Secret containers with weapons, money and a car",
-    "resumen": "Hidden cargo containers that, according to the video, hold legendary weapons, cash and a rare muscle car. The description does not detail the steps to open them.",
-    "detalle": "There are hidden cargo containers that, according to the video, contain legendary weapons, cash (the description mentions thousands) and a rare muscle car.\n\nThe video goes through several containers, including containers two and three, and shows how to get what is inside. The text gives no concrete steps for opening them, so you will need to watch the video.",
-    "pasos": [],
-    "src": "0fa591379f"
-   },
-   "slug": "contenedores-secretos-con-armas-dinero-y-un-auto-84f21"
-  },
-  {
-   "id": "yt:vRb4bKITOZ4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=vRb4bKITOZ4",
-   "video_id": "vRb4bKITOZ4",
-   "author": "DarkViperAU",
-   "published_at": "2026-12-01T13:28:36Z",
-   "title_original": "GTA VI Facts and Glitches You Don't Know #1",
-   "popularity": 302517,
-   "thumbnail": "https://i.ytimg.com/vi/vRb4bKITOZ4/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Varios easter eggs y detalles ocultos (episodio 1)",
-   "resumen": "Recopilación de easter eggs y mecánicas poco conocidas, como un easter egg de viaje en el tiempo a Vice City y referencias a Tortugas Ninja y Super Mario. La descripción no explica cómo activarlos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Vários easter eggs e detalhes ocultos (episódio 1)",
-    "resumen": "Compilação de easter eggs e mecânicas pouco conhecidas, como um easter egg de viagem no tempo para Vice City e referências a Tartarugas Ninja e Super Mario. A descrição não explica como ativá-los.",
-    "detalle": "",
-    "pasos": [],
-    "src": "55a1d239d1"
-   },
-   "en": {
-    "titulo": "Various easter eggs and hidden details (episode 1)",
-    "resumen": "Compilation of easter eggs and little-known mechanics, such as a time travel easter egg to Vice City and references to Teenage Mutant Ninja Turtles and Super Mario. The description does not explain how to trigger them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "55a1d239d1"
-   },
-   "slug": "varios-easter-eggs-y-detalles-ocultos-episodio-1-488af"
-  },
-  {
-   "id": "yt:L-TWZ265_5I",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=L-TWZ265_5I",
-   "video_id": "L-TWZ265_5I",
-   "author": "GTA Secretos",
-   "published_at": "2026-12-01T13:00:08Z",
-   "title_original": "BLINDADO con CAÑÓN en un BÚNKER SECRETO de GTA 6 (códigos) 🔑",
-   "popularity": 4249,
-   "thumbnail": "https://i.ytimg.com/vi/L-TWZ265_5I/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Búnkeres secretos con códigos de acceso",
-   "resumen": "Lista los códigos de la puerta de Sharktooth Island, la caja fuerte del presidente y un búnker en el bosque. Para activar el misterio, hay que hablar antes con el hombre del monumento de guerra de Vice City.",
-   "zona": "Sharktooth Island, Vice City, bosque",
-   "como_conseguirlo": "Hablar con el hombre del monumento de guerra de Vice City e ingresar los códigos: 010317 en la puerta de Sharktooth Island, 2975 en la caja fuerte del presidente y 085355 en el búnker del bosque.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, el misterio de los búnkeres se activa hablando antes con el hombre del monumento de guerra de Vice City.\n\nDespués hay que ingresar tres códigos: 010317 en la puerta de Sharktooth Island, 2975 en la caja fuerte del presidente y 085355 en el búnker del bosque.",
-   "pasos": [
-    "Hablar con el hombre del monumento de guerra de Vice City.",
-    "Ingresar el código 010317 en la puerta de Sharktooth Island.",
-    "Ingresar el código 2975 en la caja fuerte del presidente.",
-    "Ingresar el código 085355 en el búnker del bosque."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Bunkers secretos com códigos de acesso",
-    "resumen": "Lista os códigos da porta de Sharktooth Island, do cofre do presidente e de um bunker na floresta. Para ativar o mistério, é preciso falar antes com o homem do monumento de guerra de Vice City.",
-    "detalle": "Segundo o vídeo, o mistério dos bunkers é ativado ao falar antes com o homem do monumento de guerra de Vice City.\n\nDepois é preciso inserir três códigos: 010317 na porta de Sharktooth Island, 2975 no cofre do presidente e 085355 no bunker da floresta.",
-    "pasos": [
-     "Falar com o homem do monumento de guerra de Vice City.",
-     "Inserir o código 010317 na porta de Sharktooth Island.",
-     "Inserir o código 2975 no cofre do presidente.",
-     "Inserir o código 085355 no bunker da floresta."
-    ],
-    "src": "446a63b228"
-   },
-   "en": {
-    "titulo": "Secret bunkers with access codes",
-    "resumen": "Lists the codes for the Sharktooth Island door, the president's safe and a forest bunker. To activate the mystery, you must first talk to the man at the Vice City war memorial.",
-    "detalle": "According to the video, the bunker mystery is activated by first talking to the man at the Vice City war memorial.\n\nThen you must enter three codes: 010317 at the Sharktooth Island door, 2975 at the president's safe and 085355 at the forest bunker.",
-    "pasos": [
-     "Talk to the man at the Vice City war memorial.",
-     "Enter the code 010317 at the Sharktooth Island door.",
-     "Enter the code 2975 at the president's safe.",
-     "Enter the code 085355 at the forest bunker."
-    ],
-    "src": "446a63b228"
-   },
-   "slug": "bunkeres-secretos-con-codigos-de-acceso-64706"
-  },
-  {
-   "id": "yt:sDCywhYV3EA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=sDCywhYV3EA",
-   "video_id": "sDCywhYV3EA",
-   "author": "LunarGaming",
-   "published_at": "2026-12-01T12:00:23Z",
-   "title_original": "GTA 6 – SECRET Silenced Sniper Rifle Location (3 Unique Snipers)",
-   "popularity": 2384,
-   "thumbnail": "https://i.ytimg.com/vi/sDCywhYV3EA/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Rifle de francotirador silenciado secreto",
-   "resumen": "Guía de un rifle de francotirador silenciado escondido y tres rifles legendarios desbloqueables, ligados a un misterio en Washington Beach y un easter egg con un OVNI.",
-   "zona": "Washington Beach",
-   "como_conseguirlo": "Completar el misterio del garaje de estacionamiento en Washington Beach y ubicar las tres armas en las azoteas, según el video.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía sobre un rifle de francotirador silenciado secreto en GTA 6, junto con tres rifles legendarios desbloqueables. Según el video, todo está ligado a un misterio escondido en Washington Beach y a un easter egg con un OVNI.\n\nLos datos mencionan el rifle FF-SR de Internal Affairs como arma silenciada, además del IAA SMS-01 y el FIB SM-69, y ubican las tres armas secretas en las azoteas. No se detallan más condiciones ni ubicaciones exactas dentro de la zona.",
-   "pasos": [
-    "Completar el misterio del garaje de estacionamiento en Washington Beach.",
-    "Ubicar las tres armas en las azoteas, según el video."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Rifle de precisão silenciado secreto",
-    "resumen": "Guia de um rifle de precisão silenciado escondido e três rifles lendários desbloqueáveis, ligados a um mistério em Washington Beach e a um easter egg com um OVNI.",
-    "detalle": "Guia sobre um rifle de precisão silenciado secreto em GTA 6, junto com três rifles lendários desbloqueáveis. Segundo o vídeo, tudo está ligado a um mistério escondido em Washington Beach e a um easter egg com um OVNI.\n\nOs dados mencionam o rifle FF-SR da Internal Affairs como arma silenciada, além do IAA SMS-01 e do FIB SM-69, e situam as três armas secretas nos telhados. Não são detalhadas mais condições nem localizações exatas dentro da área.",
-    "pasos": [
-     "Completar o mistério da garagem de estacionamento em Washington Beach.",
-     "Localizar as três armas nos telhados, segundo o vídeo."
-    ],
-    "src": "b9bdb05ee7"
-   },
-   "en": {
-    "titulo": "Secret silenced sniper rifle",
-    "resumen": "Guide to a hidden silenced sniper rifle and three unlockable legendary rifles, tied to a mystery in Washington Beach and a UFO easter egg.",
-    "detalle": "Guide to a secret silenced sniper rifle in GTA 6, along with three unlockable legendary rifles. According to the video, everything is tied to a hidden mystery in Washington Beach and a UFO easter egg.\n\nThe data mentions the FF-SR rifle from Internal Affairs as the silenced weapon, plus the IAA SMS-01 and the FIB SM-69, and places the three secret weapons on the rooftops. No further conditions or exact locations within the area are detailed.",
-    "pasos": [
-     "Complete the mystery of the parking garage in Washington Beach.",
-     "Locate the three weapons on the rooftops, according to the video."
-    ],
-    "src": "b9bdb05ee7"
-   },
-   "slug": "rifle-de-francotirador-silenciado-secreto-1dbd6"
   }
  ]
 }
