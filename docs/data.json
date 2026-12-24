@@ -1,7 +1,76 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-24T08:50:51Z",
+ "updated_at": "2026-12-24T17:16:25Z",
  "entries": [
+  {
+   "id": "yt:1-tnme7tyrw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1-tnme7tyrw",
+   "video_id": "1-tnme7tyrw",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-24T02:42:56Z",
+   "title_original": "GTA 6 Secret Supercar Location! Black Widow Emerus 🕷️🔥 #gta6  #shorts",
+   "popularity": 5243,
+   "thumbnail": "https://i.ytimg.com/vi/1-tnme7tyrw/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Progen Black Widow Emerus en Port Vice City",
+   "resumen": "Superdeportivo oculto en un contenedor cerrado del puerto, detrás de un patio de carga vigilado. Requiere la Cut-Off Tool desbloqueada en el capítulo 3.",
+   "zona": "Muelles del noreste, Port Vice City",
+   "como_conseguirlo": "Entrar al patio de carga del puerto, ir a los muelles del noreste, encontrar el contenedor amarillo SCOOP cerca de la marca D-38 y abrirlo con la Cut-Off Tool.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=WTKHBFyx45Y",
+     "video_id": "WTKHBFyx45Y",
+     "author": "The Vice Codex",
+     "popularity": 3633,
+     "published_at": "2026-12-16T01:07:00Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Es el superdeportivo Progen Black Widow Emerus, escondido dentro de un contenedor cerrado en el puerto de Vice City, en una zona de carga muy vigilada. El video indica que se necesita la Cut-Off Tool, desbloqueada en el capítulo 3, para abrir el contenedor.\n\nSegún la descripción, el contenedor es amarillo con la marca SCOOP y está cerca de una señal de pavimento D-38 en los muelles del noreste. No hace falta el Key Cloner.",
+   "pasos": [
+    "Entrar al patio de carga del puerto de Vice City.",
+    "Ir a los muelles del noreste atravesando la zona restringida.",
+    "Encontrar el contenedor amarillo SCOOP cerca de la marca D-38.",
+    "Abrir el contenedor con la Cut-Off Tool.",
+    "Recoger el Progen Black Widow Emerus.",
+    "Salir del puerto con el auto."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Progen Black Widow Emerus no Porto de Vice City",
+    "resumen": "Superesportivo escondido em um contêiner fechado do porto, atrás de um pátio de carga vigiado. Exige a Cut-Off Tool desbloqueada no capítulo 3.",
+    "detalle": "É o superesportivo Progen Black Widow Emerus, escondido dentro de um contêiner fechado no porto de Vice City, em uma área de carga muito vigiada. O vídeo indica que é preciso a Cut-Off Tool, desbloqueada no capítulo 3, para abrir o contêiner.\n\nSegundo a descrição, o contêiner é amarelo com a marca SCOOP e fica perto de uma placa de pavimento D-38 nos píeres do nordeste. Não é necessário o Key Cloner.",
+    "pasos": [
+     "Entrar no pátio de carga do porto de Vice City.",
+     "Ir até os píeres do nordeste atravessando a área restrita.",
+     "Encontrar o contêiner amarelo SCOOP perto da marca D-38.",
+     "Abrir o contêiner com a Cut-Off Tool.",
+     "Pegar o Progen Black Widow Emerus.",
+     "Sair do porto com o carro."
+    ],
+    "src": "8254206741"
+   },
+   "en": {
+    "titulo": "Progen Black Widow Emerus in Port Vice City",
+    "resumen": "Supercar hidden inside a closed container at the port, behind a heavily guarded cargo yard. Requires the Cut-Off Tool unlocked in Chapter 3.",
+    "detalle": "It is the Progen Black Widow Emerus supercar, hidden inside a closed container at the Vice City port, in a heavily guarded cargo area. The video indicates that the Cut-Off Tool, unlocked in Chapter 3, is needed to open the container.\n\nAccording to the description, the container is yellow with the SCOOP logo and is near a D-38 pavement sign on the northeast docks. The Key Cloner is not needed.",
+    "pasos": [
+     "Enter the cargo yard at the Vice City port.",
+     "Head to the northeast docks, passing through the restricted area.",
+     "Find the yellow SCOOP container near the D-38 marking.",
+     "Open the container with the Cut-Off Tool.",
+     "Pick up the Progen Black Widow Emerus.",
+     "Leave the port in the car."
+    ],
+    "src": "8254206741"
+   },
+   "slug": "progen-black-widow-emerus-en-port-vice-city-54e47"
+  },
   {
    "id": "yt:7t7nmnXEzQQ",
    "source": "youtube",
@@ -39,6 +108,253 @@
     "src": "6bafc22c90"
    },
    "slug": "mclaren-oculto-en-ocean-beach-sin-rastreador-067c5"
+  },
+  {
+   "id": "yt:C3LXUEI0Kvc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=C3LXUEI0Kvc",
+   "video_id": "C3LXUEI0Kvc",
+   "author": "DomTheBomb",
+   "published_at": "2026-12-24T01:30:29Z",
+   "title_original": "LEE EVERETT GTA 6 EASTER EGG 🐐🧟 (The Walking Dead)",
+   "popularity": 10937,
+   "thumbnail": "https://i.ytimg.com/vi/C3LXUEI0Kvc/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Lápida de Lee Everett",
+   "resumen": "Según el video, hay una lápida con el nombre de Lee Everett (de The Walking Dead) y la frase \"Looking for Zombitches\". La publicación no indica la ubicación exacta.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Lápide de Lee Everett",
+    "resumen": "Segundo o vídeo, há uma lápide com o nome de Lee Everett (de The Walking Dead) e a frase \"Looking for Zombitches\". A publicação não indica a localização exata.",
+    "detalle": "",
+    "pasos": [],
+    "src": "76deffa069"
+   },
+   "en": {
+    "titulo": "Lee Everett's tombstone",
+    "resumen": "According to the video, there is a tombstone bearing the name Lee Everett (from The Walking Dead) and the phrase \"Looking for Zombitches\". The post does not indicate the exact location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "76deffa069"
+   },
+   "slug": "lapida-de-lee-everett-f9796"
+  },
+  {
+   "id": "yt:RkPKP3YQlOA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=RkPKP3YQlOA",
+   "video_id": "RkPKP3YQlOA",
+   "author": "Reax | GTA 6",
+   "published_at": "2026-12-24T01:08:41Z",
+   "title_original": "How To Register Military Cars For Free in GTA 6 (Hidden Glitch) 🪖🤫  #gta6 #gta6tips",
+   "popularity": 2986,
+   "thumbnail": "https://i.ytimg.com/vi/RkPKP3YQlOA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Registrar autos militares gratis",
+   "resumen": "Según el video, si la puerta del garaje de Moses no cierra por unas llantas puestas debajo, se puede manejar hasta el auto militar y registrarlo gratis. El creador advierte que puede corregirse en un parche.",
+   "zona": "Garaje de Moses",
+   "como_conseguirlo": "Poner llantas debajo de la puerta del garaje de Moses para que no cierre, manejar hasta el auto militar y registrarlo sin costo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Poner llantas debajo de la puerta del garaje de Moses para que no cierre.",
+    "Manejar hasta el auto militar.",
+    "Registrarlo sin costo."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Registrar carros militares de graça",
+    "resumen": "Segundo o vídeo, se a porta da garagem do Moses não fecha por causa de pneus colocados embaixo, dá para dirigir até o carro militar e registrá-lo de graça. O criador alerta que isso pode ser corrigido em um patch.",
+    "detalle": "",
+    "pasos": [
+     "Colocar pneus embaixo da porta da garagem do Moses para que ela não feche.",
+     "Dirigir até o carro militar.",
+     "Registrá-lo sem custo."
+    ],
+    "src": "fd1a130e7a"
+   },
+   "en": {
+    "titulo": "Register military vehicles for free",
+    "resumen": "According to the video, if Moses' garage door won't close because of tires placed underneath, you can drive up to the military vehicle and register it for free. The creator warns that this may be fixed in a patch.",
+    "detalle": "",
+    "pasos": [
+     "Place tires under Moses' garage door so it won't close.",
+     "Drive up to the military vehicle.",
+     "Register it at no cost."
+    ],
+    "src": "fd1a130e7a"
+   },
+   "slug": "registrar-autos-militares-gratis-9176f"
+  },
+  {
+   "id": "yt:LBraO5gPTAM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=LBraO5gPTAM",
+   "video_id": "LBraO5gPTAM",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-24T00:16:13Z",
+   "title_original": "GTA 6 Secret Celebrity Supercar! Dante's Vitello Location 🔥 #gta6  #shorts",
+   "popularity": 5268,
+   "thumbnail": "https://i.ytimg.com/vi/LBraO5gPTAM/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Vitello de Dante en el garaje de Dante Fresh",
+   "resumen": "Superdeportivo escondido en el garaje privado de la mansión de Dante Fresh en el suroeste de Starfish Island. Se obtiene con el Key Cloner desde el capítulo 3.",
+   "zona": "Suroeste de Starfish Island, Vice City",
+   "como_conseguirlo": "Ir a la mansión de Dante Fresh en el suroeste de Starfish Island, entrar a la propiedad, encontrar el garaje privado y usar el Key Cloner para desbloquear el Pegassi Dante's Vitello.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=IeiWHiyx0Ek",
+     "video_id": "IeiWHiyx0Ek",
+     "author": "Anubis_RD",
+     "popularity": 2688,
+     "published_at": "2026-12-23T17:30:04Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Es el superdeportivo Pegassi Dante's Vitello, escondido en el garaje privado de la mansión de Dante Fresh, en el suroeste de Starfish Island. Según la descripción, tiene una pintura personalizada verde, amarilla y blanca con un alerón trasero grande.\n\nPara conseguirlo hace falta el Key Cloner, disponible desde el capítulo 3. La seguridad es un Advanced Tracker y el costo de registro indicado es de $43.750.",
+   "pasos": [
+    "Ir a la mansión de Dante Fresh en el suroeste de Starfish Island.",
+    "Entrar a la propiedad y encontrar el garaje privado.",
+    "Revelar el Pegassi Dante's Vitello escondido.",
+    "Usar el Key Cloner para desbloquearlo y recogerlo."
+   ],
+   "region": "Starfish Island",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Vitello do Dante na garagem do Dante Fresh",
+    "resumen": "Superesportivo escondido na garagem privada da mansão de Dante Fresh, no sudoeste de Starfish Island. Dá para conseguir com o Key Cloner a partir do capítulo 3.",
+    "detalle": "É o superesportivo Pegassi Dante's Vitello, escondido na garagem privada da mansão de Dante Fresh, no sudoeste de Starfish Island. Segundo a descrição, ele tem uma pintura personalizada verde, amarela e branca com um grande aerofólio traseiro.\n\nPara conseguir, é preciso o Key Cloner, disponível a partir do capítulo 3. A segurança é um Advanced Tracker e o custo de registro indicado é de $43.750.",
+    "pasos": [
+     "Ir até a mansão de Dante Fresh, no sudoeste de Starfish Island.",
+     "Entrar na propriedade e encontrar a garagem privada.",
+     "Revelar o Pegassi Dante's Vitello escondido.",
+     "Usar o Key Cloner para desbloquear e pegar o carro."
+    ],
+    "src": "92c526a4af"
+   },
+   "en": {
+    "titulo": "Dante's Vitello in Dante Fresh's garage",
+    "resumen": "Supercar hidden in the private garage of Dante Fresh's mansion in the southwest of Starfish Island. It is obtained with the Key Cloner from Chapter 3 onward.",
+    "detalle": "It is the Pegassi Dante's Vitello supercar, hidden in the private garage of Dante Fresh's mansion, in the southwest of Starfish Island. According to the description, it has a custom green, yellow, and white paint job with a large rear spoiler.\n\nTo get it you need the Key Cloner, available from Chapter 3. The security is an Advanced Tracker and the listed registration cost is $43,750.",
+    "pasos": [
+     "Go to Dante Fresh's mansion in the southwest of Starfish Island.",
+     "Enter the property and find the private garage.",
+     "Reveal the hidden Pegassi Dante's Vitello.",
+     "Use the Key Cloner to unlock it and pick it up."
+    ],
+    "src": "92c526a4af"
+   },
+   "slug": "vitello-de-dante-en-el-garaje-de-dante-fresh-53486"
+  },
+  {
+   "id": "yt:_W2gq3y9jjQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_W2gq3y9jjQ",
+   "video_id": "_W2gq3y9jjQ",
+   "author": "DIEZ",
+   "published_at": "2026-12-23T21:29:56Z",
+   "title_original": "How to Get the SECRET Hunter Rifle in GTA 6!",
+   "popularity": 3702,
+   "thumbnail": "https://i.ytimg.com/vi/_W2gq3y9jjQ/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Rifle de caza secreto",
+   "resumen": "Para conseguir el rifle de caza hay que encontrar a los dos cazadores, llevarlos en auto al hospital y el rifle queda en tu poder. El video es patrocinado (#ad), pero los pasos son concretos.",
+   "zona": "Hospital",
+   "como_conseguirlo": "Encontrar a los dos cazadores, conducirlos hasta el hospital y entregarlos allí.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Encontrar a los dos cazadores.",
+    "Conducirlos hasta el hospital.",
+    "Entregarlos allí para que el rifle quede en tu poder."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Rifle de caça secreto",
+    "resumen": "Para conseguir o rifle de caça, é preciso encontrar os dois caçadores, levá-los de carro até o hospital, e o rifle fica em seu poder. O vídeo é patrocinado (#ad), mas os passos são concretos.",
+    "detalle": "",
+    "pasos": [
+     "Encontrar os dois caçadores.",
+     "Dirigir até o hospital com eles.",
+     "Entregá-los ali para que o rifle fique em seu poder."
+    ],
+    "src": "dce77c261c"
+   },
+   "en": {
+    "titulo": "Secret hunting rifle",
+    "resumen": "To get the hunting rifle, you have to find the two hunters, drive them to the hospital, and the rifle ends up in your possession. The video is sponsored (#ad), but the steps are concrete.",
+    "detalle": "",
+    "pasos": [
+     "Find the two hunters.",
+     "Drive them to the hospital.",
+     "Hand them over there so the rifle ends up in your possession."
+    ],
+    "src": "dce77c261c"
+   },
+   "slug": "rifle-de-caza-secreto-3fc2e"
+  },
+  {
+   "id": "yt:r7iM1TqPszE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r7iM1TqPszE",
+   "video_id": "r7iM1TqPszE",
+   "author": "DIEZ",
+   "published_at": "2026-12-23T21:18:55Z",
+   "title_original": "How to Rob the BIGGEST Police Station in GTA 6!",
+   "popularity": 18275,
+   "thumbnail": "https://i.ytimg.com/vi/r7iM1TqPszE/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Robo a la comisaría más grande",
+   "resumen": "Según el video, se puede entrar a la comisaría principal usando dos bombas adhesivas y cambiándose de ropa para pasar desapercibido. Es una forma de conseguir dinero dentro del juego.",
+   "zona": "Comisaría",
+   "como_conseguirlo": "Colocar dos bombas adhesivas, cambiarse de vestuario y entrar caminando a la comisaría.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Colocar dos bombas adhesivas en la comisaría principal.",
+    "Cambiarse de vestuario para pasar desapercibido.",
+    "Entrar caminando a la comisaría."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Assalto à delegacia mais movimentada",
+    "resumen": "Segundo o vídeo, dá para entrar na delegacia principal usando duas bombas adesivas e trocando de roupa para passar despercebido. É uma forma de conseguir dinheiro dentro do jogo.",
+    "detalle": "",
+    "pasos": [
+     "Colocar duas bombas adesivas na delegacia principal.",
+     "Trocar de roupa para passar despercebido.",
+     "Entrar andando na delegacia."
+    ],
+    "src": "dafb96275c"
+   },
+   "en": {
+    "titulo": "Robbery at the biggest police station",
+    "resumen": "According to the video, you can get into the main police station using two sticky bombs and by changing outfits to go unnoticed. It's a way to earn money in the game.",
+    "detalle": "",
+    "pasos": [
+     "Place two sticky bombs at the main police station.",
+     "Change outfits to go unnoticed.",
+     "Walk into the police station."
+    ],
+    "src": "dafb96275c"
+   },
+   "slug": "robo-a-la-comisaria-mas-grande-aebd6"
   },
   {
    "id": "yt:CkP-5GQhhM0",
@@ -378,6 +694,55 @@
     "src": "1a1d0a2702"
    },
    "slug": "como-quedarse-con-el-mamba-gt-de-randy-61adc"
+  },
+  {
+   "id": "yt:w83_6MLYlkY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=w83_6MLYlkY",
+   "video_id": "w83_6MLYlkY",
+   "author": "Techzamazing",
+   "published_at": "2026-12-23T18:21:15Z",
+   "title_original": "GTA 6 - Vice City Easter Egg | How to Unlock Tommy Vercetti's Hawaiian Shirt",
+   "popularity": 2349,
+   "thumbnail": "https://i.ytimg.com/vi/w83_6MLYlkY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Easter egg de Vice City y camisa de Tommy",
+   "resumen": "Resolviendo un puzzle oculto y entrando al portal de la Central T.H. Power se accede a una versión retro de Vice City. Ahí se desbloquea la camisa hawaiana de Tommy Vercetti para Jason y Lucia.",
+   "zona": "Central T.H. Power",
+   "como_conseguirlo": "Completar el puzzle oculto, entrar por el portal en la Central T.H. Power y recorrer la versión retro de Vice City para desbloquear la camisa.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es un easter egg que lleva a una versión retro de Vice City, la del juego original de 2002, con el Malibu Club incluido. Al recorrerla se desbloquea la camisa hawaiana azul de Tommy Vercetti para Jason y Lucia.\n\nSegún los datos, el acceso se abre entrando por el portal de la Central T.H. Power después de completar un puzzle oculto. El video también menciona una recompensa extra en forma de motocicleta.",
+   "pasos": [
+    "Completar el puzzle oculto del juego.",
+    "Entrar por el portal en la Central T.H. Power.",
+    "Recorrer la versión retro de Vice City para desbloquear la camisa."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Easter egg de Vice City e camisa do Tommy",
+    "resumen": "Ao resolver um quebra-cabeça oculto e entrar pelo portal da Central T.H. Power, acessa-se uma versão retrô de Vice City. Lá é desbloqueada a camisa havaiana do Tommy Vercetti para Jason e Lucia.",
+    "detalle": "É um easter egg que leva a uma versão retrô de Vice City, a do jogo original de 2002, com o Malibu Club incluído. Ao percorrê-la, é desbloqueada a camisa havaiana azul do Tommy Vercetti para Jason e Lucia.\n\nSegundo os dados, o acesso se abre entrando pelo portal da Central T.H. Power depois de completar um quebra-cabeça oculto. O vídeo também menciona uma recompensa extra na forma de uma motocicleta.",
+    "pasos": [
+     "Completar o quebra-cabeça oculto do jogo.",
+     "Entrar pelo portal na Central T.H. Power.",
+     "Percorrer a versão retrô de Vice City para desbloquear a camisa."
+    ],
+    "src": "993348c77e"
+   },
+   "en": {
+    "titulo": "Vice City easter egg and Tommy's shirt",
+    "resumen": "By solving a hidden puzzle and entering the portal at the T.H. Power Central, you access a retro version of Vice City. There you unlock Tommy Vercetti's Hawaiian shirt for Jason and Lucia.",
+    "detalle": "It is an easter egg that leads to a retro version of Vice City, the one from the original 2002 game, with the Malibu Club included. Exploring it unlocks Tommy Vercetti's blue Hawaiian shirt for Jason and Lucia.\n\nAccording to the details, access opens by entering through the portal at the T.H. Power Central after completing a hidden puzzle. The video also mentions an extra reward in the form of a motorcycle.",
+    "pasos": [
+     "Complete the hidden puzzle in the game.",
+     "Enter through the portal at the T.H. Power Central.",
+     "Explore the retro version of Vice City to unlock the shirt."
+    ],
+    "src": "993348c77e"
+   },
+   "slug": "easter-egg-de-vice-city-y-camisa-de-tommy-fc025"
   },
   {
    "id": "yt:78LtPoPSZgQ",
@@ -3181,7 +3546,17 @@
     ],
     "src": "d92c9c8802"
    },
-   "slug": "tunel-de-escape-de-la-prision-y-auto-gratis-7bd61"
+   "slug": "tunel-de-escape-de-la-prision-y-auto-gratis-7bd61",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=YJxJD4QtZ1E",
+     "video_id": "YJxJD4QtZ1E",
+     "author": "GTA6Vinny",
+     "popularity": 3691,
+     "published_at": "2026-12-23T18:26:56Z"
+    }
+   ]
   },
   {
    "id": "yt:cDC34hkwEOU",
@@ -11360,59 +11735,6 @@
    "slug": "evento-aleatorio-con-sal-y-auto-raro-a5884"
   },
   {
-   "id": "yt:WTKHBFyx45Y",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=WTKHBFyx45Y",
-   "video_id": "WTKHBFyx45Y",
-   "author": "The Vice Codex",
-   "published_at": "2026-12-16T01:07:00Z",
-   "title_original": "There's a Hypercar Hidden in a Shipping Container in GTA 6 📦 #gta6 #shorts",
-   "popularity": 3633,
-   "thumbnail": "https://i.ytimg.com/vi/WTKHBFyx45Y/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Hypercar escondido en contenedor en Port Vice City",
-   "resumen": "Un Black Widow Emerus está dentro de un contenedor amarillo en el este de Port Vice City, y hay otro Emerus morado en Waxman Island. Para abrir el contenedor hace falta la herramienta de corte.",
-   "zona": "Este de Port Vice City; Waxman Island",
-   "como_conseguirlo": "Ir al contenedor amarillo en el este de Port Vice City con la herramienta de corte (Cut-Off Tool) para sacar el Black Widow Emerus. El Emerus morado está en Waxman Island.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un Black Widow Emerus está dentro de un contenedor amarillo en el este de Port Vice City. Para abrir el contenedor hace falta la herramienta de corte (Cut-Off Tool).\n\nEl video también menciona otro Emerus, de color morado, que se encuentra en Waxman Island.",
-   "pasos": [
-    "Andá al contenedor amarillo en el este de Port Vice City.",
-    "Llevá la herramienta de corte (Cut-Off Tool) para abrir el contenedor.",
-    "Sacá el Black Widow Emerus que está adentro.",
-    "Para el Emerus morado, dirigite a Waxman Island."
-   ],
-   "region": "Vice City",
-   "macro": "Vice City",
-   "pt": {
-    "titulo": "Hypercar escondido em contêiner em Port Vice City",
-    "resumen": "Um Black Widow Emerus está dentro de um contêiner amarelo no leste de Port Vice City, e há outro Emerus roxo em Waxman Island. Para abrir o contêiner é preciso a ferramenta de corte.",
-    "detalle": "Um Black Widow Emerus está dentro de um contêiner amarelo no leste de Port Vice City. Para abrir o contêiner é preciso a ferramenta de corte (Cut-Off Tool).\n\nO vídeo também menciona outro Emerus, de cor roxa, que fica em Waxman Island.",
-    "pasos": [
-     "Vá até o contêiner amarelo no leste de Port Vice City.",
-     "Pegue a ferramenta de corte (Cut-Off Tool) para abrir o contêiner.",
-     "Retire o Black Widow Emerus que está lá dentro.",
-     "Para o Emerus roxo, vá até Waxman Island."
-    ],
-    "src": "1d96e1cdd0"
-   },
-   "en": {
-    "titulo": "Hypercar Hidden in a Container in Port Vice City",
-    "resumen": "A Black Widow Emerus is inside a yellow container in east Port Vice City, and there is another purple Emerus on Waxman Island. You need the Cut-Off Tool to open the container.",
-    "detalle": "A Black Widow Emerus is inside a yellow container in east Port Vice City. You need the Cut-Off Tool to open the container.\n\nThe video also mentions another Emerus, purple in color, located on Waxman Island.",
-    "pasos": [
-     "Go to the yellow container in east Port Vice City.",
-     "Bring the Cut-Off Tool to open the container.",
-     "Take the Black Widow Emerus inside.",
-     "For the purple Emerus, head to Waxman Island."
-    ],
-    "src": "1d96e1cdd0"
-   },
-   "slug": "hypercar-escondido-en-contenedor-en-port-vice-city-a7b51"
-  },
-  {
    "id": "yt:nZSAxTHqUjs",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=nZSAxTHqUjs",
@@ -12077,6 +12399,14 @@
    },
    "slug": "como-robar-la-zorrusso-arcoiris-de-giorgio-bc83b",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=_zM_ocdDqw0",
+     "video_id": "_zM_ocdDqw0",
+     "author": "Anubis_RD",
+     "popularity": 12652,
+     "published_at": "2026-12-24T07:30:23Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=6YJgzB8RIlc",
@@ -26803,334 +27133,6 @@
     "src": "16bde43870"
    },
    "slug": "casa-escondida-con-auto-secreto-en-the-keys-35931"
-  },
-  {
-   "id": "yt:7C4w2eLLjiM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=7C4w2eLLjiM",
-   "video_id": "7C4w2eLLjiM",
-   "author": "Caspahz",
-   "published_at": "2026-12-01T23:48:01Z",
-   "title_original": "25 BEST Free Cars in GTA 6 (Locations + Which to Keep)",
-   "popularity": 26860,
-   "thumbnail": "https://i.ytimg.com/vi/7C4w2eLLjiM/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "25 autos gratis con ubicaciones",
-   "resumen": "Guía con marcas de tiempo que ubica autos gratis como el Bugatti Thrax, el Lamborghini Urus y el Eclipse de Paul Walker. Incluye códigos de garaje y de caja fuerte mencionados en el video.",
-   "zona": "",
-   "como_conseguirlo": "Usar los timestamps del video para cada auto; códigos del video: caja fuerte 5800, garaje Coquette 092319, garaje Thrax 8554013.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El video es una guía de 25 autos gratis con marcas de tiempo para cada uno, incluyendo el Bugatti Thrax, el Lamborghini Urus, el Eclipse de Paul Walker y el Charger de Dom Toretto. Según la descripción, la mayoría no tiene rastreador, y el video indica cuáles conviene registrar y cuáles vender.\n\nEl video menciona tres códigos: caja fuerte 5800 (auto 11), garaje Coquette 092319 (auto 21) y garaje del Thrax 8554013 (auto 23). El glitch del garaje del Thrax podría estar parcheado según cuándo se vea el video.",
-   "pasos": [
-    "Usar las marcas de tiempo del video para ubicar el auto que quieras.",
-    "Para el auto 11, usar el código de caja fuerte 5800.",
-    "Para el auto 21 (Coquette), usar el código de garaje 092319.",
-    "Para el auto 23 (Thrax), usar el código de garaje 8554013.",
-    "Tener en cuenta que el glitch del garaje del Thrax podría estar parcheado."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "25 carros grátis com localizações",
-    "resumen": "Guia com marcas de tempo que localiza carros grátis como o Bugatti Thrax, o Lamborghini Urus e o Eclipse de Paul Walker. Inclui códigos de garagem e de cofre mencionados no vídeo.",
-    "detalle": "O vídeo é um guia de 25 carros grátis com marcas de tempo para cada um, incluindo o Bugatti Thrax, o Lamborghini Urus, o Eclipse de Paul Walker e o Charger de Dom Toretto. Segundo a descrição, a maioria não tem rastreador, e o vídeo indica quais vale a pena registrar e quais vender.\n\nO vídeo menciona três códigos: cofre 5800 (carro 11), garagem Coquette 092319 (carro 21) e garagem do Thrax 8554013 (carro 23). O glitch da garagem do Thrax pode ter sido corrigido dependendo de quando você assistir ao vídeo.",
-    "pasos": [
-     "Usar as marcas de tempo do vídeo para localizar o carro que você quiser.",
-     "Para o carro 11, usar o código do cofre 5800.",
-     "Para o carro 21 (Coquette), usar o código de garagem 092319.",
-     "Para o carro 23 (Thrax), usar o código de garagem 8554013.",
-     "Ter em mente que o glitch da garagem do Thrax pode ter sido corrigido."
-    ],
-    "src": "5172cd2b20"
-   },
-   "en": {
-    "titulo": "25 free cars with locations",
-    "resumen": "Guide with timestamps that locates free cars such as the Bugatti Thrax, the Lamborghini Urus and Paul Walker's Eclipse. It includes safe and garage codes mentioned in the video.",
-    "detalle": "The video is a guide to 25 free cars with timestamps for each one, including the Bugatti Thrax, the Lamborghini Urus, Paul Walker's Eclipse and Dom Toretto's Charger. According to the description, most do not have a tracker, and the video indicates which ones are worth registering and which ones are worth selling.\n\nThe video mentions three codes: safe 5800 (car 11), Coquette garage 092319 (car 21) and Thrax garage 8554013 (car 23). The Thrax garage glitch could be patched depending on when you watch the video.",
-    "pasos": [
-     "Use the timestamps in the video to locate the car you want.",
-     "For car 11, use the safe code 5800.",
-     "For car 21 (Coquette), use the garage code 092319.",
-     "For car 23 (Thrax), use the garage code 8554013.",
-     "Keep in mind that the Thrax garage glitch could be patched."
-    ],
-    "src": "5172cd2b20"
-   },
-   "slug": "25-autos-gratis-con-ubicaciones-6f916"
-  },
-  {
-   "id": "yt:S94qsR5yYB0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=S94qsR5yYB0",
-   "video_id": "S94qsR5yYB0",
-   "author": "IGN",
-   "published_at": "2026-12-01T23:44:04Z",
-   "title_original": "GTA 6: Get a Permanent Stamina Boost With This Secret | Only Up! Easter Egg",
-   "popularity": 20412,
-   "thumbnail": "https://i.ytimg.com/vi/S94qsR5yYB0/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Aumento permanente de resistencia en Rushwood Logging",
-   "resumen": "Completar un easter egg extraño en Rushwood Logging, cerca del lago Tallaloko, da un aumento permanente de la resistencia máxima y un tatuaje nuevo. Implica un laberinto de hongos y un recorrido de parkour con contenedores.",
-   "zona": "Rushwood Logging, cerca del lago Tallaloko",
-   "como_conseguirlo": "Ir a Rushwood Logging, cerca del lago Tallaloko, seguir el encuentro con Jason o Lucia, superar el laberinto de hongos y completar el desafío de parkour sobre contenedores de envío.",
-   "spoiler": true,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=YIHoJBaUACE",
-     "video_id": "YIHoJBaUACE",
-     "author": "2 PLAYER MX",
-     "popularity": 4378,
-     "published_at": "2026-11-23T01:15:21Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Completar un easter egg extraño en Rushwood Logging, cerca del lago Tallaloko, da un aumento permanente de la resistencia máxima y un tatuaje nuevo.\n\nEl recorrido incluye un encuentro con Jason o Lucia que los lleva a una experiencia fuera del cuerpo, un laberinto de hongos y un desafío de parkour sobre contenedores de envío.",
-   "pasos": [
-    "Ir a Rushwood Logging, cerca del lago Tallaloko.",
-    "Seguir el encuentro con Jason o Lucia.",
-    "Superar el laberinto de hongos.",
-    "Completar el desafío de parkour sobre contenedores de envío."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Aumento permanente de resistência em Rushwood Logging",
-    "resumen": "Completar um easter egg estranho em Rushwood Logging, perto do lago Tallaloko, concede um aumento permanente da resistência máxima e uma nova tatuagem. Envolve um labirinto de cogumelos e um percurso de parkour com contêineres.",
-    "detalle": "Completar um easter egg estranho em Rushwood Logging, perto do lago Tallaloko, concede um aumento permanente da resistência máxima e uma nova tatuagem.\n\nO percurso inclui um encontro com Jason ou Lucia que leva a uma experiência fora do corpo, um labirinto de cogumelos e um desafio de parkour sobre contêineres de transporte.",
-    "pasos": [
-     "Ir a Rushwood Logging, perto do lago Tallaloko.",
-     "Seguir o encontro com Jason ou Lucia.",
-     "Superar o labirinto de cogumelos.",
-     "Completar o desafio de parkour sobre os contêineres de transporte."
-    ],
-    "src": "74b127695d"
-   },
-   "en": {
-    "titulo": "Permanent stamina boost at Rushwood Logging",
-    "resumen": "Completing a strange easter egg at Rushwood Logging, near Lake Tallaloko, grants a permanent increase to maximum stamina and a new tattoo. It involves a mushroom maze and a parkour course on containers.",
-    "detalle": "Completing a strange easter egg at Rushwood Logging, near Lake Tallaloko, grants a permanent increase to maximum stamina and a new tattoo.\n\nThe route includes an encounter with Jason or Lucia that leads to an out-of-body experience, a mushroom maze and a parkour challenge across shipping containers.",
-    "pasos": [
-     "Go to Rushwood Logging, near Lake Tallaloko.",
-     "Follow the encounter with Jason or Lucia.",
-     "Get through the mushroom maze.",
-     "Complete the parkour challenge across shipping containers."
-    ],
-    "src": "74b127695d"
-   },
-   "slug": "aumento-permanente-de-resistencia-en-rushwood-logging-36d92"
-  },
-  {
-   "id": "yt:fD4ndsHH9eI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=fD4ndsHH9eI",
-   "video_id": "fD4ndsHH9eI",
-   "author": "TheGigaDad",
-   "published_at": "2026-12-01T22:49:03Z",
-   "title_original": "I Made Supercars ACTUALLY Useful in GTA 6! (Locations & Best Upgrades)",
-   "popularity": 11454,
-   "thumbnail": "https://i.ytimg.com/vi/fD4ndsHH9eI/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Superdeportivos útiles y dónde encontrarlos en GTA 6",
-   "resumen": "Guía que muestra superdeportivos prácticos para uso diario, fuera de camino y para escapar de la policía, con ubicaciones y mejoras. Incluye un easter egg para desbloquear el Truffade Thrax de Andrew Node.",
-   "zona": "",
-   "como_conseguirlo": "Seguir el easter egg que el video explica para desbloquear el Truffade Thrax de Andrew Node; el resto de ubicaciones de superdeportivos está en el video.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía de superdeportivos pensados para uso diario, para moverse fuera de camino y para escapar de la policía. Incluye ubicaciones, variantes personalizadas y mejoras de rendimiento.\n\nEntre los autos que muestra están el Truffade Thrax, el Grotti Dolce Vita RSX, el Piccia Furia, el Pegassi Gold Rush Tempesta, el Pegassi Splattered Vitello, el Pegassi Infernus '96 y el Progen Emerus. También habla de modificaciones prácticas como suspensión elevada y neumáticos todoterreno.",
-   "pasos": [
-    "Seguir el easter egg que explica el video para desbloquear el Truffade Thrax de Andrew Node"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Superesportivos úteis e onde encontrá-los em GTA 6",
-    "resumen": "Guia que mostra superesportivos práticos para uso diário, fora de estrada e para fugir da polícia, com localizações e melhorias. Inclui um easter egg para desbloquear o Truffade Thrax de Andrew Node.",
-    "detalle": "Guia de superesportivos pensados para uso diário, para se deslocar fora de estrada e para fugir da polícia. Inclui localizações, variantes personalizadas e melhorias de desempenho.\n\nEntre os carros mostrados estão o Truffade Thrax, o Grotti Dolce Vita RSX, o Piccia Furia, o Pegassi Gold Rush Tempesta, o Pegassi Splattered Vitello, o Pegassi Infernus '96 e o Progen Emerus. Também fala de modificações práticas como suspensão elevada e pneus para todo terreno.",
-    "pasos": [
-     "Seguir o easter egg explicado no vídeo para desbloquear o Truffade Thrax de Andrew Node"
-    ],
-    "src": "3b5a8fb280"
-   },
-   "en": {
-    "titulo": "Useful supercars and where to find them in GTA 6",
-    "resumen": "Guide showing practical supercars for daily use, off-road driving and escaping the police, with locations and upgrades. It includes an easter egg to unlock Andrew Node's Truffade Thrax.",
-    "detalle": "Guide to supercars designed for daily use, off-road travel and escaping the police. It includes locations, customized variants and performance upgrades.\n\nThe cars shown include the Truffade Thrax, the Grotti Dolce Vita RSX, the Piccia Furia, the Pegassi Gold Rush Tempesta, the Pegassi Splattered Vitello, the Pegassi Infernus '96 and the Progen Emerus. It also covers practical modifications such as raised suspension and all-terrain tires.",
-    "pasos": [
-     "Follow the easter egg explained in the video to unlock Andrew Node's Truffade Thrax"
-    ],
-    "src": "3b5a8fb280"
-   },
-   "slug": "superdeportivos-utiles-y-donde-encontrarlos-en-gta-6-593b8"
-  },
-  {
-   "id": "yt:VWQYHOaBgZY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VWQYHOaBgZY",
-   "video_id": "VWQYHOaBgZY",
-   "author": "Camodo Gaming",
-   "published_at": "2026-12-01T22:30:12Z",
-   "title_original": "I Found & Restored Dom's Abandoned Muscle Car in GTA 6!",
-   "popularity": 64896,
-   "thumbnail": "https://i.ytimg.com/vi/VWQYHOaBgZY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Dodge Charger abandonado restaurado",
-   "resumen": "Video donde se encuentra un Dodge Charger abandonado detrás de una casa, llamado Bravado Revenant Gauntlet, y se lleva al garaje para restaurarlo.",
-   "zona": "Detrás de una casa",
-   "como_conseguirlo": "Buscar el Charger abandonado detrás de una casa y llevarlo al garaje para restaurarlo.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=oHtysBC1W2Y",
-     "video_id": "oHtysBC1W2Y",
-     "author": "Camodo Gaming",
-     "popularity": 4990,
-     "published_at": "2026-11-29T20:15:01Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Buscar el Dodge Charger abandonado detrás de una casa.",
-    "Llevarlo al garaje para restaurarlo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Dodge Charger abandonado restaurado",
-    "resumen": "Vídeo em que se encontra um Dodge Charger abandonado atrás de uma casa, chamado Bravado Revenant Gauntlet, e se leva para a garagem para restaurá-lo.",
-    "detalle": "",
-    "pasos": [
-     "Procurar o Dodge Charger abandonado atrás de uma casa.",
-     "Levá-lo para a garagem para restaurá-lo."
-    ],
-    "src": "90aa582c37"
-   },
-   "en": {
-    "titulo": "Abandoned Dodge Charger restored",
-    "resumen": "Video where an abandoned Dodge Charger, called the Bravado Revenant Gauntlet, is found behind a house and taken to the garage to be restored.",
-    "detalle": "",
-    "pasos": [
-     "Look for the abandoned Dodge Charger behind a house.",
-     "Take it to the garage to restore it."
-    ],
-    "src": "90aa582c37"
-   },
-   "slug": "dodge-charger-abandonado-restaurado-3fecb"
-  },
-  {
-   "id": "yt:E2hn-nz30YQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=E2hn-nz30YQ",
-   "video_id": "E2hn-nz30YQ",
-   "author": "THE Patman Studios",
-   "published_at": "2026-12-01T21:23:57Z",
-   "title_original": "GTA 6 Haunted Car Mystery – All 6 SECRET Locations! 👻",
-   "popularity": 2439,
-   "thumbnail": "https://i.ytimg.com/vi/E2hn-nz30YQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Auto embrujado: seis ubicaciones secretas en GTA 6",
-   "resumen": "Easter egg de un auto embrujado con seis ubicaciones y un encuentro fantasma secreto que afecta al vehículo. La descripción no detalla los pasos para activarlo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Carro assombrado: seis locais secretos em GTA 6",
-    "resumen": "Easter egg de um carro assombrado com seis locais e um encontro fantasma secreto que afeta o veículo. A descrição não detalha os passos para ativá-lo.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b813b3f91d"
-   },
-   "en": {
-    "titulo": "Haunted car: six secret locations in GTA 6",
-    "resumen": "Easter egg about a haunted car with six locations and a secret ghost encounter that affects the vehicle. The description does not detail the steps to activate it.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b813b3f91d"
-   },
-   "slug": "auto-embrujado-seis-ubicaciones-secretas-en-gta-6-b2048"
-  },
-  {
-   "id": "yt:pJKNcy5QssY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=pJKNcy5QssY",
-   "video_id": "pJKNcy5QssY",
-   "author": "ohnepixel raw",
-   "published_at": "2026-12-01T20:49:48Z",
-   "title_original": "Stealing The Fastest Car in GTA 6 (Using a Glitch)",
-   "popularity": 72369,
-   "thumbnail": "https://i.ytimg.com/vi/pJKNcy5QssY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Conseguir el Bugatti Thrax",
-   "resumen": "Video que muestra cómo obtener el Thrax, el auto más rápido, escaneando 10 etiquetas No Flusher repartidas por el mapa, aunque también muestra un método con glitch.",
-   "zona": "Dalton Island; Starfish Island",
-   "como_conseguirlo": "Escanear las 10 etiquetas No Flusher (las ubicaciones están en el video) y reclamar el Thrax; alternativamente, entrar al garaje del Thrax mediante un glitch.",
-   "spoiler": true,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=68iQw5qnxHI",
-     "video_id": "68iQw5qnxHI",
-     "author": "SubscribeForTacos",
-     "popularity": 8448,
-     "published_at": "2026-12-11T14:00:20Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=zd85kLl6ar0",
-     "video_id": "zd85kLl6ar0",
-     "author": "GosuNoob",
-     "popularity": 7455,
-     "published_at": "2026-11-29T18:03:52Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=N4ANJfwxRgM",
-     "video_id": "N4ANJfwxRgM",
-     "author": "TheGamingRevolution",
-     "popularity": 2399,
-     "published_at": "2026-11-30T00:32:11Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "El video muestra cómo conseguir el Bugatti Thrax, el auto más rápido del juego, y también un método con glitch para entrar al garaje del Thrax.\n\nLa vía oficial consiste en escanear 10 etiquetas No Flusher repartidas por el mapa, cuyas ubicaciones se muestran en el video, y después reclamar el Thrax. Las zonas mencionadas son Dalton Island y Starfish Island.",
-   "pasos": [
-    "Escanear las 10 etiquetas No Flusher repartidas por el mapa (las ubicaciones están en el video).",
-    "Reclamar el Thrax una vez escaneadas las 10 etiquetas.",
-    "Alternativa: entrar al garaje del Thrax mediante un glitch."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Conseguir el Bugatti Thrax",
-    "resumen": "Video que muestra cómo obtener el Thrax, el carro más rápido, escaneando 10 etiquetas No Flusher espalhadas pelo mapa, embora também mostre um método com glitch.",
-    "detalle": "O vídeo mostra como conseguir o Bugatti Thrax, o carro mais rápido do jogo, e também um método com glitch para entrar na garagem do Thrax.\n\nO caminho oficial consiste em escanear 10 etiquetas No Flusher espalhadas pelo mapa, cujas localizações aparecem no vídeo, e depois reivindicar o Thrax. As áreas mencionadas são Dalton Island e Starfish Island.",
-    "pasos": [
-     "Escanear as 10 etiquetas No Flusher espalhadas pelo mapa (as localizações estão no vídeo).",
-     "Reivindicar o Thrax depois de escanear as 10 etiquetas.",
-     "Alternativa: entrar na garagem do Thrax usando um glitch."
-    ],
-    "src": "a08ae696ab"
-   },
-   "en": {
-    "titulo": "Getting the Bugatti Thrax",
-    "resumen": "Video showing how to get the Thrax, the fastest car, by scanning 10 No Flusher tags spread across the map, though it also shows a glitch method.",
-    "detalle": "The video shows how to get the Bugatti Thrax, the fastest car in the game, and also a glitch method to enter the Thrax garage.\n\nThe official route is to scan 10 No Flusher tags spread across the map, whose locations are shown in the video, and then claim the Thrax. The areas mentioned are Dalton Island and Starfish Island.",
-    "pasos": [
-     "Scan the 10 No Flusher tags spread across the map (locations are in the video).",
-     "Claim the Thrax once all 10 tags have been scanned.",
-     "Alternative: enter the Thrax garage using a glitch."
-    ],
-    "src": "a08ae696ab"
-   },
-   "slug": "conseguir-el-bugatti-thrax-4eb73"
   }
  ]
 }
