@@ -1,7 +1,514 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-23T18:59:32Z",
+ "updated_at": "2026-12-24T00:21:01Z",
  "entries": [
+  {
+   "id": "yt:CkP-5GQhhM0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=CkP-5GQhhM0",
+   "video_id": "CkP-5GQhhM0",
+   "author": "dimfected",
+   "published_at": "2026-12-23T21:14:43Z",
+   "title_original": "GTA 6 Has a Hidden Police Siren Control! #gta6 #gaming",
+   "popularity": 7413,
+   "thumbnail": "https://i.ytimg.com/vi/CkP-5GQhhM0/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Sirena de policía oculta en el Sheriff",
+   "resumen": "Se puede activar la sirena de un vehículo Sheriff con un botón del DualSense del PS5. Es un detalle de control poco conocido.",
+   "zona": "",
+   "como_conseguirlo": "Subirse a un vehículo Sheriff y usar el botón indicado en el video con el DualSense de PS5.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Subirse a un vehículo Sheriff.",
+    "Usar el botón indicado en el video con el DualSense de PS5 para activar la sirena."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sirene de polícia oculta no Sheriff",
+    "resumen": "É possível ativar a sirene de um veículo Sheriff com um botão do DualSense do PS5. É um detalhe de controle pouco conhecido.",
+    "detalle": "",
+    "pasos": [
+     "Entrar em um veículo Sheriff.",
+     "Usar o botão indicado no vídeo com o DualSense do PS5 para ativar a sirene."
+    ],
+    "src": "76c44c81f6"
+   },
+   "en": {
+    "titulo": "Hidden Police Siren on the Sheriff",
+    "resumen": "The siren of a Sheriff vehicle can be activated with a button on the PS5 DualSense. It's a little-known control detail.",
+    "detalle": "",
+    "pasos": [
+     "Get into a Sheriff vehicle.",
+     "Use the button shown in the video on the PS5 DualSense to activate the siren."
+    ],
+    "src": "76c44c81f6"
+   },
+   "slug": "sirena-de-policia-oculta-en-el-sheriff-51639"
+  },
+  {
+   "id": "yt:007oqalk6aw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=007oqalk6aw",
+   "video_id": "007oqalk6aw",
+   "author": "Millzaa",
+   "published_at": "2026-12-23T19:30:36Z",
+   "title_original": "You KEEP Walking Past the BEST Loot Spots in GTA 6",
+   "popularity": 22742,
+   "thumbnail": "https://i.ytimg.com/vi/007oqalk6aw/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Lugares de botín ocultos: laboratorio, garaje, Tallaloko e islas",
+   "resumen": "Guía que recorre ubicaciones escondidas con armas legendarias, dinero, cartas coleccionables y vehículos, incluyendo un laboratorio y garaje en Ocean Beach, una fortuna secreta en Tallaloko, departamentos con botín, Belpoint y dos casas en Capri.",
+   "zona": "Ocean Beach, Tallaloko, Belpoint, Capri",
+   "como_conseguirlo": "Ver el video para los pasos de cada ubicación (marcas de tiempo en la descripción).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía que recorre varias ubicaciones con botín: un laboratorio y un garaje escondido en Ocean Beach, una fortuna secreta en Tallaloko, departamentos con botín, Belpoint y dos casas en Capri.\n\nHay armas legendarias, dinero, cartas coleccionables y vehículos en estos lugares.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Locais de saque escondidos: laboratório, garagem, Tallaloko e ilhas",
+    "resumen": "Guia que percorre locais escondidos com armas lendárias, dinheiro, cartas colecionáveis e veículos, incluindo um laboratório e uma garagem em Ocean Beach, uma fortuna secreta em Tallaloko, apartamentos com saque, Belpoint e duas casas em Capri.",
+    "detalle": "Guia que percorre vários locais com saque: um laboratório e uma garagem escondida em Ocean Beach, uma fortuna secreta em Tallaloko, apartamentos com saque, Belpoint e duas casas em Capri.\n\nHá armas lendárias, dinheiro, cartas colecionáveis e veículos nesses locais.",
+    "pasos": [],
+    "src": "6abbea7202"
+   },
+   "en": {
+    "titulo": "Hidden Loot Spots: Lab, Garage, Tallaloko and Islands",
+    "resumen": "Guide covering hidden locations with legendary weapons, money, collectible cards and vehicles, including a lab and garage in Ocean Beach, a secret fortune in Tallaloko, loot apartments, Belpoint and two houses in Capri.",
+    "detalle": "Guide covering several loot locations: a lab and a hidden garage in Ocean Beach, a secret fortune in Tallaloko, loot apartments, Belpoint and two houses in Capri.\n\nThese spots contain legendary weapons, money, collectible cards and vehicles.",
+    "pasos": [],
+    "src": "6abbea7202"
+   },
+   "slug": "lugares-de-botin-ocultos-laboratorio-garaje-tallaloko-e-isla-64ce9"
+  },
+  {
+   "id": "yt:T3943ARsfLI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=T3943ARsfLI",
+   "video_id": "T3943ARsfLI",
+   "author": "DPJ",
+   "published_at": "2026-12-23T18:54:38Z",
+   "title_original": "You're NOT Supposed To KEEP This Car! (Randy's Mamba GT - How To Get & Own W/O Ult Edition) - GTA 6",
+   "popularity": 2155,
+   "thumbnail": "https://i.ytimg.com/vi/T3943ARsfLI/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Cómo quedarse con el Mamba GT de Randy",
+   "resumen": "Método para conservar el Mamba GT que debía entregarse a Randy, sin tener la Ultimate Edition. Implica robar el auto, cambiar de personaje y volver a buscarlo con el segundo personaje.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Robar el Mamba GT, volarlo por los aires y cambiar de personaje; volver al Mamba GT con el segundo personaje y llevarlo a Randy; después recoger el Mamba GT propio.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un método para quedarse con el Mamba GT que debía entregarse a Randy, sin tener la Ultimate Edition. Consiste en robar el auto, volarlo, cambiar de personaje y buscar el auto con el segundo personaje para llevarlo a Randy. Después se recoge el Mamba GT propio.\n\nEl video también menciona un segundo método para conseguir el Mamba GT.",
+   "pasos": [
+    "Robar el Mamba GT como de costumbre.",
+    "Volar el auto por los aires y cambiar de personaje.",
+    "Volver al Mamba GT con el segundo personaje.",
+    "Llevar este Mamba GT a Randy.",
+    "Recoger el Mamba GT propio."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Como ficar com o Mamba GT do Randy",
+    "resumen": "Método para conservar o Mamba GT que deveria ser entregue ao Randy, sem ter a Ultimate Edition. Envolve roubar o carro, trocar de personagem e buscar o carro com o segundo personagem.",
+    "detalle": "É um método para ficar com o Mamba GT que deveria ser entregue ao Randy, sem ter a Ultimate Edition. Consiste em roubar o carro, explodi-lo, trocar de personagem e procurar o carro com o segundo personagem para levá-lo ao Randy. Depois, pega-se o Mamba GT próprio.\n\nO vídeo também menciona um segundo método para conseguir o Mamba GT.",
+    "pasos": [
+     "Roubar o Mamba GT como de costume.",
+     "Explodir o carro pelos ares e trocar de personagem.",
+     "Voltar ao Mamba GT com o segundo personagem.",
+     "Levar este Mamba GT ao Randy.",
+     "Pegar o Mamba GT próprio."
+    ],
+    "src": "1a1d0a2702"
+   },
+   "en": {
+    "titulo": "How to Keep Randy's Mamba GT",
+    "resumen": "Method to keep the Mamba GT that was meant to be handed over to Randy, without owning the Ultimate Edition. It involves stealing the car, switching characters, and retrieving it with the second character.",
+    "detalle": "This is a method to keep the Mamba GT that was meant to be handed over to Randy, without owning the Ultimate Edition. It consists of stealing the car, blowing it up, switching characters, and finding the car with the second character to take it to Randy. Afterward, you pick up your own Mamba GT.\n\nThe video also mentions a second method for getting the Mamba GT.",
+    "pasos": [
+     "Steal the Mamba GT as usual.",
+     "Blow the car into the air and switch characters.",
+     "Return to the Mamba GT with the second character.",
+     "Take this Mamba GT to Randy.",
+     "Pick up your own Mamba GT."
+    ],
+    "src": "1a1d0a2702"
+   },
+   "slug": "como-quedarse-con-el-mamba-gt-de-randy-61adc"
+  },
+  {
+   "id": "yt:eOxu15u2jw0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=eOxu15u2jw0",
+   "video_id": "eOxu15u2jw0",
+   "author": "Mizly",
+   "published_at": "2026-12-23T17:26:50Z",
+   "title_original": "This Hidden Building Is the Easiest Loot Spot in GTA 6 🔥",
+   "popularity": 23540,
+   "thumbnail": "https://i.ytimg.com/vi/eOxu15u2jw0/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Edificio con botín en Ocean Beach",
+   "resumen": "Callejón con un edificio oculto que tiene una caja fuerte con $7.000 sin código, mercadería por más de $11.000, dinero en la oficina y una pistola Zodiac Nipper .38 legendaria.",
+   "zona": "Ocean Beach",
+   "como_conseguirlo": "Entrar al callejón chico de Ocean Beach, abrir la caja fuerte sin código, revisar la oficina y tomar la pistola.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un edificio oculto en un callejón chico de Ocean Beach. Adentro hay una caja fuerte con $7.000 que no necesita código, mercadería por más de $11.000, dinero en la oficina y una pistola legendaria Zodiac Nipper .38. También hay adrenalina.\n\nSegún el video, el botín total supera los $19.000.",
+   "pasos": [
+    "Entrar al callejón chico de Ocean Beach.",
+    "Abrir la caja fuerte, que no tiene código.",
+    "Revisar la oficina para encontrar más dinero.",
+    "Tomar la pistola Zodiac Nipper .38 legendaria."
+   ],
+   "region": "Ocean Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Prédio com saque em Ocean Beach",
+    "resumen": "Beco com um prédio escondido que tem um cofre com $7.000 sem código, mercadorias por mais de $11.000, dinheiro no escritório e uma pistola lendária Zodiac Nipper .38.",
+    "detalle": "É um prédio escondido em um beco pequeno de Ocean Beach. Lá dentro há um cofre com $7.000 que não precisa de código, mercadorias por mais de $11.000, dinheiro no escritório e uma pistola lendária Zodiac Nipper .38. Também tem adrenalina.\n\nSegundo o vídeo, o saque total passa de $19.000.",
+    "pasos": [
+     "Entrar no beco pequeno de Ocean Beach.",
+     "Abrir o cofre, que não tem código.",
+     "Revisar o escritório para encontrar mais dinheiro.",
+     "Pegar a pistola lendária Zodiac Nipper .38."
+    ],
+    "src": "bb7057de61"
+   },
+   "en": {
+    "titulo": "Loot Building in Ocean Beach",
+    "resumen": "Alley with a hidden building that has a safe with $7,000 and no code, over $11,000 in merchandise, money in the office, and a legendary Zodiac Nipper .38 pistol.",
+    "detalle": "It's a hidden building in a small alley in Ocean Beach. Inside there's a safe with $7,000 that doesn't need a code, over $11,000 in merchandise, money in the office, and a legendary Zodiac Nipper .38 pistol. There's also adrenaline.\n\nAccording to the video, the total loot exceeds $19,000.",
+    "pasos": [
+     "Enter the small alley in Ocean Beach.",
+     "Open the safe, which has no code.",
+     "Check the office for more money.",
+     "Take the legendary Zodiac Nipper .38 pistol."
+    ],
+    "src": "bb7057de61"
+   },
+   "slug": "edificio-con-botin-en-ocean-beach-708d8"
+  },
+  {
+   "id": "yt:AblU902Qkr4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=AblU902Qkr4",
+   "video_id": "AblU902Qkr4",
+   "author": "CYBEREYE",
+   "published_at": "2026-12-23T17:14:17Z",
+   "title_original": "SECRET SNIPER RIFLE LOCATION IN GTA 6!",
+   "popularity": 2434,
+   "thumbnail": "https://i.ytimg.com/vi/AblU902Qkr4/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Rifle de francotirador Fairview FF-SR",
+   "resumen": "Indica la ubicación de un rifle de francotirador Fairview FF-SR escondido en el juego. La descripción no da el lugar exacto.",
+   "zona": "",
+   "como_conseguirlo": "Buscar el rifle en la ubicación mostrada en el video; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un rifle de francotirador Fairview FF-SR escondido en el juego que se puede agregar a la colección de armas.\n\nLos datos no indican el lugar exacto.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Rifle de precisão Fairview FF-SR",
+    "resumen": "Indica a localização de um rifle de precisão Fairview FF-SR escondido no jogo. A descrição não informa o local exato.",
+    "detalle": "Há um rifle de precisão Fairview FF-SR escondido no jogo que pode ser adicionado à coleção de armas.\n\nOs dados não indicam o local exato.",
+    "pasos": [],
+    "src": "2221f4f5be"
+   },
+   "en": {
+    "titulo": "Fairview FF-SR Sniper Rifle",
+    "resumen": "Indicates the location of a Fairview FF-SR sniper rifle hidden in the game. The description does not give the exact place.",
+    "detalle": "There is a Fairview FF-SR sniper rifle hidden in the game that can be added to the weapons collection.\n\nThe data does not indicate the exact location.",
+    "pasos": [],
+    "src": "2221f4f5be"
+   },
+   "slug": "rifle-de-francotirador-fairview-ff-sr-7a82f"
+  },
+  {
+   "id": "yt:Ukm8mkWqS6I",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ukm8mkWqS6I",
+   "video_id": "Ukm8mkWqS6I",
+   "author": "Crashers",
+   "published_at": "2026-12-23T17:11:01Z",
+   "title_original": "How Flipping Off a Robot Gets You a Rolex and 2 More GTA 6 Easter Eggs",
+   "popularity": 2025,
+   "thumbnail": "https://i.ytimg.com/vi/Ukm8mkWqS6I/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Insultar a un robot para obtener un Rolex",
+   "resumen": "Según el título, hacer el gesto del dedo medio a un robot da un Rolex como recompensa. El texto no muestra el procedimiento.",
+   "zona": "",
+   "como_conseguirlo": "Hacer el gesto del dedo medio a un robot (según el título del video).",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el título del video original, en GTA 6 hacer el gesto del dedo medio a un robot da como recompensa un Rolex. Es uno de los tres easter eggs que menciona el título, pero la descripción no aporta más datos sobre el procedimiento ni sobre dónde ocurre.",
+   "pasos": [
+    "Hacer el gesto del dedo medio a un robot."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Xingar um robô para ganhar um Rolex",
+    "resumen": "Segundo o título, fazer o gesto do dedo do meio para um robô dá um Rolex como recompensa. O texto não mostra o procedimento.",
+    "detalle": "Segundo o título do vídeo original, no GTA 6 fazer o gesto do dedo do meio para um robô dá como recompensa um Rolex. É um dos três easter eggs que o título menciona, mas a descrição não traz mais dados sobre o procedimento nem sobre onde acontece.",
+    "pasos": [
+     "Fazer o gesto do dedo do meio para um robô."
+    ],
+    "src": "be51c5e6e7"
+   },
+   "en": {
+    "titulo": "Insulting a Robot to Get a Rolex",
+    "resumen": "According to the title, giving a robot the middle finger rewards you with a Rolex. The text does not show the procedure.",
+    "detalle": "According to the title of the original video, in GTA 6 giving a robot the middle finger rewards you with a Rolex. It is one of the three easter eggs mentioned in the title, but the description provides no further details about the procedure or where it happens.",
+    "pasos": [
+     "Give a robot the middle finger."
+    ],
+    "src": "be51c5e6e7"
+   },
+   "slug": "insultar-a-un-robot-para-obtener-un-rolex-f4c24"
+  },
+  {
+   "id": "yt:f174T826WBg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=f174T826WBg",
+   "video_id": "f174T826WBg",
+   "author": "cryotalks",
+   "published_at": "2026-12-23T16:53:08Z",
+   "title_original": "GTA 6 Haunted Hotel Secret 👻",
+   "popularity": 5214,
+   "thumbnail": "https://i.ytimg.com/vi/f174T826WBg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Hotel Marbelle embrujado",
+   "resumen": "En el abandonado Hotel Marbelle, entrar por la puerta trasera dispara un evento paranormal con maniquíes y niebla de terror. En el techo hay un código para abrir la caja fuerte con dinero y un reloj exclusivo.",
+   "zona": "Hotel Marbelle, Vice City",
+   "como_conseguirlo": "Entrar por la puerta trasera del hotel para activar el evento; buscar el código en el techo y usarlo en la caja fuerte.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=86fjgjxrKIs",
+     "video_id": "86fjgjxrKIs",
+     "author": "AllCity LiveTV",
+     "popularity": 3006,
+     "published_at": "2026-12-19T21:00:11Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "En el abandonado Hotel Marbelle, entrar por la puerta trasera dispara un evento paranormal con maniquíes, puertas que se abren solas y niebla de terror sobre Vice City.\n\nEn el techo hay un código que sirve para abrir la caja fuerte del interior, que tiene dinero y un reloj exclusivo.",
+   "pasos": [
+    "Entrar al Hotel Marbelle por la puerta trasera para activar el evento paranormal.",
+    "Buscar el código en el techo del hotel.",
+    "Usar el código en la caja fuerte para conseguir el dinero y el reloj exclusivo."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Hotel Marbelle assombrado",
+    "resumen": "No abandonado Hotel Marbelle, entrar pela porta dos fundos dispara um evento paranormal com manequins e neblina de terror. No telhado há um código para abrir o cofre com dinheiro e um relógio exclusivo.",
+    "detalle": "No abandonado Hotel Marbelle, entrar pela porta dos fundos dispara um evento paranormal com manequins, portas que se abrem sozinhas e neblina de terror sobre Vice City.\n\nNo telhado há um código que serve para abrir o cofre interno, que tem dinheiro e um relógio exclusivo.",
+    "pasos": [
+     "Entrar no Hotel Marbelle pela porta dos fundos para ativar o evento paranormal.",
+     "Procurar o código no telhado do hotel.",
+     "Usar o código no cofre para pegar o dinheiro e o relógio exclusivo."
+    ],
+    "src": "4418f612f8"
+   },
+   "en": {
+    "titulo": "Haunted Hotel Marbelle",
+    "resumen": "At the abandoned Hotel Marbelle, entering through the back door triggers a paranormal event with mannequins and a terror fog. On the roof there's a code to open the safe with money and an exclusive watch.",
+    "detalle": "At the abandoned Hotel Marbelle, entering through the back door triggers a paranormal event with mannequins, doors that open on their own, and a terror fog over Vice City.\n\nOn the roof there's a code that opens the safe inside, which holds money and an exclusive watch.",
+    "pasos": [
+     "Enter Hotel Marbelle through the back door to trigger the paranormal event.",
+     "Find the code on the hotel roof.",
+     "Use the code on the safe to get the money and the exclusive watch."
+    ],
+    "src": "4418f612f8"
+   },
+   "slug": "hotel-marbelle-embrujado-d38c0"
+  },
+  {
+   "id": "yt:ApRbD0dA6vk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ApRbD0dA6vk",
+   "video_id": "ApRbD0dA6vk",
+   "author": "TJRH",
+   "published_at": "2026-12-23T16:51:21Z",
+   "title_original": "5 Hidden Clothing Items in GTA 6! (Tactical Edition)",
+   "popularity": 4893,
+   "thumbnail": "https://i.ytimg.com/vi/ApRbD0dA6vk/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "5 prendas ocultas tácticas",
+   "resumen": "Guía sobre cómo conseguir prendas tácticas ocultas, como una gorra de camuflaje de la base militar cerca de Southwind, gafas tácticas y una vincha oculta, usando un glitch de ropa de misión para guardar el casco táctico.",
+   "zona": "Base militar cerca de Southwind",
+   "como_conseguirlo": "Ir a la base militar cerca de Southwind para la gorra; usar un glitch de ropa de misión para guardar el casco táctico (detalles en el video).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cómo conseguir cinco prendas tácticas ocultas, entre ellas una gorra de camuflaje del ejército, gafas tácticas de tiro, pantalón de caza, auriculares ocultos y el casco táctico.\n\nEl casco se puede guardar usando un glitch de ropa de misión. La gorra se consigue en la base militar cerca de Southwind.",
+   "pasos": [
+    "Ir a la base militar cerca de Southwind para conseguir la gorra de camuflaje.",
+    "Usar el glitch de ropa de misión para guardar el casco táctico (los detalles están en el video)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "5 roupas táticas ocultas",
+    "resumen": "Guia sobre como conseguir roupas táticas ocultas, como um boné de camuflagem da base militar perto de Southwind, óculos táticos e uma faixa oculta, usando um glitch de roupa de missão para guardar o capacete tático.",
+    "detalle": "O vídeo mostra como conseguir cinco peças táticas ocultas, entre elas um boné de camuflagem do exército, óculos táticos de tiro, calça de caça, fones ocultos e o capacete tático.\n\nO capacete pode ser guardado usando um glitch de roupa de missão. O boné é obtido na base militar perto de Southwind.",
+    "pasos": [
+     "Ir à base militar perto de Southwind para conseguir o boné de camuflagem.",
+     "Usar o glitch de roupa de missão para guardar o capacete tático (os detalhes estão no vídeo)."
+    ],
+    "src": "bf2082802b"
+   },
+   "en": {
+    "titulo": "5 Hidden Tactical Outfits",
+    "resumen": "Guide on how to get hidden tactical outfits, such as a camo cap from the military base near Southwind, tactical glasses and a hidden headband, using a mission clothing glitch to store the tactical helmet.",
+    "detalle": "The video shows how to get five hidden tactical outfits, including an army camo cap, shooting tactical glasses, hunting pants, hidden headphones and the tactical helmet.\n\nThe helmet can be stored using a mission clothing glitch. The cap is obtained at the military base near Southwind.",
+    "pasos": [
+     "Go to the military base near Southwind to get the camo cap.",
+     "Use the mission clothing glitch to store the tactical helmet (details are in the video)."
+    ],
+    "src": "bf2082802b"
+   },
+   "slug": "5-prendas-ocultas-tacticas-e86cf"
+  },
+  {
+   "id": "yt:1NiscOqHdQQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1NiscOqHdQQ",
+   "video_id": "1NiscOqHdQQ",
+   "author": "Gator Keys",
+   "published_at": "2026-12-23T15:57:42Z",
+   "title_original": "NEW Broken Signs Easter Egg in GTA VI... #gta6 #gtavi #gta6clips",
+   "popularity": 3642,
+   "thumbnail": "https://i.ytimg.com/vi/1NiscOqHdQQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Letreros rotos que dicen \"Consume\"",
+   "resumen": "Señales parpadeantes y rotas que deletrean la palabra \"Consume\", en referencia a la película They Live de 1988.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Aparecen nuevos letreros rotos y parpadeantes que deletrean la palabra \"Consume\", como referencia a la película They Live de 1988.\n\nLos datos no indican la ubicación exacta.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Placas quebradas que dizem \"Consume\"",
+    "resumen": "Placas piscantes e quebradas que soletram a palavra \"Consume\", em referência ao filme They Live de 1988.",
+    "detalle": "Aparecem novas placas quebradas e piscantes que soletram a palavra \"Consume\", como referência ao filme They Live de 1988.\n\nOs dados não indicam a localização exata.",
+    "pasos": [],
+    "src": "c6c06eface"
+   },
+   "en": {
+    "titulo": "Broken \"Consume\" Signs",
+    "resumen": "Broken, flickering signs that spell out the word \"Consume,\" a reference to the 1988 film They Live.",
+    "detalle": "New broken, flickering signs appear that spell out the word \"Consume,\" a reference to the 1988 film They Live.\n\nThe data does not indicate the exact location.",
+    "pasos": [],
+    "src": "c6c06eface"
+   },
+   "slug": "letreros-rotos-que-dicen-consume-b34d1"
+  },
+  {
+   "id": "yt:qYyWFIh21TI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qYyWFIh21TI",
+   "video_id": "qYyWFIh21TI",
+   "author": "Hakiii",
+   "published_at": "2026-12-23T14:15:07Z",
+   "title_original": "HIDDEN Clothing Accessories You Didn't Know Existed in GTA 6!",
+   "popularity": 2395,
+   "thumbnail": "https://i.ytimg.com/vi/qYyWFIh21TI/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Accesorios de ropa ocultos",
+   "resumen": "Ropa y accesorios raros para Jason y Lucia, algunos desbloqueables secretos y otros recogibles escondidos en Vice City y Leonida, que no se compran en tiendas.",
+   "zona": "Vice City y Leonida",
+   "como_conseguirlo": "Seguir el video para ubicar cada recogible exacto; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Se muestran prendas y accesorios raros para Jason y Lucia, algunos desbloqueables secretos y otros recogibles escondidos que no se compran en tiendas. Están repartidos por Vice City y Leonida.\n\nLa descripción no detalla las ubicaciones exactas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Acessórios de roupa escondidos",
+    "resumen": "Roupas e acessórios raros para Jason e Lucia, alguns desbloqueáveis secretos e outros colecionáveis escondidos em Vice City e Leonida, que não são comprados em lojas.",
+    "detalle": "São mostradas peças de roupa e acessórios raros para Jason e Lucia, alguns desbloqueáveis secretos e outros colecionáveis escondidos que não são comprados em lojas. Estão espalhados por Vice City e Leonida.\n\nA descrição não detalha as localizações exatas.",
+    "pasos": [],
+    "src": "416361cc41"
+   },
+   "en": {
+    "titulo": "Hidden Clothing Accessories",
+    "resumen": "Rare clothing and accessories for Jason and Lucia, some secret unlocks and others collectibles hidden in Vice City and Leonida, which cannot be bought in stores.",
+    "detalle": "Rare clothing and accessories for Jason and Lucia are shown, some secret unlocks and others hidden collectibles that cannot be bought in stores. They are spread across Vice City and Leonida.\n\nThe description does not detail the exact locations.",
+    "pasos": [],
+    "src": "416361cc41"
+   },
+   "slug": "accesorios-de-ropa-ocultos-1a548"
+  },
+  {
+   "id": "yt:Kpz9VFwwpFA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Kpz9VFwwpFA",
+   "video_id": "Kpz9VFwwpFA",
+   "author": "Young Spark",
+   "published_at": "2026-12-23T14:00:03Z",
+   "title_original": "GTA 6 Furia Location: He Thinks Jason’s the Valet 😂 #Shorts",
+   "popularity": 7868,
+   "thumbnail": "https://i.ytimg.com/vi/Kpz9VFwwpFA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dragon Gate Furia gratis en el Y Hotel",
+   "resumen": "Un conductor cerca del Y Hotel confunde a Jason con el valet y entrega un Dragon Gate Furia con la llave puesta. Puede venderse por 30.000 dólares o registrarse.",
+   "zona": "Y Hotel, Vice Beach; Ocean Beach",
+   "como_conseguirlo": "Llegar al capítulo 4 con la habitación en el Y Hotel, salir por la puerta principal a la zona de valet y, si está el conductor, dejarse tomar por valet; subir y manejar. Si no aparece, volver más tarde.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Cerca del Y Hotel, un conductor confunde a Jason con el valet y le entrega un Dragon Gate Furia con la llave puesta. El auto puede venderse por $30.000 o registrarse por $36.250, y al registrarlo pierde su nombre único.\n\nEl conductor no aparece en todas las visitas, así que si no está hay que volver más tarde.",
+   "pasos": [
+    "Llegar al capítulo 4 y tener la habitación en el Y Hotel, en Vice Beach.",
+    "Salir por la puerta principal hasta la zona de valet.",
+    "Si está el conductor, dejarse tomar por valet cuando diga: Key's in the ignition. Park it.",
+    "Subirse y manejar; el auto está desbloqueado y sin seguridad.",
+    "Si no aparece, volver más tarde."
+   ],
+   "region": "Vice Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Dragon Gate Furia grátis no Y Hotel",
+    "resumen": "Um motorista perto do Y Hotel confunde o Jason com o manobrista e entrega um Dragon Gate Furia com a chave na ignição. Pode ser vendido por 30.000 dólares ou registrado.",
+    "detalle": "Perto do Y Hotel, um motorista confunde o Jason com o manobrista e lhe entrega um Dragon Gate Furia com a chave na ignição. O carro pode ser vendido por $30.000 ou registrado por $36.250, e ao registrá-lo perde seu nome único.\n\nO motorista não aparece em todas as visitas, então, se ele não estiver lá, é preciso voltar mais tarde.",
+    "pasos": [
+     "Chegar ao capítulo 4 e ter o quarto no Y Hotel, em Vice Beach.",
+     "Sair pela porta principal até a área do manobrista.",
+     "Se o motorista estiver lá, deixar-se levar pelo manobrista quando ele disser: Key's in the ignition. Park it.",
+     "Entrar e dirigir; o carro está destrancado e sem segurança.",
+     "Se ele não aparecer, voltar mais tarde."
+    ],
+    "src": "0e7b8a2316"
+   },
+   "en": {
+    "titulo": "Free Dragon Gate Furia at the Y Hotel",
+    "resumen": "A driver near the Y Hotel mistakes Jason for the valet and hands over a Dragon Gate Furia with the keys in the ignition. It can be sold for $30,000 or registered.",
+    "detalle": "Near the Y Hotel, a driver mistakes Jason for the valet and hands him a Dragon Gate Furia with the keys in the ignition. The car can be sold for $30,000 or registered for $36,250, and registering it removes its unique name.\n\nThe driver doesn't appear on every visit, so if he's not there, come back later.",
+    "pasos": [
+     "Reach chapter 4 and have the room at the Y Hotel, in Vice Beach.",
+     "Leave through the main door to the valet area.",
+     "If the driver is there, let yourself be taken by the valet when he says: Key's in the ignition. Park it.",
+     "Get in and drive; the car is unlocked and has no security.",
+     "If he doesn't appear, come back later."
+    ],
+    "src": "0e7b8a2316"
+   },
+   "slug": "dragon-gate-furia-gratis-en-el-y-hotel-86d68"
+  },
   {
    "id": "yt:vVd73clQk7A",
    "source": "youtube",
@@ -122,6 +629,89 @@
    "slug": "robar-cajeros-automaticos-sin-estrellas-de-busqueda-5ebc4"
   },
   {
+   "id": "yt:cNY1SiTm5xo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=cNY1SiTm5xo",
+   "video_id": "cNY1SiTm5xo",
+   "author": "Lão Vice",
+   "published_at": "2026-12-23T11:00:21Z",
+   "title_original": "Thuyền Michael mất ở GTA 5 lại nằm trước nhà Jason trong GTA 6",
+   "popularity": 4006,
+   "thumbnail": "https://i.ytimg.com/vi/cNY1SiTm5xo/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Yate parecido al de Michael frente a la casa de Jason",
+   "resumen": "Hay un yate casi idéntico al Marquis de Michael de GTA 5 delante de la casa de Jason.",
+   "zona": "Frente a la casa de Jason",
+   "como_conseguirlo": "Ir a la casa de Jason y mirar hacia el agua frente a ella.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ir a la casa de Jason.",
+    "Mirar hacia el agua frente a ella."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Iate parecido com o do Michael em frente à casa do Jason",
+    "resumen": "Há um iate quase idêntico ao Marquis do Michael de GTA 5 em frente à casa do Jason.",
+    "detalle": "",
+    "pasos": [
+     "Ir até a casa do Jason.",
+     "Olhar para a água em frente a ela."
+    ],
+    "src": "7a9bc768f3"
+   },
+   "en": {
+    "titulo": "Michael-Style Yacht in Front of Jason's House",
+    "resumen": "There's a yacht almost identical to Michael's Marquis from GTA 5 in front of Jason's house.",
+    "detalle": "",
+    "pasos": [
+     "Go to Jason's house.",
+     "Look at the water in front of it."
+    ],
+    "src": "7a9bc768f3"
+   },
+   "slug": "yate-parecido-al-de-michael-frente-a-la-casa-de-jason-755dc"
+  },
+  {
+   "id": "yt:Qg1lJ5974kY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Qg1lJ5974kY",
+   "video_id": "Qg1lJ5974kY",
+   "author": "Dadging",
+   "published_at": "2026-12-23T09:00:31Z",
+   "title_original": "GTA 6: Những Điều Thú Vị Nhất Được Cộng Đồng Phát Hiện - Easter Eggs Phần 18",
+   "popularity": 8765,
+   "thumbnail": "https://i.ytimg.com/vi/Qg1lJ5974kY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "15 secretos encontrados por la comunidad (parte 18)",
+   "resumen": "Compilado en vietnamita de secretos como un platillo volador que emite código Morse, mensajes ocultos en The Vault, una isla hecha de basura y un laboratorio con cangrejos gigantes. Varias teorías son especulaciones de jugadores no confirmadas por Rockstar.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "15 segredos encontrados pela comunidade (parte 18)",
+    "resumen": "Compilado em vietnamita de segredos como um disco voador que emite código Morse, mensagens ocultas em The Vault, uma ilha feita de lixo e um laboratório com caranguejos gigantes. Várias teorias são especulações de jogadores não confirmadas pela Rockstar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c6cb1293ff"
+   },
+   "en": {
+    "titulo": "15 Secrets Found by the Community (Part 18)",
+    "resumen": "Vietnamese-language compilation of secrets such as a flying saucer that emits Morse code, hidden messages in The Vault, an island made of trash, and a lab with giant crabs. Several theories are player speculation not confirmed by Rockstar.",
+    "detalle": "",
+    "pasos": [],
+    "src": "c6cb1293ff"
+   },
+   "slug": "15-secretos-encontrados-por-la-comunidad-parte-18-a3b67"
+  },
+  {
    "id": "yt:AImICLNMOEM",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=AImICLNMOEM",
@@ -159,6 +749,99 @@
    "slug": "arma-de-oro-de-monty-tras-matar-al-caiman-141f1"
   },
   {
+   "id": "yt:OHvMXWxXf00",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=OHvMXWxXf00",
+   "video_id": "OHvMXWxXf00",
+   "author": "YzziPlays",
+   "published_at": "2026-12-23T07:30:18Z",
+   "title_original": "GTA 6 has a literal Easter egg on top of this tower. So I threw it 🥚💀 #gta6 #shorts",
+   "popularity": 23340,
+   "thumbnail": "https://i.ytimg.com/vi/OHvMXWxXf00/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Huevo pintado en la antena de Bluegrass",
+   "resumen": "En lo alto del mástil de antena Bluegrass, en el condado de Vice-Dale, hay un huevo pintado en el nido. Al lanzarlo no da recompensa, solo ese efecto visual.",
+   "zona": "Condado de Vice-Dale, antena Bluegrass",
+   "como_conseguirlo": "Subir por la escalera de la antena Bluegrass hasta la cima, tomar el huevo pintado del nido y lanzarlo con R2 a máxima potencia.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En lo alto de la antena Bluegrass, en el condado de Vice-Dale, hay un huevo pintado en el nido. Lanzarlo no da recompensa, solo produce ese efecto visual.\n\nSegún la guía, un lanzamiento suave no hace nada, así que hay que mantener R2 para darle potencia.",
+   "pasos": [
+    "Subir por la escalera de la antena Bluegrass hasta la cima.",
+    "Tomar el huevo pintado del nido.",
+    "Lanzarlo manteniendo R2 para darle máxima potencia."
+   ],
+   "region": "Vice-Dale",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Ovo pintado na antena de Bluegrass",
+    "resumen": "No topo do mastro de antena Bluegrass, no condado de Vice-Dale, há um ovo pintado no ninho. Ao arremessá-lo não há recompensa, só aquele efeito visual.",
+    "detalle": "No topo da antena Bluegrass, no condado de Vice-Dale, há um ovo pintado no ninho. Arremessá-lo não dá recompensa, só produz esse efeito visual.\n\nSegundo o guia, um arremesso suave não faz nada, então é preciso manter R2 para dar potência.",
+    "pasos": [
+     "Subir pela escada da antena Bluegrass até o topo.",
+     "Pegar o ovo pintado do ninho.",
+     "Arremessá-lo mantendo R2 para dar potência máxima."
+    ],
+    "src": "5a2096c2af"
+   },
+   "en": {
+    "titulo": "Painted Egg on the Bluegrass Antenna",
+    "resumen": "At the top of the Bluegrass antenna mast in Vice-Dale County, there's a painted egg in the nest. Throwing it gives no reward, only that visual effect.",
+    "detalle": "At the top of the Bluegrass antenna in Vice-Dale County, there's a painted egg in the nest. Throwing it gives no reward, only that visual effect.\n\nAccording to the guide, a gentle throw does nothing, so you need to hold R2 to build up power.",
+    "pasos": [
+     "Climb the Bluegrass antenna ladder to the top.",
+     "Take the painted egg from the nest.",
+     "Throw it while holding R2 for maximum power."
+    ],
+    "src": "5a2096c2af"
+   },
+   "slug": "huevo-pintado-en-la-antena-de-bluegrass-adb93"
+  },
+  {
+   "id": "yt:NOVCVtqnf1c",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=NOVCVtqnf1c",
+   "video_id": "NOVCVtqnf1c",
+   "author": "dimfected",
+   "published_at": "2026-12-23T04:45:02Z",
+   "title_original": "These 3 Hidden Moves Make GTA 6 Combat WAY Better! #gta6 #gaming",
+   "popularity": 55106,
+   "thumbnail": "https://i.ytimg.com/vi/NOVCVtqnf1c/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Tres movimientos de combate ocultos",
+   "resumen": "Patada en carrera, otra patada tras empujar a un NPC y una llave de agarre que hace Jason Duval. Los combos se muestran con los botones del DualSense.",
+   "zona": "",
+   "como_conseguirlo": "Probar las combinaciones de botones mostradas en el video con Jason.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Probar las combinaciones de botones mostradas en el video con Jason."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três movimentos de combate ocultos",
+    "resumen": "Chute em corrida, outro chute depois de empurrar um NPC e uma chave de agarre que o Jason Duval faz. Os combos são mostrados com os botões do DualSense.",
+    "detalle": "",
+    "pasos": [
+     "Testar as combinações de botões mostradas no vídeo com o Jason."
+    ],
+    "src": "abc3584f92"
+   },
+   "en": {
+    "titulo": "Three Hidden Combat Moves",
+    "resumen": "A running kick, another kick after shoving an NPC, and a chokehold that Jason Duval performs. The combos are shown with the DualSense buttons.",
+    "detalle": "",
+    "pasos": [
+     "Try the button combinations shown in the video with Jason."
+    ],
+    "src": "abc3584f92"
+   },
+   "slug": "tres-movimientos-de-combate-ocultos-84912"
+  },
+  {
    "id": "yt:jLgzB6MTXQo",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=jLgzB6MTXQo",
@@ -194,6 +877,80 @@
     "src": "15f276df42"
    },
    "slug": "4-lugares-que-se-pasan-tras-el-capitulo-1-58c6c"
+  },
+  {
+   "id": "yt:1W8v2dmoNEA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1W8v2dmoNEA",
+   "video_id": "1W8v2dmoNEA",
+   "author": "Mizly",
+   "published_at": "2026-12-23T01:30:12Z",
+   "title_original": "2 Rare Car Locations in GTA 6 🔥",
+   "popularity": 3390,
+   "thumbnail": "https://i.ytimg.com/vi/1W8v2dmoNEA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dos autos raros: Rolls-Royce diamante y Maybach",
+   "resumen": "Ubicación de un Rolls-Royce de diamante y de un Mercedes Maybach único. Uno está en un garaje de mansión y el otro está custodiado por dos hombres.",
+   "zona": "Leaf Links; Stockyard",
+   "como_conseguirlo": "El Rolls-Royce está en un garaje de mansión en Leaf Links; el Maybach está en Stockyard, custodiado por dos hombres. No se detallan los pasos exactos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Se encuentran dos autos raros: un Rolls-Royce de diamante y un Mercedes Maybach único en su tipo. El Rolls-Royce está en un garaje de mansión en Leaf Links, y el Maybach está en Stockyard, custodiado por dos hombres.\n\nLa descripción no detalla los pasos exactos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Dois carros raros: Rolls-Royce de diamante e Maybach",
+    "resumen": "Localização de um Rolls-Royce de diamante e de um Mercedes Maybach único. Um está em uma garagem de mansão e o outro é guardado por dois homens.",
+    "detalle": "São encontrados dois carros raros: um Rolls-Royce de diamante e um Mercedes Maybach único em seu tipo. O Rolls-Royce está em uma garagem de mansão em Leaf Links, e o Maybach está em Stockyard, guardado por dois homens.\n\nA descrição não detalha os passos exatos.",
+    "pasos": [],
+    "src": "4d0fb54ecc"
+   },
+   "en": {
+    "titulo": "Two Rare Cars: Diamond Rolls-Royce and Maybach",
+    "resumen": "Location of a diamond Rolls-Royce and a one-of-a-kind Mercedes Maybach. One is in a mansion garage and the other is guarded by two men.",
+    "detalle": "Two rare cars can be found: a diamond Rolls-Royce and a one-of-a-kind Mercedes Maybach. The Rolls-Royce is in a mansion garage in Leaf Links, and the Maybach is in Stockyard, guarded by two men.\n\nThe description does not detail the exact steps.",
+    "pasos": [],
+    "src": "4d0fb54ecc"
+   },
+   "slug": "dos-autos-raros-rolls-royce-diamante-y-maybach-f0cae"
+  },
+  {
+   "id": "yt:5Neoa8I34q8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5Neoa8I34q8",
+   "video_id": "5Neoa8I34q8",
+   "author": "NIXNE",
+   "published_at": "2026-12-23T01:04:16Z",
+   "title_original": "GTA 6 - 4 Secret Partner Controls You Didn't Know!",
+   "popularity": 4293,
+   "thumbnail": "https://i.ytimg.com/vi/5Neoa8I34q8/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cuatro controles secretos del compañero",
+   "resumen": "Comandos del compañero que sirven para distraer a la policía, vender objetos robados, usar la bolsa de botín y realizar derribos sincronizados con varios vehículos.",
+   "zona": "",
+   "como_conseguirlo": "Usar los comandos de compañero mostrados en el video; la descripción no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video presenta cuatro controles ocultos del compañero, con comandos que sirven para distraer a la policía, vender objetos robados, usar la bolsa de botín y realizar derribos sincronizados con varios vehículos.\n\nLa descripción no detalla los pasos para usarlos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Quatro controles secretos do parceiro",
+    "resumen": "Comandos do parceiro que servem para distrair a polícia, vender itens roubados, usar a bolsa de saque e realizar derrubadas sincronizadas com vários veículos.",
+    "detalle": "O vídeo apresenta quatro controles ocultos do parceiro, com comandos que servem para distrair a polícia, vender itens roubados, usar a bolsa de saque e realizar derrubadas sincronizadas com vários veículos.\n\nA descrição não detalha os passos para usá-los.",
+    "pasos": [],
+    "src": "185b1d4620"
+   },
+   "en": {
+    "titulo": "Four Secret Companion Controls",
+    "resumen": "Companion commands used to distract the police, sell stolen goods, use the loot bag, and perform synchronized takedowns with multiple vehicles.",
+    "detalle": "The video showcases four hidden companion controls, with commands used to distract the police, sell stolen goods, use the loot bag, and perform synchronized takedowns with multiple vehicles.\n\nThe description does not detail the steps to use them.",
+    "pasos": [],
+    "src": "185b1d4620"
+   },
+   "slug": "cuatro-controles-secretos-del-companero-db24c"
   },
   {
    "id": "yt:WOaJ_2xAEsw",
@@ -4844,55 +5601,6 @@
    "slug": "pistola-secreta-en-la-presa-dawson-84948"
   },
   {
-   "id": "yt:86fjgjxrKIs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=86fjgjxrKIs",
-   "video_id": "86fjgjxrKIs",
-   "author": "AllCity LiveTV",
-   "published_at": "2026-12-19T21:00:11Z",
-   "title_original": "GTA 6 – I Was NOT Supposed to Enter This Building!",
-   "popularity": 3006,
-   "thumbnail": "https://i.ytimg.com/vi/86fjgjxrKIs/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Hotel embrujado con reloj de lujo",
-   "resumen": "Video que describe un hotel con eventos extraños donde se encuentran un reloj Crowex Ambassador Breakfast, una carta de Death of Swallow Ratface y una libreta en la azotea. Incluye una combinación de caja fuerte, aunque el texto no indica la ubicación exacta.",
-   "zona": "Hotel embrujado",
-   "como_conseguirlo": "Buscar el reloj de lujo en el hotel, abrir la caja fuerte con la combinación indicada y subir a la azotea para la libreta.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un hotel embrujado con eventos extraños donde se encuentran un reloj de lujo Crowex Ambassador Breakfast, una carta de Death of Swallow Ratface y una libreta en la azotea. El video también menciona una combinación de caja fuerte, aunque no indica la ubicación exacta del hotel.\n\nSegún la descripción, el clima cambia de un día soleado a una noche oscura y con niebla mientras se está en el lugar.",
-   "pasos": [
-    "Buscar el reloj de lujo en el hotel.",
-    "Abrir la caja fuerte con la combinación indicada en el video.",
-    "Subir a la azotea para encontrar la libreta."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Hotel assombrado com relógio de luxo",
-    "resumen": "Vídeo que descreve um hotel com eventos estranhos, onde se encontram um relógio Crowex Ambassador Breakfast, uma carta de Death of Swallow Ratface e um caderno no terraço. Inclui uma combinação de cofre, embora o texto não indique a localização exata.",
-    "detalle": "Um hotel assombrado com eventos estranhos, onde se encontram um relógio de luxo Crowex Ambassador Breakfast, uma carta de Death of Swallow Ratface e um caderno no terraço. O vídeo também menciona uma combinação de cofre, embora não indique a localização exata do hotel.\n\nSegundo a descrição, o clima muda de um dia ensolarado para uma noite escura e com neblina enquanto você está no local.",
-    "pasos": [
-     "Procurar o relógio de luxo no hotel.",
-     "Abrir o cofre com a combinação indicada no vídeo.",
-     "Subir ao terraço para encontrar o caderno."
-    ],
-    "src": "878934c22a"
-   },
-   "en": {
-    "titulo": "Haunted Hotel with a Luxury Watch",
-    "resumen": "A video describing a hotel with strange events where you can find a Crowex Ambassador Breakfast watch, a letter from Death of Swallow Ratface, and a notebook on the rooftop. It includes a safe combination, although the text does not specify the exact location.",
-    "detalle": "A haunted hotel with strange events where you can find a Crowex Ambassador Breakfast luxury watch, a letter from Death of Swallow Ratface, and a notebook on the rooftop. The video also mentions a safe combination, although it does not indicate the exact location of the hotel.\n\nAccording to the description, the weather changes from a sunny day to a dark, foggy night while you are there.",
-    "pasos": [
-     "Look for the luxury watch in the hotel.",
-     "Open the safe with the combination shown in the video.",
-     "Go up to the rooftop to find the notebook."
-    ],
-    "src": "878934c22a"
-   },
-   "slug": "hotel-embrujado-con-reloj-de-lujo-98792"
-  },
-  {
    "id": "yt:IPIr7Tc9vb0",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=IPIr7Tc9vb0",
@@ -7804,7 +8512,17 @@
     ],
     "src": "22d1b8e265"
    },
-   "slug": "tatuaje-secreto-de-la-butterfly-lady-en-electric-fang-10bcc"
+   "slug": "tatuaje-secreto-de-la-butterfly-lady-en-electric-fang-10bcc",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=6lZ8avYEe1s",
+     "video_id": "6lZ8avYEe1s",
+     "author": "ItsJaruba",
+     "popularity": 3755,
+     "published_at": "2026-12-23T17:30:00Z"
+    }
+   ]
   },
   {
    "id": "yt:9OSLQSaNWdE",
@@ -9792,7 +10510,17 @@
     ],
     "src": "7216bd1136"
    },
-   "slug": "como-conseguir-el-pfister-gentrifier-comet-amarillo-4e160"
+   "slug": "como-conseguir-el-pfister-gentrifier-comet-amarillo-4e160",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=96RZFpgryUg",
+     "video_id": "96RZFpgryUg",
+     "author": "CHAXOC ",
+     "popularity": 2579,
+     "published_at": "2026-12-23T04:07:37Z"
+    }
+   ]
   },
   {
    "id": "yt:uOhLzJDsLSo",
@@ -10313,7 +11041,17 @@
     "pasos": [],
     "src": "f87b8bd1f3"
    },
-   "slug": "gauntlet-hellfire-devil-s-rope-con-vidrios-blindados-7bd8f"
+   "slug": "gauntlet-hellfire-devil-s-rope-con-vidrios-blindados-7bd8f",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=iXUibh1WEeg",
+     "video_id": "iXUibh1WEeg",
+     "author": "FROSTSmileZ",
+     "popularity": 5252,
+     "published_at": "2026-12-23T14:03:46Z"
+    }
+   ]
   },
   {
    "id": "yt:qAvMBfLMh9Y",
@@ -26389,840 +27127,6 @@
     "src": "b9bdb05ee7"
    },
    "slug": "rifle-de-francotirador-silenciado-secreto-1dbd6"
-  },
-  {
-   "id": "yt:73uxuYZTCVU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=73uxuYZTCVU",
-   "video_id": "73uxuYZTCVU",
-   "author": "supergashbell",
-   "published_at": "2026-12-01T12:00:11Z",
-   "title_original": "50 MITI ed EASTER EGG che Rockstar ha NASCOSTO in GTA 6 🤫",
-   "popularity": 9958,
-   "thumbnail": "https://i.ytimg.com/vi/73uxuYZTCVU/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Prueba de 50 secretos y mecánicas",
-   "resumen": "Video en italiano que prueba 50 supuestos secretos, como el huevo de Pascua en la torre de radio, la reacción de la policía al día siguiente y el robo de auto por un peatón. Muestra varias mecánicas en el juego.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Video en italiano en el que se prueban uno por uno 50 supuestos secretos de GTA 6. Entre los temas que aparecen en los capítulos están el huevo de Pascua en la torre de radio, la reacción de la policía al día siguiente, el robo de auto por un peatón, el UFO, el alligator fuera del agua, la casa de San Andreas, el auto de Paul Walker, el apartamento de Dexter y el Skunk Ape.\n\nLos datos no dicen cuáles de estos secretos son reales ni cómo encontrar cada uno, así que no se pueden dar pasos concretos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Teste de 50 segredos e mecânicas",
-    "resumen": "Vídeo em italiano que testa 50 supostos segredos, como o ovo de Páscoa na torre de rádio, a reação da polícia no dia seguinte e o roubo de carro por um pedestre. Mostra várias mecânicas do jogo.",
-    "detalle": "Vídeo em italiano no qual se testam um por um 50 supostos segredos de GTA 6. Entre os temas que aparecem nos capítulos estão o ovo de Páscoa na torre de rádio, a reação da polícia no dia seguinte, o roubo de carro por um pedestre, o UFO, o alligator fora da água, a casa de San Andreas, o carro de Paul Walker, o apartamento de Dexter e o Skunk Ape.\n\nOs dados não dizem quais desses segredos são reais nem como encontrar cada um, então não é possível dar passos concretos.",
-    "pasos": [],
-    "src": "7a74b09513"
-   },
-   "en": {
-    "titulo": "Test of 50 secrets and mechanics",
-    "resumen": "Italian-language video testing 50 alleged secrets, such as the Easter egg on the radio tower, the police reaction the next day, and a pedestrian stealing a car. It shows several mechanics in the game.",
-    "detalle": "Italian-language video in which 50 alleged GTA 6 secrets are tested one by one. Topics covered in the chapters include the Easter egg on the radio tower, the police reaction the next day, a pedestrian stealing a car, the UFO, the alligator out of water, the San Andreas house, Paul Walker's car, Dexter's apartment and the Skunk Ape.\n\nThe data does not say which of these secrets are real or how to find each one, so no concrete steps can be given.",
-    "pasos": [],
-    "src": "7a74b09513"
-   },
-   "slug": "prueba-de-50-secretos-y-mecanicas-f9cb7"
-  },
-  {
-   "id": "yt:y1ddBdreVA4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=y1ddBdreVA4",
-   "video_id": "y1ddBdreVA4",
-   "author": "Zancudo",
-   "published_at": "2026-12-01T11:53:54Z",
-   "title_original": "17 Hidden Cars In Port Gellhorn You Can Take Right Now (GTA 6)",
-   "popularity": 58197,
-   "thumbnail": "https://i.ytimg.com/vi/y1ddBdreVA4/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "17 autos escondidos en Port Gellhorn",
-   "resumen": "Lista de 17 autos destacados sin ícono en el mapa, como un Firebug Dominator en el motel de los Kolts y un Chino de Sal. También hay un código de garaje para el huerto de manzanas.",
-   "zona": "Port Gellhorn",
-   "como_conseguirlo": "Ubicar cada auto según el video, como el Firebug Dominator en el motel de los Kolts; el código del huerto de manzanas es 360782.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El video reúne 17 autos destacados en Port Gellhorn que no aparecen con ícono en el mapa. Entre ellos hay un Firebug Dominator sobrealimentado en el motel de los Kolts, el Chino de Sal, una camioneta de un satanista, tres autos de carrera en el circuito, un avión en Wild Hog Point y un auto de un tramposo que se destruye a lo largo de tres días. También hay una carcasa que se puede reconstruir.\n\nEl código de garaje del huerto de manzanas es 360782.",
-   "pasos": [
-    "Ir al motel de los Kolts y buscar el Firebug Dominator sobrealimentado.",
-    "Ir al huerto de manzanas (Red Apple Orchard) y usar el código de garaje 360782.",
-    "Seguir el video para ubicar el resto de los 17 autos."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "17 carros escondidos em Port Gellhorn",
-    "resumen": "Lista de 17 carros em destaque sem ícone no mapa, como um Firebug Dominator no motel dos Kolts e um Chino de Sal. Também há um código de garagem para o pomar de maçãs.",
-    "detalle": "O vídeo reúne 17 carros em destaque em Port Gellhorn que não aparecem com ícone no mapa. Entre eles estão um Firebug Dominator turbinado no motel dos Kolts, o Chino de Sal, uma picape de um satanista, três carros de corrida no circuito, um avião em Wild Hog Point e um carro de um trapaceiro que se destrói ao longo de três dias. Também há uma carcaça que pode ser reconstruída.\n\nO código de garagem do pomar de maçãs é 360782.",
-    "pasos": [
-     "Ir ao motel dos Kolts e procurar o Firebug Dominator turbinado.",
-     "Ir ao pomar de maçãs (Red Apple Orchard) e usar o código de garagem 360782.",
-     "Seguir o vídeo para localizar os outros 17 carros."
-    ],
-    "src": "5fffa26524"
-   },
-   "en": {
-    "titulo": "17 hidden cars in Port Gellhorn",
-    "resumen": "List of 17 notable cars with no map icon, such as a supercharged Firebug Dominator at the Kolts' motel and a Chino from Sal. There is also a garage code for the apple orchard.",
-    "detalle": "The video gathers 17 notable cars in Port Gellhorn that do not appear with an icon on the map. Among them are a supercharged Firebug Dominator at the Kolts' motel, the Chino from Sal, a pickup truck belonging to a Satanist, three race cars on the circuit, a plane at Wild Hog Point, and a cheater's car that gets destroyed over three days. There is also a shell that can be rebuilt.\n\nThe garage code for the apple orchard is 360782.",
-    "pasos": [
-     "Go to the Kolts' motel and look for the supercharged Firebug Dominator.",
-     "Go to the Red Apple Orchard and use the garage code 360782.",
-     "Follow the video to locate the rest of the 17 cars."
-    ],
-    "src": "5fffa26524"
-   },
-   "slug": "17-autos-escondidos-en-port-gellhorn-3b475"
-  },
-  {
-   "id": "yt:goDNVlombu0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=goDNVlombu0",
-   "video_id": "goDNVlombu0",
-   "author": "TheNamesRiddell",
-   "published_at": "2026-12-01T08:34:47Z",
-   "title_original": "Check out this Easter Egg Cutscene in GTA 6!",
-   "popularity": 3286,
-   "thumbnail": "https://i.ytimg.com/vi/goDNVlombu0/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg al norte de Hamlet",
-   "resumen": "Hay un objeto al norte de Hamlet que, al interactuar con él, activa una escena secreta de easter egg.",
-   "zona": "Norte de Hamlet",
-   "como_conseguirlo": "Ir al norte de Hamlet e interactuar con el objeto indicado en el video.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg ao norte de Hamlet",
-    "resumen": "Há um objeto ao norte de Hamlet que, ao interagir com ele, ativa uma cena secreta de easter egg.",
-    "detalle": "",
-    "pasos": [],
-    "src": "34afa95e42"
-   },
-   "en": {
-    "titulo": "Easter egg north of Hamlet",
-    "resumen": "There is an object north of Hamlet that, when interacted with, triggers a secret easter egg scene.",
-    "detalle": "",
-    "pasos": [],
-    "src": "34afa95e42"
-   },
-   "slug": "easter-egg-al-norte-de-hamlet-206f7"
-  },
-  {
-   "id": "yt:v3GgAFh37H4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=v3GgAFh37H4",
-   "video_id": "v3GgAFh37H4",
-   "author": "Misleading",
-   "published_at": "2026-12-01T07:02:50Z",
-   "title_original": "5 GTA 6 Crates You NEED to Open! Hidden Cars & Weapons",
-   "popularity": 41679,
-   "thumbnail": "https://i.ytimg.com/vi/v3GgAFh37H4/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Cinco cajas SCOOP con autos y armas",
-   "resumen": "Cinco cajas SCOOP con vehículos y armas, entre ellas un lanzagranadas H-AT junto al naufragio Meerwunder. Hace falta una herramienta de corte para las cajas cerradas y pagar el registro del vehículo.",
-   "zona": "Naufragio Meerwunder",
-   "como_conseguirlo": "Abrir las cajas SCOOP indicadas en el video usando la herramienta de corte para las cerradas y pagar el registro de los vehículos.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El video muestra cinco cajas SCOOP que vale la pena abrir, con vehículos y armas: Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette y el lanzagranadas H-AT junto al naufragio Meerwunder.\n\nLas cajas cerradas requieren una herramienta de corte, y hay que contar con el pago del registro de los vehículos.",
-   "pasos": [
-    "Ir a las cajas SCOOP indicadas en el video.",
-    "Usar la herramienta de corte en las cajas cerradas.",
-    "Pagar el registro de los vehículos obtenidos."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Cinco caixas SCOOP com carros e armas",
-    "resumen": "Cinco caixas SCOOP com veículos e armas, entre elas um lança-granadas H-AT ao lado do naufrágio Meerwunder. É preciso uma ferramenta de corte para as caixas fechadas e pagar o registro do veículo.",
-    "detalle": "O vídeo mostra cinco caixas SCOOP que valem a pena abrir, com veículos e armas: Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette e o lança-granadas H-AT ao lado do naufrágio Meerwunder.\n\nAs caixas fechadas exigem uma ferramenta de corte, e é preciso contar com o pagamento do registro dos veículos.",
-    "pasos": [
-     "Ir às caixas SCOOP indicadas no vídeo.",
-     "Usar a ferramenta de corte nas caixas fechadas.",
-     "Pagar o registro dos veículos obtidos."
-    ],
-    "src": "ea747e63bf"
-   },
-   "en": {
-    "titulo": "Five SCOOP crates with cars and weapons",
-    "resumen": "Five SCOOP crates with vehicles and weapons, including an H-AT grenade launcher next to the Meerwunder wreck. A cutting tool is needed for the locked crates, and vehicle registration must be paid.",
-    "detalle": "The video shows five SCOOP crates worth opening, with vehicles and weapons: the Black Widow Emerus, Mercenary LMG 6, Smokescreen Carbon RS, Oubliette Coquette, and the H-AT grenade launcher next to the Meerwunder wreck.\n\nThe locked crates require a cutting tool, and you need to be prepared to pay the registration fee for the vehicles.",
-    "pasos": [
-     "Go to the SCOOP crates shown in the video.",
-     "Use the cutting tool on the locked crates.",
-     "Pay the registration for the vehicles obtained."
-    ],
-    "src": "ea747e63bf"
-   },
-   "slug": "cinco-cajas-scoop-con-autos-y-armas-5c252"
-  },
-  {
-   "id": "yt:nVkw6F1jPeg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=nVkw6F1jPeg",
-   "video_id": "nVkw6F1jPeg",
-   "author": "IGN",
-   "published_at": "2026-12-01T01:00:34Z",
-   "title_original": "GTA 6: Saw Trap Easter Egg – How to Escape and Get a Secret Sniper Rifle",
-   "popularity": 21719,
-   "thumbnail": "https://i.ytimg.com/vi/nVkw6F1jPeg/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Trampa tipo Saw en Hyde Island",
-   "resumen": "Easter egg inspirado en Saw en Hyde Island, en el norte del condado de Lummox. Sobrevivir al desafío da un rifle de francotirador único, el FF-50 Island Poacher, y una recompensa en dinero.",
-   "zona": "Hyde Island, norte del condado de Lummox",
-   "como_conseguirlo": "Ubicar la trampa en Hyde Island, sobrevivir al desafío, derrotar al Cazador y reclamar el rifle FF-50 Island Poacher y la recompensa.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Es una trampa inspirada en Saw ubicada en Hyde Island, en el norte del condado de Lummox. Según la descripción, hay que sobrevivir al desafío, derrotar al Cazador y reclamar el rifle FF-50 Island Poacher junto con una recompensa en dinero, además de recuperar tus pertenencias antes de escapar de la isla.",
-   "pasos": [
-    "Ubicar la trampa tipo Saw en Hyde Island, en el norte del condado de Lummox",
-    "Sobrevivir al desafío de la trampa",
-    "Buscar armas y suministros en la isla",
-    "Derrotar al Cazador",
-    "Reclamar el rifle FF-50 Island Poacher",
-    "Cobrar la recompensa en dinero",
-    "Recuperar tus pertenencias antes de escapar de la isla"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Armadilha estilo Jogos Mortais em Hyde Island",
-    "resumen": "Easter egg inspirado em Jogos Mortais em Hyde Island, no norte do condado de Lummox. Sobreviver ao desafio rende um rifle de precisão único, o FF-50 Island Poacher, e uma recompensa em dinheiro.",
-    "detalle": "É uma armadilha inspirada em Jogos Mortais localizada em Hyde Island, no norte do condado de Lummox. Segundo a descrição, é preciso sobreviver ao desafio, derrotar o Caçador e reivindicar o rifle FF-50 Island Poacher junto com uma recompensa em dinheiro, além de recuperar seus pertences antes de escapar da ilha.",
-    "pasos": [
-     "Localizar a armadilha estilo Jogos Mortais em Hyde Island, no norte do condado de Lummox",
-     "Sobreviver ao desafio da armadilha",
-     "Procurar armas e suprimentos na ilha",
-     "Derrotar o Caçador",
-     "Reivindicar o rifle FF-50 Island Poacher",
-     "Coletar a recompensa em dinheiro",
-     "Recuperar seus pertences antes de escapar da ilha"
-    ],
-    "src": "5a23db3a4d"
-   },
-   "en": {
-    "titulo": "Saw-Style Trap on Hyde Island",
-    "resumen": "Saw-inspired easter egg on Hyde Island, in the north of Lummox County. Surviving the challenge rewards a unique sniper rifle, the FF-50 Island Poacher, plus a cash reward.",
-    "detalle": "It's a Saw-inspired trap located on Hyde Island, in the north of Lummox County. According to the description, you have to survive the challenge, defeat the Hunter and claim the FF-50 Island Poacher rifle along with a cash reward, as well as recover your belongings before escaping the island.",
-    "pasos": [
-     "Locate the Saw-style trap on Hyde Island, in the north of Lummox County",
-     "Survive the trap's challenge",
-     "Search the island for weapons and supplies",
-     "Defeat the Hunter",
-     "Claim the FF-50 Island Poacher rifle",
-     "Collect the cash reward",
-     "Recover your belongings before escaping the island"
-    ],
-    "src": "5a23db3a4d"
-   },
-   "slug": "trampa-tipo-saw-en-hyde-island-13bae",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=2JVS0FH1uLI",
-     "video_id": "2JVS0FH1uLI",
-     "author": "LunarGaming",
-     "popularity": 7467,
-     "published_at": "2026-12-11T00:00:13Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:sH1ySs2n0io",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=sH1ySs2n0io",
-   "video_id": "sH1ySs2n0io",
-   "author": "FrankBaun Gaming",
-   "published_at": "2026-12-01T00:26:05Z",
-   "title_original": "El Arma Legendaria de GTA 6 MÁS ROTA (Cucaracha Extremista) 🤯",
-   "popularity": 3128,
-   "thumbnail": "https://i.ytimg.com/vi/sH1ySs2n0io/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Fusil Cucaracha Extremista en Vicedale",
-   "resumen": "Fusil de asalto legendario 556 Cucaracha Extremista que se encuentra en un garaje de un edificio con helipuerto. Ahí también hay varios chalecos antibalas.",
-   "zona": "Condado de Vicedale",
-   "como_conseguirlo": "Ir al edificio con helipuerto en el Condado de Vicedale y entrar al garaje donde está el arma.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Recorrer el Condado de Vicedale hasta encontrar un edificio con helipuerto",
-    "Entrar al garaje de ese edificio",
-    "Tomar el fusil 556 Cucaracha Extremista y los chalecos antibalas que hay ahí"
-   ],
-   "region": "Vice-Dale",
-   "pt": {
-    "titulo": "Fuzil Cucaracha Extremista em Vicedale",
-    "resumen": "Fuzil de assalto lendário 556 Cucaracha Extremista que fica em uma garagem de um prédio com heliponto. Lá também há vários coletes à prova de balas.",
-    "detalle": "",
-    "pasos": [
-     "Percorrer o Condado de Vicedale até encontrar um prédio com heliponto",
-     "Entrar na garagem desse prédio",
-     "Pegar o fuzil 556 Cucaracha Extremista e os coletes à prova de balas que estão lá"
-    ],
-    "src": "fca34fa494"
-   },
-   "en": {
-    "titulo": "Cucaracha Extremista Rifle in Vicedale",
-    "resumen": "Legendary 556 Cucaracha Extremista assault rifle found in the garage of a building with a helipad. Several body armor vests are also there.",
-    "detalle": "",
-    "pasos": [
-     "Drive around Vicedale County until you find a building with a helipad",
-     "Enter the garage of that building",
-     "Take the 556 Cucaracha Extremista rifle and the body armor vests there"
-    ],
-    "src": "fca34fa494"
-   },
-   "slug": "fusil-cucaracha-extremista-en-vicedale-f7157",
-   "macro": "Vice City"
-  },
-  {
-   "id": "yt:EtNdzSVdmv4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=EtNdzSVdmv4",
-   "video_id": "EtNdzSVdmv4",
-   "author": "NIXNE",
-   "published_at": "2026-11-30T22:58:22Z",
-   "title_original": "GTA 6 - How to Get The Fastest Car Early!",
-   "popularity": 3175,
-   "thumbnail": "https://i.ytimg.com/vi/EtNdzSVdmv4/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Truffade Thrax azul temprano",
-   "resumen": "Cómo conseguir antes el auto más rápido del juego, un Truffade Thrax azul, siguiendo los grafitis del inodoro azul. La descripción menciona también una misión secreta y un código de garaje en Mariposa Avenue.",
-   "zona": "Vice Beach; Mariposa Avenue",
-   "como_conseguirlo": "Encontrar todos los grafitis de inodoro azul y completar la misión secreta asociada para obtener el Truffade Thrax azul.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Encontrar todos los grafitis de inodoro azul",
-    "Completar la misión secreta asociada",
-    "Obtener el Truffade Thrax azul"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Truffade Thrax azul mais cedo",
-    "resumen": "Como conseguir antes o carro mais rápido do jogo, um Truffade Thrax azul, seguindo os grafites do vaso sanitário azul. A descrição também menciona uma missão secreta e um código de garagem na Mariposa Avenue.",
-    "detalle": "",
-    "pasos": [
-     "Encontrar todos os grafites de vaso sanitário azul",
-     "Completar a missão secreta associada",
-     "Obter o Truffade Thrax azul"
-    ],
-    "src": "37414a56ba"
-   },
-   "en": {
-    "titulo": "Early Blue Truffade Thrax",
-    "resumen": "How to get the fastest car in the game, a blue Truffade Thrax, early by following the blue toilet graffiti. The description also mentions a secret mission and a garage code on Mariposa Avenue.",
-    "detalle": "",
-    "pasos": [
-     "Find all the blue toilet graffiti",
-     "Complete the associated secret mission",
-     "Obtain the blue Truffade Thrax"
-    ],
-    "src": "37414a56ba"
-   },
-   "slug": "truffade-thrax-azul-temprano-51ec1"
-  },
-  {
-   "id": "yt:gCmnaPvU070",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=gCmnaPvU070",
-   "video_id": "gCmnaPvU070",
-   "author": "IGN",
-   "published_at": "2026-11-30T21:40:10Z",
-   "title_original": "GTA 6: ATM Robbery Guide – Everything You Need to Know",
-   "popularity": 35205,
-   "thumbnail": "https://i.ytimg.com/vi/gCmnaPvU070/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robo de cajeros automáticos",
-   "resumen": "Robar cajeros automáticos portátiles da dinero marcado, de unos 6.000 a 10.000 dólares cada uno. Para hacerlo de forma regular conviene desbloquear en el Capítulo 3 el Dye Pack Jammer durante la misión Credit Check, y luego cambiar el dinero marcado con Yasmani.",
-   "zona": "",
-   "como_conseguirlo": "Conseguir una camioneta con cabrestante, robar cajeros portátiles, desbloquear el Dye Pack Jammer en la misión Credit Check (Capítulo 3) y cambiar el dinero marcado con Yasmani.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Robar cajeros automáticos portátiles da dinero marcado, de unos 6.000 a 10.000 dólares cada uno.\n\nPara hacerlo de forma regular conviene desbloquear el Dye Pack Jammer en el Capítulo 3, durante la misión Credit Check. Después, el dinero marcado se cambia por efectivo utilizable con Yasmani.",
-   "pasos": [
-    "Conseguir una camioneta con cabrestante",
-    "Robar cajeros automáticos portátiles",
-    "Desbloquear el Dye Pack Jammer en la misión Credit Check (Capítulo 3)",
-    "Cambiar el dinero marcado con Yasmani"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubo de caixas eletrônicos",
-    "resumen": "Roubar caixas eletrônicos portáteis rende dinheiro marcado, de cerca de 6.000 a 10.000 dólares cada uma. Para fazer isso de forma regular, vale desbloquear o Dye Pack Jammer no Capítulo 3, durante a missão Credit Check, e depois trocar o dinheiro marcado com Yasmani.",
-    "detalle": "Roubar caixas eletrônicos portáteis rende dinheiro marcado, de cerca de 6.000 a 10.000 dólares cada uma.\n\nPara fazer isso de forma regular, vale desbloquear o Dye Pack Jammer no Capítulo 3, durante a missão Credit Check. Depois, o dinheiro marcado é trocado por dinheiro utilizável com Yasmani.",
-    "pasos": [
-     "Conseguir uma caminhonete com guincho",
-     "Roubar caixas eletrônicos portáteis",
-     "Desbloquear o Dye Pack Jammer na missão Credit Check (Capítulo 3)",
-     "Trocar o dinheiro marcado com Yasmani"
-    ],
-    "src": "c47af66e60"
-   },
-   "en": {
-    "titulo": "ATM Robbery",
-    "resumen": "Robbing portable ATMs pays marked money, around $6,000 to $10,000 each. To do it regularly, it's worth unlocking the Dye Pack Jammer in Chapter 3 during the Credit Check mission, and then exchanging the marked money with Yasmani.",
-    "detalle": "Robbing portable ATMs pays marked money, around $6,000 to $10,000 each.\n\nTo do it regularly, it's worth unlocking the Dye Pack Jammer in Chapter 3, during the Credit Check mission. After that, the marked money is exchanged for usable cash with Yasmani.",
-    "pasos": [
-     "Get a truck with a winch",
-     "Rob portable ATMs",
-     "Unlock the Dye Pack Jammer in the Credit Check mission (Chapter 3)",
-     "Exchange the marked money with Yasmani"
-    ],
-    "src": "c47af66e60"
-   },
-   "slug": "robo-de-cajeros-automaticos-6d724",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=DmJic-Nlf2Y",
-     "video_id": "DmJic-Nlf2Y",
-     "author": "LunarGaming",
-     "popularity": 13518,
-     "published_at": "2026-11-26T05:00:39Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=iCbJZh9bwtQ",
-     "video_id": "iCbJZh9bwtQ",
-     "author": "Anubis_RD",
-     "popularity": 3580,
-     "published_at": "2026-11-30T07:30:23Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:IE7lhsBdpdU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=IE7lhsBdpdU",
-   "video_id": "IE7lhsBdpdU",
-   "author": "Bosco Play",
-   "published_at": "2026-11-30T20:52:36Z",
-   "title_original": "COMO AUMENTAR TODOS OS STATUS PERMANENTEMENTE NO GTA 6 (Guia Completo)",
-   "popularity": 5079,
-   "thumbnail": "https://i.ytimg.com/vi/IE7lhsBdpdU/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Cómo subir los estados permanentemente",
-   "resumen": "Guía que enumera lugares para aumentar fôlego, foco y salud de forma permanente, como la Fuente de la Juventud en Capri y una base secreta bajo Hamlet. El video está lleno de enlaces de productos y no da pasos detallados en la descripción.",
-   "zona": "Capri; Lumox Este; Hamlet; Corser Key; Port Gelhorn",
-   "como_conseguirlo": "Visitar la Fuente de la Juventud en Capri, los contenedores de Lumox Este, la base secreta bajo Hamlet, el QR de Corser Key y el desafío de tiro en Port Gelhorn.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video reúne lugares donde subir de forma permanente el fôlego, el foco y la salud. Entre ellos están la Fuente de la Juventud en Capri, los contenedores de Lumox Este, una base secreta bajo Hamlet, un QR en Corser Key y un desafío de tiro en Port Gelhorn.\n\nLa descripción está llena de enlaces de productos y no da pasos detallados para cada uno de estos lugares.",
-   "pasos": [
-    "Visitar la Fuente de la Juventud en Capri (fôlego, foco y salud)",
-    "Revisar los contenedores de Lumox Este (fôlego)",
-    "Visitar la base secreta bajo Hamlet y rescatar al ET (todos los estados)",
-    "Encontrar el QR Code en Corser Key y completar la misión Descarga Derradeira (fôlego)",
-    "Completar el desafío de tiro y las iguanas en Port Gelhorn (foco)",
-    "Participar del encuentro nocturno en Port Gelhorn y vencer al boss (salud)"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como subir os status permanentemente",
-    "resumen": "Guia que lista locais para aumentar fôlego, foco e saúde de forma permanente, como a Fonte da Juventude em Capri e uma base secreta embaixo de Hamlet. O vídeo está cheio de links de produtos e não dá passos detalhados na descrição.",
-    "detalle": "O vídeo reúne locais onde subir de forma permanente o fôlego, o foco e a saúde. Entre eles estão a Fonte da Juventude em Capri, os contêineres de Lumox Este, uma base secreta embaixo de Hamlet, um QR em Corser Key e um desafio de tiro em Port Gelhorn.\n\nA descrição está cheia de links de produtos e não dá passos detalhados para cada um desses locais.",
-    "pasos": [
-     "Visitar a Fonte da Juventude em Capri (fôlego, foco e saúde)",
-     "Revisar os contêineres de Lumox Este (fôlego)",
-     "Visitar a base secreta embaixo de Hamlet e resgatar o ET (todos os status)",
-     "Encontrar o QR Code em Corser Key e completar a missão Descarga Derradeira (fôlego)",
-     "Completar o desafio de tiro e as iguanas em Port Gelhorn (foco)",
-     "Participar do encontro noturno em Port Gelhorn e vencer o chefe (saúde)"
-    ],
-    "src": "75be68e46b"
-   },
-   "en": {
-    "titulo": "How to Permanently Raise Your Stats",
-    "resumen": "Guide listing places to permanently increase stamina, focus and health, such as the Fountain of Youth in Capri and a secret base under Hamlet. The video is full of product links and doesn't give detailed steps in the description.",
-    "detalle": "The video gathers places where you can permanently raise stamina, focus and health. These include the Fountain of Youth in Capri, the containers in East Lumox, a secret base under Hamlet, a QR code in Corser Key and a shooting challenge in Port Gelhorn.\n\nThe description is full of product links and does not give detailed steps for each of these locations.",
-    "pasos": [
-     "Visit the Fountain of Youth in Capri (stamina, focus and health)",
-     "Check the containers in East Lumox (stamina)",
-     "Visit the secret base under Hamlet and rescue the ET (all stats)",
-     "Find the QR Code in Corser Key and complete the Descarga Derradeira mission (stamina)",
-     "Complete the shooting challenge and the iguanas in Port Gelhorn (focus)",
-     "Take part in the nighttime event in Port Gelhorn and defeat the boss (health)"
-    ],
-    "src": "75be68e46b"
-   },
-   "slug": "como-subir-los-estados-permanentemente-223b4"
-  },
-  {
-   "id": "yt:QT1YWJ9lb-4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=QT1YWJ9lb-4",
-   "video_id": "QT1YWJ9lb-4",
-   "author": "GameV",
-   "published_at": "2026-11-30T19:39:03Z",
-   "title_original": "I Found a SECRET Tunnel Leading to GTA 6’s Prison… and LEGENDARY Rewards! | GTA 6 PS5 Pro Gameplay",
-   "popularity": 6286,
-   "thumbnail": "https://i.ytimg.com/vi/QT1YWJ9lb-4/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Túnel secreto hacia la prisión",
-   "resumen": "Según el video, existe un túnel subterráneo oculto que lleva a la prisión de Leonida, con recompensas legendarias dentro. El texto no detalla la ubicación exacta ni las recompensas.",
-   "zona": "Prisión de Leonida",
-   "como_conseguirlo": "El video supuestamente muestra dónde encontrar la entrada del túnel, pero el texto no da pasos concretos.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Túnel secreto até a prisão",
-    "resumen": "Segundo o vídeo, existe um túnel subterrâneo escondido que leva à prisão de Leonida, com recompensas lendárias lá dentro. O texto não detalha a localização exata nem as recompensas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b51bc8a3d9"
-   },
-   "en": {
-    "titulo": "Secret Tunnel to the Prison",
-    "resumen": "According to the video, a hidden underground tunnel leads to the Leonida prison, with legendary rewards inside. The text does not detail the exact location or the rewards.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b51bc8a3d9"
-   },
-   "slug": "tunel-secreto-hacia-la-prision-5abbf"
-  },
-  {
-   "id": "yt:KD6P7BkSgIM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=KD6P7BkSgIM",
-   "video_id": "KD6P7BkSgIM",
-   "author": "Xakon Gaming",
-   "published_at": "2026-11-30T08:33:34Z",
-   "title_original": "3 Secret Unique Cars in GTA 6",
-   "popularity": 24004,
-   "thumbnail": "https://i.ytimg.com/vi/KD6P7BkSgIM/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres autos únicos ocultos",
-   "resumen": "El video muestra tres autos secretos del juego. La descripción no detalla cuáles son ni dónde están.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três carros únicos escondidos",
-    "resumen": "O vídeo mostra três carros secretos do jogo. A descrição não detalha quais são nem onde estão.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e001c24482"
-   },
-   "en": {
-    "titulo": "Three Hidden Unique Cars",
-    "resumen": "The video shows three secret cars in the game. The description does not detail which they are or where they are.",
-    "detalle": "",
-    "pasos": [],
-    "src": "e001c24482"
-   },
-   "slug": "tres-autos-unicos-ocultos-818ec"
-  },
-  {
-   "id": "yt:V-UuunVIBGE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=V-UuunVIBGE",
-   "video_id": "V-UuunVIBGE",
-   "author": "Schlayer",
-   "published_at": "2026-11-30T01:12:48Z",
-   "title_original": "How to get the RAREST Desert Eagle in GTA 6! #gta6 #gaming #gtavi",
-   "popularity": 76261,
-   "thumbnail": "https://i.ytimg.com/vi/V-UuunVIBGE/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Desert Eagle mejorada y Cutlass 1971 en túnel oculto",
-   "resumen": "Un video muestra cómo llegar a un túnel escondido con una Desert Eagle mejorada y un Ultimobile Cutlass 1971 con óxido nitroso. Usa un código para acceder.",
-   "zona": "Túnel oculto (coordenadas en el video)",
-   "como_conseguirlo": "Ir a las coordenadas indicadas en el video, ingresar el código 120113 para acceder al túnel y tomar la Desert Eagle y el Cutlass.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra cómo llegar a un túnel escondido donde hay una Desert Eagle mejorada y un Ultimobile Cutlass 1971 con óxido nitroso. Según el resumen, para acceder al túnel hace falta un código.\n\nLos datos no indican en qué región del mapa está el túnel, solo que se llega con las coordenadas que muestra el video.",
-   "pasos": [
-    "Ir a las coordenadas indicadas en el video.",
-    "Ingresar el código 120113 para acceder al túnel.",
-    "Tomar la Desert Eagle y el Cutlass."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Desert Eagle melhorada e Cutlass 1971 em túnel escondido",
-    "resumen": "Um vídeo mostra como chegar a um túnel escondido com uma Desert Eagle melhorada e um Ultimobile Cutlass 1971 com óxido nitroso. Usa um código para acessar.",
-    "detalle": "O vídeo mostra como chegar a um túnel escondido onde há uma Desert Eagle melhorada e um Ultimobile Cutlass 1971 com óxido nitroso. Segundo o resumo, para acessar o túnel é preciso um código.\n\nOs dados não indicam em qual região do mapa fica o túnel, apenas que se chega até ele com as coordenadas que o vídeo mostra.",
-    "pasos": [
-     "Ir até as coordenadas indicadas no vídeo.",
-     "Inserir o código 120113 para acessar o túnel.",
-     "Pegar a Desert Eagle e o Cutlass."
-    ],
-    "src": "9c198498ef"
-   },
-   "en": {
-    "titulo": "Upgraded Desert Eagle and 1971 Cutlass in Hidden Tunnel",
-    "resumen": "A video shows how to reach a hidden tunnel with an upgraded Desert Eagle and a 1971 Ultimobile Cutlass with nitrous oxide. You need a code to get in.",
-    "detalle": "The video shows how to reach a hidden tunnel where there is an upgraded Desert Eagle and a 1971 Ultimobile Cutlass with nitrous oxide. According to the summary, a code is needed to access the tunnel.\n\nThe data does not indicate which region of the map the tunnel is in, only that it is reached using the coordinates shown in the video.",
-    "pasos": [
-     "Go to the coordinates shown in the video.",
-     "Enter the code 120113 to access the tunnel.",
-     "Take the Desert Eagle and the Cutlass."
-    ],
-    "src": "9c198498ef"
-   },
-   "slug": "desert-eagle-mejorada-y-cutlass-1971-en-tunel-oculto-e69d6",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=FhPyRHvc_kw",
-     "video_id": "FhPyRHvc_kw",
-     "author": "CtrlZ Gaming",
-     "popularity": 18404,
-     "published_at": "2026-12-02T12:41:57Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=sDmbTvG4RS4",
-     "video_id": "sDmbTvG4RS4",
-     "author": "Alex2x",
-     "popularity": 4156,
-     "published_at": "2026-12-05T19:00:23Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=XyZTFkZQHY4",
-     "video_id": "XyZTFkZQHY4",
-     "author": "MrDalekJD",
-     "popularity": 3867,
-     "published_at": "2026-12-16T13:13:00Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:iK_rn8Ra4U8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=iK_rn8Ra4U8",
-   "video_id": "iK_rn8Ra4U8",
-   "author": "Fateh2r Gaming",
-   "published_at": "2026-11-30T00:58:48Z",
-   "title_original": "GTA 6's Scarface Movie Easter Egg Is Insane 😳 #gta6 #gta6secrets #gaming",
-   "popularity": 7994,
-   "thumbnail": "https://i.ytimg.com/vi/iK_rn8Ra4U8/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg tipo Scarface con auto, camiseta y SMG",
-   "resumen": "Un Short describe un easter egg inspirado en Scarface que incluye un auto especial, una camiseta coleccionable y el subfusil Little Friend W-10. Para activarlo hay que visitar una ubicación entre las 12 y la 1 PM y seguir una ruta por escaleras.",
-   "zona": "",
-   "como_conseguirlo": "Visitar la ubicación entre las 12 PM y 1 PM, seguir la ruta de escaleras para disparar la escena, volver al edificio para entrar a la habitación abierta y buscar el auto estacionado cerca de un bote; la camiseta está en el baúl.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=_XKGlISG-oY",
-     "video_id": "_XKGlISG-oY",
-     "author": "DPJ",
-     "popularity": 5155,
-     "published_at": "2026-11-29T11:38:01Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Es un easter egg inspirado en la película Scarface que incluye un auto especial, una camiseta coleccionable y el subfusil Little Friend W-10. Para activarlo hay que visitar una ubicación entre las 12 PM y la 1 PM.\n\nLa descripción dice que al volver al edificio la habitación antes cerrada queda abierta, con cadáveres, armas, dinero y otro botín. El auto especial está estacionado cerca de un bote y la camiseta de Scarface está en su baúl.",
-   "pasos": [
-    "Visitar la ubicación entre las 12 PM y la 1 PM.",
-    "Seguir la ruta de escaleras para disparar la escena de los criminales escapando en un auto.",
-    "Volver al edificio y entrar a la habitación que ahora está abierta.",
-    "Buscar el auto especial estacionado cerca de un bote.",
-    "Revisar el baúl del auto para encontrar la camiseta de Scarface."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg estilo Scarface com carro, camiseta e SMG",
-    "resumen": "Um Short descreve um easter egg inspirado em Scarface que inclui um carro especial, uma camiseta colecionável e a submetralhadora Little Friend W-10. Para ativá-lo, é preciso visitar um local entre meio-dia e 1 da tarde e seguir uma rota pelas escadas.",
-    "detalle": "É um easter egg inspirado no filme Scarface que inclui um carro especial, uma camiseta colecionável e a submetralhadora Little Friend W-10. Para ativá-lo, é preciso visitar um local entre meio-dia e 1 da tarde.\n\nA descrição diz que, ao voltar ao prédio, o quarto que antes estava fechado fica aberto, com cadáveres, armas, dinheiro e outros itens. O carro especial está estacionado perto de um barco e a camiseta do Scarface está no porta-malas.",
-    "pasos": [
-     "Visitar o local entre meio-dia e 1 da tarde.",
-     "Seguir a rota das escadas para atirar na cena dos criminosos fugindo em um carro.",
-     "Voltar ao prédio e entrar no quarto que agora está aberto.",
-     "Procurar o carro especial estacionado perto de um barco.",
-     "Revistar o porta-malas do carro para encontrar a camiseta do Scarface."
-    ],
-    "src": "efac5240b1"
-   },
-   "en": {
-    "titulo": "Scarface-Style Easter Egg with Car, T-Shirt and SMG",
-    "resumen": "A Short describes a Scarface-inspired easter egg that includes a special car, a collectible T-shirt and the Little Friend W-10 submachine gun. To activate it, you must visit a location between 12 and 1 PM and follow a route up the stairs.",
-    "detalle": "It is an easter egg inspired by the movie Scarface that includes a special car, a collectible T-shirt and the Little Friend W-10 submachine gun. To activate it, you must visit a location between 12 PM and 1 PM.\n\nThe description says that when you return to the building, the room that was previously closed is open, with corpses, weapons, cash and other loot. The special car is parked near a boat and the Scarface T-shirt is in its trunk.",
-    "pasos": [
-     "Visit the location between 12 PM and 1 PM.",
-     "Follow the stairway route to shoot the scene of the criminals escaping in a car.",
-     "Return to the building and enter the room that is now open.",
-     "Look for the special car parked near a boat.",
-     "Check the car's trunk to find the Scarface T-shirt."
-    ],
-    "src": "efac5240b1"
-   },
-   "slug": "easter-egg-tipo-scarface-con-auto-camiseta-y-smg-e6560"
-  },
-  {
-   "id": "yt:1t6g1aS34lU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=1t6g1aS34lU",
-   "video_id": "1t6g1aS34lU",
-   "author": "2 PLAYER MX",
-   "published_at": "2026-11-30T00:45:23Z",
-   "title_original": "¡ESCOPETA LEGENDARIA y CARTA SECRETA GRATIS en GTA 6!",
-   "popularity": 2735,
-   "thumbnail": "https://i.ytimg.com/vi/1t6g1aS34lU/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Escopeta legendaria y carta coleccionable en Key Lento",
-   "resumen": "Dos recompensas en casas de Key Lento: la escopeta Unpacked Comshot 12, variante de la Goodwin Comshot 12, y la carta de Dartanyon Pearson de la colección Liberty City Wrath. Ambas están disponibles desde el principio del juego.",
-   "zona": "Key Lento, Mariana County, cerca del Mini Mart",
-   "como_conseguirlo": "Para la escopeta: ir a la costa noroeste de Key Lento, subir a la casa sobre pilotes al segundo piso, entrar al baño privado del dormitorio del fondo y revisar detrás de la puerta. Para la carta: entrar a la vivienda cercana, subir al segundo piso, revisar el mueble debajo del televisor de la habitación.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "En Key Lento hay dos recompensas escondidas en casas: la escopeta Unpacked Comshot 12, una variante única de la Goodwin Comshot 12, y la carta de Dartanyon Pearson de la colección Liberty City Wrath. Según la descripción, la escopeta está disponible desde el inicio del juego y se obtiene explorando el mapa, sin comprarla.\n\nLa carta pertenece a la versión Standard de la colección y no debe confundirse con una variante dorada.",
-   "pasos": [
-    "Para la escopeta: ir a la costa noroeste de Key Lento, cerca del Mini Mart.",
-    "Buscar la casa sobre pilotes con escaleras exteriores y subir al segundo piso.",
-    "Entrar al dormitorio del fondo y luego al baño privado.",
-    "Revisar detrás de la puerta del baño para encontrar la Unpacked Comshot 12.",
-    "Para la carta: ir a la vivienda cercana que se muestra en el video y subir al segundo piso.",
-    "Buscar el televisor de la habitación y revisar el mueble que está debajo.",
-    "Recoger la carta de Dartanyon Pearson."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Espingarda lendária e carta colecionável em Key Lento",
-    "resumen": "Duas recompensas em casas de Key Lento: a espingarda Unpacked Comshot 12, variante da Goodwin Comshot 12, e a carta de Dartanyon Pearson da coleção Liberty City Wrath. Ambas estão disponíveis desde o início do jogo.",
-    "detalle": "Em Key Lento há duas recompensas escondidas em casas: a espingarda Unpacked Comshot 12, uma variante única da Goodwin Comshot 12, e a carta de Dartanyon Pearson da coleção Liberty City Wrath. Segundo a descrição, a espingarda está disponível desde o início do jogo e é obtida explorando o mapa, sem precisar comprá-la.\n\nA carta pertence à versão Standard da coleção e não deve ser confundida com uma variante dourada.",
-    "pasos": [
-     "Para a espingarda: ir à costa noroeste de Key Lento, perto do Mini Mart.",
-     "Procurar a casa sobre palafitas com escadas externas e subir ao segundo andar.",
-     "Entrar no quarto do fundo e depois no banheiro privativo.",
-     "Revistar atrás da porta do banheiro para encontrar a Unpacked Comshot 12.",
-     "Para a carta: ir à casa próxima mostrada no vídeo e subir ao segundo andar.",
-     "Procurar a televisão do quarto e revistar o móvel que está embaixo dela.",
-     "Pegar a carta de Dartanyon Pearson."
-    ],
-    "src": "b8b9a47e4d"
-   },
-   "en": {
-    "titulo": "Legendary Shotgun and Collectible Card in Key Lento",
-    "resumen": "Two rewards in houses in Key Lento: the Unpacked Comshot 12 shotgun, a variant of the Goodwin Comshot 12, and the Dartanyon Pearson card from the Liberty City Wrath collection. Both are available from the start of the game.",
-    "detalle": "In Key Lento there are two rewards hidden in houses: the Unpacked Comshot 12 shotgun, a unique variant of the Goodwin Comshot 12, and the Dartanyon Pearson card from the Liberty City Wrath collection. According to the description, the shotgun is available from the start of the game and is obtained by exploring the map, without buying it.\n\nThe card belongs to the Standard version of the collection and should not be confused with a golden variant.",
-    "pasos": [
-     "For the shotgun: go to the northwest coast of Key Lento, near the Mini Mart.",
-     "Look for the stilt house with exterior stairs and go up to the second floor.",
-     "Enter the back bedroom and then the private bathroom.",
-     "Check behind the bathroom door to find the Unpacked Comshot 12.",
-     "For the card: go to the nearby residence shown in the video and go up to the second floor.",
-     "Look for the television in the room and check the furniture underneath it.",
-     "Pick up the Dartanyon Pearson card."
-    ],
-    "src": "b8b9a47e4d"
-   },
-   "slug": "escopeta-legendaria-y-carta-coleccionable-en-key-lento-bee77"
-  },
-  {
-   "id": "yt:v0Q_T3XzUtc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=v0Q_T3XzUtc",
-   "video_id": "v0Q_T3XzUtc",
-   "author": "TroubleChute Basics",
-   "published_at": "2026-11-29T21:45:25Z",
-   "title_original": "More Garage Space (More Cars) | How to Unlock | GTA 6 Guide",
-   "popularity": 5828,
-   "thumbnail": "https://i.ytimg.com/vi/v0Q_T3XzUtc/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Cómo conseguir más espacio de garaje",
-   "resumen": "Una guía explica cómo desbloquear más plazas de estacionamiento y garajes para guardar más autos, y cuáles propiedades se pueden obtener gratis.",
-   "zona": "",
-   "como_conseguirlo": "Seguir los pasos de la guía para desbloquear plazas de estacionamiento y propiedades gratuitas (el texto no los detalla).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La guía explica cómo desbloquear más plazas de estacionamiento y garajes para guardar más autos, y qué propiedades se pueden obtener gratis. El texto de la publicación no detalla los pasos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir mais espaço de garagem",
-    "resumen": "Um guia explica como desbloquear mais vagas de estacionamento e garagens para guardar mais carros, e quais propriedades podem ser obtidas de graça.",
-    "detalle": "O guia explica como desbloquear mais vagas de estacionamento e garagens para guardar mais carros, e quais propriedades podem ser obtidas de graça. O texto da publicação não detalha os passos.",
-    "pasos": [],
-    "src": "6310b098ac"
-   },
-   "en": {
-    "titulo": "How to Get More Garage Space",
-    "resumen": "A guide explains how to unlock more parking spaces and garages to store more cars, and which properties can be obtained for free.",
-    "detalle": "The guide explains how to unlock more parking spaces and garages to store more cars, and which properties can be obtained for free. The post text does not detail the steps.",
-    "pasos": [],
-    "src": "6310b098ac"
-   },
-   "slug": "como-conseguir-mas-espacio-de-garaje-b7fa7"
-  },
-  {
-   "id": "yt:mBMBDMiTdz0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=mBMBDMiTdz0",
-   "video_id": "mBMBDMiTdz0",
-   "author": "TroubleChute Basics",
-   "published_at": "2026-11-29T21:30:33Z",
-   "title_original": "[All] Halifax/Statue Best Decisions | GTA 6 Guide",
-   "popularity": 17944,
-   "thumbnail": "https://i.ytimg.com/vi/mBMBDMiTdz0/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Mejores decisiones en la misión de Halifax",
-   "resumen": "Guía de las decisiones más convenientes en la misión de Halifax y la estatua, con dinero y un auto único como recompensas. Cubre si dar o rechazar la estatua, confiar o no, y disparar o perdonar.",
-   "zona": "",
-   "como_conseguirlo": "Completar la misión de Halifax, la antigüedad y la estatua eligiendo las opciones recomendadas en cada una de las tres decisiones.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "La misión de Halifax, la antigüedad y la estatua tiene una historia de tres partes con decisiones que cambian el resultado. La guía recomienda las opciones más convenientes en cada paso, con dinero en el juego y un auto único como recompensas.\n\nLas tres decisiones son: dar o rechazar la estatua, confiar o no en Halifax, y dispararle o perdonarlo al final. El video también responde si vale la pena completar la misión Dubious Provenance.",
-   "pasos": [
-    "Completar la misión de Halifax, la antigüedad y la estatua.",
-    "En la primera decisión, elegir dar o rechazar la estatua según la recomendación de la guía.",
-    "En la segunda decisión, elegir confiar o no en Halifax según la recomendación de la guía.",
-    "En la tercera decisión, elegir disparar o perdonar a Halifax según la recomendación de la guía."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Melhores decisões na missão de Halifax",
-    "resumen": "Guia das decisões mais vantajosas na missão de Halifax e a estátua, com dinheiro e um carro único como recompensas. Cobre se entregar ou recusar a estátua, confiar ou não, e atirar ou perdoar.",
-    "detalle": "A missão de Halifax, a antiguidade e a estátua tem uma história em três partes com decisões que mudam o resultado. O guia recomenda as opções mais vantajosas em cada etapa, com dinheiro no jogo e um carro único como recompensas.\n\nAs três decisões são: entregar ou recusar a estátua, confiar ou não em Halifax, e atirar nele ou perdoá-lo no final. O vídeo também responde se vale a pena completar a missão Dubious Provenance.",
-    "pasos": [
-     "Completar a missão de Halifax, a antiguidade e a estátua.",
-     "Na primeira decisão, escolher entregar ou recusar a estátua conforme a recomendação do guia.",
-     "Na segunda decisão, escolher confiar ou não em Halifax conforme a recomendação do guia.",
-     "Na terceira decisão, escolher atirar ou perdoar Halifax conforme a recomendação do guia."
-    ],
-    "src": "a838438317"
-   },
-   "en": {
-    "titulo": "Best Choices in the Halifax Mission",
-    "resumen": "A guide to the most advantageous choices in the Halifax mission and the statue, with cash and a unique car as rewards. It covers whether to give or refuse the statue, whether to trust or not, and whether to shoot or spare.",
-    "detalle": "The Halifax mission, the Antiquity and the Statue, has a three-part story with choices that change the outcome. The guide recommends the most advantageous options at each step, with in-game money and a unique car as rewards.\n\nThe three choices are: give or refuse the statue, trust or not trust Halifax, and shoot or spare him at the end. The video also answers whether it is worth completing the Dubious Provenance mission.",
-    "pasos": [
-     "Complete the Halifax mission, the Antiquity and the Statue.",
-     "At the first choice, choose to give or refuse the statue according to the guide's recommendation.",
-     "At the second choice, choose to trust or not trust Halifax according to the guide's recommendation.",
-     "At the third choice, choose to shoot or spare Halifax according to the guide's recommendation."
-    ],
-    "src": "a838438317"
-   },
-   "slug": "mejores-decisiones-en-la-mision-de-halifax-e6746"
   }
  ]
 }
