@@ -1,7 +1,394 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-25T23:59:02Z",
+ "updated_at": "2026-12-26T05:51:33Z",
  "entries": [
+  {
+   "id": "yt:5BSadypPnF8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5BSadypPnF8",
+   "video_id": "5BSadypPnF8",
+   "author": "PureblackStudios",
+   "published_at": "2026-12-26T00:33:54Z",
+   "title_original": "NEVER Kill This Hitman in GTA 6! 😳 #gta6",
+   "popularity": 2305,
+   "thumbnail": "https://i.ytimg.com/vi/5BSadypPnF8/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Encuentro con sicario en Vice Beach",
+   "resumen": "Un encuentro aleatorio con un sicario en Vice Beach que lleva a un escondite secreto con dinero. El texto no detalla los pasos exactos para activarlo.",
+   "zona": "Vice Beach",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un encuentro aleatorio con un sicario en Vice Beach que lleva a un escondite secreto con dinero y dulces. El texto no detalla los pasos exactos para activarlo.",
+   "pasos": [],
+   "region": "Vice Beach",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Encontro com assassino em Vice Beach",
+    "resumen": "Um encontro aleatório com um assassino em Vice Beach que leva a um esconderijo secreto com dinheiro. O texto não detalha os passos exatos para ativá-lo.",
+    "detalle": "Um encontro aleatório com um assassino em Vice Beach que leva a um esconderijo secreto com dinheiro e doces. O texto não detalha os passos exatos para ativá-lo.",
+    "pasos": [],
+    "src": "faf42788d3"
+   },
+   "en": {
+    "titulo": "Hitman Encounter in Vice Beach",
+    "resumen": "A random encounter with a hitman in Vice Beach that leads to a secret stash of money. The text does not detail the exact steps to trigger it.",
+    "detalle": "A random encounter with a hitman in Vice Beach that leads to a secret stash of money and candy. The text does not detail the exact steps to trigger it.",
+    "pasos": [],
+    "src": "faf42788d3"
+   },
+   "slug": "encuentro-con-sicario-en-vice-beach-afa09"
+  },
+  {
+   "id": "yt:n2709cBZ5Oc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=n2709cBZ5Oc",
+   "video_id": "n2709cBZ5Oc",
+   "author": "Kratos Profit",
+   "published_at": "2026-12-26T00:29:47Z",
+   "title_original": "5 TRAJES SECRETOS que Rockstar escondió en GTA 6 🤫👕",
+   "popularity": 2352,
+   "thumbnail": "https://i.ytimg.com/vi/n2709cBZ5Oc/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Cinco trajes secretos en Vice City",
+   "resumen": "Cinco trajes ocultos: camisa de Tony Montana, mono rojo, uniforme de cuero, traje de superhéroe rosa y un traje de lobo negro. Este último figura como terminado pero no disponible en las tiendas.",
+   "zona": "Vice City; Waxman Island, Crosstown, Port Gellhorn, Starfish Island",
+   "como_conseguirlo": "Camisa: maletero del descapotable rojo en Waxman Island. Mono rojo: puerta azul con pegatina roja en el trastero de Big House en Crosstown, después de Caught Slipping. Uniforme de cuero: misión Afternoon Delight en Port Gellhorn, ayudando a Mario. Traje rosa: sala roja secreta bajo la mansión de Dante en Starfish Island, durante Fresh Evidence. Traje de lobo: no disponible.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Hay cinco trajes ocultos en Vice City y alrededores que se pueden conseguir siguiendo pistas concretas: la camisa de Tony Montana, un mono rojo, un uniforme de cuero, un traje de superhéroe rosa y un traje de lobo negro.\n\nLa camisa está en el maletero del descapotable rojo en Waxman Island. El mono rojo aparece en el trastero de Big House en Crosstown, detrás de una puerta azul con pegatina roja, después de la misión Caught Slipping. El uniforme de cuero se obtiene en la misión Afternoon Delight en Port Gellhorn, eligiendo ayudar a Mario. El traje rosa está en una sala roja secreta bajo la mansión de Dante en Starfish Island, durante la misión Fresh Evidence.\n\nEl traje de lobo negro figura como terminado pero no está disponible en las tiendas, así que no se puede conseguir por ahora.",
+   "pasos": [
+    "Camisa de Tony Montana: buscar el maletero del descapotable rojo en el puerto de Waxman Island.",
+    "Mono rojo: después de la misión Caught Slipping, ir al trastero de Big House en Crosstown y entrar por la puerta azul con pegatina roja.",
+    "Uniforme de cuero: en la misión Afternoon Delight en Port Gellhorn, elegir ayudar a Mario.",
+    "Traje de superhéroe rosa: durante la misión Fresh Evidence, buscar la sala roja secreta bajo la mansión de Dante en Starfish Island."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Cinco roupas secretas em Vice City",
+    "resumen": "Cinco roupas ocultas: camisa de Tony Montana, macacão vermelho, uniforme de couro, traje de super-herói rosa e um traje de lobo preto. Este último aparece como concluído, mas não está disponível nas lojas.",
+    "detalle": "Há cinco roupas ocultas em Vice City e arredores que podem ser conseguidas seguindo pistas específicas: a camisa de Tony Montana, um macacão vermelho, um uniforme de couro, um traje de super-herói rosa e um traje de lobo preto.\n\nA camisa está no porta-malas do conversível vermelho em Waxman Island. O macacão vermelho aparece no depósito da Big House em Crosstown, atrás de uma porta azul com adesivo vermelho, depois da missão Caught Slipping. O uniforme de couro é obtido na missão Afternoon Delight em Port Gellhorn, escolhendo ajudar o Mario. O traje rosa está em uma sala vermelha secreta embaixo da mansão de Dante em Starfish Island, durante a missão Fresh Evidence.\n\nO traje de lobo preto aparece como concluído, mas não está disponível nas lojas, então não é possível consegui-lo por enquanto.",
+    "pasos": [
+     "Camisa de Tony Montana: procurar o porta-malas do conversível vermelho no porto de Waxman Island.",
+     "Macacão vermelho: depois da missão Caught Slipping, ir ao depósito da Big House em Crosstown e entrar pela porta azul com adesivo vermelho.",
+     "Uniforme de couro: na missão Afternoon Delight em Port Gellhorn, escolher ajudar o Mario.",
+     "Traje de super-herói rosa: durante a missão Fresh Evidence, procurar a sala vermelha secreta embaixo da mansão de Dante em Starfish Island."
+    ],
+    "src": "016abfb12a"
+   },
+   "en": {
+    "titulo": "Five secret outfits in Vice City",
+    "resumen": "Five hidden outfits: Tony Montana's shirt, a red jumpsuit, a leather uniform, a pink superhero suit, and a black wolf suit. The last one is listed as finished but not available in stores.",
+    "detalle": "There are five hidden outfits in Vice City and surroundings that can be obtained by following specific clues: Tony Montana's shirt, a red jumpsuit, a leather uniform, a pink superhero suit, and a black wolf suit.\n\nThe shirt is in the trunk of the red convertible at Waxman Island. The red jumpsuit appears in the storage room of Big House in Crosstown, behind a blue door with a red sticker, after the Caught Slipping mission. The leather uniform is obtained in the Afternoon Delight mission at Port Gellhorn, by choosing to help Mario. The pink suit is in a secret red room under Dante's mansion on Starfish Island, during the Fresh Evidence mission.\n\nThe black wolf suit is listed as finished but is not available in stores, so it cannot be obtained for now.",
+    "pasos": [
+     "Tony Montana's shirt: look for the red convertible's trunk at the port of Waxman Island.",
+     "Red jumpsuit: after the Caught Slipping mission, go to the storage room of Big House in Crosstown and enter through the blue door with a red sticker.",
+     "Leather uniform: in the Afternoon Delight mission at Port Gellhorn, choose to help Mario.",
+     "Pink superhero suit: during the Fresh Evidence mission, look for the secret red room under Dante's mansion on Starfish Island."
+    ],
+    "src": "016abfb12a"
+   },
+   "slug": "cinco-trajes-secretos-en-vice-city-c677d"
+  },
+  {
+   "id": "yt:fQXOXcZEoj0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=fQXOXcZEoj0",
+   "video_id": "fQXOXcZEoj0",
+   "author": "Arekkz Gaming",
+   "published_at": "2026-12-25T21:00:16Z",
+   "title_original": "GTA 6 - 17 Incredible Things You Didn't Know You Could Do!",
+   "popularity": 14079,
+   "thumbnail": "https://i.ytimg.com/vi/fQXOXcZEoj0/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "17 secretos y trucos de GTA 6 en Vice City y Leonida",
+   "resumen": "Video con una lista de 17 cosas poco conocidas: ropa secreta, un arma oculta en un lago, pistola del prólogo de Lucia, interiores de aviones, entre otras. La descripción no detalla los pasos de cada uno más allá de los títulos.",
+   "zona": "Vice City; Leonida; Lake Talo",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un video reúne 17 cosas poco conocidas de GTA 6 en Vice City y Leonida, como ropa secreta, un arma oculta en un lago, la pistola del prólogo de Lucia e interiores de aviones comerciales.\n\nLa descripción menciona el ritual secreto del Lake Talo con más de 70.000 dólares en joyas, y vaciar un embalse para encontrar un arma única, pero no detalla los pasos de cada uno.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "17 segredos e truques de GTA 6 em Vice City e Leonida",
+    "resumen": "Vídeo com uma lista de 17 coisas pouco conhecidas: roupas secretas, uma arma escondida em um lago, a pistola do prólogo de Lucia, interiores de aviões, entre outras. A descrição não detalha os passos de cada uma além dos títulos.",
+    "detalle": "Um vídeo reúne 17 coisas pouco conhecidas de GTA 6 em Vice City e Leonida, como roupas secretas, uma arma escondida em um lago, a pistola do prólogo de Lucia e interiores de aviões comerciais.\n\nA descrição menciona o ritual secreto do Lake Talo com mais de 70.000 dólares em joias e o esvaziamento de uma represa para encontrar uma arma única, mas não detalha os passos de cada um.",
+    "pasos": [],
+    "src": "6ff91e46d4"
+   },
+   "en": {
+    "titulo": "17 GTA 6 secrets and tricks in Vice City and Leonida",
+    "resumen": "Video listing 17 little-known things: secret clothing, a hidden weapon in a lake, Lucia's prologue pistol, commercial airplane interiors, among others. The description does not detail the steps for each beyond the titles.",
+    "detalle": "A video gathers 17 little-known things in GTA 6 across Vice City and Leonida, such as secret clothing, a hidden weapon in a lake, Lucia's prologue pistol, and commercial airplane interiors.\n\nThe description mentions the secret ritual at Lake Talo with over $70,000 in jewels, and draining a reservoir to find a unique weapon, but does not detail the steps for each.",
+    "pasos": [],
+    "src": "6ff91e46d4"
+   },
+   "slug": "17-secretos-y-trucos-de-gta-6-en-vice-city-y-leonida-90aff"
+  },
+  {
+   "id": "yt:0rhrXElXjVY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0rhrXElXjVY",
+   "video_id": "0rhrXElXjVY",
+   "author": "House of GTA 6",
+   "published_at": "2026-12-25T20:16:49Z",
+   "title_original": "CREEPIEST Easter Egg in #GTA6 😱",
+   "popularity": 3006,
+   "thumbnail": "https://i.ytimg.com/vi/0rhrXElXjVY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Doppelgänger de Port Gellhorn y la cadena de Dr. Merle",
+   "resumen": "Un evento aleatorio en Port Gellhorn donde una versión vieja del propio personaje intenta apuñalarte al subirte al auto. Según la publicación, sigue una misión oculta relacionada con The Final Flush que lleva a un búnker en las Frampton Islands y, luego, a un encuentro con Dr. Merle vivo en el Nine1Nine.",
+   "zona": "Port Gellhorn (cerca de la estación Eager Beaver); Vice City; Frampton Islands; Nine1Nine",
+   "como_conseguirlo": "Subirse a un auto en Port Gellhorn cerca de la estación Eager Beaver hasta que ocurra el evento (es aleatorio). Para la cadena: escanear el cartel 'Stop! Don't Flush' en un baño público, hablar con Dr. Merle en Frank's Waffles, seguir hasta la cámara bajo la planta de aguas residuales, y usar el código 3612 de la pizarra del búnker para llegar a las Frampton Islands.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un evento aleatorio en Port Gellhorn donde una versión vieja del propio personaje intenta apuñalarte al subirte a un auto. Se puede pelear y, si ganás, se obtiene una dosis de adrenalina.\n\nEl evento ocurre cerca de la estación Eager Beaver, sobre la ruta principal de Port Gellhorn, pero no siempre aparece porque es aleatorio.\n\nLa publicación dice que el evento sigue una misión oculta relacionada con The Final Flush que lleva a un búnker en las Frampton Islands y, luego, a un encuentro con Dr. Merle vivo en el Nine1Nine.",
+   "pasos": [
+    "Subirse a un auto en Port Gellhorn cerca de la estación Eager Beaver hasta que ocurra el evento (es aleatorio).",
+    "Escanear el cartel 'Stop! Don't Flush' en un baño público.",
+    "Hablar con Dr. Merle en Frank's Waffles.",
+    "Seguir hasta la cámara bajo la planta de aguas residuales y subirte a la cámara.",
+    "Usar el código 3612 de la pizarra del búnker para llegar a las Frampton Islands.",
+    "Ir al club Nine1Nine y encontrar a Dr. Merle vivo en el baño."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Doppelgänger de Port Gellhorn e a corrente do Dr. Merle",
+    "resumen": "Um evento aleatório em Port Gellhorn em que uma versão antiga do próprio personagem tenta te esfaquear ao entrar no carro. Segundo a publicação, ele segue uma missão oculta ligada a The Final Flush que leva a um bunker nas Frampton Islands e, depois, a um encontro com o Dr. Merle vivo no Nine1Nine.",
+    "detalle": "Um evento aleatório em Port Gellhorn em que uma versão antiga do próprio personagem tenta te esfaquear ao entrar em um carro. Dá para lutar e, se você ganhar, consegue uma dose de adrenalina.\n\nO evento acontece perto da estação Eager Beaver, na rua principal de Port Gellhorn, mas nem sempre aparece porque é aleatório.\n\nA publicação diz que o evento segue uma missão oculta ligada a The Final Flush que leva a um bunker nas Frampton Islands e, depois, a um encontro com o Dr. Merle vivo no Nine1Nine.",
+    "pasos": [
+     "Entrar em um carro em Port Gellhorn perto da estação Eager Beaver até o evento acontecer (é aleatório).",
+     "Escanear a placa 'Stop! Don't Flush' em um banheiro público.",
+     "Falar com o Dr. Merle no Frank's Waffles.",
+     "Seguir até a câmera embaixo da estação de tratamento de esgoto e subir na câmera.",
+     "Usar o código 3612 do quadro do bunker para chegar às Frampton Islands.",
+     "Ir ao clube Nine1Nine e encontrar o Dr. Merle vivo no banheiro."
+    ],
+    "src": "a2029c6109"
+   },
+   "en": {
+    "titulo": "Port Gellhorn doppelgänger and Dr. Merle's chain",
+    "resumen": "A random event in Port Gellhorn where an older version of your own character tries to stab you when you get into a car. According to the post, it leads to a hidden mission tied to The Final Flush that takes you to a bunker in the Frampton Islands and then to a meeting with a living Dr. Merle at the Nine1Nine.",
+    "detalle": "A random event in Port Gellhorn where an older version of your own character tries to stab you as you get into a car. You can fight them and, if you win, you get a dose of adrenaline.\n\nThe event happens near the Eager Beaver station, on Port Gellhorn's main road, but it does not always appear because it is random.\n\nThe post says the event leads to a hidden mission tied to The Final Flush that takes you to a bunker in the Frampton Islands and then to a meeting with a living Dr. Merle at the Nine1Nine.",
+    "pasos": [
+     "Get into a car in Port Gellhorn near the Eager Beaver station until the event happens (it is random).",
+     "Scan the 'Stop! Don't Flush' sign in a public restroom.",
+     "Talk to Dr. Merle at Frank's Waffles.",
+     "Follow the path to the camera under the wastewater plant and get on the camera.",
+     "Use the code 3612 from the bunker's whiteboard to reach the Frampton Islands.",
+     "Go to the Nine1Nine club and find a living Dr. Merle in the restroom."
+    ],
+    "src": "a2029c6109"
+   },
+   "slug": "doppelganger-de-port-gellhorn-y-la-cadena-de-dr-merle-966c4"
+  },
+  {
+   "id": "yt:QBzEbpAEwWU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QBzEbpAEwWU",
+   "video_id": "QBzEbpAEwWU",
+   "author": "Valenzo",
+   "published_at": "2026-12-25T18:30:23Z",
+   "title_original": "GTA 6 Secret Bulletproof SWAT Truck💀",
+   "popularity": 5665,
+   "thumbnail": "https://i.ytimg.com/vi/QBzEbpAEwWU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Camión SWAT blindado secreto",
+   "resumen": "El video dice mostrar un camión SWAT blindado secreto y dónde encontrarlo, pero el texto de la publicación no detalla la ubicación.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un camión SWAT blindado secreto en GTA 6. El video promete mostrar dónde encontrarlo, pero los datos disponibles no indican su ubicación ni cómo conseguirlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Caminhão SWAT blindado secreto",
+    "resumen": "O vídeo diz mostrar um caminhão SWAT blindado secreto e onde encontrá-lo, mas o texto da publicação não detalha a localização.",
+    "detalle": "Um caminhão SWAT blindado secreto em GTA 6. O vídeo promete mostrar onde encontrá-lo, mas os dados disponíveis não indicam sua localização nem como consegui-lo.",
+    "pasos": [],
+    "src": "a358d6f3b1"
+   },
+   "en": {
+    "titulo": "Secret armored SWAT truck",
+    "resumen": "The video claims to show a secret armored SWAT truck and where to find it, but the post text does not detail its location.",
+    "detalle": "A secret armored SWAT truck in GTA 6. The video promises to show where to find it, but the available data does not indicate its location or how to get it.",
+    "pasos": [],
+    "src": "a358d6f3b1"
+   },
+   "slug": "camion-swat-blindado-secreto-895b3"
+  },
+  {
+   "id": "yt:qZjrSXmFvl0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qZjrSXmFvl0",
+   "video_id": "qZjrSXmFvl0",
+   "author": "TJRH",
+   "published_at": "2026-12-25T17:16:49Z",
+   "title_original": "10 Hidden Clothing Items You Can Steal in GTA 6!",
+   "popularity": 21089,
+   "thumbnail": "https://i.ytimg.com/vi/qZjrSXmFvl0/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Prendas ocultas que se pueden robar de NPCs",
+   "resumen": "Guía que muestra cómo conseguir prendas y accesorios raros robándoselos a NPCs, como un sombrero de vaquero negro para Lucia y lentes dorados para ambos protagonistas.",
+   "zona": "",
+   "como_conseguirlo": "Ubicar a los NPCs que aparecen en lugares específicos y robarles su ropa y accesorios, según indica la guía del video.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Una guía muestra cómo conseguir prendas y accesorios raros robándoselos a NPCs específicos, entre ellos un sombrero de vaquero negro para Lucia y lentes dorados para ambos protagonistas. Estos objetos no se venden en tiendas de ropa comunes.\n\nLos datos no indican la ubicación exacta de cada NPC.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Prendas ocultas que se pueden robar de NPCs",
+    "resumen": "Guia que mostra como conseguir roupas e acessórios raros roubando NPCs, como um chapéu de cowboy preto para Lucia e óculos dourados para os dois protagonistas.",
+    "detalle": "Um guia mostra como conseguir roupas e acessórios raros roubando NPCs específicos, entre eles um chapéu de cowboy preto para Lucia e óculos dourados para os dois protagonistas. Esses itens não são vendidos em lojas de roupa comuns.\n\nOs dados não indicam a localização exata de cada NPC.",
+    "pasos": [],
+    "src": "5e20a4108b"
+   },
+   "en": {
+    "titulo": "Hidden clothing that can be stolen from NPCs",
+    "resumen": "Guide showing how to get rare clothing and accessories by stealing them from NPCs, such as a black cowboy hat for Lucia and golden glasses for both protagonists.",
+    "detalle": "A guide shows how to get rare clothing and accessories by stealing them from specific NPCs, including a black cowboy hat for Lucia and golden glasses for both protagonists. These items are not sold in regular clothing stores.\n\nThe data does not indicate the exact location of each NPC.",
+    "pasos": [],
+    "src": "5e20a4108b"
+   },
+   "slug": "prendas-ocultas-que-se-pueden-robar-de-npcs-b9531"
+  },
+  {
+   "id": "yt:CHLcJj0B64s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=CHLcJj0B64s",
+   "video_id": "CHLcJj0B64s",
+   "author": "Game Record",
+   "published_at": "2026-12-25T17:02:40Z",
+   "title_original": "GTA 6's Secret Camp Has Some Valuable Loot",
+   "popularity": 13233,
+   "thumbnail": "https://i.ytimg.com/vi/CHLcJj0B64s/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Campamento secreto con botín",
+   "resumen": "Campamento oculto con botín y dinero, donde también se encuentra una de las cartas coleccionables más raras. La descripción no indica dónde está.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un campamento oculto con botín y dinero, donde también se encuentra una de las cartas coleccionables más raras del juego.\n\nLos datos no indican dónde está el campamento.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Acampamento secreto com saque",
+    "resumen": "Acampamento escondido com saque e dinheiro, onde também está uma das cartas colecionáveis mais raras. A descrição não indica onde fica.",
+    "detalle": "Há um acampamento escondido com saque e dinheiro, onde também está uma das cartas colecionáveis mais raras do jogo.\n\nOs dados não indicam onde fica o acampamento.",
+    "pasos": [],
+    "src": "b34961d84a"
+   },
+   "en": {
+    "titulo": "Secret camp with loot",
+    "resumen": "A hidden camp with loot and money, where one of the rarest collectible cards is also found. The description does not indicate where it is.",
+    "detalle": "There is a hidden camp with loot and money, where one of the rarest collectible cards in the game is also found.\n\nThe data does not indicate where the camp is.",
+    "pasos": [],
+    "src": "b34961d84a"
+   },
+   "slug": "campamento-secreto-con-botin-811b6"
+  },
+  {
+   "id": "yt:NVnIHnpC7G4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=NVnIHnpC7G4",
+   "video_id": "NVnIHnpC7G4",
+   "author": "cryotalks",
+   "published_at": "2026-12-25T16:56:36Z",
+   "title_original": "GTA 6 Most Broken Weapon in the Game!",
+   "popularity": 20566,
+   "thumbnail": "https://i.ytimg.com/vi/NVnIHnpC7G4/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Ametralladora legendaria escondida en el puerto",
+   "resumen": "Una ametralladora legendaria estaría escondida en un único punto del mapa. Se consigue colándose en el puerto, eliminando guardias en silencio y abriendo el contenedor superior de Scoop.",
+   "zona": "Puerto",
+   "como_conseguirlo": "Entrar sigilosamente al puerto, eliminar a los guardias en silencio, subir por los contenedores y abrir el contenedor superior de Scoop para tomar el arma.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Una ametralladora legendaria estaría escondida en un único punto del mapa, dentro del puerto.\n\nPara tomarla hay que entrar sigilosamente, eliminar a los guardias en silencio y subir por los contenedores hasta abrir el contenedor superior de Scoop.",
+   "pasos": [
+    "Entrar sigilosamente al puerto.",
+    "Eliminar a los guardias en silencio.",
+    "Subir por los contenedores.",
+    "Abrir el contenedor superior de Scoop y tomar el arma."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Metralhadora lendária escondida no porto",
+    "resumen": "Uma metralhadora lendária estaria escondida em um único ponto do mapa. Para pegá-la, é preciso entrar no porto sem ser notado, eliminar os guardas em silêncio e subir até abrir o contêiner de cima de Scoop.",
+    "detalle": "Uma metralhadora lendária estaria escondida em um único ponto do mapa, dentro do porto.\n\nPara pegá-la, é preciso entrar furtivamente, eliminar os guardas em silêncio e subir pelos contêineres até abrir o contêiner de cima de Scoop.",
+    "pasos": [
+     "Entrar furtivamente no porto.",
+     "Eliminar os guardas em silêncio.",
+     "Subir pelos contêineres.",
+     "Abrir o contêiner de cima de Scoop e pegar a arma."
+    ],
+    "src": "513c90b8c7"
+   },
+   "en": {
+    "titulo": "Legendary machine gun hidden at the port",
+    "resumen": "A legendary machine gun is reportedly hidden at a single spot on the map. It is obtained by sneaking into the port, silently eliminating guards, and opening Scoop's top container.",
+    "detalle": "A legendary machine gun is reportedly hidden at a single spot on the map, inside the port.\n\nTo take it, you must sneak in, silently eliminate the guards, and climb the containers until you open Scoop's top container.",
+    "pasos": [
+     "Sneak into the port.",
+     "Silently eliminate the guards.",
+     "Climb up the containers.",
+     "Open Scoop's top container and take the weapon."
+    ],
+    "src": "513c90b8c7"
+   },
+   "slug": "ametralladora-legendaria-escondida-en-el-puerto-439a8"
+  },
+  {
+   "id": "yt:W3cmGyah9Nk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=W3cmGyah9Nk",
+   "video_id": "W3cmGyah9Nk",
+   "author": "HELLOO",
+   "published_at": "2026-12-25T16:55:07Z",
+   "title_original": "3 FREE Cars You Can Unlock With Garage Codes in GTA 6 #gta6 #gaming",
+   "popularity": 6112,
+   "thumbnail": "https://i.ytimg.com/vi/W3cmGyah9Nk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres autos gratis con códigos de garaje",
+   "resumen": "Según el short, hay tres garajes que se abren con un código y dan autos gratis, sin necesidad de misión. La publicación no dice cuáles son los códigos ni los garajes.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según un short, hay tres garajes que se abren con un código y dan autos gratis, sin necesidad de completar una misión.\n\nLa publicación no dice cuáles son los garajes ni los códigos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três carros grátis com códigos de garagem",
+    "resumen": "Segundo o short, há três garagens que se abrem com um código e dão carros grátis, sem precisar de missão. A publicação não diz quais são os códigos nem as garagens.",
+    "detalle": "Segundo um short, há três garagens que se abrem com um código e dão carros grátis, sem precisar completar uma missão.\n\nA publicação não diz quais são as garagens nem os códigos.",
+    "pasos": [],
+    "src": "f68aa2ab5c"
+   },
+   "en": {
+    "titulo": "Three free cars with garage codes",
+    "resumen": "According to the short, there are three garages that open with a code and give free cars, with no mission required. The post does not say which garages or codes they are.",
+    "detalle": "According to a short, there are three garages that open with a code and give free cars, without needing to complete a mission.\n\nThe post does not say which garages or codes they are.",
+    "pasos": [],
+    "src": "f68aa2ab5c"
+   },
+   "slug": "tres-autos-gratis-con-codigos-de-garaje-5da91"
+  },
   {
    "id": "yt:TC5qVNCHVbI",
    "source": "youtube",
@@ -38,6 +425,92 @@
     "src": "cb5373af55"
    },
    "slug": "camion-mas-grande-que-se-puede-registrar-y-conservar-1ee9f"
+  },
+  {
+   "id": "yt:22RTVV1AivM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=22RTVV1AivM",
+   "video_id": "22RTVV1AivM",
+   "author": "Zats",
+   "published_at": "2026-12-25T15:00:02Z",
+   "title_original": "o CULTO SECRETO dos BILIONÁRIOS do GTA 6",
+   "popularity": 15546,
+   "thumbnail": "https://i.ytimg.com/vi/22RTVV1AivM/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Culto secreto de Tallaloko y la cabaña",
+   "resumen": "Video en portugués que sigue pistas de un supuesto culto de bilionarios, con un poema, símbolos, cuatro caballos y una sala cerrada. Recorre la senha de una cabaña y la sala que aparece al final.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un video en portugués sigue pistas de un supuesto culto secreto de billonarios vinculado a Tallaloko, con un poema, símbolos, cuatro caballos y una sala cerrada. Recorre también la contraseña de una cabaña y la sala que aparece al final.\n\nLos datos no indican dónde están estos lugares ni cómo llegar a ellos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Culto secreto de Tallaloko e a cabana",
+    "resumen": "Vídeo em português que segue pistas de um suposto culto de bilionários, com um poema, símbolos, quatro cavalos e uma sala trancada. Mostra a senha de uma cabana e a sala que aparece no final.",
+    "detalle": "Um vídeo em português segue pistas de um suposto culto secreto de bilionários ligado a Tallaloko, com um poema, símbolos, quatro cavalos e uma sala trancada. Também mostra a senha de uma cabana e a sala que aparece no final.\n\nOs dados não indicam onde ficam esses lugares nem como chegar até eles.",
+    "pasos": [],
+    "src": "50407b90c2"
+   },
+   "en": {
+    "titulo": "Tallaloko's secret cult and the cabin",
+    "resumen": "Portuguese-language video following clues about an alleged billionaire cult, with a poem, symbols, four horses, and a locked room. It goes through a cabin's password and the room that appears at the end.",
+    "detalle": "A Portuguese-language video follows clues about an alleged secret billionaire cult linked to Tallaloko, with a poem, symbols, four horses, and a locked room. It also goes through a cabin's password and the room that appears at the end.\n\nThe data does not indicate where these places are or how to reach them.",
+    "pasos": [],
+    "src": "50407b90c2"
+   },
+   "slug": "culto-secreto-de-tallaloko-y-la-cabana-c2ae6"
+  },
+  {
+   "id": "yt:wb-rG8v9cso",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=wb-rG8v9cso",
+   "video_id": "wb-rG8v9cso",
+   "author": "HELLOO",
+   "published_at": "2026-12-25T14:55:11Z",
+   "title_original": "How to Get the FREE Yellow Porsche 911 in GTA 6",
+   "popularity": 2455,
+   "thumbnail": "https://i.ytimg.com/vi/wb-rG8v9cso/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Porsche 911 amarillo gratis",
+   "resumen": "Muestra cómo conseguir un Porsche 911 amarillo sin costo: lanzar un huevo desde la torre más alta lleva al auto, que se retira tras una misión del Capítulo 3.",
+   "zona": "Torre más alta (no especificada)",
+   "como_conseguirlo": "Lanzar un huevo desde la torre más alta del mapa y después retirar el auto tras completar una misión del Capítulo 3.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Porsche 911 amarillo que se puede conseguir sin costo. Según el video, se obtiene lanzando un huevo desde la torre más alta del mapa, y el auto se retira después de completar una misión del Capítulo 3.",
+   "pasos": [
+    "Lanzar un huevo desde la torre más alta del mapa.",
+    "Completar una misión del Capítulo 3.",
+    "Retirar el auto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Porsche 911 amarelo grátis",
+    "resumen": "Mostra como conseguir um Porsche 911 amarelo de graça: lançar um ovo do prédio mais alto leva ao carro, que é retirado após uma missão do Capítulo 3.",
+    "detalle": "Um Porsche 911 amarelo que pode ser conseguido de graça. Segundo o vídeo, ele é obtido lançando um ovo do prédio mais alto do mapa, e o carro é retirado depois de completar uma missão do Capítulo 3.",
+    "pasos": [
+     "Lançar um ovo do prédio mais alto do mapa.",
+     "Completar uma missão do Capítulo 3.",
+     "Retirar o carro."
+    ],
+    "src": "a32e5482fc"
+   },
+   "en": {
+    "titulo": "Free Yellow Porsche 911",
+    "resumen": "Shows how to get a yellow Porsche 911 for free: throwing an egg from the tallest tower leads to the car, which is retired after a Chapter 3 mission.",
+    "detalle": "A yellow Porsche 911 that can be obtained for free. According to the video, it is unlocked by throwing an egg from the tallest tower on the map, and the car is retired after completing a Chapter 3 mission.",
+    "pasos": [
+     "Throw an egg from the tallest tower on the map.",
+     "Complete a Chapter 3 mission.",
+     "Retire the car."
+    ],
+    "src": "a32e5482fc"
+   },
+   "slug": "porsche-911-amarillo-gratis-3d503"
   },
   {
    "id": "yt:FZL0ETIyEgM",
@@ -175,6 +648,52 @@
    "slug": "como-robar-bancos-en-gta-6-sin-perder-dinero-2b767"
   },
   {
+   "id": "yt:xcSIV9nZr3w",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=xcSIV9nZr3w",
+   "video_id": "xcSIV9nZr3w",
+   "author": "Game Record",
+   "published_at": "2026-12-25T13:02:49Z",
+   "title_original": "This Secret Sign Leads to Hidden Treasure in GTA 6!",
+   "popularity": 38211,
+   "thumbnail": "https://i.ytimg.com/vi/xcSIV9nZr3w/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Señal oculta que lleva a un alijo en Buckskin Swamp",
+   "resumen": "Resolviendo un puzzle de señales en el pantano de Buckskin se accede a un alijo secreto con un revólver.",
+   "zona": "Buckskin Swamp",
+   "como_conseguirlo": "Resolver el puzzle de la señal oculta en Buckskin Swamp para descubrir el alijo y el revólver.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el pantano de Buckskin hay una señal oculta que forma parte de un puzzle. Al resolverlo se accede a un alijo secreto que contiene un revólver.",
+   "pasos": [
+    "Buscar la señal oculta en el pantano de Buckskin.",
+    "Resolver el puzzle de la señal para descubrir el alijo secreto y tomar el revólver."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Placa oculta que leva a um esconderijo no Buckskin Swamp",
+    "resumen": "Ao resolver um quebra-cabeça de placas pelo pântano de Buckskin, acessa-se um esconderijo secreto com um revólver.",
+    "detalle": "No pântano de Buckskin há uma placa oculta que faz parte de um quebra-cabeça. Ao resolvê-lo, acessa-se um esconderijo secreto que contém um revólver.",
+    "pasos": [
+     "Procurar a placa oculta no pântano de Buckskin.",
+     "Resolver o quebra-cabeça da placa para descobrir o esconderijo secreto e pegar o revólver."
+    ],
+    "src": "48a5b61966"
+   },
+   "en": {
+    "titulo": "Hidden sign leading to a stash in Buckskin Swamp",
+    "resumen": "Solving a sign puzzle in Buckskin Swamp unlocks a secret stash containing a revolver.",
+    "detalle": "In Buckskin Swamp there is a hidden sign that is part of a puzzle. Solving it unlocks a secret stash that contains a revolver.",
+    "pasos": [
+     "Find the hidden sign in Buckskin Swamp.",
+     "Solve the sign puzzle to discover the secret stash and take the revolver."
+    ],
+    "src": "48a5b61966"
+   },
+   "slug": "senal-oculta-que-lleva-a-un-alijo-en-buckskin-swamp-7745f"
+  },
+  {
    "id": "yt:tAMN2BcgRW8",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=tAMN2BcgRW8",
@@ -285,6 +804,64 @@
     "src": "3d092b38c8"
    },
    "slug": "casa-navidena-en-key-lento-7403e"
+  },
+  {
+   "id": "yt:C0XGOAY0xNU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=C0XGOAY0xNU",
+   "video_id": "C0XGOAY0xNU",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-25T07:03:21Z",
+   "title_original": "GTA 6 Secret President Russo Brainwashing Easter Egg! 🧠 #gta6  #shorts",
+   "popularity": 2115,
+   "thumbnail": "https://i.ytimg.com/vi/C0XGOAY0xNU/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión secreta del lavado de cerebro del presidente Russo",
+   "resumen": "Misión oculta que empieza con José Bermúdez en Downtown Vice City y lleva a bunkers en Sharktooth Island y Grassrivers, con puzzles. Da la pistola Brainwasher 1922 y un aumento permanente de Focus.",
+   "zona": "Downtown Vice City; Sharktooth Island; Grassrivers",
+   "como_conseguirlo": "Viajar a Downtown Vice City y hablar con José Bermúdez, investigar su departamento, ir al búnker de Sharktooth Island y a la instalación subterránea de Grassrivers, y resolver los puzzles de teléfono, reloj, teclado y computadora.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Una misión oculta sobre un supuesto lavado de cerebro del presidente Russo. Empieza con José Bermúdez en Downtown Vice City, quien da la misión y tiene un departamento que hay que investigar.\n\nLa misión lleva a bunkers en Sharktooth Island y a una instalación subterránea en Grassrivers, donde hay puzzles de teléfono, reloj, teclado y computadora.\n\nAl completarla se obtiene la pistola Brainwasher 1922 y un aumento permanente de Focus.",
+   "pasos": [
+    "Viajar a Downtown Vice City y hablar con José Bermúdez.",
+    "Investigar el departamento de José.",
+    "Ir al búnker de Sharktooth Island.",
+    "Ir a la instalación subterránea de Grassrivers.",
+    "Resolver los puzzles de teléfono, reloj, teclado y computadora.",
+    "Conseguir la pistola Brainwasher 1922 y el aumento permanente de Focus."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Missão secreta da lavagem cerebral do presidente Russo",
+    "resumen": "Missão oculta que começa com José Bermúdez em Downtown Vice City e leva a bunkers em Sharktooth Island e Grassrivers, com quebra-cabeças. Dá a pistola Brainwasher 1922 e um aumento permanente de Focus.",
+    "detalle": "Uma missão oculta sobre uma suposta lavagem cerebral do presidente Russo. Começa com José Bermúdez em Downtown Vice City, que dá a missão e tem um apartamento que precisa ser investigado.\n\nA missão leva a bunkers em Sharktooth Island e a uma instalação subterrânea em Grassrivers, onde há quebra-cabeças de telefone, relógio, teclado e computador.\n\nAo completá-la, você obtém a pistola Brainwasher 1922 e um aumento permanente de Focus.",
+    "pasos": [
+     "Viajar até Downtown Vice City e falar com José Bermúdez.",
+     "Investigar o apartamento de José.",
+     "Ir ao bunker de Sharktooth Island.",
+     "Ir à instalação subterrânea de Grassrivers.",
+     "Resolver os quebra-cabeças de telefone, relógio, teclado e computador.",
+     "Conseguir a pistola Brainwasher 1922 e o aumento permanente de Focus."
+    ],
+    "src": "f7d39860fc"
+   },
+   "en": {
+    "titulo": "President Russo Brainwashing Secret Mission",
+    "resumen": "A hidden mission that starts with José Bermúdez in Downtown Vice City and leads to bunkers on Sharktooth Island and Grassrivers, with puzzles. Rewards the Brainwasher 1922 pistol and a permanent Focus boost.",
+    "detalle": "A hidden mission about an alleged brainwashing of President Russo. It starts with José Bermúdez in Downtown Vice City, who gives the mission and has an apartment that must be investigated.\n\nThe mission leads to bunkers on Sharktooth Island and an underground facility in Grassrivers, where there are puzzles involving a phone, a clock, a keypad and a computer.\n\nCompleting it grants the Brainwasher 1922 pistol and a permanent Focus boost.",
+    "pasos": [
+     "Travel to Downtown Vice City and talk to José Bermúdez.",
+     "Investigate José's apartment.",
+     "Go to the bunker on Sharktooth Island.",
+     "Go to the underground facility in Grassrivers.",
+     "Solve the puzzles involving the phone, clock, keypad and computer.",
+     "Obtain the Brainwasher 1922 pistol and the permanent Focus boost."
+    ],
+    "src": "f7d39860fc"
+   },
+   "slug": "mision-secreta-del-lavado-de-cerebro-del-presidente-russo-878d7"
   },
   {
    "id": "yt:9-IAv2y7jz8",
@@ -846,7 +1423,6 @@
     "Bajar a la terraza junto a la piscina"
    ],
    "region": "",
-   "macro": "",
    "pt": {
     "titulo": "Relógio Novak Laurent de 1 milhão na Catalan Key",
     "resumen": "Há um relógio Novak Laurent dentro de uma mansão de frente para o mar na Catalan Key. Para pegá-lo, sobe-se nas caçambas de lixo, atravessa-se o telhado e desce-se até o deck da piscina.",
@@ -1646,7 +2222,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Millport",
+   "region": "Mount Kalaga",
    "macro": "Mount Kalaga",
    "pt": {
     "titulo": "Esconderijo perto de Millport com carro 1/1",
@@ -5204,6 +5780,14 @@
    "fuentes_extra": [
     {
      "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=DhfCF6T9GhA",
+     "video_id": "DhfCF6T9GhA",
+     "author": "Respawn Files",
+     "popularity": 4843,
+     "published_at": "2026-12-26T01:30:31Z"
+    },
+    {
+     "source": "youtube",
      "url": "https://www.youtube.com/watch?v=mT7sPOh37jg",
      "video_id": "mT7sPOh37jg",
      "author": "GTA Secretos",
@@ -7880,7 +8464,17 @@
     ],
     "src": "5ebfec7fd8"
    },
-   "slug": "como-conseguir-una-camara-en-gta-6-c7db9"
+   "slug": "como-conseguir-una-camara-en-gta-6-c7db9",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=lV5sxnwV2Do",
+     "video_id": "lV5sxnwV2Do",
+     "author": "Gustavo",
+     "popularity": 3060,
+     "published_at": "2026-12-13T16:10:38Z"
+    }
+   ]
   },
   {
    "id": "yt:-0TieHM3U74",
@@ -16340,43 +16934,6 @@
     "src": "14009cc3fe"
    },
    "slug": "robo-secreto-en-una-tienda-de-ropa-9cec1"
-  },
-  {
-   "id": "yt:lV5sxnwV2Do",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=lV5sxnwV2Do",
-   "video_id": "lV5sxnwV2Do",
-   "author": "Gustavo",
-   "published_at": "2026-12-13T16:10:38Z",
-   "title_original": "Cómo conseguir la cámara digital GRATIS en GTA 6 😱 #gta6 #shorts",
-   "popularity": 3060,
-   "thumbnail": "https://i.ytimg.com/vi/lV5sxnwV2Do/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Cámara digital gratis",
-   "resumen": "Indica que se puede conseguir una cámara digital que queda en el inventario para siempre, usada para observar e identificar animales.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Câmera digital grátis",
-    "resumen": "Indica que é possível conseguir uma câmera digital que fica no inventário para sempre, usada para observar e identificar animais.",
-    "detalle": "",
-    "pasos": [],
-    "src": "ce02ec85ec"
-   },
-   "en": {
-    "titulo": "Free Digital Camera",
-    "resumen": "Explains that you can get a digital camera that stays in your inventory forever, used to observe and identify animals.",
-    "detalle": "",
-    "pasos": [],
-    "src": "ce02ec85ec"
-   },
-   "slug": "camara-digital-gratis-1baf2"
   },
   {
    "id": "yt:T2kYKZ61sC0",
@@ -26565,533 +27122,6 @@
     "src": "c75b097287"
    },
    "slug": "conversacion-secreta-en-la-torre-de-radio-ea64a"
-  },
-  {
-   "id": "yt:r-n5BwI51pQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=r-n5BwI51pQ",
-   "video_id": "r-n5BwI51pQ",
-   "author": "Game Record",
-   "published_at": "2026-12-04T16:40:49Z",
-   "title_original": "What Happens When You Find This Floating Van in GTA 6?",
-   "popularity": 50412,
-   "thumbnail": "https://i.ytimg.com/vi/r-n5BwI51pQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Furgoneta flotante y encuentro extraño",
-   "resumen": "Muestra cómo encontrar una furgoneta flotante que activa un encuentro extraño en el juego.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay una furgoneta flotante que activa un encuentro extraño y oculto. La descripción del video no da más detalles sobre su ubicación.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Van flutuante e encontro estranho",
-    "resumen": "Mostra como encontrar uma van flutuante que ativa um encontro estranho no jogo.",
-    "detalle": "Há uma van flutuante que ativa um encontro estranho e oculto. A descrição do vídeo não traz mais detalhes sobre sua localização.",
-    "pasos": [],
-    "src": "4c79c80cb5"
-   },
-   "en": {
-    "titulo": "Floating Van and Strange Encounter",
-    "resumen": "Shows how to find a floating van that triggers a strange encounter in the game.",
-    "detalle": "There is a floating van that triggers a strange, hidden encounter. The video description does not give more details about its location.",
-    "pasos": [],
-    "src": "4c79c80cb5"
-   },
-   "slug": "furgoneta-flotante-y-encuentro-extrano-f3b02"
-  },
-  {
-   "id": "yt:djrlATDJE_s",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=djrlATDJE_s",
-   "video_id": "djrlATDJE_s",
-   "author": "Millzaa",
-   "published_at": "2026-12-04T15:13:58Z",
-   "title_original": "3 INSANE SECRET CAR SPOTS IN GTA 6! Rare Mercedes AMG, Hellcat & 1995 Eclipse with NOS! 🔥#gta6",
-   "popularity": 5328,
-   "thumbnail": "https://i.ytimg.com/vi/djrlATDJE_s/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tres lugares con autos raros en GTA 6",
-   "resumen": "Muestra tres ubicaciones con autos poco comunes como un Mercedes AMG, un Hellcat y un Eclipse de 1995 con NOS.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Muestra tres ubicaciones con autos poco comunes: un Mercedes AMG, un Hellcat y un Eclipse de 1995 con NOS. Los datos no indican dónde están estos lugares.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Três lugares com carros raros em GTA 6",
-    "resumen": "Mostra três locais com carros incomuns, como um Mercedes AMG, um Hellcat e um Eclipse de 1995 com NOS.",
-    "detalle": "Mostra três locais com carros incomuns: um Mercedes AMG, um Hellcat e um Eclipse de 1995 com NOS. Os dados não indicam onde ficam esses locais.",
-    "pasos": [],
-    "src": "54e100aa22"
-   },
-   "en": {
-    "titulo": "Three Places with Rare Cars in GTA 6",
-    "resumen": "Shows three locations with uncommon cars such as a Mercedes AMG, a Hellcat, and a 1995 Eclipse with NOS.",
-    "detalle": "Shows three locations with uncommon cars: a Mercedes AMG, a Hellcat, and a 1995 Eclipse with NOS. The information does not indicate where these locations are.",
-    "pasos": [],
-    "src": "54e100aa22"
-   },
-   "slug": "tres-lugares-con-autos-raros-en-gta-6-752d9"
-  },
-  {
-   "id": "yt:lOwVebeMZeQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=lOwVebeMZeQ",
-   "video_id": "lOwVebeMZeQ",
-   "author": "Digo Lemos",
-   "published_at": "2026-12-04T15:00:15Z",
-   "title_original": "Achei OUTRO Easter Egg de Red Dead no GTA 6 #gta6 #rdr2 #easteregg",
-   "popularity": 2202,
-   "thumbnail": "https://i.ytimg.com/vi/lOwVebeMZeQ/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de Red Dead en Leonida",
-   "resumen": "Muestra pinturas y elementos del entorno en Leonida que conectan con Undead Nightmare y Red Dead Redemption 2. La publicación sugiere un misterio sin resolver.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Examinar pinturas y objetos del entorno en Leonida.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video analiza pinturas y elementos ambientales en Leonida que conectan el mapa con un misterio de Red Dead Redemption, relacionado con Undead Nightmare y RDR2.\n\nLa idea es examinar los detalles visuales y las interacciones con objetos que suelen pasar desapercibidos durante la exploración. Según el resumen, el misterio todavía no está resuelto.",
-   "pasos": [
-    "Examinar pinturas y objetos del entorno en Leonida."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg de Red Dead em Leonida",
-    "resumen": "Mostra pinturas e elementos do cenário em Leonida que se conectam com Undead Nightmare e Red Dead Redemption 2. A publicação sugere um mistério ainda sem solução.",
-    "detalle": "O vídeo analisa pinturas e elementos ambientais em Leonida que ligam o mapa a um mistério de Red Dead Redemption, relacionado com Undead Nightmare e RDR2.\n\nA ideia é examinar os detalhes visuais e as interações com objetos que costumam passar despercebidos durante a exploração. Segundo o resumo, o mistério ainda não foi resolvido.",
-    "pasos": [
-     "Examinar pinturas e objetos do cenário em Leonida."
-    ],
-    "src": "49c1abd437"
-   },
-   "en": {
-    "titulo": "Red Dead Easter Egg in Leonida",
-    "resumen": "Shows paintings and environmental elements in Leonida that connect to Undead Nightmare and Red Dead Redemption 2. The post suggests an unsolved mystery.",
-    "detalle": "The video analyzes paintings and environmental elements in Leonida that link the map to a Red Dead Redemption mystery, related to Undead Nightmare and RDR2.\n\nThe idea is to examine the visual details and object interactions that usually go unnoticed while exploring. According to the summary, the mystery is still unresolved.",
-    "pasos": [
-     "Examine paintings and environmental objects in Leonida."
-    ],
-    "src": "49c1abd437"
-   },
-   "slug": "easter-egg-de-red-dead-en-leonida-5d9d4"
-  },
-  {
-   "id": "yt:u5ST8PxdNFM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=u5ST8PxdNFM",
-   "video_id": "u5ST8PxdNFM",
-   "author": "WISMA",
-   "published_at": "2026-12-04T14:26:24Z",
-   "title_original": "😳 El PUERTO con más LOOT SECRETO de GTA 6",
-   "popularity": 8050,
-   "thumbnail": "https://i.ytimg.com/vi/u5ST8PxdNFM/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Puerto con botín secreto en GTA 6",
-   "resumen": "Indica que un puerto tiene mucho botín oculto, sin detallar dónde ni cómo conseguirlo.",
-   "zona": "Puerto",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un video indica que un puerto tiene mucho botín oculto, pero no dice dónde está ni cómo conseguirlo.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Porto com saque secreto em GTA 6",
-    "resumen": "Indica que um porto tem muito saque oculto, sem detalhar onde nem como consegui-lo.",
-    "detalle": "Um vídeo indica que um porto tem muito saque oculto, mas não diz onde fica nem como consegui-lo.",
-    "pasos": [],
-    "src": "9ffbf7185e"
-   },
-   "en": {
-    "titulo": "Port Secret Loot in GTA 6",
-    "resumen": "Indicates that a port has a lot of hidden loot, without detailing where or how to get it.",
-    "detalle": "A video indicates that a port has a lot of hidden loot, but does not say where it is or how to get it.",
-    "pasos": [],
-    "src": "9ffbf7185e"
-   },
-   "slug": "puerto-con-botin-secreto-en-gta-6-470f0"
-  },
-  {
-   "id": "yt:JGJEQv0BmDo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=JGJEQv0BmDo",
-   "video_id": "JGJEQv0BmDo",
-   "author": "Klr Lab",
-   "published_at": "2026-12-04T13:59:14Z",
-   "title_original": "GTA 6 esconde un EVENTO SECRETO en la montaña",
-   "popularity": 8219,
-   "thumbnail": "https://i.ytimg.com/vi/JGJEQv0BmDo/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Evento secreto en el Monte Kalaga",
-   "resumen": "Un hombre con una bandera gigante aparece al azar en el Monte Kalaga; si se la quitás y la subís a la cima, donde está el águila, pasa un evento poco conocido.",
-   "zona": "Monte Kalaga",
-   "como_conseguirlo": "Encontrar al hombre con la bandera gigante en el Monte Kalaga, quitársela y subirla hasta la cima con el águila.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=ec5CFuqHIQQ",
-     "video_id": "ec5CFuqHIQQ",
-     "author": "Dinero Sucio",
-     "popularity": 6207,
-     "published_at": "2026-12-04T14:47:20Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "En el Monte Kalaga aparece al azar un hombre con una bandera gigante. Si se le quita la bandera y se la sube hasta la cima, donde está el águila, ocurre un evento poco conocido.",
-   "pasos": [
-    "Encontrar al hombre con la bandera gigante en el Monte Kalaga.",
-    "Quitarle la bandera.",
-    "Subir la bandera hasta la cima, donde está el águila."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Evento secreto no Monte Kalaga",
-    "resumen": "Um homem com uma bandeira gigante aparece aleatoriamente no Monte Kalaga; se você tirar a bandeira dele e levá-la ao topo, onde fica a águia, acontece um evento pouco conhecido.",
-    "detalle": "No Monte Kalaga aparece aleatoriamente um homem com uma bandeira gigante. Se você tirar a bandeira dele e levá-la até o topo, onde fica a águia, acontece um evento pouco conhecido.",
-    "pasos": [
-     "Encontrar o homem com a bandeira gigante no Monte Kalaga.",
-     "Tirar a bandeira dele.",
-     "Levar a bandeira até o topo, onde fica a águia."
-    ],
-    "src": "15a0d3ecc7"
-   },
-   "en": {
-    "titulo": "Secret Event on Mount Kalaga",
-    "resumen": "A man carrying a giant flag randomly appears on Mount Kalaga; if you take the flag and carry it to the summit, where the eagle is, a little-known event happens.",
-    "detalle": "On Mount Kalaga, a man carrying a giant flag randomly appears. If you take the flag from him and carry it up to the summit, where the eagle is, a little-known event occurs.",
-    "pasos": [
-     "Find the man with the giant flag on Mount Kalaga.",
-     "Take the flag from him.",
-     "Carry the flag up to the summit, where the eagle is."
-    ],
-    "src": "15a0d3ecc7"
-   },
-   "slug": "evento-secreto-en-el-monte-kalaga-fc05f"
-  },
-  {
-   "id": "yt:nOwuY2mbcbc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=nOwuY2mbcbc",
-   "video_id": "nOwuY2mbcbc",
-   "author": "OutplayMode",
-   "published_at": "2026-12-04T10:42:41Z",
-   "title_original": "GTA 6 Has a Silent Hill Easter Egg Hidden in a Haunted Hotel",
-   "popularity": 3195,
-   "thumbnail": "https://i.ytimg.com/vi/nOwuY2mbcbc/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Hotel embrujado con guiño a Silent Hill",
-   "resumen": "Hotel Marbelle embrujado en Vice City con un easter egg de Silent Hill, que da un reloj Crowex Ambassador y dinero al abrir una caja fuerte.",
-   "zona": "Hotel Marbelle, NW 8th Street, sur de Crosstown, junto a Pizza Pete, Vice City",
-   "como_conseguirlo": "Entrar por la puerta lateral del callejón, ir a la oficina pequeña junto a las escaleras de la planta baja y abrir la caja fuerte con el código 955214.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=JGvU0qZux04",
-     "video_id": "JGvU0qZux04",
-     "author": "CodedVengeance",
-     "popularity": 2913,
-     "published_at": "2026-12-19T01:00:05Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=2Ma9znG8H9k",
-     "video_id": "2Ma9znG8H9k",
-     "author": "NIXNE",
-     "popularity": 2744,
-     "published_at": "2026-11-25T20:00:52Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=3WXLgFgA3Bw",
-     "video_id": "3WXLgFgA3Bw",
-     "author": "LunarGaming",
-     "popularity": 2321,
-     "published_at": "2026-12-09T12:00:03Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "El Hotel Marbelle, en el sur de Crosstown, tiene un easter egg inspirado en Silent Hill. Al abrir la caja fuerte se obtiene un reloj Crowex Ambassador y dinero.\n\nEl hotel está en NW 8th Street, junto a Pizza Pete. Hay que entrar por la puerta lateral del callejón.",
-   "pasos": [
-    "Entrar al Hotel Marbelle por la puerta lateral del callejón.",
-    "Ir a la oficina pequeña junto a las escaleras de la planta baja.",
-    "Abrir la caja fuerte con el código 955214 para obtener el reloj Crowex Ambassador y dinero."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Hotel assombrado com referência a Silent Hill",
-    "resumen": "Hotel Marbelle assombrado em Vice City com um easter egg de Silent Hill, que dá um relógio Crowex Ambassador e dinheiro ao abrir um cofre.",
-    "detalle": "O Hotel Marbelle, no sul de Crosstown, tem um easter egg inspirado em Silent Hill. Ao abrir o cofre, você ganha um relógio Crowex Ambassador e dinheiro.\n\nO hotel fica na NW 8th Street, ao lado da Pizza Pete. É preciso entrar pela porta lateral do beco.",
-    "pasos": [
-     "Entrar no Hotel Marbelle pela porta lateral do beco.",
-     "Ir até o escritório pequeno ao lado das escadas do térreo.",
-     "Abrir o cofre com o código 955214 para obter o relógio Crowex Ambassador e dinheiro."
-    ],
-    "src": "ed9811be05"
-   },
-   "en": {
-    "titulo": "Haunted Hotel with a Silent Hill Nod",
-    "resumen": "Haunted Hotel Marbelle in Vice City with a Silent Hill easter egg, which gives a Crowex Ambassador watch and money when you open a safe.",
-    "detalle": "Hotel Marbelle, in south Crosstown, has an easter egg inspired by Silent Hill. Opening the safe gives you a Crowex Ambassador watch and money.\n\nThe hotel is on NW 8th Street, next to Pizza Pete. You have to enter through the side door in the alley.",
-    "pasos": [
-     "Enter Hotel Marbelle through the side door in the alley.",
-     "Go to the small office next to the stairs on the ground floor.",
-     "Open the safe with the code 955214 to get the Crowex Ambassador watch and money."
-    ],
-    "src": "ed9811be05"
-   },
-   "slug": "hotel-embrujado-con-guino-a-silent-hill-59583"
-  },
-  {
-   "id": "yt:yXyynAqp3uU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=yXyynAqp3uU",
-   "video_id": "yXyynAqp3uU",
-   "author": "Misleading",
-   "published_at": "2026-12-04T04:30:38Z",
-   "title_original": "GTA 6’s Sunken Ship Has HIDDEN Loot You Missed!",
-   "popularity": 4040,
-   "thumbnail": "https://i.ytimg.com/vi/yXyynAqp3uU/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Gorro del capitán en el barco hundido",
-   "resumen": "Un botín oculto en un naufragio permite encontrar el sombrero del capitán. El video explica cómo llegar, aunque la descripción es breve.",
-   "zona": "Barco hundido",
-   "como_conseguirlo": "Buscar el naufragio y el botín escondido dentro siguiendo la guía del video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Chapéu do capitão no barco afundado",
-    "resumen": "Um saque escondido em um naufrágio permite encontrar o chapéu do capitão. O vídeo explica como chegar lá, embora a descrição seja breve.",
-    "detalle": "",
-    "pasos": [],
-    "src": "47e85c7194"
-   },
-   "en": {
-    "titulo": "Captain's hat in the sunken ship",
-    "resumen": "A hidden loot item in a shipwreck lets you find the captain's hat. The video explains how to get there, though the description is brief.",
-    "detalle": "",
-    "pasos": [],
-    "src": "47e85c7194"
-   },
-   "slug": "gorro-del-capitan-en-el-barco-hundido-5f1c0"
-  },
-  {
-   "id": "yt:pal11JoMljs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=pal11JoMljs",
-   "video_id": "pal11JoMljs",
-   "author": "Dan Allen Gaming",
-   "published_at": "2026-12-04T03:48:22Z",
-   "title_original": "GTA 6 - All Kent Paul Scenes & Phone Calls (Vice City Easter Egg)",
-   "popularity": 15990,
-   "thumbnail": "https://i.ytimg.com/vi/pal11JoMljs/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Todas las escenas y llamadas de Kent Paul",
-   "resumen": "Video que recopila las escenas y llamadas telefónicas de Kent Paul con Jason, referencia a Vice City. La publicación no detalla cómo activarlas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un video que recopila todas las escenas y llamadas telefónicas de Kent Paul con Jason, una referencia a Vice City. Los datos no explican cómo activarlas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Todas as cenas e ligações de Kent Paul",
-    "resumen": "Vídeo que reúne as cenas e ligações telefônicas de Kent Paul com Jason, referência a Vice City. A publicação não detalha como ativá-las.",
-    "detalle": "É um vídeo que reúne todas as cenas e ligações telefônicas de Kent Paul com Jason, uma referência a Vice City. Os dados não explicam como ativá-las.",
-    "pasos": [],
-    "src": "1bf6f16446"
-   },
-   "en": {
-    "titulo": "All of Kent Paul's Scenes and Calls",
-    "resumen": "Video compiling Kent Paul's scenes and phone calls with Jason, a Vice City reference. The post does not detail how to trigger them.",
-    "detalle": "This is a video compiling all of Kent Paul's scenes and phone calls with Jason, a reference to Vice City. The information does not explain how to trigger them.",
-    "pasos": [],
-    "src": "1bf6f16446"
-   },
-   "slug": "todas-las-escenas-y-llamadas-de-kent-paul-60144"
-  },
-  {
-   "id": "yt:rfGEGjK2Pjo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=rfGEGjK2Pjo",
-   "video_id": "rfGEGjK2Pjo",
-   "author": "パパテラ【PAPATERA】",
-   "published_at": "2026-12-04T02:45:27Z",
-   "title_original": "【GTA6】野良車両の個体差・ツライチ深リム引っ張りタイヤ・クリアテールなどの特別なカスタムをする方法・大量に出現させて入手出来る方法",
-   "popularity": 10520,
-   "thumbnail": "https://i.ytimg.com/vi/rfGEGjK2Pjo/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Personalizar vehículos NPC y obtener muchos",
-   "resumen": "Guía en japonés sobre cómo obtener vehículos de la calle con variaciones individuales y personalizarlos. Incluye enlaces a otros videos sobre autos gratis, NPC accidentados que dan dinero y tiendas de autos.",
-   "zona": "",
-   "como_conseguirlo": "Según la descripción, se pueden convertir vehículos de la calle en vehículos personales y hay métodos para generar muchos. Los pasos detallados están en el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía en japonés sobre cómo obtener vehículos de la calle con variaciones individuales y personalizarlos con acabados especiales. Según la descripción, se pueden convertir vehículos de la calle en vehículos personales y hay métodos para conseguir muchos. Los pasos detallados están en el video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Personalizar veículos NPC e conseguir muitos",
-    "resumen": "Guia em japonês sobre como obter veículos das ruas com variações individuais e personalizá-los. Inclui links para outros vídeos sobre carros grátis, NPCs acidentados que dão dinheiro e lojas de carros.",
-    "detalle": "Guia em japonês sobre como obter veículos das ruas com variações individuais e personalizá-los com acabamentos especiais. Segundo a descrição, é possível transformar veículos das ruas em veículos pessoais e há métodos para conseguir muitos. Os passos detalhados estão no vídeo.",
-    "pasos": [],
-    "src": "f078265270"
-   },
-   "en": {
-    "titulo": "Customizing NPC Vehicles and Getting Lots of Them",
-    "resumen": "Guide in Japanese on how to get street vehicles with individual variations and customize them. Includes links to other videos about free cars, wrecked NPCs that give money, and car dealerships.",
-    "detalle": "Guide in Japanese on how to get street vehicles with individual variations and customize them with special finishes. According to the description, street vehicles can be turned into personal vehicles, and there are methods to get many of them. The detailed steps are in the video.",
-    "pasos": [],
-    "src": "f078265270"
-   },
-   "slug": "personalizar-vehiculos-npc-y-obtener-muchos-d3f9b"
-  },
-  {
-   "id": "yt:J6qYm44xVLU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=J6qYm44xVLU",
-   "video_id": "J6qYm44xVLU",
-   "author": "Hollow",
-   "published_at": "2026-12-04T02:03:42Z",
-   "title_original": "I Got Buried Alive by GTA 6's Serial Killer..",
-   "popularity": 107936,
-   "thumbnail": "https://i.ytimg.com/vi/J6qYm44xVLU/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Misión secreta del asesino en serie de Port Gellhorn",
-   "resumen": "Describe una misión lateral oculta donde se investigan turistas desaparecidos y el jugador termina atrapado en unas minas abandonadas.",
-   "zona": "Port Gellhorn, minas abandonadas",
-   "como_conseguirlo": "Seguir las pistas sobre los turistas desaparecidos en Port Gellhorn hasta activar la misión oculta.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=h8O0Sp_1KoY",
-     "video_id": "h8O0Sp_1KoY",
-     "author": "비류천무",
-     "popularity": 7462,
-     "published_at": "2026-12-04T06:54:01Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Es una misión lateral oculta relacionada con un asesino en serie y con turistas desaparecidos. Las pistas llevan a una trampa: Alvan West secuestra a Jason y lo deja atrapado en unas minas abandonadas, desde donde el jugador debe escapar.",
-   "pasos": [
-    "Seguir las pistas sobre los turistas desaparecidos en Port Gellhorn hasta activar la misión oculta."
-   ],
-   "region": "Port Gellhorn",
-   "macro": "Port Gellhorn",
-   "pt": {
-    "titulo": "Missão secreta do assassino em série de Port Gellhorn",
-    "resumen": "Descreve uma missão paralela oculta em que se investigam turistas desaparecidos e o jogador acaba preso em minas abandonadas.",
-    "detalle": "É uma missão paralela oculta relacionada a um assassino em série e a turistas desaparecidos. As pistas levam a uma armadilha: Alvan West sequestra Jason e o deixa preso em minas abandonadas, de onde o jogador precisa escapar.",
-    "pasos": [
-     "Seguir as pistas sobre os turistas desaparecidos em Port Gellhorn até ativar a missão oculta."
-    ],
-    "src": "e47071ea92"
-   },
-   "en": {
-    "titulo": "Port Gellhorn Serial Killer Secret Mission",
-    "resumen": "Covers a hidden side mission where missing tourists are investigated and the player ends up trapped in abandoned mines.",
-    "detalle": "This is a hidden side mission tied to a serial killer and missing tourists. The clues lead to a trap: Alvan West kidnaps Jason and leaves him trapped in abandoned mines, from where the player must escape.",
-    "pasos": [
-     "Follow the clues about the missing tourists in Port Gellhorn until the hidden mission is triggered."
-    ],
-    "src": "e47071ea92"
-   },
-   "slug": "mision-secreta-del-asesino-en-serie-de-port-gellhorn-58648"
-  },
-  {
-   "id": "yt:RI5LQgd3TUI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=RI5LQgd3TUI",
-   "video_id": "RI5LQgd3TUI",
-   "author": "Nino",
-   "published_at": "2026-12-04T00:25:58Z",
-   "title_original": "How Reddit Cracked GTA 6's Biggest Secrets",
-   "popularity": 27567,
-   "thumbnail": "https://i.ytimg.com/vi/RI5LQgd3TUI/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cómo se descifraron los secretos más grandes",
-   "resumen": "Documental que repasa la cacería de secretos de la comunidad en los primeros días, incluyendo un portal a un GTA anterior, una estatua de caballo y un muro conmemorativo. Explica quién los encontró y cómo se resolvieron.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Documental que repasa la cacería de secretos de la comunidad durante la primera semana tras el lanzamiento de GTA 6, el 19 de noviembre de 2026. Según el video, los jugadores encontraron un portal a un GTA anterior, una foto de un presidente dándole la mano a un extraterrestre y una puerta de bronce en una isla que todavía no se abre.\n\nEl video también incluye la estatua de caballo, el Monte Kalaga y un muro conmemorativo, y explica quién encontró cada secreto y cómo se resolvieron.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como os segredos mais importantes foram descobertos",
-    "resumen": "Documentário que revisa a caça aos segredos pela comunidade nos primeiros dias, incluindo um portal para um GTA anterior, uma estátua de cavalo e um muro comemorativo. Explica quem os encontrou e como foram resolvidos.",
-    "detalle": "Documentário que revisa a caça aos segredos pela comunidade durante a primeira semana após o lançamento de GTA 6, em 19 de novembro de 2026. Segundo o vídeo, os jogadores encontraram um portal para um GTA anterior, uma foto de um presidente apertando a mão de um extraterrestre e uma porta de bronze em uma ilha que ainda não abre.\n\nO vídeo também inclui a estátua de cavalo, o Monte Kalaga e um muro comemorativo, e explica quem encontrou cada segredo e como foram resolvidos.",
-    "pasos": [],
-    "src": "a096f829b4"
-   },
-   "en": {
-    "titulo": "How the Biggest Secrets Were Solved",
-    "resumen": "Documentary looking back at the community's secret hunt in the early days, including a portal to an older GTA, a horse statue and a memorial wall. It explains who found them and how they were solved.",
-    "detalle": "Documentary looking back at the community's secret hunt during the first week after the launch of GTA 6, on November 19, 2026. According to the video, players found a portal to an older GTA, a photo of a president shaking hands with an alien, and a bronze door on an island that still can't be opened.\n\nThe video also covers the horse statue, Mount Kalaga and a memorial wall, and explains who found each secret and how they were solved.",
-    "pasos": [],
-    "src": "a096f829b4"
-   },
-   "slug": "como-se-descifraron-los-secretos-mas-grandes-b340e"
-  },
-  {
-   "id": "yt:DJx9KQHIm4g",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=DJx9KQHIm4g",
-   "video_id": "DJx9KQHIm4g",
-   "author": "Leonida Files",
-   "published_at": "2026-12-04T00:21:41Z",
-   "title_original": "3 Secret Muscle Cars You Can Find in GTA 6",
-   "popularity": 6109,
-   "thumbnail": "https://i.ytimg.com/vi/DJx9KQHIm4g/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "3 muscle cars secretos",
-   "resumen": "Tres muscle cars personalizados que se pueden encontrar: uno sobrealimentado en Watson Bay, un auto de carrera en el puerto de Vice City y un todoterreno en Lummox County.",
-   "zona": "Watson Bay, puerto de Vice City, Lummox County",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Video que muestra tres muscle cars personalizados. Según la descripción, hay un muscle car sobrealimentado en Watson Bay, un auto de carrera en el puerto de Vice City y un todoterreno en Lummox County.\n\nComo están en zonas distintas del mapa, no se asigna una región única.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "3 muscle cars secretos",
-    "resumen": "Três muscle cars personalizados que podem ser encontrados: um turbinado em Watson Bay, um carro de corrida no porto de Vice City e um off-road em Lummox County.",
-    "detalle": "Vídeo que mostra três muscle cars personalizados. Segundo a descrição, há um muscle car turbinado em Watson Bay, um carro de corrida no porto de Vice City e um off-road em Lummox County.\n\nComo estão em zonas diferentes do mapa, não é atribuída uma região única.",
-    "pasos": [],
-    "src": "9a6de290e4"
-   },
-   "en": {
-    "titulo": "3 Secret Muscle Cars",
-    "resumen": "Three custom muscle cars that can be found: a supercharged one in Watson Bay, a race car at the Vice City port, and an off-road vehicle in Lummox County.",
-    "detalle": "A video showing three custom muscle cars. According to the description, there is a supercharged muscle car in Watson Bay, a race car at the Vice City port, and an off-road vehicle in Lummox County.\n\nSince they are in different areas of the map, no single region is assigned.",
-    "pasos": [],
-    "src": "9a6de290e4"
-   },
-   "slug": "3-muscle-cars-secretos-c3599"
   }
  ]
 }
