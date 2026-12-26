@@ -1,52 +1,253 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-26T18:52:30Z",
+ "updated_at": "2026-12-26T23:40:18Z",
  "entries": [
   {
-   "id": "yt:dFGQ0CPw-iE",
+   "id": "yt:-0JJ83yRJ0c",
    "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=dFGQ0CPw-iE",
-   "video_id": "dFGQ0CPw-iE",
-   "author": "Rayi19",
-   "published_at": "2026-12-26T14:24:54Z",
-   "title_original": "Escaneé 112 obras de AHOL en GTA 6 por este COCHE SECRETO 👀",
-   "popularity": 3154,
-   "thumbnail": "https://i.ytimg.com/vi/dFGQ0CPw-iE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=-0JJ83yRJ0c",
+   "video_id": "-0JJ83yRJ0c",
+   "author": "cryotalks",
+   "published_at": "2026-12-26T18:46:04Z",
+   "title_original": "GTA 6 How to Get This Hidden Exclusive Car 🚘",
+   "popularity": 4973,
+   "thumbnail": "https://i.ytimg.com/vi/-0JJ83yRJ0c/hqdefault.jpg",
    "categoria": "vehiculo",
-   "titulo": "Coche secreto Dinka Blista de Ahol",
-   "resumen": "Escaneando las 112 obras de Ahol con el móvil se consigue el Dinka Blista y 25.000 $, además de una pista que lleva al garaje secreto de Tejados Diablo en Salton.",
-   "zona": "Tejados Diablo, Salton",
-   "como_conseguirlo": "Escanear las 112 obras de Ahol con el móvil; el video tiene las ubicaciones en orden.",
-   "spoiler": true,
-   "confianza": "alta",
+   "titulo": "Auto exclusivo tras un keypad",
+   "resumen": "Describe un auto exclusivo que aparece una sola vez, detrás de un garaje con keypad. El código se deduce de una fecha en una foto en la planta alta de la casa con la estatua.",
+   "zona": "Casa con la estatua",
+   "como_conseguirlo": "Encontrar la casa con la estatua, mirar la foto del piso superior para ver la fecha que sirve de código y usarla en el keypad del garaje.",
+   "spoiler": false,
+   "confianza": "media",
    "enriched": true,
-   "detalle": "Escanear con el móvil las 112 obras de Ahol da como recompensa el Dinka Blista y 25.000 $.\n\nAdemás, al completar el escaneo aparece un mensaje que lleva al garaje secreto de Tejados Diablo, en Salton. El video tiene las ubicaciones en orden, con un capítulo por cada obra.",
+   "detalle": "Describe un auto exclusivo que aparece una sola vez, detrás de un garaje con keypad.\n\nEl código se deduce de una fecha que aparece en una foto de la planta alta de la casa con la estatua.",
    "pasos": [
-    "Escanear con el móvil las 112 obras de Ahol.",
-    "Seguir las ubicaciones en orden que muestra el video."
+    "Encontrar la casa con la estatua.",
+    "Mirar la foto de la planta alta para ver la fecha que sirve de código.",
+    "Usar esa fecha en el keypad del garaje para reclamar el auto."
    ],
    "region": "",
    "pt": {
-    "titulo": "Carro secreto Dinka Blista do Ahol",
-    "resumen": "Escaneando as 112 obras do Ahol com o celular você ganha o Dinka Blista e 25.000 $, além de uma pista que leva à garagem secreta de Telhados Diabo em Salton.",
-    "detalle": "Escanear com o celular as 112 obras do Ahol dá como recompensa o Dinka Blista e 25.000 $.\n\nAlém disso, ao completar o escaneamento aparece uma mensagem que leva à garagem secreta de Telhados Diabo, em Salton. O vídeo mostra as localizações em ordem, com um capítulo para cada obra.",
+    "titulo": "Carro exclusivo atrás de um keypad",
+    "resumen": "Descreve um carro exclusivo que aparece apenas uma vez, atrás de uma garagem com keypad. O código é deduzido de uma data em uma foto no andar de cima da casa com a estátua.",
+    "detalle": "Descreve um carro exclusivo que aparece apenas uma vez, atrás de uma garagem com keypad.\n\nO código é deduzido de uma data que aparece em uma foto do andar de cima da casa com a estátua.",
     "pasos": [
-     "Escanear com o celular as 112 obras do Ahol.",
-     "Seguir as localizações em ordem que o vídeo mostra."
+     "Encontrar a casa com a estátua.",
+     "Olhar a foto do andar de cima para ver a data que serve de código.",
+     "Usar essa data no keypad da garagem para reivindicar o carro."
     ],
-    "src": "661802d914"
+    "src": "7dd23ff61f"
    },
    "en": {
-    "titulo": "Ahol's Secret Dinka Blista",
-    "resumen": "Scanning Ahol's 112 artworks with your phone rewards you with the Dinka Blista and $25,000, plus a clue that leads to the secret garage at Devil's Rooftops in Salton.",
-    "detalle": "Scanning Ahol's 112 artworks with your phone rewards you with the Dinka Blista and $25,000.\n\nIn addition, upon completing the scan a message appears that leads to the secret garage at Devil's Rooftops, in Salton. The video has the locations in order, with one chapter for each artwork.",
+    "titulo": "Exclusive Car Behind a Keypad",
+    "resumen": "Describes an exclusive car that appears only once, behind a garage with a keypad. The code is deduced from a date in a photo on the upper floor of the house with the statue.",
+    "detalle": "Describes an exclusive car that appears only once, behind a garage with a keypad.\n\nThe code is deduced from a date that appears in a photo on the upper floor of the house with the statue.",
     "pasos": [
-     "Scan Ahol's 112 artworks with your phone.",
-     "Follow the locations in order as shown in the video."
+     "Find the house with the statue.",
+     "Look at the photo on the upper floor to see the date that serves as the code.",
+     "Use that date on the garage keypad to claim the car."
     ],
-    "src": "661802d914"
+    "src": "7dd23ff61f"
    },
-   "slug": "coche-secreto-dinka-blista-de-ahol-c7453"
+   "slug": "auto-exclusivo-tras-un-keypad-79b13"
+  },
+  {
+   "id": "yt:7o5UCKEnYaM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7o5UCKEnYaM",
+   "video_id": "7o5UCKEnYaM",
+   "author": "ViceWanted",
+   "published_at": "2026-12-26T18:42:26Z",
+   "title_original": "3 Secret GTA 6 Spots Hiding $1,000,000+ Free Loot 💰",
+   "popularity": 5378,
+   "thumbnail": "https://i.ytimg.com/vi/7o5UCKEnYaM/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Tres lugares secretos con dinero en Leonida y Vice City",
+   "resumen": "El video muestra tres ubicaciones con cajas fuertes que, según el autor, dan dinero, una tarjeta de 1 millón y una pistola con mira roja. Los códigos de las cajas fuertes se detallan en la publicación.",
+   "zona": "Leonida (Balsero, South Ocean Beach, Ocean Beach Lab)",
+   "como_conseguirlo": "Ir al Leonida Carrier Warehouse al sur de Balsero y abrir la caja fuerte con el código 9256; en South Ocean Beach Garage usar el código 02605; en Ocean Beach Lab Garage hay $25.000, una pistola con mira roja y un auto raro.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra tres ubicaciones con cajas fuertes que, según el autor, dan dinero, una tarjeta de 1 millón y una pistola con mira roja. Las ubicaciones están en Leonida y Ocean Beach.\n\nEn el Leonida Carrier Warehouse hay dinero y un reloj de lujo. En South Ocean Beach Garage está la tarjeta de $1.000.000 de Maleek Rivers. En Ocean Beach Lab Garage hay $25.000, una pistola con mira roja y un auto raro.",
+   "pasos": [
+    "Ir al Leonida Carrier Warehouse, al sur de Balsero, y abrir la caja fuerte con el código 9256.",
+    "En South Ocean Beach Garage, abrir la caja fuerte con el código 02605 para conseguir la tarjeta de $1.000.000 de Maleek Rivers.",
+    "En Ocean Beach Lab Garage, buscar $25.000, una pistola con mira roja y un auto raro."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três locais secretos com dinheiro em Leonida e Vice City",
+    "resumen": "O vídeo mostra três localizações com cofres que, segundo o autor, dão dinheiro, um cartão de 1 milhão e uma pistola com mira vermelha. Os códigos dos cofres estão detalhados na publicação.",
+    "detalle": "O vídeo mostra três localizações com cofres que, segundo o autor, dão dinheiro, um cartão de 1 milhão e uma pistola com mira vermelha. As localizações ficam em Leonida e Ocean Beach.\n\nNo Leonida Carrier Warehouse há dinheiro e um relógio de luxo. No South Ocean Beach Garage está o cartão de $1.000.000 de Maleek Rivers. No Ocean Beach Lab Garage há $25.000, uma pistola com mira vermelha e um carro raro.",
+    "pasos": [
+     "Ir ao Leonida Carrier Warehouse, ao sul de Balsero, e abrir o cofre com o código 9256.",
+     "No South Ocean Beach Garage, abrir o cofre com o código 02605 para pegar o cartão de $1.000.000 de Maleek Rivers.",
+     "No Ocean Beach Lab Garage, procurar $25.000, uma pistola com mira vermelha e um carro raro."
+    ],
+    "src": "24ef35325c"
+   },
+   "en": {
+    "titulo": "Three Secret Money Spots in Leonida and Vice City",
+    "resumen": "The video shows three locations with safes that, according to the creator, contain money, a $1,000,000 card, and a pistol with a red dot sight. The safe codes are detailed in the post.",
+    "detalle": "The video shows three locations with safes that, according to the creator, contain money, a $1,000,000 card, and a pistol with a red dot sight. The locations are in Leonida and Ocean Beach.\n\nAt the Leonida Carrier Warehouse there is money and a luxury watch. At South Ocean Beach Garage is the $1,000,000 card belonging to Maleek Rivers. At Ocean Beach Lab Garage there is $25,000, a pistol with a red dot sight, and a rare car.",
+    "pasos": [
+     "Go to the Leonida Carrier Warehouse, south of Balsero, and open the safe with the code 9256.",
+     "At South Ocean Beach Garage, open the safe with the code 02605 to get Maleek Rivers' $1,000,000 card.",
+     "At Ocean Beach Lab Garage, look for $25,000, a pistol with a red dot sight, and a rare car."
+    ],
+    "src": "24ef35325c"
+   },
+   "slug": "tres-lugares-secretos-con-dinero-en-leonida-y-vice-city-9283e"
+  },
+  {
+   "id": "yt:yWZjGpmnVic",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
+   "video_id": "yWZjGpmnVic",
+   "author": "IGN",
+   "published_at": "2026-12-26T17:00:32Z",
+   "title_original": "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!",
+   "popularity": 34421,
+   "thumbnail": "https://i.ytimg.com/vi/yWZjGpmnVic/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Armas gratis al inicio en Key Lento",
+   "resumen": "Guía que señala varias armas únicas que se consiguen gratis en Key Lento y alrededores, como escopeta, rifle de francotirador y pistola calibre .50.",
+   "zona": "Key Lento y alrededores",
+   "como_conseguirlo": "Buscar las variantes únicas en Key Lento y alrededores; el video indica dónde están la Comshot 12, el SM-69, el Akulus, el KZ-59, la Type 9, la Kalings .50 y el H-AT.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La guía señala varias variantes únicas de armas que se pueden conseguir gratis en Key Lento y alrededores, como escopetas, rifles de francotirador, revólveres, fusiles de asalto y una pistola calibre .50.\n\nEntre las armas mencionadas están la Comshot 12, el SM-69, el Akulus, el KZ-59, la Type 9, la Kalings .50 y el lanzador H-AT. El video indica dónde encontrarlas.",
+   "pasos": [],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Armas grátis no início em Key Lento",
+    "resumen": "Guia que aponta várias armas únicas que podem ser conseguidas grátis em Key Lento e arredores, como escopeta, rifle de precisão e pistola calibre .50.",
+    "detalle": "O guia aponta várias variantes únicas de armas que podem ser conseguidas grátis em Key Lento e arredores, como escopetas, rifles de precisão, revólveres, fuzis de assalto e uma pistola calibre .50.\n\nEntre as armas mencionadas estão a Comshot 12, a SM-69, a Akulus, a KZ-59, a Type 9, a Kalings .50 e o lançador H-AT. O vídeo indica onde encontrá-las.",
+    "pasos": [],
+    "src": "63286dac8b"
+   },
+   "en": {
+    "titulo": "Free Weapons at the Start in Key Lento",
+    "resumen": "Guide highlighting several unique weapons that can be obtained for free in Key Lento and the surrounding area, including a shotgun, a sniper rifle, and a .50 caliber pistol.",
+    "detalle": "The guide highlights several unique weapon variants that can be obtained for free in Key Lento and the surrounding area, including shotguns, sniper rifles, revolvers, assault rifles, and a .50 caliber pistol.\n\nThe weapons mentioned include the Comshot 12, the SM-69, the Akulus, the KZ-59, the Type 9, the Kalings .50, and the H-AT launcher. The video shows where to find them.",
+    "pasos": [],
+    "src": "63286dac8b"
+   },
+   "slug": "armas-gratis-al-inicio-en-key-lento-e1ef3"
+  },
+  {
+   "id": "yt:0W-foEfpm4Y",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0W-foEfpm4Y",
+   "video_id": "0W-foEfpm4Y",
+   "author": "QuestTrackers",
+   "published_at": "2026-12-26T16:05:40Z",
+   "title_original": "How to GET the FREE Lamborghini Urus in GTA 6 ($30K Cash + Legendary Weapon) #gta6 #gtavi",
+   "popularity": 2002,
+   "thumbnail": "https://i.ytimg.com/vi/0W-foEfpm4Y/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Pegassi Charred Toros gratis en La Perle",
+   "resumen": "Guía para robar un Pegassi Charred Toros (parecido al Lamborghini Urus) y encontrar en la casa La Perle un SMG Chromium W-10 y dinero bajo una baldosa de la cocina.",
+   "zona": "La Perle (Trap House)",
+   "como_conseguirlo": "Robar el Pegassi Charred Toros en la ubicación indicada en el video y entrar a la casa La Perle para buscar el SMG Chromium W-10 y el dinero debajo de la baldosa suelta de la cocina.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La guía muestra cómo conseguir gratis un Pegassi Charred Toros, un modelo parecido al Lamborghini Urus, en la zona de La Perle.\n\nDentro de la casa La Perle Trap House hay un SMG Chromium W-10, dinero debajo de una baldosa suelta de la cocina y otros objetos de valor como cocaína y marihuana.",
+   "pasos": [
+    "Encontrar y robar el Pegassi Charred Toros en la ubicación indicada en el video.",
+    "Entrar a la casa La Perle Trap House.",
+    "Buscar el SMG Chromium W-10 dentro de la casa.",
+    "Levantar la baldosa suelta de la cocina para encontrar el dinero escondido."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Pegassi Charred Toros grátis em La Perle",
+    "resumen": "Guia para roubar um Pegassi Charred Toros (parecido com o Lamborghini Urus) e encontrar na casa La Perle um SMG Chromium W-10 e dinheiro sob um azulejo da cozinha.",
+    "detalle": "O guia mostra como conseguir grátis um Pegassi Charred Toros, modelo parecido com o Lamborghini Urus, na região de La Perle.\n\nDentro da casa La Perle Trap House há um SMG Chromium W-10, dinheiro embaixo de um azulejo solto da cozinha e outros itens de valor, como cocaína e maconha.",
+    "pasos": [
+     "Encontrar e roubar o Pegassi Charred Toros no local indicado no vídeo.",
+     "Entrar na casa La Perle Trap House.",
+     "Procurar o SMG Chromium W-10 dentro da casa.",
+     "Levantar o azulejo solto da cozinha para encontrar o dinheiro escondido."
+    ],
+    "src": "1851dd968a"
+   },
+   "en": {
+    "titulo": "Free Pegassi Charred Toros in La Perle",
+    "resumen": "Guide to stealing a Pegassi Charred Toros (similar to the Lamborghini Urus) and finding an SMG Chromium W-10 and money under a kitchen tile at the La Perle house.",
+    "detalle": "The guide shows how to get a Pegassi Charred Toros for free, a model similar to the Lamborghini Urus, in the La Perle area.\n\nInside La Perle Trap House there is a Chromium W-10 SMG, money under a loose kitchen tile, and other valuables such as cocaine and marijuana.",
+    "pasos": [
+     "Find and steal the Pegassi Charred Toros at the location shown in the video.",
+     "Enter the La Perle Trap House.",
+     "Look for the Chromium W-10 SMG inside the house.",
+     "Lift the loose kitchen tile to find the hidden money."
+    ],
+    "src": "1851dd968a"
+   },
+   "slug": "pegassi-charred-toros-gratis-en-la-perle-0e58a"
+  },
+  {
+   "id": "yt:BN0-iFtP844",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=BN0-iFtP844",
+   "video_id": "BN0-iFtP844",
+   "author": "Rayi19",
+   "published_at": "2026-12-26T14:15:05Z",
+   "title_original": "GTA 6: Cómo conseguir el COCHE y el GARAJE SECRETO de AHOL | 112 ubicaciones",
+   "popularity": 4336,
+   "thumbnail": "https://i.ytimg.com/vi/BN0-iFtP844/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Arte urbano de Ahol y garaje secreto en Salton",
+   "resumen": "Guía con la lista de 112 obras de arte urbano de Ahol con sus ubicaciones, y cómo abrir el garaje secreto de Tejados Diablo en Salton. Al completar la misión Geografías de la basura se reciben $25.000.",
+   "zona": "Salton (Tejados Diablo) y varias zonas de la ciudad",
+   "como_conseguirlo": "Buscar cada objeto o calle indicada en el capítulo del video según el número de orden de la ruta; para el garaje, abrirlo detrás de la persiana de Tejados Diablo tras completar Geografías de la basura.",
+   "spoiler": false,
+   "confianza": "alta",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=dFGQ0CPw-iE",
+     "video_id": "dFGQ0CPw-iE",
+     "author": "Rayi19",
+     "popularity": 3154,
+     "published_at": "2026-12-26T14:24:54Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "La guía reúne las obras de arte urbano de Ahol, con su ubicación en cada caso, y explica cómo abrir el garaje secreto de Tejados Diablo, en Salton.\n\nSegún el resumen, completar la misión Geografías de la basura da $25.000, y el garaje está detrás de la persiana de Tejados Diablo.\n\nLas obras van numeradas según el orden de la ruta. Para encontrar cada una hay que buscar el objeto o la calle indicada en los capítulos del video.",
+   "pasos": [
+    "Completar la misión Geografías de la basura, que da $25.000.",
+    "Ir a Tejados Diablo, en Salton, y abrir la persiana para acceder al garaje secreto.",
+    "Para el arte urbano, buscar cada objeto o calle indicada en los capítulos del video, siguiendo el número de orden de la ruta."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Arte urbana de Ahol e garagem secreta em Salton",
+    "resumen": "Guia com a lista de 112 obras de arte urbana de Ahol com suas localizações, e como abrir a garagem secreta de Tejados Diablo em Salton. Ao completar a missão Geografias do lixo, recebe-se $25.000.",
+    "detalle": "O guia reúne as obras de arte urbana de Ahol, com a localização de cada uma, e explica como abrir a garagem secreta de Tejados Diablo, em Salton.\n\nSegundo o resumo, completar a missão Geografias do lixo dá $25.000, e a garagem fica atrás da persiana de Tejados Diablo.\n\nAs obras estão numeradas conforme a ordem da rota. Para encontrar cada uma, é preciso procurar o objeto ou a rua indicada nos capítulos do vídeo.",
+    "pasos": [
+     "Completar a missão Geografias do lixo, que dá $25.000.",
+     "Ir a Tejados Diablo, em Salton, e abrir a persiana para acessar a garagem secreta.",
+     "Para a arte urbana, procurar cada objeto ou rua indicada nos capítulos do vídeo, seguindo o número de ordem da rota."
+    ],
+    "src": "43c8be2c78"
+   },
+   "en": {
+    "titulo": "Ahol Street Art and Secret Garage in Salton",
+    "resumen": "Guide listing Ahol's 112 street art pieces with their locations, and how to open the secret garage at Devil Rooftops in Salton. Completing the Garbage Geographies mission rewards $25,000.",
+    "detalle": "The guide gathers Ahol's street art pieces, with their location in each case, and explains how to open the secret garage at Devil Rooftops, in Salton.\n\nAccording to the summary, completing the Garbage Geographies mission gives $25,000, and the garage is behind the shutter at Devil Rooftops.\n\nThe pieces are numbered in route order. To find each one, look for the object or street indicated in the video chapters.",
+    "pasos": [
+     "Complete the Garbage Geographies mission, which gives $25,000.",
+     "Go to Devil Rooftops, in Salton, and open the shutter to access the secret garage.",
+     "For the street art, look for each object or street indicated in the video chapters, following the route order number."
+    ],
+    "src": "43c8be2c78"
+   },
+   "slug": "arte-urbano-de-ahol-y-garaje-secreto-en-salton-4ff30"
   },
   {
    "id": "yt:se9KqLXg43U",
@@ -5897,7 +6098,17 @@
     ],
     "src": "9190200979"
    },
-   "slug": "como-conseguir-el-tsunami-zorrusso-oculto-a5ef1"
+   "slug": "como-conseguir-el-tsunami-zorrusso-oculto-a5ef1",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=0weLkIvMd7M",
+     "video_id": "0weLkIvMd7M",
+     "author": "Anubis_RD",
+     "popularity": 4254,
+     "published_at": "2026-12-26T07:30:37Z"
+    }
+   ]
   },
   {
    "id": "yt:-DgSnPx82uE",
@@ -7850,7 +8061,17 @@
     ],
     "src": "132329b981"
    },
-   "slug": "sala-secreta-del-lago-tallaloko-be099"
+   "slug": "sala-secreta-del-lago-tallaloko-be099",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=WVsLDNAejxU",
+     "video_id": "WVsLDNAejxU",
+     "author": "Respawn Files",
+     "popularity": 3116,
+     "published_at": "2026-12-26T13:30:11Z"
+    }
+   ]
   },
   {
    "id": "yt:ljIHBziYJss",
@@ -26902,175 +27123,6 @@
     "src": "400d028ffb"
    },
    "slug": "ser-arrestado-para-activar-una-mision-secreta-a9c81"
-  },
-  {
-   "id": "yt:y9xM4PA28QI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=y9xM4PA28QI",
-   "video_id": "y9xM4PA28QI",
-   "author": "Misleading",
-   "published_at": "2026-12-05T03:26:14Z",
-   "title_original": "How to get EJ’s SECRET weapon, bike & $10,000 in GTA 6",
-   "popularity": 4238,
-   "thumbnail": "https://i.ytimg.com/vi/y9xM4PA28QI/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Moto Sanchez, pistola K17 y botín de EJ",
-   "resumen": "Guía para conseguir la moto Sanchez personalizada de EJ, la pistola K17 y una bolsa con 10.000 dólares tras completar las misiones de Billy.",
-   "zona": "North Kelly County, cerca de Manifest Canyon",
-   "como_conseguirlo": "Completar las misiones de Billy, ir a North Kelly County cerca de Manifest Canyon y revisar debajo de las vías del tren junto al túnel.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hallazgo: la moto Sanchez personalizada de EJ, la pistola K17 única y una bolsa con 10.000 dólares. Se consiguen después de completar las misiones de Billy.\n\nLa ubicación indicada es North Kelly County, cerca de Manifest Canyon. Según los datos, hay que revisar debajo de las vías del tren junto al túnel.",
-   "pasos": [
-    "Completar las misiones de Billy.",
-    "Ir a North Kelly County, cerca de Manifest Canyon.",
-    "Revisar debajo de las vías del tren junto al túnel."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Moto Sanchez, pistola K17 e butim do EJ",
-    "resumen": "Guia para conseguir a moto Sanchez personalizada do EJ, a pistola K17 e uma bolsa com 10.000 dólares após completar as missões do Billy.",
-    "detalle": "Achado: a moto Sanchez personalizada do EJ, a pistola K17 única e uma bolsa com 10.000 dólares. Essas coisas são obtidas depois de completar as missões do Billy.\n\nA localização indicada é North Kelly County, perto de Manifest Canyon. Segundo os dados, é preciso revistar embaixo dos trilhos do trem ao lado do túnel.",
-    "pasos": [
-     "Completar as missões do Billy.",
-     "Ir a North Kelly County, perto de Manifest Canyon.",
-     "Revistar embaixo dos trilhos do trem ao lado do túnel."
-    ],
-    "src": "c600e0263d"
-   },
-   "en": {
-    "titulo": "EJ's Sanchez Bike, K17 Pistol and Cash Stash",
-    "resumen": "Guide to getting EJ's customized Sanchez bike, the K17 pistol and a bag with $10,000 after completing Billy's missions.",
-    "detalle": "Find: EJ's customized Sanchez bike, the unique K17 pistol and a bag with $10,000. They are obtained after completing Billy's missions.\n\nThe indicated location is North Kelly County, near Manifest Canyon. According to the data, you have to check under the train tracks next to the tunnel.",
-    "pasos": [
-     "Complete Billy's missions.",
-     "Go to North Kelly County, near Manifest Canyon.",
-     "Check under the train tracks next to the tunnel."
-    ],
-    "src": "c600e0263d"
-   },
-   "slug": "moto-sanchez-pistola-k17-y-botin-de-ej-278e4"
-  },
-  {
-   "id": "yt:son0UOcvjZA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=son0UOcvjZA",
-   "video_id": "son0UOcvjZA",
-   "author": "MrRoflWaffles",
-   "published_at": "2026-12-05T02:22:57Z",
-   "title_original": "40+ *ADVANCED* SECRET MECHANICS I Wish I Knew Sooner in GTA 6",
-   "popularity": 106867,
-   "thumbnail": "https://i.ytimg.com/vi/son0UOcvjZA/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "40+ mecánicas secretas avanzadas en GTA 6",
-   "resumen": "Video con una lista de mecánicas ocultas (robos, escape de la policía, compañeros, armas y dinero, loot infinito, entre otros) según los capítulos indicados. La descripción no explica los pasos de cada una.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "40+ mecânicas secretas avançadas no GTA 6",
-    "resumen": "Vídeo com uma lista de mecânicas ocultas (roubos, fuga da polícia, parceiros, armas e dinheiro, loot infinito, entre outras) de acordo com os capítulos indicados. A descrição não explica os passos de cada uma.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1284bddc3b"
-   },
-   "en": {
-    "titulo": "40+ Advanced Secret Mechanics in GTA 6",
-    "resumen": "A video with a list of hidden mechanics (heists, police escape, companions, weapons and money, infinite loot, among others) according to the indicated chapters. The description does not explain the steps for each one.",
-    "detalle": "",
-    "pasos": [],
-    "src": "1284bddc3b"
-   },
-   "slug": "40-mecanicas-secretas-avanzadas-en-gta-6-398e9"
-  },
-  {
-   "id": "yt:3UkPDLA9fmc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3UkPDLA9fmc",
-   "video_id": "3UkPDLA9fmc",
-   "author": "MrDalekJD",
-   "published_at": "2026-12-05T01:48:18Z",
-   "title_original": "20 CREEPY GTA 6 Easter Eggs & Secrets That ONLY HAPPEN AT NIGHT!",
-   "popularity": 52639,
-   "thumbnail": "https://i.ytimg.com/vi/3UkPDLA9fmc/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter eggs de GTA 6 que solo aparecen de noche",
-   "resumen": "Recopilación de easter eggs nocturnos como la Dama Fantasma, el payaso asesino del ascensor y la portal de Vice City de Tommy Vercetti, con horarios aproximados para cada uno. El texto está truncado y no detalla los pasos completos de todos.",
-   "zona": "",
-   "como_conseguirlo": "Ir a cada lugar en el horario indicado (por ejemplo, el payaso en el edificio Haymarket entre las 22 y las 3 h); la publicación no detalla todos los pasos.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video reúne easter eggs que solo aparecen de noche, como la Dama Fantasma (en un auto, entre las 21 y las 5 h), la voz en el campo de maíz (entre las 23 y las 4 h) y el payaso asesino del ascensor del edificio Haymarket (entre las 22 y las 3 h).\n\nLa descripción también menciona la portal de Vice City de Tommy Vercetti (entre las 19 y las 6 h), pero no indica en qué zona del mapa está. Los horarios son los que da el texto, y la publicación no detalla todos los pasos de cada easter egg.",
-   "pasos": [
-    "Ir al edificio Haymarket entre las 22 y las 3 h para encontrar al payaso asesino del ascensor.",
-    "Para la Dama Fantasma, estar solo en tu propio auto entre las 21 y las 5 h."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter eggs de GTA 6 que só aparecem à noite",
-    "resumen": "Compilação de easter eggs noturnos como a Dama Fantasma, o palhaço assassino do elevador e o portal de Vice City de Tommy Vercetti, com horários aproximados para cada um. O texto está truncado e não detalha os passos completos de todos.",
-    "detalle": "O vídeo reúne easter eggs que só aparecem à noite, como a Dama Fantasma (em um carro, entre 21h e 5h), a voz no campo de milho (entre 23h e 4h) e o palhaço assassino do elevador do prédio Haymarket (entre 22h e 3h).\n\nA descrição também menciona o portal de Vice City de Tommy Vercetti (entre 19h e 6h), mas não indica em qual zona do mapa ele está. Os horários são os que o texto informa, e a publicação não detalha todos os passos de cada easter egg.",
-    "pasos": [
-     "Ir ao prédio Haymarket entre 22h e 3h para encontrar o palhaço assassino do elevador.",
-     "Para a Dama Fantasma, ficar sozinho no seu próprio carro entre 21h e 5h."
-    ],
-    "src": "49b166f1a9"
-   },
-   "en": {
-    "titulo": "GTA 6 Easter Eggs That Only Appear at Night",
-    "resumen": "A roundup of nighttime easter eggs such as the Ghost Lady, the killer clown in the elevator, and the Vice City portal of Tommy Vercetti, with approximate times for each. The text is cut off and does not detail the full steps for all of them.",
-    "detalle": "The video gathers easter eggs that only appear at night, such as the Ghost Lady (in a car, between 9 PM and 5 AM), the voice in the cornfield (between 11 PM and 4 AM), and the killer clown in the elevator of the Haymarket building (between 10 PM and 3 AM).\n\nThe description also mentions the Vice City portal of Tommy Vercetti (between 7 PM and 6 AM), but does not indicate where it is on the map. The times are the ones given in the text, and the post does not detail all the steps for each easter egg.",
-    "pasos": [
-     "Go to the Haymarket building between 10 PM and 3 AM to find the killer clown in the elevator.",
-     "For the Ghost Lady, be alone in your own car between 9 PM and 5 AM."
-    ],
-    "src": "49b166f1a9"
-   },
-   "slug": "easter-eggs-de-gta-6-que-solo-aparecen-de-noche-cd773"
-  },
-  {
-   "id": "yt:dQtKQgQdOa0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=dQtKQgQdOa0",
-   "video_id": "dQtKQgQdOa0",
-   "author": "DPJ",
-   "published_at": "2026-12-05T00:42:22Z",
-   "title_original": "GTA 6 - How To Get ALL 5 SECRET SKYLINE GTRs! (All Elegy Locations)",
-   "popularity": 3682,
-   "thumbnail": "https://i.ytimg.com/vi/dQtKQgQdOa0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Los 5 Annis Elegy tipo Skyline GT-R secretos",
-   "resumen": "Video que muestra cómo conseguir cinco variantes raras del Annis Elegy inspiradas en el Skyline GT-R, como las versiones Chameleon, Drifter, Pixel, Yago's y de fibra de carbono. El texto no detalla los pasos para cada una.",
-   "zona": "",
-   "como_conseguirlo": "Seguir las ubicaciones indicadas en los capítulos del video (Chameleon, TORQ Drift, Full Body Carbon y Pixel Racecar); la descripción no incluye los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra cómo conseguir cinco variantes raras del Annis Elegy inspiradas en el Skyline GT-R: Chameleon, Drifter, Pixel, Yago's y una versión de fibra de carbono completa.\n\nSegún el resumen, son autos JDM con pintura que cambia de color, builds de drift y diseños de carreras callejeras. La descripción no detalla los pasos para cada uno, así que para ubicarlos hay que seguir los capítulos del video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Os 5 Annis Elegy tipo Skyline GT-R secretos",
-    "resumen": "Vídeo que mostra como conseguir cinco variantes raras do Annis Elegy inspiradas no Skyline GT-R, como as versões Chameleon, Drifter, Pixel, Yago's e de fibra de carbono. O texto não detalha os passos para cada uma.",
-    "detalle": "O vídeo mostra como conseguir cinco variantes raras do Annis Elegy inspiradas no Skyline GT-R: Chameleon, Drifter, Pixel, Yago's e uma versão totalmente de fibra de carbono.\n\nSegundo o resumo, são carros JDM com pintura que muda de cor, builds de drift e designs de corrida de rua. A descrição não detalha os passos para cada um, então, para encontrá-los, é preciso seguir os capítulos do vídeo.",
-    "pasos": [],
-    "src": "c87684ade9"
-   },
-   "en": {
-    "titulo": "The 5 Secret Skyline GT-R-Style Annis Elegys",
-    "resumen": "Video showing how to get five rare Annis Elegy variants inspired by the Skyline GT-R, such as the Chameleon, Drifter, Pixel, Yago's and full carbon fiber versions. The text does not detail the steps for each one.",
-    "detalle": "The video shows how to get five rare Annis Elegy variants inspired by the Skyline GT-R: Chameleon, Drifter, Pixel, Yago's and a full carbon fiber version.\n\nAccording to the summary, they are JDM cars with color-changing paint, drift builds and street racing designs. The description does not detail the steps for each one, so to locate them you have to follow the video's chapters.",
-    "pasos": [],
-    "src": "c87684ade9"
-   },
-   "slug": "los-5-annis-elegy-tipo-skyline-gt-r-secretos-66067"
   }
  ]
 }
