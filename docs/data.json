@@ -1,7 +1,44 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-27T13:13:58Z",
+ "updated_at": "2026-12-27T18:53:08Z",
  "entries": [
+  {
+   "id": "yt:TDD0ECMqoXg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=TDD0ECMqoXg",
+   "video_id": "TDD0ECMqoXg",
+   "author": "47 Vander",
+   "published_at": "2026-12-27T11:54:24Z",
+   "title_original": "Rare BUGATTI CHIRON Secret Location🔥| #gta6 #shorts #viral",
+   "popularity": 5095,
+   "thumbnail": "https://i.ytimg.com/vi/TDD0ECMqoXg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Bugatti Chiron en ubicación secreta",
+   "resumen": "Video que muestra un Bugatti Chiron encontrado en un lugar secreto de GTA 6. No se explica la ubicación ni cómo obtenerlo.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Bugatti Chiron em local secreto",
+    "resumen": "Vídeo que mostra um Bugatti Chiron encontrado em um local secreto de GTA 6. Não se explica a localização nem como obtê-lo.",
+    "detalle": "",
+    "pasos": [],
+    "src": "bc1aeddfae"
+   },
+   "en": {
+    "titulo": "Bugatti Chiron in a Secret Location",
+    "resumen": "Video showing a Bugatti Chiron found in a secret spot in GTA 6. The location and how to get it are not explained.",
+    "detalle": "",
+    "pasos": [],
+    "src": "bc1aeddfae"
+   },
+   "slug": "bugatti-chiron-en-ubicacion-secreta-5562c"
+  },
   {
    "id": "yt:KejMnmvYpqg",
    "source": "youtube",
@@ -38,6 +75,63 @@
     "src": "f8e62e8a35"
    },
    "slug": "lista-de-vehiculos-gratis-y-lugares-utiles-ed776"
+  },
+  {
+   "id": "yt:iCdlm40PzRo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=iCdlm40PzRo",
+   "video_id": "iCdlm40PzRo",
+   "author": "ViceCityWired",
+   "published_at": "2026-12-27T05:49:38Z",
+   "title_original": "GTA 6 SECRET BASEMENT BUNKER 😱😳🔥 #foryou #gta6 #gta6guide #gta6secrets #fyp",
+   "popularity": 4292,
+   "thumbnail": "https://i.ytimg.com/vi/iCdlm40PzRo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Sótano oculto en una granja",
+   "resumen": "Un sótano escondido debajo de una granja en Sycamore Avenue, al oeste de Ambrosia, con una entrada fácil de pasar por alto. El video no muestra qué hay adentro.",
+   "zona": "Sycamore Avenue, al oeste de Ambrosia",
+   "como_conseguirlo": "Ir a Sycamore Avenue, al oeste de Ambrosia, y buscar la entrada oculta de la granja.",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=qDYe_c3Vft4",
+     "video_id": "qDYe_c3Vft4",
+     "author": "GTA 6 Moments",
+     "popularity": 3041,
+     "published_at": "2026-12-26T22:55:27Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ir a Sycamore Avenue, al oeste de Ambrosia",
+    "Buscar la entrada oculta de la granja"
+   ],
+   "region": "Ambrosia",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Porão escondido em uma fazenda",
+    "resumen": "Um porão escondido embaixo de uma fazenda na Sycamore Avenue, a oeste de Ambrosia, com uma entrada fácil de passar despercebida. O vídeo não mostra o que há lá dentro.",
+    "detalle": "",
+    "pasos": [
+     "Ir até a Sycamore Avenue, a oeste de Ambrosia",
+     "Procurar a entrada oculta da fazenda"
+    ],
+    "src": "3a2def935f"
+   },
+   "en": {
+    "titulo": "Hidden Basement on a Farm",
+    "resumen": "A hidden basement under a farm on Sycamore Avenue, west of Ambrosia, with an entrance that is easy to miss. The video does not show what is inside.",
+    "detalle": "",
+    "pasos": [
+     "Go to Sycamore Avenue, west of Ambrosia",
+     "Look for the farm's hidden entrance"
+    ],
+    "src": "3a2def935f"
+   },
+   "slug": "sotano-oculto-en-una-granja-72b62"
   },
   {
    "id": "yt:LtH2tSwoh2M",
@@ -115,54 +209,205 @@
    "slug": "mision-oculta-del-accidente-de-avion-5d9a7"
   },
   {
-   "id": "yt:qDYe_c3Vft4",
+   "id": "yt:AJybCk6yp8o",
    "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=qDYe_c3Vft4",
-   "video_id": "qDYe_c3Vft4",
-   "author": "GTA 6 Moments",
-   "published_at": "2026-12-26T22:55:27Z",
-   "title_original": "GTA 6: The Farmhouse Basement Is a Secret Studio (Ambrosia)",
-   "popularity": 3041,
-   "thumbnail": "https://i.ytimg.com/vi/qDYe_c3Vft4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=AJybCk6yp8o",
+   "video_id": "AJybCk6yp8o",
+   "author": "GTA6 NitroNest",
+   "published_at": "2026-12-27T01:25:16Z",
+   "title_original": "GTA 6 Secret Locations #1: The Dog Who Pays You!",
+   "popularity": 2398,
+   "thumbnail": "https://i.ytimg.com/vi/AJybCk6yp8o/hqdefault.jpg",
    "categoria": "easter_egg",
-   "titulo": "Sótano secreto con estudio de cine en una granja de Ambrosia",
-   "resumen": "Una granja en el oeste de Ambrosia tiene un sótano con habitación montada como estudio de cine, con una carta coleccionable Sapphire (Bronce) de America's Next Top Hooker sobre la mesita. En el granero de al lado hay un auto gratuito, el Bravado Revenant Gauntlet.",
-   "zona": "Granja de la casa roja en Sycamore Avenue, oeste de Ambrosia (lado Frogswater)",
-   "como_conseguirlo": "Entrar al sótano desde afuera, por la parte trasera o lateral de la casa, bajo la escalera exterior blanca, por las dos puertas rojas a nivel del suelo. La carta está en la mesita junto a la cama. El Revenant Gauntlet se encuentra en el granero rojo contiguo y se puede manejar directamente.",
+   "titulo": "Isla del perro en Gambit Bay",
+   "resumen": "Al quedar varado en Gambit Bay, un perro con antiparras aparece en moto de agua para rescatarte. Más adelante hay una playa escondida con lentes de sol gratis y dinero oculto de $1.218.",
+   "zona": "Gambit Bay",
+   "como_conseguirlo": "Quedar varado en Gambit Bay, esperar los ladridos y seguir nadando pasada la primera orilla para llegar a la playa escondida. No hay punto de aparición fijo.",
    "spoiler": false,
-   "confianza": "alta",
+   "confianza": "media",
    "enriched": true,
-   "detalle": "En una granja de la casa roja sobre Sycamore Avenue, en el oeste de Ambrosia (lado Frogswater), hay un sótano con una habitación montada como estudio de cine, con luces de estudio, una cámara y una cama armada.\n\nSobre la mesita junto a la lámpara está la carta coleccionable Sapphire (Bronce) de America's Next Top Hooker. En el granero rojo contiguo hay un auto gratis, el Bravado Revenant Gauntlet, que se puede manejar directamente.",
+   "detalle": "Si quedás varado en Gambit Bay, un perro con antiparras aparece en moto de agua para rescatarte.\n\nMás adelante hay una playa escondida con lentes de sol gratis y $1.218 ocultos. No hay un punto de aparición fijo, así que hay que seguir nadando.",
    "pasos": [
-    "Entrar al sótano desde afuera, por la parte trasera o lateral de la casa, bajo la escalera exterior blanca, por las dos puertas rojas a nivel del suelo.",
-    "Buscar la carta Sapphire (Bronce) en la mesita junto a la cama.",
-    "Ir al granero rojo contiguo y manejar el Bravado Revenant Gauntlet."
+    "Quedar varado en Gambit Bay",
+    "Esperar los ladridos del perro",
+    "Seguir nadando pasada la primera orilla para llegar a la playa escondida"
    ],
-   "region": "Ambrosia",
-   "macro": "Ambrosia",
+   "region": "",
    "pt": {
-    "titulo": "Porão secreto com estúdio de cinema em uma fazenda de Ambrosia",
-    "resumen": "Uma fazenda no oeste de Ambrosia tem um porão com quarto montado como estúdio de cinema, com um cartão colecionável Sapphire (Bronze) de America's Next Top Hooker na mesinha de cabeceira. No celeiro ao lado há um carro grátis, o Bravado Revenant Gauntlet.",
-    "detalle": "Em uma fazenda da casa vermelha na Sycamore Avenue, no oeste de Ambrosia (lado Frogswater), há um porão com um quarto montado como estúdio de cinema, com luzes de estúdio, uma câmera e uma cama arrumada.\n\nNa mesinha ao lado do abajur está o cartão colecionável Sapphire (Bronze) de America's Next Top Hooker. No celeiro vermelho ao lado há um carro grátis, o Bravado Revenant Gauntlet, que pode ser dirigido diretamente.",
+    "titulo": "Ilha do cachorro em Gambit Bay",
+    "resumen": "Ao ficar preso em Gambit Bay, um cachorro com óculos de mergulho aparece de jet ski para te resgatar. Mais adiante há uma praia escondida com óculos de sol grátis e dinheiro oculto de $1.218.",
+    "detalle": "Se você ficar preso em Gambit Bay, um cachorro com óculos de mergulho aparece de jet ski para te resgatar.\n\nMais adiante há uma praia escondida com óculos de sol grátis e $1.218 escondidos. Não há um ponto de aparição fixo, então é preciso continuar nadando.",
     "pasos": [
-     "Entrar no porão pelo lado de fora, pela parte de trás ou lateral da casa, embaixo da escada externa branca, pelas duas portas vermelhas no nível do chão.",
-     "Procurar o cartão Sapphire (Bronze) na mesinha ao lado da cama.",
-     "Ir ao celeiro vermelho ao lado e dirigir o Bravado Revenant Gauntlet."
+     "Ficar preso em Gambit Bay",
+     "Esperar os latidos do cachorro",
+     "Continuar nadando depois da primeira margem para chegar à praia escondida"
     ],
-    "src": "0b81ba8765"
+    "src": "3d2cfdf6b8"
    },
    "en": {
-    "titulo": "Secret Basement with Movie Studio at an Ambrosia Farm",
-    "resumen": "A farmhouse in western Ambrosia has a basement room set up as a movie studio, with a Sapphire (Bronze) collectible card from America's Next Top Hooker on the side table. The barn next door has a free car, the Bravado Revenant Gauntlet.",
-    "detalle": "At a farm in the red house on Sycamore Avenue, in western Ambrosia (Frogswater side), there is a basement with a room set up as a movie studio, with studio lights, a camera and a made-up bed.\n\nOn the side table next to the lamp is the Sapphire (Bronze) collectible card from America's Next Top Hooker. In the red barn next door there is a free car, the Bravado Revenant Gauntlet, which can be driven right away.",
+    "titulo": "Dog Island in Gambit Bay",
+    "resumen": "If you get stranded in Gambit Bay, a dog wearing goggles shows up on a jet ski to rescue you. Further on there is a hidden beach with free sunglasses and $1,218 hidden away.",
+    "detalle": "If you get stranded in Gambit Bay, a dog wearing goggles shows up on a jet ski to rescue you.\n\nFurther on there is a hidden beach with free sunglasses and $1,218 hidden away. There is no fixed spawn point, so you have to keep swimming.",
     "pasos": [
-     "Enter the basement from outside, through the back or side of the house, under the white exterior staircase, via the two red ground-level doors.",
-     "Find the Sapphire (Bronze) card on the side table next to the bed.",
-     "Go to the red barn next door and drive the Bravado Revenant Gauntlet."
+     "Get stranded in Gambit Bay",
+     "Wait for the dog's barks",
+     "Keep swimming past the first shore to reach the hidden beach"
     ],
-    "src": "0b81ba8765"
+    "src": "3d2cfdf6b8"
    },
-   "slug": "sotano-secreto-con-estudio-de-cine-en-una-granja-de-ambrosia-cd7c1"
+   "slug": "isla-del-perro-en-gambit-bay-7fb90"
+  },
+  {
+   "id": "yt:CLSbfQyAsBE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=CLSbfQyAsBE",
+   "video_id": "CLSbfQyAsBE",
+   "author": "Unpacked Gaming",
+   "published_at": "2026-12-27T01:01:23Z",
+   "title_original": "GTA 6 Money Guide: Best 3 Robberies in Port Gellhorn ($100K Route) 💸 #gta6 #gaming #shorts",
+   "popularity": 2007,
+   "thumbnail": "https://i.ytimg.com/vi/CLSbfQyAsBE/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Ruta de robos en Port Gellhorn",
+   "resumen": "Describe tres robos en Port Gellhorn (Kingpin Bowling, La Cascara Motel y Brooks Boatworks) con cajas fuertes, y vender el botín a Tyrone en La Perle tras desbloquearlo en el capítulo 3. Los montos son orientativos.",
+   "zona": "Port Gellhorn; La Perle, Vice City",
+   "como_conseguirlo": "Robar las cajas fuertes de Kingpin Bowling (oficina), La Cascara Motel (piso superior) y Brooks Boatworks (oficina y depósito), vender a Tyrone en La Perle después del capítulo 3, y repetir la ruta cuando los escondites se recarguen.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Tres robos en Port Gellhorn pueden dejar hasta $100.000 según el video: Kingpin Bowling, La Cascara Motel y Brooks Boatworks, todos con cajas fuertes. Los montos son orientativos y varían.\n\nPara vender el botín, Tyrone en La Perle, Vice City, se desbloquea en el capítulo 3; el video recomienda terminar antes sus misiones del laboratorio Kitty Litter para que pague más. Los escondites se recargan con el tiempo, así que se puede repetir la ruta.",
+   "pasos": [
+    "Robar la caja fuerte de la oficina de Kingpin Bowling, en el sur de la ciudad (se abre en el capítulo 2)",
+    "Robar la caja fuerte del piso superior de La Cascara Motel, al noroeste, junto a la playa",
+    "Robar las dos cajas fuertes de Brooks Boatworks, al norte en los muelles: una en la oficina y otra en el depósito",
+    "Vender el botín a Tyrone en La Perle, Vice City, después del capítulo 3",
+    "Usar silenciador y depositar el dinero en un cajero enseguida",
+    "Dejar que los escondites se recarguen y repetir la ruta"
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Rota de roubos em Port Gellhorn",
+    "resumen": "Descreve três roubos em Port Gellhorn (Kingpin Bowling, La Cascara Motel e Brooks Boatworks) com cofres, e a venda do butim para Tyrone em La Perle após desbloqueá-lo no capítulo 3. Os valores são aproximados.",
+    "detalle": "Três roubos em Port Gellhorn podem render até $100.000 segundo o vídeo: Kingpin Bowling, La Cascara Motel e Brooks Boatworks, todos com cofres. Os valores são aproximados e variam.\n\nPara vender o butim, Tyrone em La Perle, Vice City, é desbloqueado no capítulo 3; o vídeo recomenda terminar antes as missões dele no laboratório Kitty Litter para que pague mais. Os esconderijos são reabastecidos com o tempo, então a rota pode ser repetida.",
+    "pasos": [
+     "Roubar o cofre do escritório do Kingpin Bowling, no sul da cidade (abre no capítulo 2)",
+     "Roubar o cofre do andar de cima do La Cascara Motel, a noroeste, perto da praia",
+     "Roubar os dois cofres do Brooks Boatworks, ao norte nos píeres: um no escritório e outro no depósito",
+     "Vender o butim para Tyrone em La Perle, Vice City, depois do capítulo 3",
+     "Usar silenciador e depositar o dinheiro em um caixa eletrônico logo em seguida",
+     "Deixar que os esconderijos sejam reabastecidos e repetir a rota"
+    ],
+    "src": "23fe96e9c4"
+   },
+   "en": {
+    "titulo": "Port Gellhorn Heist Route",
+    "resumen": "Describes three heists in Port Gellhorn (Kingpin Bowling, La Cascara Motel and Brooks Boatworks) that involve safes, and selling the loot to Tyrone at La Perle after unlocking him in Chapter 3. The amounts are approximate.",
+    "detalle": "Three heists in Port Gellhorn can bring in up to $100,000 according to the video: Kingpin Bowling, La Cascara Motel and Brooks Boatworks, all with safes. The amounts are approximate and vary.\n\nTo sell the loot, Tyrone at La Perle, Vice City, is unlocked in Chapter 3; the video recommends finishing his Kitty Litter lab missions first so that he pays more. The stashes restock over time, so the route can be repeated.",
+    "pasos": [
+     "Rob the safe in the office of Kingpin Bowling, in the south of the city (it opens in Chapter 2)",
+     "Rob the safe on the upper floor of La Cascara Motel, to the northwest, next to the beach",
+     "Rob the two safes at Brooks Boatworks, to the north at the docks: one in the office and one in the storage room",
+     "Sell the loot to Tyrone at La Perle, Vice City, after Chapter 3",
+     "Use a silencer and deposit the money at an ATM right away",
+     "Let the stashes restock and repeat the route"
+    ],
+    "src": "23fe96e9c4"
+   },
+   "slug": "ruta-de-robos-en-port-gellhorn-5de1f"
+  },
+  {
+   "id": "yt:oEbfiFBbTuI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=oEbfiFBbTuI",
+   "video_id": "oEbfiFBbTuI",
+   "author": "Incredilags",
+   "published_at": "2026-12-27T00:25:35Z",
+   "title_original": "GTA 6 Free AHOL Garage Guide - All AHOL Street Art Locations, Free Garage, and Secret Livery Unlock",
+   "popularity": 9810,
+   "thumbnail": "https://i.ytimg.com/vi/oEbfiFBbTuI/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Guía de murales AHOL y garaje gratis",
+   "resumen": "Guía que muestra todas las ubicaciones de los murales callejeros de AHOL, un garaje gratuito y cómo desbloquear una librea secreta. El texto de la publicación no da detalles de los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=BN0-iFtP844",
+     "video_id": "BN0-iFtP844",
+     "author": "Rayi19",
+     "popularity": 4336,
+     "published_at": "2026-12-26T14:15:05Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=dFGQ0CPw-iE",
+     "video_id": "dFGQ0CPw-iE",
+     "author": "Rayi19",
+     "popularity": 3154,
+     "published_at": "2026-12-26T14:24:54Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Guia dos murais AHOL e garagem grátis",
+    "resumen": "Guia que mostra todas as localizações dos murais de rua da AHOL, uma garagem gratuita e como desbloquear uma pintura secreta. O texto da publicação não dá detalhes dos passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "a77783537f"
+   },
+   "en": {
+    "titulo": "AHOL Murals and Free Garage Guide",
+    "resumen": "Guide showing all the locations of the AHOL street murals, a free garage and how to unlock a secret livery. The post text does not give details on the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "a77783537f"
+   },
+   "slug": "guia-de-murales-ahol-y-garaje-gratis-21e6c"
+  },
+  {
+   "id": "yt:yTUCvp_5kls",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=yTUCvp_5kls",
+   "video_id": "yTUCvp_5kls",
+   "author": "GTA6Vinny",
+   "published_at": "2026-12-26T22:40:23Z",
+   "title_original": "GTA 6's Cowboy Chihuahua Has a FUNNY Secret... 🥹#gta6",
+   "popularity": 4201,
+   "thumbnail": "https://i.ytimg.com/vi/yTUCvp_5kls/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Chihuahua vaquero en minigolf",
+   "resumen": "Un chihuahua con un vaquero encima aparece en Frontier Adventure Golf, en Waning Sands. El video plantea si es un guiño a Red Dead Redemption 2, sin confirmarlo.",
+   "zona": "Frontier Adventure Golf, Waning Sands",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un chihuahua con un vaquero encima aparece en Frontier Adventure Golf, en Waning Sands.\n\nEl video se pregunta si es un guiño a Arthur Morgan y Red Dead Redemption 2, aunque no lo confirma.",
+   "pasos": [],
+   "region": "Waning Sands",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Chihuahua cowboy no minigolfe",
+    "resumen": "Um chihuahua com um cowboy em cima aparece no Frontier Adventure Golf, em Waning Sands. O vídeo questiona se é uma referência a Red Dead Redemption 2, sem confirmar.",
+    "detalle": "Um chihuahua com um cowboy em cima aparece no Frontier Adventure Golf, em Waning Sands.\n\nO vídeo se pergunta se é uma referência a Arthur Morgan e Red Dead Redemption 2, mas não confirma.",
+    "pasos": [],
+    "src": "68571a3e7b"
+   },
+   "en": {
+    "titulo": "Cowboy Chihuahua at Mini Golf",
+    "resumen": "A chihuahua with a cowboy on top appears at Frontier Adventure Golf in Waning Sands. The video raises the question of whether it is a nod to Red Dead Redemption 2, without confirming it.",
+    "detalle": "A chihuahua with a cowboy on top appears at Frontier Adventure Golf in Waning Sands.\n\nThe video wonders whether it is a nod to Arthur Morgan and Red Dead Redemption 2, though it does not confirm this.",
+    "pasos": [],
+    "src": "68571a3e7b"
+   },
+   "slug": "chihuahua-vaquero-en-minigolf-66cf1"
   },
   {
    "id": "yt:ysR54J1q14U",
@@ -250,6 +495,43 @@
     "src": "e3520d5ceb"
    },
    "slug": "botin-escondido-en-los-trenes-58926"
+  },
+  {
+   "id": "yt:4Ghv8fzSz_8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=4Ghv8fzSz_8",
+   "video_id": "4Ghv8fzSz_8",
+   "author": "NyxVice",
+   "published_at": "2026-12-26T20:55:27Z",
+   "title_original": "How to get 3 Best POWERFUL Weapons in GTA 6 (And Where to Find Them)",
+   "popularity": 27159,
+   "thumbnail": "https://i.ytimg.com/vi/4Ghv8fzSz_8/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Tres armas potentes y dónde encontrarlas",
+   "resumen": "Explica dónde conseguir gratis el Island Poacher FF-50 (rifle de caza en Hyde Island), la escopeta Throttler Verro (en un complejo de granja) y el lanzagranadas Deever Tech GLR40 (en el Sunrise Motel).",
+   "zona": "Hyde Island; complejo de granja; Sunrise Motel",
+   "como_conseguirlo": "Buscar el rifle de caza escondido en Hyde Island, la escopeta secreta dentro de un complejo de granja y el lanzagranadas escondido en el Sunrise Motel. El video no detalla pasos exactos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Tres armas potentes que se pueden conseguir sin comprarlas en tiendas: el rifle de caza Island Poacher FF-50, escondido en Hyde Island; la escopeta Throttler Verro, dentro de un complejo de granja; y el lanzagranadas Deever Tech GLR40, escondido en el Sunrise Motel.\n\nEl video las presenta como las tres mejores armas del juego, todas gratis. No detalla pasos exactos para encontrarlas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três armas poderosas e onde encontrá-las",
+    "resumen": "Explica onde conseguir de graça a Island Poacher FF-50 (rifle de caça em Hyde Island), a espingarda Throttler Verro (em um complexo de fazenda) e o lança-granadas Deever Tech GLR40 (no Sunrise Motel).",
+    "detalle": "Três armas poderosas que podem ser conseguidas sem comprar em lojas: o rifle de caça Island Poacher FF-50, escondido em Hyde Island; a espingarda Throttler Verro, dentro de um complexo de fazenda; e o lança-granadas Deever Tech GLR40, escondido no Sunrise Motel.\n\nO vídeo apresenta as três como as melhores armas do jogo, todas de graça. Não detalha os passos exatos para encontrá-las.",
+    "pasos": [],
+    "src": "310b324932"
+   },
+   "en": {
+    "titulo": "Three Powerful Weapons and Where to Find Them",
+    "resumen": "Explains where to get the Island Poacher FF-50 for free (hunting rifle on Hyde Island), the Throttler Verro shotgun (in a farm complex) and the Deever Tech GLR40 grenade launcher (at the Sunrise Motel).",
+    "detalle": "Three powerful weapons that can be obtained without buying them in stores: the Island Poacher FF-50 hunting rifle, hidden on Hyde Island; the Throttler Verro shotgun, inside a farm complex; and the Deever Tech GLR40 grenade launcher, hidden at the Sunrise Motel.\n\nThe video presents them as the three best weapons in the game, all free. It does not detail exact steps for finding them.",
+    "pasos": [],
+    "src": "310b324932"
+   },
+   "slug": "tres-armas-potentes-y-donde-encontrarlas-0238a"
   },
   {
    "id": "yt:ZRHoYFmdd9I",
@@ -461,7 +743,7 @@
     "Recibir los 25.000 $ y el rifle Fairview Island Poacher FF-50."
    ],
    "region": "Hyde Island",
-   "macro": "Mount Kalaga",
+   "macro": "",
    "pt": {
     "titulo": "Missão secreta da ilha Hyde (estilo SAW)",
     "resumen": "Uma missão oculta de horror de sobrevivência na ilha Hyde rende 25.000 $ e o rifle de precisão Fairview Island Poacher FF-50. Exige ter chegado ao capítulo 2 ou posterior.",
@@ -792,7 +1074,7 @@
     "Seguir recorriendo las calles hasta que aparezca el NPC en bata.",
     "Tener el encuentro para recibir el reloj gratis."
    ],
-   "region": "Five Beach",
+   "region": "",
    "pt": {
     "titulo": "Encontro com NPC de roupão que dá um relógio",
     "resumen": "Um NPC de roupão aparece nas ruas de Five Beach por volta do meio-dia e entrega um relógio grátis ao ter o encontro.",
@@ -835,6 +1117,14 @@
    "spoiler": true,
    "confianza": "media",
    "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=2sedbUUzATY",
+     "video_id": "2sedbUUzATY",
+     "author": "CHAXOC ",
+     "popularity": 5353,
+     "published_at": "2026-12-26T23:29:39Z"
+    },
     {
      "source": "youtube",
      "url": "https://www.youtube.com/watch?v=f174T826WBg",
@@ -890,65 +1180,6 @@
     "src": "d1fcb3bff4"
    },
    "slug": "hotel-marbelle-embrujado-con-caja-fuerte-40c29"
-  },
-  {
-   "id": "yt:BN0-iFtP844",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=BN0-iFtP844",
-   "video_id": "BN0-iFtP844",
-   "author": "Rayi19",
-   "published_at": "2026-12-26T14:15:05Z",
-   "title_original": "GTA 6: Cómo conseguir el COCHE y el GARAJE SECRETO de AHOL | 112 ubicaciones",
-   "popularity": 4336,
-   "thumbnail": "https://i.ytimg.com/vi/BN0-iFtP844/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Arte urbano de Ahol y garaje secreto en Salton",
-   "resumen": "Guía con la lista de 112 obras de arte urbano de Ahol con sus ubicaciones, y cómo abrir el garaje secreto de Tejados Diablo en Salton. Al completar la misión Geografías de la basura se reciben $25.000.",
-   "zona": "Salton (Tejados Diablo) y varias zonas de la ciudad",
-   "como_conseguirlo": "Buscar cada objeto o calle indicada en el capítulo del video según el número de orden de la ruta; para el garaje, abrirlo detrás de la persiana de Tejados Diablo tras completar Geografías de la basura.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=dFGQ0CPw-iE",
-     "video_id": "dFGQ0CPw-iE",
-     "author": "Rayi19",
-     "popularity": 3154,
-     "published_at": "2026-12-26T14:24:54Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "La guía reúne las obras de arte urbano de Ahol, con su ubicación en cada caso, y explica cómo abrir el garaje secreto de Tejados Diablo, en Salton.\n\nSegún el resumen, completar la misión Geografías de la basura da $25.000, y el garaje está detrás de la persiana de Tejados Diablo.\n\nLas obras van numeradas según el orden de la ruta. Para encontrar cada una hay que buscar el objeto o la calle indicada en los capítulos del video.",
-   "pasos": [
-    "Completar la misión Geografías de la basura, que da $25.000.",
-    "Ir a Tejados Diablo, en Salton, y abrir la persiana para acceder al garaje secreto.",
-    "Para el arte urbano, buscar cada objeto o calle indicada en los capítulos del video, siguiendo el número de orden de la ruta."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Arte urbana de Ahol e garagem secreta em Salton",
-    "resumen": "Guia com a lista de 112 obras de arte urbana de Ahol com suas localizações, e como abrir a garagem secreta de Tejados Diablo em Salton. Ao completar a missão Geografias do lixo, recebe-se $25.000.",
-    "detalle": "O guia reúne as obras de arte urbana de Ahol, com a localização de cada uma, e explica como abrir a garagem secreta de Tejados Diablo, em Salton.\n\nSegundo o resumo, completar a missão Geografias do lixo dá $25.000, e a garagem fica atrás da persiana de Tejados Diablo.\n\nAs obras estão numeradas conforme a ordem da rota. Para encontrar cada uma, é preciso procurar o objeto ou a rua indicada nos capítulos do vídeo.",
-    "pasos": [
-     "Completar a missão Geografias do lixo, que dá $25.000.",
-     "Ir a Tejados Diablo, em Salton, e abrir a persiana para acessar a garagem secreta.",
-     "Para a arte urbana, procurar cada objeto ou rua indicada nos capítulos do vídeo, seguindo o número de ordem da rota."
-    ],
-    "src": "43c8be2c78"
-   },
-   "en": {
-    "titulo": "Ahol Street Art and Secret Garage in Salton",
-    "resumen": "Guide listing Ahol's 112 street art pieces with their locations, and how to open the secret garage at Devil Rooftops in Salton. Completing the Garbage Geographies mission rewards $25,000.",
-    "detalle": "The guide gathers Ahol's street art pieces, with their location in each case, and explains how to open the secret garage at Devil Rooftops, in Salton.\n\nAccording to the summary, completing the Garbage Geographies mission gives $25,000, and the garage is behind the shutter at Devil Rooftops.\n\nThe pieces are numbered in route order. To find each one, look for the object or street indicated in the video chapters.",
-    "pasos": [
-     "Complete the Garbage Geographies mission, which gives $25,000.",
-     "Go to Devil Rooftops, in Salton, and open the shutter to access the secret garage.",
-     "For the street art, look for each object or street indicated in the video chapters, following the route order number."
-    ],
-    "src": "43c8be2c78"
-   },
-   "slug": "arte-urbano-de-ahol-y-garaje-secreto-en-salton-4ff30"
   },
   {
    "id": "yt:0Yfe_BLT0U8",
@@ -17719,7 +17950,25 @@
     ],
     "src": "55cfde176d"
    },
-   "slug": "cinco-bunkeres-subterraneos-y-sus-codigos-f453e"
+   "slug": "cinco-bunkeres-subterraneos-y-sus-codigos-f453e",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=P2pAFuY4WhA",
+     "video_id": "P2pAFuY4WhA",
+     "author": "WastedGuide",
+     "popularity": 7046,
+     "published_at": "2026-12-26T19:30:00Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=e7ED1L0a4wE",
+     "video_id": "e7ED1L0a4wE",
+     "author": "ViceCityFeed",
+     "popularity": 4458,
+     "published_at": "2026-12-27T00:14:10Z"
+    }
+   ]
   },
   {
    "id": "yt:NHztbFbVdTk",
@@ -26962,225 +27211,6 @@
      "published_at": "2026-12-19T11:20:25Z"
     }
    ]
-  },
-  {
-   "id": "yt:Z68RANQjVzA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Z68RANQjVzA",
-   "video_id": "Z68RANQjVzA",
-   "author": "HELLOO",
-   "published_at": "2026-12-05T19:11:46Z",
-   "title_original": "How to Get the Custom Classic Mercedes E300 in GTA 6",
-   "popularity": 5356,
-   "thumbnail": "https://i.ytimg.com/vi/Z68RANQjVzA/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el Mercedes E300 clásico personalizado",
-   "resumen": "Un Short muestra dónde encontrar el Mercedes E300 clásico personalizado en GTA 6 y cómo obtenerlo. El texto de la publicación no detalla los pasos exactos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un Short que muestra dónde encontrar el Mercedes E300 clásico personalizado en GTA 6 y cómo obtenerlo.\n\nLa publicación no detalla los pasos exactos ni la ubicación.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir o Mercedes E300 clássico personalizado",
-    "resumen": "Um Short mostra onde encontrar o Mercedes E300 clássico personalizado no GTA 6 e como obtê-lo. O texto da publicação não detalha os passos exatos.",
-    "detalle": "Um Short que mostra onde encontrar o Mercedes E300 clássico personalizado no GTA 6 e como obtê-lo.\n\nA publicação não detalha os passos exatos nem a localização.",
-    "pasos": [],
-    "src": "6e35c47242"
-   },
-   "en": {
-    "titulo": "How to Get the Custom Classic Mercedes E300",
-    "resumen": "A Short shows where to find the custom classic Mercedes E300 in GTA 6 and how to get it. The post text does not detail the exact steps.",
-    "detalle": "A Short showing where to find the custom classic Mercedes E300 in GTA 6 and how to get it.\n\nThe post does not detail the exact steps or the location.",
-    "pasos": [],
-    "src": "6e35c47242"
-   },
-   "slug": "como-conseguir-el-mercedes-e300-clasico-personalizado-eba4d"
-  },
-  {
-   "id": "yt:PUMb_dDjsjI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=PUMb_dDjsjI",
-   "video_id": "PUMb_dDjsjI",
-   "author": "CTG Clips",
-   "published_at": "2026-12-05T19:05:42Z",
-   "title_original": "FOUND THE ONLY  SECRET GOLD LEXUS RC F SUPERCAR IN GTA 6! 🤯",
-   "popularity": 8913,
-   "thumbnail": "https://i.ytimg.com/vi/PUMb_dDjsjI/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Superdeportivo dorado tipo Lexus RC F",
-   "resumen": "Un superdeportivo dorado secreto que se parece a un Lexus RC F, descrito como uno de los autos más raros encontrados.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un superdeportivo dorado secreto que se parece a un Lexus RC F, según el video considerado uno de los autos más raros encontrados en el juego.\n\nLos datos no indican dónde se encuentra ni cómo conseguirlo.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Superesportivo dourado tipo Lexus RC F",
-    "resumen": "Um superesportivo dourado secreto que lembra um Lexus RC F, descrito como um dos carros mais raros encontrados.",
-    "detalle": "Um superesportivo dourado secreto que lembra um Lexus RC F, segundo o vídeo considerado um dos carros mais raros encontrados no jogo.\n\nOs dados não indicam onde ele está nem como consegui-lo.",
-    "pasos": [],
-    "src": "ebf363e993"
-   },
-   "en": {
-    "titulo": "Golden Supercar Resembling a Lexus RC F",
-    "resumen": "A secret golden supercar that resembles a Lexus RC F, described as one of the rarest cars found.",
-    "detalle": "A secret golden supercar that resembles a Lexus RC F, which according to the video is one of the rarest cars found in the game.\n\nThe data does not indicate where it is located or how to get it.",
-    "pasos": [],
-    "src": "ebf363e993"
-   },
-   "slug": "superdeportivo-dorado-tipo-lexus-rc-f-0fe70"
-  },
-  {
-   "id": "yt:92TIX1kLbjY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=92TIX1kLbjY",
-   "video_id": "92TIX1kLbjY",
-   "author": "CtrlAltPlay",
-   "published_at": "2026-12-05T18:30:12Z",
-   "title_original": "Rare Military Vehicle Location in GTA 6!",
-   "popularity": 18072,
-   "thumbnail": "https://i.ytimg.com/vi/92TIX1kLbjY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Vehículo militar raro",
-   "resumen": "Se muestra la ubicación de un vehículo militar oculto y raro en el mapa de Leonida. La publicación promete requisitos para desbloquearlo, pero no los detalla en el texto.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Seguir la guía del video para encontrar la ubicación exacta y cumplir los requisitos para desbloquear o generar el vehículo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Veículo militar raro",
-    "resumen": "Mostra a localização de um veículo militar oculto e raro no mapa de Leonida. A publicação promete os requisitos para desbloqueá-lo, mas não os detalha no texto.",
-    "detalle": "",
-    "pasos": [],
-    "src": "aadd7d38c0"
-   },
-   "en": {
-    "titulo": "Rare Military Vehicle",
-    "resumen": "Shows the location of a hidden, rare military vehicle on the Leonida map. The post promises requirements for unlocking it, but does not detail them in the text.",
-    "detalle": "",
-    "pasos": [],
-    "src": "aadd7d38c0"
-   },
-   "slug": "vehiculo-militar-raro-bda6a",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=rBetedFduYg",
-     "video_id": "rBetedFduYg",
-     "author": "CONE 11",
-     "popularity": 5292,
-     "published_at": "2026-12-06T12:00:31Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:rbUbVctpR9M",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=rbUbVctpR9M",
-   "video_id": "rbUbVctpR9M",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-12-05T18:00:39Z",
-   "title_original": "GTA 6 - Sinfrontera Cartel Bank Heist Fast, Easy Guide (Perfect Run, Everyone Lives)",
-   "popularity": 16986,
-   "thumbnail": "https://i.ytimg.com/vi/rbUbVctpR9M/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Robo al banco del cártel en Sinfrontera",
-   "resumen": "Guía del robo al banco del cártel en Sinfrontera para hacerlo sin morir y con el botín máximo. Incluye marcas de tiempo para la preparación, los cargos ocultos y la bóveda.",
-   "zona": "Sinfrontera",
-   "como_conseguirlo": "Seguir la guía del video: preparación, cargos ocultos y bóveda, en los tiempos indicados en la descripción.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía del robo al banco del cártel en Sinfrontera, pensada para completarlo sin morir y llevarse el botín máximo. El video recorre la preparación, los cargos ocultos, la preparación previa al robo, el robo en sí y la bóveda.\n\nLos datos no detallan cada paso del robo; las marcas de tiempo de la descripción indican las secciones: consejos de preparación, cargos ocultos, qué hacer antes de empezar, el robo y la bóveda.",
-   "pasos": [
-    "Revisar los consejos de preparación (0:10)",
-    "Revisar los cargos ocultos (1:06)",
-    "Seguir lo que indica antes de empezar el robo (4:02)",
-    "Ejecutar el robo siguiendo la guía (5:35)",
-    "Completar la bóveda (15:05)"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Assalto ao banco do cartel em Sinfrontera",
-    "resumen": "Guia do assalto ao banco do cartel em Sinfrontera para fazê-lo sem morrer e levar o saque máximo. Inclui marcas de tempo para a preparação, os encargos ocultos e o cofre.",
-    "detalle": "Guia do assalto ao banco do cartel em Sinfrontera, feito para concluí-lo sem morrer e levar o saque máximo. O vídeo percorre a preparação, os encargos ocultos, o que fazer antes do assalto, o assalto em si e o cofre.\n\nOs dados não detalham cada passo do assalto; as marcas de tempo da descrição indicam as seções: dicas de preparação, encargos ocultos, o que fazer antes de começar, o assalto e o cofre.",
-    "pasos": [
-     "Revise as dicas de preparação (0:10)",
-     "Revise os encargos ocultos (1:06)",
-     "Siga o que é indicado antes de começar o assalto (4:02)",
-     "Execute o assalto seguindo o guia (5:35)",
-     "Complete o cofre (15:05)"
-    ],
-    "src": "719b897961"
-   },
-   "en": {
-    "titulo": "Cartel Bank Robbery in Sinfrontera",
-    "resumen": "Guide to the cartel bank robbery in Sinfrontera, aimed at completing it without dying and taking the maximum loot. It includes timestamps for preparation, hidden charges and the vault.",
-    "detalle": "Guide to the cartel bank robbery in Sinfrontera, designed to complete it without dying and walk away with the maximum loot. The video covers preparation, hidden charges, the pre-heist setup, the heist itself and the vault.\n\nThe details do not spell out each step of the robbery; the timestamps in the description indicate the sections: preparation tips, hidden charges, what to do before starting, the heist and the vault.",
-    "pasos": [
-     "Review the preparation tips (0:10)",
-     "Review the hidden charges (1:06)",
-     "Follow the instructions before starting the heist (4:02)",
-     "Carry out the heist following the guide (5:35)",
-     "Complete the vault (15:05)"
-    ],
-    "src": "719b897961"
-   },
-   "slug": "robo-al-banco-del-cartel-en-sinfrontera-73aaa"
-  },
-  {
-   "id": "yt:yrId0ooOtyo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=yrId0ooOtyo",
-   "video_id": "yrId0ooOtyo",
-   "author": "GTA6 SOL",
-   "published_at": "2026-12-05T16:00:33Z",
-   "title_original": "How to Get Free Money in GTA 6",
-   "popularity": 6134,
-   "thumbnail": "https://i.ytimg.com/vi/yrId0ooOtyo/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Intereses en Family Savings",
-   "resumen": "La app BuckMe paga intereses en la cuenta Family Savings: depositar 5.000$ da 2.000$ de interés en el primer objetivo de ahorro. El dinero depositado queda bloqueado y no se puede retirar.",
-   "zona": "",
-   "como_conseguirlo": "Depositar dinero en Family Savings con la app BuckMe. Las guías lo ubican en el capítulo 2.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La app BuckMe paga intereses en la cuenta Family Savings. Según el video, depositar 5.000$ da 2.000$ de interés en el primer objetivo de ahorro, que las guías ubican en el capítulo 2. Los pagos posteriores son más grandes y dependen del saldo.\n\nEl dinero depositado en Family Savings queda bloqueado y no se puede retirar, según la página de ayuda del juego.",
-   "pasos": [
-    "Depositar dinero en Family Savings con la app BuckMe (las guías lo ubican en el capítulo 2)"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Juros no Family Savings",
-    "resumen": "O app BuckMe paga juros na conta Family Savings: depositar 5.000$ rende 2.000$ de juros na primeira meta de economia. O dinheiro depositado fica bloqueado e não pode ser retirado.",
-    "detalle": "O app BuckMe paga juros na conta Family Savings. Segundo o vídeo, depositar 5.000$ rende 2.000$ de juros na primeira meta de economia, que os guias situam no capítulo 2. Os pagamentos seguintes são maiores e dependem do saldo.\n\nO dinheiro depositado no Family Savings fica bloqueado e não pode ser retirado, segundo a página de ajuda do jogo.",
-    "pasos": [
-     "Depositar dinheiro no Family Savings pelo app BuckMe (os guias o situam no capítulo 2)"
-    ],
-    "src": "45af0498db"
-   },
-   "en": {
-    "titulo": "Interest on Family Savings",
-    "resumen": "The BuckMe app pays interest on the Family Savings account: depositing $5,000 earns $2,000 in interest on the first savings goal. Deposited money is locked and cannot be withdrawn.",
-    "detalle": "The BuckMe app pays interest on the Family Savings account. According to the video, depositing $5,000 earns $2,000 in interest on the first savings goal, which guides place in Chapter 2. Later payments are larger and depend on the balance.\n\nMoney deposited into Family Savings is locked and cannot be withdrawn, according to the game's help page.",
-    "pasos": [
-     "Deposit money into Family Savings with the BuckMe app (guides place this in Chapter 2)"
-    ],
-    "src": "45af0498db"
-   },
-   "slug": "intereses-en-family-savings-80b62"
   }
  ]
 }
