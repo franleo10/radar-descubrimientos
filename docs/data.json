@@ -1,7 +1,57 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-26T23:40:18Z",
+ "updated_at": "2026-12-27T05:43:16Z",
  "entries": [
+  {
+   "id": "yt:ysR54J1q14U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ysR54J1q14U",
+   "video_id": "ysR54J1q14U",
+   "author": "extrahourplays",
+   "published_at": "2026-12-26T22:29:30Z",
+   "title_original": "GTA 6 Hidden Rose High Twin Buns Hairstyle 🌹 #gta6 #gtaonline #gtavi #gta6secrets",
+   "popularity": 3852,
+   "thumbnail": "https://i.ytimg.com/vi/ysR54J1q14U/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Peinado oculto de Lucia en La Perle",
+   "resumen": "Un coleccionable escondido en un departamento de La Perle desbloquea el peinado Rose High Twin Buns para Lucia.",
+   "zona": "La Perle, Apartamento 05",
+   "como_conseguirlo": "Encontrar la revista escondida dentro del Apartamento 05 en La Perle.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Ir al Apartamento 05 en La Perle.",
+    "Encontrar la revista escondida dentro del departamento.",
+    "Desbloquear el peinado Rose High Twin Buns para Lucia."
+   ],
+   "region": "La Perle",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Penteado escondido da Lucia em La Perle",
+    "resumen": "Um colecionável escondido em um apartamento de La Perle desbloqueia o penteado Rose High Twin Buns para a Lucia.",
+    "detalle": "",
+    "pasos": [
+     "Ir ao Apartamento 05 em La Perle.",
+     "Encontrar a revista escondida dentro do apartamento.",
+     "Desbloquear o penteado Rose High Twin Buns para a Lucia."
+    ],
+    "src": "384609a2e4"
+   },
+   "en": {
+    "titulo": "Lucia's Hidden Hairstyle at La Perle",
+    "resumen": "A hidden collectible inside an apartment in La Perle unlocks the Rose High Twin Buns hairstyle for Lucia.",
+    "detalle": "",
+    "pasos": [
+     "Go to Apartment 05 in La Perle.",
+     "Find the hidden magazine inside the apartment.",
+     "Unlock the Rose High Twin Buns hairstyle for Lucia."
+    ],
+    "src": "384609a2e4"
+   },
+   "slug": "peinado-oculto-de-lucia-en-la-perle-432a7"
+  },
   {
    "id": "yt:-0JJ83yRJ0c",
    "source": "youtube",
@@ -101,6 +151,111 @@
    "slug": "tres-lugares-secretos-con-dinero-en-leonida-y-vice-city-9283e"
   },
   {
+   "id": "yt:nfh41Xkmy1g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nfh41Xkmy1g",
+   "video_id": "nfh41Xkmy1g",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-26T18:30:53Z",
+   "title_original": "GTA 6 SAW Easter Egg Location – $25,000 Reward! 💰 #gta6  #shorts",
+   "popularity": 2743,
+   "thumbnail": "https://i.ytimg.com/vi/nfh41Xkmy1g/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión secreta de la isla Hyde (estilo SAW)",
+   "resumen": "Una misión oculta de horror de supervivencia en la isla Hyde da 25.000 $ y el rifle de francotirador Fairview Island Poacher FF-50. Requiere haber llegado al capítulo 2 o posterior.",
+   "zona": "Isla Hyde, norte de Lummox County, cerca de la desembocadura del río Moreau",
+   "como_conseguirlo": "Llegar a la isla Hyde en el norte de Lummox County (capítulo 2 o posterior), ir solo y explorar la zona hasta activar el encuentro oculto y completar la misión.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La misión oculta está en la isla Hyde, en el norte de Lummox County, cerca de la desembocadura del río Moreau. Es una misión de horror de supervivencia estilo SAW que requiere haber llegado al capítulo 2 o posterior.\n\nLa recompensa es de 25.000 $ y el rifle de francotirador Fairview Island Poacher FF-50. Según la descripción, hay que ir solo a la isla y explorar la zona.",
+   "pasos": [
+    "Llegar a la isla Hyde, en el norte de Lummox County, habiendo avanzado al capítulo 2 o posterior.",
+    "Viajar a la isla solo y explorar la zona cerca de la desembocadura del río Moreau.",
+    "Activar el encuentro oculto y completar la misión de supervivencia.",
+    "Recibir los 25.000 $ y el rifle Fairview Island Poacher FF-50."
+   ],
+   "region": "Hyde Island",
+   "macro": "Mount Kalaga",
+   "pt": {
+    "titulo": "Missão secreta da ilha Hyde (estilo SAW)",
+    "resumen": "Uma missão oculta de horror de sobrevivência na ilha Hyde rende 25.000 $ e o rifle de precisão Fairview Island Poacher FF-50. Exige ter chegado ao capítulo 2 ou posterior.",
+    "detalle": "A missão oculta fica na ilha Hyde, no norte de Lummox County, perto da foz do rio Moreau. É uma missão de horror de sobrevivência estilo SAW que exige ter chegado ao capítulo 2 ou posterior.\n\nA recompensa é de 25.000 $ e o rifle de precisão Fairview Island Poacher FF-50. Segundo a descrição, é preciso ir sozinho à ilha e explorar a área.",
+    "pasos": [
+     "Chegar à ilha Hyde, no norte de Lummox County, tendo avançado ao capítulo 2 ou posterior.",
+     "Viajar sozinho até a ilha e explorar a área perto da foz do rio Moreau.",
+     "Ativar o encontro oculto e completar a missão de sobrevivência.",
+     "Receber os 25.000 $ e o rifle Fairview Island Poacher FF-50."
+    ],
+    "src": "28a78671b2"
+   },
+   "en": {
+    "titulo": "Hyde Island Secret Mission (SAW-Style)",
+    "resumen": "A hidden survival horror mission on Hyde Island pays $25,000 and the Fairview Island Poacher FF-50 sniper rifle. It requires reaching Chapter 2 or later.",
+    "detalle": "The hidden mission is on Hyde Island, in the north of Lummox County, near the mouth of the Moreau River. It is a SAW-style survival horror mission that requires reaching Chapter 2 or later.\n\nThe reward is $25,000 and the Fairview Island Poacher FF-50 sniper rifle. According to the description, you must go to the island alone and explore the area.",
+    "pasos": [
+     "Reach Hyde Island, in the north of Lummox County, having progressed to Chapter 2 or later.",
+     "Travel to the island alone and explore the area near the mouth of the Moreau River.",
+     "Trigger the hidden encounter and complete the survival mission.",
+     "Receive the $25,000 and the Fairview Island Poacher FF-50 rifle."
+    ],
+    "src": "28a78671b2"
+   },
+   "slug": "mision-secreta-de-la-isla-hyde-estilo-saw-f1c4b"
+  },
+  {
+   "id": "yt:ahm7cyEeOVg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ahm7cyEeOVg",
+   "video_id": "ahm7cyEeOVg",
+   "author": "Nemsk",
+   "published_at": "2026-12-26T17:09:40Z",
+   "title_original": "Robbing the SECRET MILITARY in GTA 6 Undetected...",
+   "popularity": 20337,
+   "thumbnail": "https://i.ytimg.com/vi/ahm7cyEeOVg/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Cuatro bases y guaridas con botín",
+   "resumen": "Recorrido por cuatro lugares ocultos con botín: una plantación de marihuana industrial, la base de radar de Mill Station, la granja Walker y el cobertizo de Carter Mining. El video muestra el dinero y el loot que se encuentra en cada uno.",
+   "zona": "Industrial Weed Grow; Mill Station; Walker Farm; Carter Mining Boathouse",
+   "como_conseguirlo": "Seguir los capítulos del video: Industrial Weed Grow (0:00), Mill Station Radar Base (14:33), Walker Farm (18:17) y Carter Mining Boathouse (23:40).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video recorre cuatro lugares ocultos con botín: una plantación de marihuana industrial, la base de radar de Mill Station, la granja Walker y el cobertizo de Carter Mining. En cada uno muestra el dinero y el loot que se encuentra.",
+   "pasos": [
+    "Industrial Weed Grow: capítulo del video a las 0:00.",
+    "Mill Station Radar Base: capítulo del video a las 14:33.",
+    "Walker Farm: capítulo del video a las 18:17.",
+    "Carter Mining Boathouse: capítulo del video a las 23:40."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Quatro bases e esconderijos com saque",
+    "resumen": "Tour por quatro locais escondidos com saque: uma plantação industrial de maconha, a base de radar de Mill Station, a fazenda Walker e o galpão da Carter Mining. O vídeo mostra o dinheiro e o loot encontrado em cada um.",
+    "detalle": "O vídeo percorre quatro locais escondidos com saque: uma plantação industrial de maconha, a base de radar de Mill Station, a fazenda Walker e o galpão da Carter Mining. Em cada um mostra o dinheiro e o loot encontrado.",
+    "pasos": [
+     "Industrial Weed Grow: capítulo do vídeo em 0:00.",
+     "Mill Station Radar Base: capítulo do vídeo em 14:33.",
+     "Walker Farm: capítulo do vídeo em 18:17.",
+     "Carter Mining Boathouse: capítulo do vídeo em 23:40."
+    ],
+    "src": "1216c8d835"
+   },
+   "en": {
+    "titulo": "Four Hideouts and Bases with Loot",
+    "resumen": "A tour of four hidden locations with loot: an industrial marijuana grow, the Mill Station radar base, the Walker farm, and the Carter Mining boathouse. The video shows the cash and loot found in each one.",
+    "detalle": "The video tours four hidden locations with loot: an industrial marijuana grow, the Mill Station radar base, the Walker farm, and the Carter Mining boathouse. In each one it shows the cash and loot found.",
+    "pasos": [
+     "Industrial Weed Grow: video chapter at 0:00.",
+     "Mill Station Radar Base: video chapter at 14:33.",
+     "Walker Farm: video chapter at 18:17.",
+     "Carter Mining Boathouse: video chapter at 23:40."
+    ],
+    "src": "1216c8d835"
+   },
+   "slug": "cuatro-bases-y-guaridas-con-botin-55e7e"
+  },
+  {
    "id": "yt:yWZjGpmnVic",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
@@ -137,6 +292,58 @@
     "src": "63286dac8b"
    },
    "slug": "armas-gratis-al-inicio-en-key-lento-e1ef3"
+  },
+  {
+   "id": "yt:2-Pl1Zu8hVM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=2-Pl1Zu8hVM",
+   "video_id": "2-Pl1Zu8hVM",
+   "author": "ZLAB Gaming ",
+   "published_at": "2026-12-26T16:44:35Z",
+   "title_original": "GTA 6 Wolf Suit Location + 4 Secret Outfits You Can Keep #gta6",
+   "popularity": 5919,
+   "thumbnail": "https://i.ytimg.com/vi/2-Pl1Zu8hVM/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Ubicación del traje de lobo y cuatro atuendos secretos",
+   "resumen": "Indica cuatro atuendos secretos: camisa de Tony Montana, mono rojo, pijama de conejo de Lucia y equipo hazmat. También menciona un traje de lobo visible en un garaje del capítulo 3, aunque no se puede tomar, y advierte que usar un guardado editado puede dañar la partida.",
+   "zona": "Ocean Beach; Waxman Island; Big House Storage; bunker de Freddy; Capítulo 3 (No Paws Clause)",
+   "como_conseguirlo": "Camisa de Tony Montana: hotel en Ocean Beach entre las 12 y la 13 h, luego el baúl del convertible rojo en Waxman Island. Mono rojo: ir solo a Big House Storage y beber de la taza. Pijama de Lucia: quedarse en el bunker de Freddy durante el huracán. Equipo hazmat: último trabajo de Kyle en el capítulo 2.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay cuatro atuendos secretos que se pueden conservar: la camisa de Tony Montana, el mono rojo, el pijama de conejo de Lucia y el equipo hazmat. El traje de lobo se ve en un garaje del capítulo 3 (No Paws Clause), pero no se puede tomar. Usar un guardado editado para ponérselo puede dañar la partida.",
+   "pasos": [
+    "Camisa de Tony Montana: ir al hotel de Ocean Beach entre las 12 y la 13 h y luego revisar el baúl del convertible rojo en Waxman Island.",
+    "Mono rojo: ir solo a Big House Storage y beber de la taza.",
+    "Pijama de Lucia: quedarse en el bunker de Freddy durante el huracán.",
+    "Equipo hazmat: completar el último trabajo de Kyle en el capítulo 2."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Localização do traje de lobo e quatro roupas secretas",
+    "resumen": "Indica quatro roupas secretas: camisa do Tony Montana, macacão vermelho, pijama de coelho da Lucia e equipamento hazmat. Também menciona um traje de lobo visível em uma garagem do capítulo 3, embora não possa ser pego, e alerta que usar um save editado pode danificar o jogo.",
+    "detalle": "Há quatro roupas secretas que podem ser mantidas: a camisa do Tony Montana, o macacão vermelho, o pijama de coelho da Lucia e o equipamento hazmat. O traje de lobo aparece em uma garagem do capítulo 3 (No Paws Clause), mas não pode ser pego. Usar um save editado para vesti-lo pode danificar o jogo.",
+    "pasos": [
+     "Camisa do Tony Montana: ir ao hotel de Ocean Beach entre 12h e 13h e depois revisar o porta-malas do conversível vermelho em Waxman Island.",
+     "Macacão vermelho: ir somente ao Big House Storage e beber na caneca.",
+     "Pijama da Lucia: ficar no bunker do Freddy durante o furacão.",
+     "Equipamento hazmat: completar o último trabalho do Kyle no capítulo 2."
+    ],
+    "src": "b369b16034"
+   },
+   "en": {
+    "titulo": "Wolf Suit Location and Four Secret Outfits",
+    "resumen": "Shows four secret outfits: Tony Montana's shirt, the red jumpsuit, Lucia's bunny pajamas, and hazmat gear. It also mentions a wolf suit visible in a chapter 3 garage, though it can't be taken, and warns that using an edited save can corrupt the game.",
+    "detalle": "There are four secret outfits that can be kept: Tony Montana's shirt, the red jumpsuit, Lucia's bunny pajamas, and the hazmat gear. The wolf suit is seen in a chapter 3 garage (No Paws Clause), but it can't be taken. Using an edited save to put it on can corrupt the game.",
+    "pasos": [
+     "Tony Montana's shirt: go to the Ocean Beach hotel between 12 and 1 PM, then check the trunk of the red convertible on Waxman Island.",
+     "Red jumpsuit: go only to Big House Storage and drink from the cup.",
+     "Lucia's pajamas: stay in Freddy's bunker during the hurricane.",
+     "Hazmat gear: complete Kyle's last job in chapter 2."
+    ],
+    "src": "b369b16034"
+   },
+   "slug": "ubicacion-del-traje-de-lobo-y-cuatro-atuendos-secretos-bbb4c"
   },
   {
    "id": "yt:0W-foEfpm4Y",
@@ -189,6 +396,166 @@
     "src": "1851dd968a"
    },
    "slug": "pegassi-charred-toros-gratis-en-la-perle-0e58a"
+  },
+  {
+   "id": "yt:iqAuirT6vmk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=iqAuirT6vmk",
+   "video_id": "iqAuirT6vmk",
+   "author": "Deerky",
+   "published_at": "2026-12-26T16:00:03Z",
+   "title_original": "NO VENDAS estos 10 COCHES de GTA 6: no vuelven NUNCA",
+   "popularity": 15678,
+   "thumbnail": "https://i.ytimg.com/vi/iqAuirT6vmk/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Coches que no se pueden recuperar si se venden",
+   "resumen": "Lista de diez vehículos que no reaparecen si se venden, con su ubicación y costo de registro. Incluye también tres raros que sí se pueden vender.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video presenta diez vehículos que no reaparecen si se venden, entre ellos el Gauntlet blindado de los moteros, el Kamacho que arranca cajeros, el Sandking de la fábrica, el Tulip rosa, la Caracara de la bandera y el Elegy de Yago. Explica dónde está cada uno, cuánto dan por él y cuánto cuesta quedárselo.\n\nTambién menciona tres vehículos raros que sí se pueden vender y qué hacer si ya se vendió alguno.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carros que não podem ser recuperados se vendidos",
+    "resumen": "Lista de dez veículos que não reaparecem se forem vendidos, com a localização e o custo de registro. Inclui também três raros que podem ser vendidos.",
+    "detalle": "O vídeo apresenta dez veículos que não reaparecem se forem vendidos, entre eles o Gauntlet blindado dos motoqueiros, o Kamacho que arromba caixas eletrônicos, o Sandking da fábrica, o Tulip rosa, a Caracara da bandeira e o Elegy do Yago. Explica onde está cada um, quanto pagam por ele e quanto custa ficar com ele.\n\nTambém menciona três veículos raros que podem ser vendidos e o que fazer se algum já tiver sido vendido.",
+    "pasos": [],
+    "src": "082b201f5e"
+   },
+   "en": {
+    "titulo": "Cars That Can't Be Recovered If Sold",
+    "resumen": "A list of ten vehicles that don't respawn if sold, with their locations and registration cost. It also includes three rare ones that can be sold.",
+    "detalle": "The video presents ten vehicles that don't respawn if sold, including the biker armored Gauntlet, the Kamacho that rams ATMs, the factory Sandking, the pink Tulip, the flag Caracara, and Yago's Elegy. It explains where each one is, how much it sells for, and how much it costs to keep it.\n\nIt also mentions three rare vehicles that can be sold and what to do if you've already sold one.",
+    "pasos": [],
+    "src": "082b201f5e"
+   },
+   "slug": "coches-que-no-se-pueden-recuperar-si-se-venden-70d11"
+  },
+  {
+   "id": "yt:r0bTEiU1VUM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r0bTEiU1VUM",
+   "video_id": "r0bTEiU1VUM",
+   "author": "DutchSavage",
+   "published_at": "2026-12-26T15:05:24Z",
+   "title_original": "This Guy in a Bathrobe Gives You a Secret Watch in GTA 6! ⌚",
+   "popularity": 3466,
+   "thumbnail": "https://i.ytimg.com/vi/r0bTEiU1VUM/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Encuentro con NPC en bata que da un reloj",
+   "resumen": "Un NPC en bata aparece en las calles de Five Beach alrededor del mediodía y entrega un reloj gratuito al tener el encuentro.",
+   "zona": "Five Beach",
+   "como_conseguirlo": "Manejar por Five Beach alrededor del mediodía hasta que aparezca el NPC en alguna calle; no hay ubicación exacta.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Manejar por Five Beach alrededor del mediodía.",
+    "Seguir recorriendo las calles hasta que aparezca el NPC en bata.",
+    "Tener el encuentro para recibir el reloj gratis."
+   ],
+   "region": "Five Beach",
+   "pt": {
+    "titulo": "Encontro com NPC de roupão que dá um relógio",
+    "resumen": "Um NPC de roupão aparece nas ruas de Five Beach por volta do meio-dia e entrega um relógio grátis ao ter o encontro.",
+    "detalle": "",
+    "pasos": [
+     "Dirigir por Five Beach por volta do meio-dia.",
+     "Continuar percorrendo as ruas até o NPC de roupão aparecer.",
+     "Ter o encontro para receber o relógio grátis."
+    ],
+    "src": "41121de3a8"
+   },
+   "en": {
+    "titulo": "Robe-Wearing NPC Encounter That Gives a Watch",
+    "resumen": "A NPC in a robe appears on the streets of Five Beach around noon and hands over a free watch when the encounter is triggered.",
+    "detalle": "",
+    "pasos": [
+     "Drive around Five Beach around noon.",
+     "Keep cruising the streets until the NPC in a robe appears.",
+     "Complete the encounter to receive the watch for free."
+    ],
+    "src": "41121de3a8"
+   },
+   "slug": "encuentro-con-npc-en-bata-que-da-un-reloj-d60f8"
+  },
+  {
+   "id": "yt:heDyrS9bruA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=heDyrS9bruA",
+   "video_id": "heDyrS9bruA",
+   "author": "SOLOMALIK GAMING",
+   "published_at": "2026-12-26T15:00:39Z",
+   "title_original": "GTA 6 Haunted Hotel Safe Code + Secret Silent Hill Location | Easter Eggs 4 #gta6",
+   "popularity": 21262,
+   "thumbnail": "https://i.ytimg.com/vi/heDyrS9bruA/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Hotel Marbelle embrujado con caja fuerte",
+   "resumen": "En el hotel Marbelle hay una caja fuerte con dinero y un reloj de lujo, y una zona con niebla estilo Silent Hill en la azotea. La carta Legends of Ratface se encuentra al bajar.",
+   "zona": "Hotel Marbelle, Crosstown, Vice City, junto a la autopista elevada, cerca de Big House Storage y Pizza Pete",
+   "como_conseguirlo": "Entrar por la puerta lateral con la linterna; abrir la caja fuerte de la planta baja (código indicado en la publicación); subir al último piso y pasar la puerta oscura; llegar a la azotea; al bajar, tomar la carta Legends of Ratface junto a las velas.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=f174T826WBg",
+     "video_id": "f174T826WBg",
+     "author": "cryotalks",
+     "popularity": 5214,
+     "published_at": "2026-12-23T16:53:08Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=86fjgjxrKIs",
+     "video_id": "86fjgjxrKIs",
+     "author": "AllCity LiveTV",
+     "popularity": 3006,
+     "published_at": "2026-12-19T21:00:11Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "El hotel Marbelle, en Crosstown, Vice City, está junto a la autopista elevada, cerca de Big House Storage y Pizza Pete. Tiene una caja fuerte en la planta baja con dinero y un reloj de lujo, y una zona con niebla estilo Silent Hill que llega hasta la azotea.\n\nLa carta Legends of Ratface se encuentra al bajar desde la azotea, junto a las velas. La niebla se disipa al alejarse del hotel.",
+   "pasos": [
+    "Entrar por la puerta lateral usando la linterna.",
+    "Abrir la caja fuerte de la planta baja con el código 955214 y tomar el dinero y el reloj de lujo.",
+    "Subir al último piso y pasar por la puerta oscura, donde se apagan las luces y aparece el código escrito en la pared.",
+    "Seguir hasta la azotea.",
+    "Al bajar, tomar la carta Legends of Ratface junto a las velas."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Hotel Marbelle assombrado com cofre",
+    "resumen": "No hotel Marbelle há um cofre com dinheiro e um relógio de luxo, e uma área com neblina estilo Silent Hill no terraço. A carta Legends of Ratface é encontrada ao descer.",
+    "detalle": "O hotel Marbelle, em Crosstown, Vice City, fica ao lado da rodovia elevada, perto do Big House Storage e do Pizza Pete. Tem um cofre no térreo com dinheiro e um relógio de luxo, e uma área com neblina estilo Silent Hill que chega até o terraço.\n\nA carta Legends of Ratface é encontrada ao descer do terraço, junto às velas. A neblina se dissipa ao se afastar do hotel.",
+    "pasos": [
+     "Entrar pela porta lateral usando a lanterna.",
+     "Abrir o cofre do térreo com o código 955214 e pegar o dinheiro e o relógio de luxo.",
+     "Subir ao último andar e passar pela porta escura, onde as luzes se apagam e aparece o código escrito na parede.",
+     "Seguir até o terraço.",
+     "Ao descer, pegar a carta Legends of Ratface junto às velas."
+    ],
+    "src": "d1fcb3bff4"
+   },
+   "en": {
+    "titulo": "Haunted Marbelle Hotel with Safe",
+    "resumen": "The Marbelle hotel has a safe with cash and a luxury watch, plus a Silent Hill-style fog area on the rooftop. The Legends of Ratface card is found on the way down.",
+    "detalle": "The Marbelle hotel, in Crosstown, Vice City, sits next to the elevated highway, near Big House Storage and Pizza Pete. It has a safe on the ground floor with cash and a luxury watch, and a Silent Hill-style fog area that reaches up to the rooftop.\n\nThe Legends of Ratface card is found on the way down from the rooftop, next to the candles. The fog clears when you move away from the hotel.",
+    "pasos": [
+     "Enter through the side door using the flashlight.",
+     "Open the ground floor safe with the code 955214 and take the cash and the luxury watch.",
+     "Go up to the top floor and pass through the dark door, where the lights go out and the code appears written on the wall.",
+     "Keep going up to the rooftop.",
+     "On the way down, take the Legends of Ratface card next to the candles."
+    ],
+    "src": "d1fcb3bff4"
+   },
+   "slug": "hotel-marbelle-embrujado-con-caja-fuerte-40c29"
   },
   {
    "id": "yt:BN0-iFtP844",
@@ -250,6 +617,170 @@
    "slug": "arte-urbano-de-ahol-y-garaje-secreto-en-salton-4ff30"
   },
   {
+   "id": "yt:0Yfe_BLT0U8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0Yfe_BLT0U8",
+   "video_id": "0Yfe_BLT0U8",
+   "author": "ChuletaIA",
+   "published_at": "2026-12-26T14:00:25Z",
+   "title_original": "El COCHE SECRETO de GTA 6 que puedes llevarte GRATIS 🔵🔑",
+   "popularity": 4038,
+   "thumbnail": "https://i.ytimg.com/vi/0Yfe_BLT0U8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Thrax secreto en una mansión",
+   "resumen": "Un Thrax que se consigue en una mansión tras seguir señales pintadas en el suelo y un código de garaje. Se puede registrar por 70.000 $ y no tiene localizador.",
+   "zona": "Vice Beach, isla Starfish",
+   "como_conseguirlo": "Seguir las marcas azules pintadas en el suelo en Vice Beach, usar el código de siete cifras en el garaje con teclado y llegar a la mansión de la isla Starfish.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un Thrax se puede conseguir en una mansión de la isla Starfish. Para llegar hay que seguir las marcas azules pintadas en el suelo en Vice Beach, usar un código de siete cifras en un garaje con teclado y llegar a la mansión.\n\nEl auto no tiene localizador ni alarma, y registrarlo cuesta 70.000 $. Según la descripción, el truco del móvil para colarse ya fue parcheado, así que el método válido es el de las señales y el garaje.",
+   "pasos": [
+    "Seguir las marcas azules pintadas en el suelo en Vice Beach.",
+    "Usar el código de siete cifras en el garaje con teclado.",
+    "Llegar a la mansión de la isla Starfish y tomar el Thrax.",
+    "Registrar el vehículo por 70.000 $ si se quiere conservar."
+   ],
+   "region": "Starfish Island",
+   "macro": "Vice Beach",
+   "pt": {
+    "titulo": "Thrax secreto em uma mansão",
+    "resumen": "Um Thrax que é conseguido em uma mansão após seguir sinais pintados no chão e um código de garagem. Pode ser registrado por 70.000 $ e não tem rastreador.",
+    "detalle": "Um Thrax pode ser conseguido em uma mansão na ilha Starfish. Para chegar lá, é preciso seguir as marcas azuis pintadas no chão em Vice Beach, usar um código de sete dígitos em uma garagem com teclado e chegar à mansão.\n\nO carro não tem rastreador nem alarme, e registrá-lo custa 70.000 $. Segundo a descrição, o truque do celular para entrar já foi corrigido, então o método válido é o dos sinais e da garagem.",
+    "pasos": [
+     "Seguir as marcas azuis pintadas no chão em Vice Beach.",
+     "Usar o código de sete dígitos na garagem com teclado.",
+     "Chegar à mansão na ilha Starfish e pegar o Thrax.",
+     "Registrar o veículo por 70.000 $ se quiser mantê-lo."
+    ],
+    "src": "98aeef8af9"
+   },
+   "en": {
+    "titulo": "Secret Thrax in a Mansion",
+    "resumen": "A Thrax obtained at a mansion after following painted floor markings and a garage code. It can be registered for $70,000 and has no tracker.",
+    "detalle": "A Thrax can be obtained at a mansion on Starfish Island. To get there, follow the blue markings painted on the ground in Vice Beach, use a seven-digit code at a keypad garage, and reach the mansion.\n\nThe car has no tracker or alarm, and registering it costs $70,000. According to the description, the phone trick for sneaking in has already been patched, so the valid method is the markings and garage approach.",
+    "pasos": [
+     "Follow the blue markings painted on the ground in Vice Beach.",
+     "Use the seven-digit code at the keypad garage.",
+     "Reach the mansion on Starfish Island and take the Thrax.",
+     "Register the vehicle for $70,000 if you want to keep it."
+    ],
+    "src": "98aeef8af9"
+   },
+   "slug": "thrax-secreto-en-una-mansion-a5d2c"
+  },
+  {
+   "id": "yt:gYYFi2vFmyI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=gYYFi2vFmyI",
+   "video_id": "gYYFi2vFmyI",
+   "author": "GlitchRush",
+   "published_at": "2026-12-26T13:15:03Z",
+   "title_original": "GTA 6 Frogswater Compound Loot Guide! $12K+ CASH & Rare Collectible! 💰👀 #gta6 #gtavi #vicecity",
+   "popularity": 4336,
+   "thumbnail": "https://i.ytimg.com/vi/gYYFi2vFmyI/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Complejo oculto en Frogswater con botín",
+   "resumen": "Complejo escondido en Frogswater con una caja fuerte de unos 5.000 dólares, hongos por más de 7.000, un Dominator rojo estacionado y un contenedor secreto con una carta coleccionable.",
+   "zona": "Frogswater",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "Frogswater",
+   "pt": {
+    "titulo": "Complexo oculto em Frogswater com saque",
+    "resumen": "Complexo escondido em Frogswater com um cofre de cerca de 5.000 dólares, cogumelos no valor de mais de 7.000, um Dominator vermelho estacionado e um contêiner secreto com uma carta colecionável.",
+    "detalle": "",
+    "pasos": [],
+    "src": "debc531519"
+   },
+   "en": {
+    "titulo": "Hidden Frogswater Complex with Loot",
+    "resumen": "A hidden complex in Frogswater with a safe holding around $5,000, mushrooms worth over $7,000, a parked red Dominator, and a secret container with a collectible card.",
+    "detalle": "",
+    "pasos": [],
+    "src": "debc531519"
+   },
+   "slug": "complejo-oculto-en-frogswater-con-botin-2433f"
+  },
+  {
+   "id": "yt:1lGNO6t9qaY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=1lGNO6t9qaY",
+   "video_id": "1lGNO6t9qaY",
+   "author": "GameThem",
+   "published_at": "2026-12-26T12:52:19Z",
+   "title_original": "Don't Miss GTA 6's FASTEST & Free Hidden Dirt Bike! 🏍️🔥",
+   "popularity": 13228,
+   "thumbnail": "https://i.ytimg.com/vi/1lGNO6t9qaY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Moto de tierra oculta y gratuita",
+   "resumen": "Muestra una moto de enduro oculta y gratuita, la Western Sandblasted Cliffhanger, que sería la más rápida de conseguir. La descripción es muy breve.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Moto de trilha escondida e grátis",
+    "resumen": "Mostra uma moto de enduro escondida e grátis, a Western Sandblasted Cliffhanger, que seria a mais rápida de conseguir. A descrição é bem breve.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ee7ed18d25"
+   },
+   "en": {
+    "titulo": "Hidden Free Dirt Bike",
+    "resumen": "Shows a hidden, free enduro bike, the Western Sandblasted Cliffhanger, which would be the fastest to obtain. The description is very brief.",
+    "detalle": "",
+    "pasos": [],
+    "src": "ee7ed18d25"
+   },
+   "slug": "moto-de-tierra-oculta-y-gratuita-ae855"
+  },
+  {
+   "id": "yt:Fhp2aam4De0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Fhp2aam4De0",
+   "video_id": "Fhp2aam4De0",
+   "author": "Bstaaard",
+   "published_at": "2026-12-26T12:00:32Z",
+   "title_original": "HO TROVATO E MODIFICATO UN'AUTO RARISSIMA su GTA 6!",
+   "popularity": 9525,
+   "thumbnail": "https://i.ytimg.com/vi/Fhp2aam4De0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Albany Hermes '50 rara modificada",
+   "resumen": "Muestra el hallazgo de un Albany Hermes '50 raro y su transformación en Hot Rod en un taller. No explica dónde se encuentra.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra el hallazgo de un Albany Hermes '50 raro, que luego se lleva a un taller especializado y se transforma en un Hot Rod con modificaciones estéticas y mecánicas.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Albany Hermes '50 rara modificado",
+    "resumen": "Mostra a descoberta de um Albany Hermes '50 raro e sua transformação em Hot Rod em uma oficina. Não explica onde ele se encontra.",
+    "detalle": "O vídeo mostra a descoberta de um Albany Hermes '50 raro, que depois é levado a uma oficina especializada e transformado em um Hot Rod com modificações estéticas e mecânicas.",
+    "pasos": [],
+    "src": "7a9d07aac7"
+   },
+   "en": {
+    "titulo": "Rare Modified Albany Hermes '50",
+    "resumen": "Shows the discovery of a rare Albany Hermes '50 and its transformation into a Hot Rod in a garage. It does not explain where it is found.",
+    "detalle": "The video shows the discovery of a rare Albany Hermes '50, which is then taken to a specialized garage and transformed into a Hot Rod with cosmetic and mechanical modifications.",
+    "pasos": [],
+    "src": "7a9d07aac7"
+   },
+   "slug": "albany-hermes-50-rara-modificada-f194d"
+  },
+  {
    "id": "yt:se9KqLXg43U",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=se9KqLXg43U",
@@ -303,6 +834,53 @@
    "slug": "patrulla-lamborghini-de-la-policia-75d70"
   },
   {
+   "id": "yt:8dFmA1pyBFU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=8dFmA1pyBFU",
+   "video_id": "8dFmA1pyBFU",
+   "author": "Vice Cast ES",
+   "published_at": "2026-12-26T11:00:32Z",
+   "title_original": "Vuelve a esta casa 4 días y verás lo que pasa #GTA6 #Shorts #YouTubeShorts",
+   "popularity": 30473,
+   "thumbnail": "https://i.ytimg.com/vi/8dFmA1pyBFU/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Casa de recién casados en Ignatius Road con premio",
+   "resumen": "Una casa en Ignatius Road cambia según el día en que se visite, y la historia termina con una Karin Busted Cheater Rebel como premio final. La camioneta no tiene localizador y registrarla cuesta 6.750 $.",
+   "zona": "Ignatius Road, oeste de Port Gellhorn",
+   "como_conseguirlo": "Visitar la casa en distintos días; si no cambia, alejarse y volver o volver otro día hasta llegar al final de la historia.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Ignatius Road, en el oeste de Port Gellhorn, junto al barrio de la playa, vive una pareja de recién casados. La casa cambia según el día en que se la visita, y la historia termina con la Karin Busted Cheater Rebel como premio final.\n\nLa camioneta no tiene localizador y registrarla cuesta 6.750 $.",
+   "pasos": [
+    "Visitar la casa en Ignatius Road en distintos días.",
+    "Si no cambia nada, alejarse y volver, o volver otro día, hasta llegar al final de la historia."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Casa de recém-casados na Ignatius Road com prêmio",
+    "resumen": "Uma casa na Ignatius Road muda conforme o dia em que é visitada, e a história termina com uma Karin Busted Cheater Rebel como prêmio final. O carro não tem rastreador e registrá-lo custa 6.750 $.",
+    "detalle": "Na Ignatius Road, no oeste de Port Gellhorn, perto do bairro da praia, mora um casal de recém-casados. A casa muda conforme o dia em que é visitada, e a história termina com a Karin Busted Cheater Rebel como prêmio final.\n\nO carro não tem rastreador e registrá-lo custa 6.750 $.",
+    "pasos": [
+     "Visitar a casa na Ignatius Road em dias diferentes.",
+     "Se nada mudar, afastar-se e voltar, ou voltar outro dia, até chegar ao final da história."
+    ],
+    "src": "0c6f260e34"
+   },
+   "en": {
+    "titulo": "Newlywed House on Ignatius Road with Prize",
+    "resumen": "A house on Ignatius Road changes depending on the day it is visited, and the story ends with a Karin Busted Cheater Rebel as the final prize. The truck has no tracker, and registering it costs $6,750.",
+    "detalle": "On Ignatius Road, in west Port Gellhorn, next to the beach neighborhood, lives a newlywed couple. The house changes depending on the day it is visited, and the story ends with the Karin Busted Cheater Rebel as the final prize.\n\nThe truck has no tracker, and registering it costs $6,750.",
+    "pasos": [
+     "Visit the house on Ignatius Road on different days.",
+     "If nothing changes, walk away and come back, or come back another day, until you reach the end of the story."
+    ],
+    "src": "0c6f260e34"
+   },
+   "slug": "casa-de-recien-casados-en-ignatius-road-con-premio-875ea"
+  },
+  {
    "id": "yt:P8tut_4cDU0",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=P8tut_4cDU0",
@@ -338,6 +916,43 @@
     "src": "a4b27c86b6"
    },
    "slug": "cueva-secreta-con-botin-de-900-000-dolares-f1852"
+  },
+  {
+   "id": "yt:aZ1RUMoCPUQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=aZ1RUMoCPUQ",
+   "video_id": "aZ1RUMoCPUQ",
+   "author": "Eckinox",
+   "published_at": "2026-12-26T10:21:53Z",
+   "title_original": "GTA 6 : COMMENT FAIRE LA VOITURE ULTIME ( EMPLACEMENT VOITURE SECRETE + CUSTOM )",
+   "popularity": 10264,
+   "thumbnail": "https://i.ytimg.com/vi/aZ1RUMoCPUQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Coche secreto y personalización",
+   "resumen": "Video que muestra cómo personalizar un coche y menciona una ubicación de coche secreto, sin detallarla en el texto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carro secreto e personalização",
+    "resumen": "Vídeo que mostra como personalizar um carro e menciona a localização de um carro secreto, sem detalhá-la no texto.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1290f21f06"
+   },
+   "en": {
+    "titulo": "Secret Car and Customization",
+    "resumen": "Video showing how to customize a car and mentioning a secret car location, without detailing it in the text.",
+    "detalle": "",
+    "pasos": [],
+    "src": "1290f21f06"
+   },
+   "slug": "coche-secreto-y-personalizacion-94666"
   },
   {
    "id": "yt:7mTEdnNa7y8",
@@ -1621,7 +2236,17 @@
     ],
     "src": "48a5b61966"
    },
-   "slug": "senal-oculta-que-lleva-a-un-alijo-en-buckskin-swamp-7745f"
+   "slug": "senal-oculta-que-lleva-a-un-alijo-en-buckskin-swamp-7745f",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=83O0Ub67n_c",
+     "video_id": "83O0Ub67n_c",
+     "author": "Vice Flamingo | DE",
+     "popularity": 25801,
+     "published_at": "2026-12-26T11:00:23Z"
+    }
+   ]
   },
   {
    "id": "yt:tAMN2BcgRW8",
@@ -2917,7 +3542,17 @@
     "pasos": [],
     "src": "1ff32156cf"
    },
-   "slug": "como-conseguir-el-granforma-zorrusso-tsunami-3cdac"
+   "slug": "como-conseguir-el-granforma-zorrusso-tsunami-3cdac",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=6Py3ckO6M14",
+     "video_id": "6Py3ckO6M14",
+     "author": "SKAvsTheWorld",
+     "popularity": 5696,
+     "published_at": "2026-12-27T00:30:28Z"
+    }
+   ]
   },
   {
    "id": "yt:MQ3qeMV1Fos",
@@ -4638,66 +5273,6 @@
     "src": "3c1407fbf9"
    },
    "slug": "cinco-secretos-poco-conocidos-a7eb9"
-  },
-  {
-   "id": "yt:f174T826WBg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=f174T826WBg",
-   "video_id": "f174T826WBg",
-   "author": "cryotalks",
-   "published_at": "2026-12-23T16:53:08Z",
-   "title_original": "GTA 6 Haunted Hotel Secret 👻",
-   "popularity": 5214,
-   "thumbnail": "https://i.ytimg.com/vi/f174T826WBg/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Hotel Marbelle embrujado",
-   "resumen": "En el abandonado Hotel Marbelle, entrar por la puerta trasera dispara un evento paranormal con maniquíes y niebla de terror. En el techo hay un código para abrir la caja fuerte con dinero y un reloj exclusivo.",
-   "zona": "Hotel Marbelle, Vice City",
-   "como_conseguirlo": "Entrar por la puerta trasera del hotel para activar el evento; buscar el código en el techo y usarlo en la caja fuerte.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=86fjgjxrKIs",
-     "video_id": "86fjgjxrKIs",
-     "author": "AllCity LiveTV",
-     "popularity": 3006,
-     "published_at": "2026-12-19T21:00:11Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "En el abandonado Hotel Marbelle, entrar por la puerta trasera dispara un evento paranormal con maniquíes, puertas que se abren solas y niebla de terror sobre Vice City.\n\nEn el techo hay un código que sirve para abrir la caja fuerte del interior, que tiene dinero y un reloj exclusivo.",
-   "pasos": [
-    "Entrar al Hotel Marbelle por la puerta trasera para activar el evento paranormal.",
-    "Buscar el código en el techo del hotel.",
-    "Usar el código en la caja fuerte para conseguir el dinero y el reloj exclusivo."
-   ],
-   "region": "Vice City",
-   "macro": "Vice City",
-   "pt": {
-    "titulo": "Hotel Marbelle assombrado",
-    "resumen": "No abandonado Hotel Marbelle, entrar pela porta dos fundos dispara um evento paranormal com manequins e neblina de terror. No telhado há um código para abrir o cofre com dinheiro e um relógio exclusivo.",
-    "detalle": "No abandonado Hotel Marbelle, entrar pela porta dos fundos dispara um evento paranormal com manequins, portas que se abrem sozinhas e neblina de terror sobre Vice City.\n\nNo telhado há um código que serve para abrir o cofre interno, que tem dinheiro e um relógio exclusivo.",
-    "pasos": [
-     "Entrar no Hotel Marbelle pela porta dos fundos para ativar o evento paranormal.",
-     "Procurar o código no telhado do hotel.",
-     "Usar o código no cofre para pegar o dinheiro e o relógio exclusivo."
-    ],
-    "src": "4418f612f8"
-   },
-   "en": {
-    "titulo": "Haunted Hotel Marbelle",
-    "resumen": "At the abandoned Hotel Marbelle, entering through the back door triggers a paranormal event with mannequins and a terror fog. On the roof there's a code to open the safe with money and an exclusive watch.",
-    "detalle": "At the abandoned Hotel Marbelle, entering through the back door triggers a paranormal event with mannequins, doors that open on their own, and a terror fog over Vice City.\n\nOn the roof there's a code that opens the safe inside, which holds money and an exclusive watch.",
-    "pasos": [
-     "Enter Hotel Marbelle through the back door to trigger the paranormal event.",
-     "Find the code on the hotel roof.",
-     "Use the code on the safe to get the money and the exclusive watch."
-    ],
-    "src": "4418f612f8"
-   },
-   "slug": "hotel-marbelle-embrujado-d38c0"
   },
   {
    "id": "yt:ApRbD0dA6vk",
@@ -26596,533 +27171,6 @@
     "src": "fdd51b2fbc"
    },
    "slug": "18-autos-raros-de-la-etapa-inicial-1e90b"
-  },
-  {
-   "id": "yt:eU-5UfOFMFY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=eU-5UfOFMFY",
-   "video_id": "eU-5UfOFMFY",
-   "author": "GTA 6 Secretos",
-   "published_at": "2026-12-05T11:00:18Z",
-   "title_original": "3 cosas que NO SABÍAS que podías hacer en GTA 6 🤯 #gta6 #gta",
-   "popularity": 2491,
-   "thumbnail": "https://i.ytimg.com/vi/eU-5UfOFMFY/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Tres trucos de conducción poco conocidos",
-   "resumen": "Se describen tres controles: cerrar la puerta a alguien que se acerca al auto con cuadrado, poner el auto sobre sus ruedas con L3 y cuadrado al volcar, y activar piloto automático con cámara de cine y círculo tras marcar destino.",
-   "zona": "",
-   "como_conseguirlo": "Al volcar, pegarse al auto, pulsar L3 y mantener cuadrado. Para piloto automático, marcar un destino, poner la cámara de cine y mantener círculo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video describe tres controles de conducción poco conocidos. Uno sirve para cerrarle la puerta a alguien que se acerca al auto, otro para enderezar un auto volcado y otro para activar el piloto automático.\n\nPara enderezar el auto, hay que pegarse al auto volcado, pulsar L3 y mantener cuadrado. Para el piloto automático, hay que marcar un destino, poner la cámara de cine y mantener círculo; el auto conduce solo.",
-   "pasos": [
-    "Marcar un destino en el mapa.",
-    "Poner la cámara de cine.",
-    "Mantener círculo para que el auto conduzca solo.",
-    "Si el auto está volcado, pegarse al auto.",
-    "Pulsar L3.",
-    "Mantener cuadrado para ponerlo sobre sus ruedas."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Três truques de direção pouco conhecidos",
-    "resumen": "São descritos três controles: fechar a porta para alguém que se aproxima do carro com quadrado, colocar o carro sobre as rodas com L3 e quadrado quando ele capota, e ativar o piloto automático com câmera cinematográfica e círculo depois de marcar um destino.",
-    "detalle": "O vídeo descreve três controles de direção pouco conhecidos. Um serve para fechar a porta de alguém que se aproxima do carro, outro para endireitar um carro capotado e outro para ativar o piloto automático.\n\nPara endireitar o carro, é preciso encostar no carro capotado, apertar L3 e manter quadrado. Para o piloto automático, é preciso marcar um destino, colocar a câmera cinematográfica e manter círculo; o carro dirige sozinho.",
-    "pasos": [
-     "Marcar um destino no mapa.",
-     "Colocar a câmera cinematográfica.",
-     "Manter círculo para que o carro dirija sozinho.",
-     "Se o carro estiver capotado, encostar no carro.",
-     "Apertar L3.",
-     "Manter quadrado para colocá-lo sobre as rodas."
-    ],
-    "src": "3aca65a3ef"
-   },
-   "en": {
-    "titulo": "Three Lesser-Known Driving Tricks",
-    "resumen": "Three controls are described: closing the door on someone approaching the car with square, flipping the car upright with L3 and square when it is overturned, and activating autopilot with cinematic camera and circle after setting a destination.",
-    "detalle": "The video describes three lesser-known driving controls. One is for closing the door on someone approaching the car, another for flipping an overturned car, and another for activating autopilot.\n\nTo flip the car upright, stand next to the overturned car, press L3, and hold square. For autopilot, set a destination, switch to the cinematic camera, and hold circle; the car drives on its own.",
-    "pasos": [
-     "Set a destination on the map.",
-     "Switch to the cinematic camera.",
-     "Hold circle so the car drives on its own.",
-     "If the car is overturned, stand next to the car.",
-     "Press L3.",
-     "Hold square to set it back on its wheels."
-    ],
-    "src": "3aca65a3ef"
-   },
-   "slug": "tres-trucos-de-conduccion-poco-conocidos-ad43a"
-  },
-  {
-   "id": "yt:diLIFkjATt4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=diLIFkjATt4",
-   "video_id": "diLIFkjATt4",
-   "author": "Walking in Games",
-   "published_at": "2026-12-05T11:00:01Z",
-   "title_original": "Secret Legendary Knife location in GTA 6 #shorts #gta",
-   "popularity": 27665,
-   "thumbnail": "https://i.ytimg.com/vi/diLIFkjATt4/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Cuchillo de combate legendario secreto",
-   "resumen": "Un short muestra la ubicación de un cuchillo de combate legendario de soldado. La descripción no detalla cómo llegar.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Faca de combate lendária secreta",
-    "resumen": "Um short mostra a localização de uma faca de combate lendária de soldado. A descrição não detalha como chegar lá.",
-    "detalle": "",
-    "pasos": [],
-    "src": "2a0fa59b1d"
-   },
-   "en": {
-    "titulo": "Secret Legendary Combat Knife",
-    "resumen": "A Short shows the location of a legendary soldier's combat knife. The description does not detail how to get there.",
-    "detalle": "",
-    "pasos": [],
-    "src": "2a0fa59b1d"
-   },
-   "slug": "cuchillo-de-combate-legendario-secreto-6a144",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=1_ySiUzumRE",
-     "video_id": "1_ySiUzumRE",
-     "author": "Gaming Bit By Bit",
-     "popularity": 4754,
-     "published_at": "2026-12-16T22:30:22Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:2_TqiPO77WE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2_TqiPO77WE",
-   "video_id": "2_TqiPO77WE",
-   "author": "CR GAMING AND TECH",
-   "published_at": "2026-12-05T10:45:12Z",
-   "title_original": "Hidden Car Location in GTA 6! #gta6 #gta #gameplay #ps5",
-   "popularity": 3464,
-   "thumbnail": "https://i.ytimg.com/vi/2_TqiPO77WE/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ubicación de un auto escondido en GTA 6",
-   "resumen": "Muestra un auto oculto en gameplay de PS5. La publicación no dice qué vehículo es ni dónde está.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Localização de um carro escondido em GTA 6",
-    "resumen": "Mostra um carro oculto em gameplay de PS5. A publicação não diz qual veículo é nem onde está.",
-    "detalle": "",
-    "pasos": [],
-    "src": "8761ed5c4e"
-   },
-   "en": {
-    "titulo": "Location of a Hidden Car in GTA 6",
-    "resumen": "Shows a hidden car in PS5 gameplay. The post does not say what vehicle it is or where it is.",
-    "detalle": "",
-    "pasos": [],
-    "src": "8761ed5c4e"
-   },
-   "slug": "ubicacion-de-un-auto-escondido-en-gta-6-41549"
-  },
-  {
-   "id": "yt:qB1GjrSA35g",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=qB1GjrSA35g",
-   "video_id": "qB1GjrSA35g",
-   "author": "TheRealGhost",
-   "published_at": "2026-12-05T07:11:20Z",
-   "title_original": "3 Hidden Legendary Weapons In GTA 6 Gold Guns & Silencers 😮‍💨",
-   "popularity": 4336,
-   "thumbnail": "https://i.ytimg.com/vi/qB1GjrSA35g/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "3 variantes doradas de armas ocultas",
-   "resumen": "Muestra tres variantes únicas de armas: la escopeta Marabunta Grande Hobo, la pistola 1922 de Monty y el rifle Cockroach Xtreme 556. No indica dónde conseguirlas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Muestra tres variantes únicas de armas: la escopeta Marabunta Grande Hobo, la pistola 1922 de Monty y el rifle Cockroach Xtreme 556.\n\nNo indica dónde conseguirlas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "3 variantes douradas de armas escondidas",
-    "resumen": "Mostra três variantes únicas de armas: a espingarda Marabunta Grande Hobo, a pistola 1922 do Monty e o rifle Cockroach Xtreme 556. Não indica onde consegui-las.",
-    "detalle": "Mostra três variantes únicas de armas: a espingarda Marabunta Grande Hobo, a pistola 1922 do Monty e o rifle Cockroach Xtreme 556.\n\nNão indica onde consegui-las.",
-    "pasos": [],
-    "src": "16e95de795"
-   },
-   "en": {
-    "titulo": "3 Hidden Golden Weapon Variants",
-    "resumen": "Shows three unique weapon variants: the Hobo Marabunta Grande shotgun, Monty's 1922 pistol, and the Cockroach Xtreme 556 rifle. It does not indicate where to get them.",
-    "detalle": "Shows three unique weapon variants: the Hobo Marabunta Grande shotgun, Monty's 1922 pistol, and the Cockroach Xtreme 556 rifle.\n\nIt does not indicate where to get them.",
-    "pasos": [],
-    "src": "16e95de795"
-   },
-   "slug": "3-variantes-doradas-de-armas-ocultas-53f70"
-  },
-  {
-   "id": "yt:GquMv_lxBh0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=GquMv_lxBh0",
-   "video_id": "GquMv_lxBh0",
-   "author": "GTAnt ",
-   "published_at": "2026-12-05T07:00:35Z",
-   "title_original": "GTA 6 Secret Loot Spot: Collectible Card, Pink Watch & Cash #gta6 #gta #gtavi",
-   "popularity": 3061,
-   "thumbnail": "https://i.ytimg.com/vi/GquMv_lxBh0/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Punto de botín secreto con carta coleccionable y reloj rosa",
-   "resumen": "Video que muestra un punto de botín secreto con una carta coleccionable, un reloj rosa y dinero.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Ponto de saque secreto com carta colecionável e relógio rosa",
-    "resumen": "Vídeo que mostra um ponto de saque secreto com uma carta colecionável, um relógio rosa e dinheiro.",
-    "detalle": "",
-    "pasos": [],
-    "src": "0fac23c6d3"
-   },
-   "en": {
-    "titulo": "Secret Loot Spot with Collectible Card and Pink Watch",
-    "resumen": "Video showing a secret loot spot with a collectible card, a pink watch, and money.",
-    "detalle": "",
-    "pasos": [],
-    "src": "0fac23c6d3"
-   },
-   "slug": "punto-de-botin-secreto-con-carta-coleccionable-y-reloj-rosa-18a6f"
-  },
-  {
-   "id": "yt:nbXZu5R6zlI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=nbXZu5R6zlI",
-   "video_id": "nbXZu5R6zlI",
-   "author": "FlayHQ",
-   "published_at": "2026-12-05T06:41:06Z",
-   "title_original": "How to Get a RARE Track-Built Porsche GT3 RS in GTA 6!",
-   "popularity": 237040,
-   "thumbnail": "https://i.ytimg.com/vi/nbXZu5R6zlI/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Pfister Comet S2 de pista",
-   "resumen": "Una versión rara del Pfister Comet S2 (tipo hardtop), modificada para pista, que se puede registrar como propia. Según la descripción, es la versión del juego del Porsche 911 GT3 RS.",
-   "zona": "",
-   "como_conseguirlo": "Según la descripción, el video explica dónde encontrarlo y cómo registrarlo, pero el texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Pfister Comet S2 de pista",
-    "resumen": "Uma versão rara do Pfister Comet S2 (tipo hardtop), modificada para pista, que pode ser registrada como sua. Segundo a descrição, é a versão do jogo do Porsche 911 GT3 RS.",
-    "detalle": "",
-    "pasos": [],
-    "src": "161f09b4dc"
-   },
-   "en": {
-    "titulo": "Pfister Comet S2 Track Edition",
-    "resumen": "A rare version of the Pfister Comet S2 (hardtop style), modified for the track, that can be registered as your own. According to the description, it is the game's version of the Porsche 911 GT3 RS.",
-    "detalle": "",
-    "pasos": [],
-    "src": "161f09b4dc"
-   },
-   "slug": "pfister-comet-s2-de-pista-6bf95",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=vhUmhHJjRAE",
-     "video_id": "vhUmhHJjRAE",
-     "author": "Mizly",
-     "popularity": 8229,
-     "published_at": "2026-12-09T02:19:59Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:S8i3FtY1O6o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=S8i3FtY1O6o",
-   "video_id": "S8i3FtY1O6o",
-   "author": "TheGigaDad",
-   "published_at": "2026-12-05T06:14:01Z",
-   "title_original": "The BEST Cars in GTA 6 You'll NEVER Stop Using! (Locations & Best Upgrades)",
-   "popularity": 42387,
-   "thumbnail": "https://i.ytimg.com/vi/S8i3FtY1O6o/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Mejores autos y ubicaciones raras",
-   "resumen": "Guía de autos destacados como un Pfister Comet '88 sin rastreador en una ubicación, y de un punto de granja de camionetas en el Thrillbilly Mud Club con mods gratis.",
-   "zona": "Thrillbilly Mud Club",
-   "como_conseguirlo": "Buscar el Pfister Comet '88 sin rastreador según indica el video; para camionetas, granjear en el Thrillbilly Mud Club (pasos detallados no incluidos en el texto).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según la descripción, el video muestra dónde encontrar un Pfister Comet '88 sin rastreador y una ubicación para granjear camionetas en el Thrillbilly Mud Club, donde se consiguen mods gratis para camionetas.\n\nTambién incluye builds para autos como el Karin Contender, el Vapid Sandking XL y el Emperor Sultan.",
-   "pasos": [
-    "Buscar el Pfister Comet '88 sin rastreador según indica el video.",
-    "Granjear camionetas en el Thrillbilly Mud Club para conseguir mods gratis (los pasos detallados no están en el texto)."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Melhores carros e localizações raras",
-    "resumen": "Guia de carros de destaque como um Pfister Comet '88 sem rastreador em uma localização, e de um ponto de farm de caminhonetes no Thrillbilly Mud Club com mods grátis.",
-    "detalle": "Segundo a descrição, o vídeo mostra onde encontrar um Pfister Comet '88 sem rastreador e uma localização para farmar caminhonetes no Thrillbilly Mud Club, onde se conseguem mods grátis para caminhonetes.\n\nTambém inclui builds para carros como o Karin Contender, o Vapid Sandking XL e o Emperor Sultan.",
-    "pasos": [
-     "Procurar o Pfister Comet '88 sem rastreador, conforme indica o vídeo.",
-     "Farmar caminhonetes no Thrillbilly Mud Club para conseguir mods grátis (os passos detalhados não estão no texto)."
-    ],
-    "src": "0705d57adb"
-   },
-   "en": {
-    "titulo": "Best Cars and Rare Locations",
-    "resumen": "A guide to standout cars such as a Pfister Comet '88 without a tracker in one location, and a truck farming spot at the Thrillbilly Mud Club with free mods.",
-    "detalle": "According to the description, the video shows where to find a Pfister Comet '88 without a tracker and a location for farming trucks at the Thrillbilly Mud Club, where free truck mods can be obtained.\n\nIt also includes builds for cars such as the Karin Contender, the Vapid Sandking XL, and the Emperor Sultan.",
-    "pasos": [
-     "Look for the Pfister Comet '88 without a tracker as indicated in the video.",
-     "Farm trucks at the Thrillbilly Mud Club to get free mods (the detailed steps are not in the text)."
-    ],
-    "src": "0705d57adb"
-   },
-   "slug": "mejores-autos-y-ubicaciones-raras-cd367"
-  },
-  {
-   "id": "yt:G-n4sWao8wU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=G-n4sWao8wU",
-   "video_id": "G-n4sWao8wU",
-   "author": "BCARLISLE",
-   "published_at": "2026-12-05T06:08:20Z",
-   "title_original": "How to Get the Fastest Dirt Bike for FREE in GTA 6! #gta6 #gtavi",
-   "popularity": 18436,
-   "thumbnail": "https://i.ytimg.com/vi/G-n4sWao8wU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Moto de cross más rápida sin gastar dinero",
-   "resumen": "Explica dónde encontrar la Western Sandblasted Cliffhanger, la moto de cross más rápida del juego, sin pagar nada. La descripción no detalla la ubicación.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Moto de trilha mais rápida sem gastar dinheiro",
-    "resumen": "Explica onde encontrar a Western Sandblasted Cliffhanger, a moto de trilha mais rápida do jogo, sem pagar nada. A descrição não detalha a localização.",
-    "detalle": "",
-    "pasos": [],
-    "src": "868a26b430"
-   },
-   "en": {
-    "titulo": "Fastest Dirt Bike Without Spending Money",
-    "resumen": "Explains where to find the Western Sandblasted Cliffhanger, the fastest dirt bike in the game, without paying anything. The description does not detail the location.",
-    "detalle": "",
-    "pasos": [],
-    "src": "868a26b430"
-   },
-   "slug": "moto-de-cross-mas-rapida-sin-gastar-dinero-12c0d"
-  },
-  {
-   "id": "yt:aSDtdKenmvE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=aSDtdKenmvE",
-   "video_id": "aSDtdKenmvE",
-   "author": "ViceCityLocs",
-   "published_at": "2026-12-05T06:00:22Z",
-   "title_original": "HIDDEN MONSTER TRUCK BARN FIND IN GTA 6! 🛻🔥",
-   "popularity": 2887,
-   "thumbnail": "https://i.ytimg.com/vi/aSDtdKenmvE/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Monster truck escondido en un granero de Leonida",
-   "resumen": "Muestra un monster truck Noxious escondido en un granero en Leonida. La publicación no detalla el camino exacto para llegar.",
-   "zona": "Leonida, granero",
-   "como_conseguirlo": "Buscar el granero en Leonida donde está el monster truck Noxious (ubicación exacta no indicada).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, hay un monster truck Noxious escondido en un granero de Leonida.\n\nLa publicación no indica la ubicación exacta del granero ni el camino para llegar.",
-   "pasos": [
-    "Buscar el granero en Leonida donde está el monster truck Noxious."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Monster truck escondido em um celeiro de Leonida",
-    "resumen": "Mostra um monster truck Noxious escondido em um celeiro em Leonida. A publicação não detalha o caminho exato para chegar lá.",
-    "detalle": "Segundo o vídeo, há um monster truck Noxious escondido em um celeiro de Leonida.\n\nA publicação não indica a localização exata do celeiro nem o caminho para chegar até ele.",
-    "pasos": [
-     "Procurar o celeiro em Leonida onde está o monster truck Noxious."
-    ],
-    "src": "e62ffbbb77"
-   },
-   "en": {
-    "titulo": "Monster Truck Hidden in a Leonida Barn",
-    "resumen": "Shows a Noxious monster truck hidden in a barn in Leonida. The post does not detail the exact route to get there.",
-    "detalle": "According to the video, there is a Noxious monster truck hidden in a barn in Leonida.\n\nThe post does not indicate the exact location of the barn or the route to get there.",
-    "pasos": [
-     "Find the barn in Leonida where the Noxious monster truck is."
-    ],
-    "src": "e62ffbbb77"
-   },
-   "slug": "monster-truck-escondido-en-un-granero-de-leonida-eae99"
-  },
-  {
-   "id": "yt:2Zx0Tk9bSv0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=2Zx0Tk9bSv0",
-   "video_id": "2Zx0Tk9bSv0",
-   "author": "Jay Dunna ",
-   "published_at": "2026-12-05T05:53:42Z",
-   "title_original": "How to Steal TRUFFADE THRAX in GTA 6 (Randy's Final Mission)",
-   "popularity": 27855,
-   "thumbnail": "https://i.ytimg.com/vi/2Zx0Tk9bSv0/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Robo del Truffade Thrax (misión de Randy)",
-   "resumen": "Misión para robar el Truffade Thrax, último vehículo de la colección de Randy, desde una isla con guardias y policía. Hay que entregarlo en el punto indicado para completar la misión y el logro.",
-   "zona": "Isla con ferry",
-   "como_conseguirlo": "Desbloquear la misión de Randy, tomar el ferry a la isla, robar el Thrax sin ser visto, escapar en el ferry, despistar a la policía y entregar el vehículo en la ubicación de entrega.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es la misión de Randy para robar el Truffade Thrax, el último vehículo que le falta a su colección. El robo se hace desde una isla con guardias y policía, y el vehículo debe entregarse en el punto indicado para completar la misión y desbloquear el logro.",
-   "pasos": [
-    "Desbloqueá la misión de Randy.",
-    "Tomá el ferry hasta la isla.",
-    "Robá el Thrax sin ser visto, evitando a los guardias.",
-    "Escapá de la isla en el ferry.",
-    "Despistá a la policía.",
-    "Entregá el vehículo en el punto de entrega."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Roubo do Truffade Thrax (missão do Randy)",
-    "resumen": "Missão para roubar o Truffade Thrax, último veículo da coleção do Randy, a partir de uma ilha com guardas e polícia. É preciso entregá-lo no ponto indicado para concluir a missão e a conquista.",
-    "detalle": "É a missão do Randy para roubar o Truffade Thrax, o último veículo que falta na coleção dele. O roubo é feito a partir de uma ilha com guardas e polícia, e o veículo deve ser entregue no ponto indicado para concluir a missão e desbloquear a conquista.",
-    "pasos": [
-     "Desbloqueie a missão do Randy.",
-     "Pegue a balsa até a ilha.",
-     "Roube o Thrax sem ser visto, evitando os guardas.",
-     "Escape da ilha na balsa.",
-     "Despiste a polícia.",
-     "Entregue o veículo no ponto de entrega."
-    ],
-    "src": "dccac406f2"
-   },
-   "en": {
-    "titulo": "Stealing the Truffade Thrax (Randy's Mission)",
-    "resumen": "Randy's mission to steal the Truffade Thrax, the last vehicle in his collection, from an island with guards and police. The vehicle must be delivered to the marked point to complete the mission and the achievement.",
-    "detalle": "This is Randy's mission to steal the Truffade Thrax, the last vehicle missing from his collection. The theft takes place from an island with guards and police, and the vehicle must be delivered to the marked point to complete the mission and unlock the achievement.",
-    "pasos": [
-     "Unlock Randy's mission.",
-     "Take the ferry to the island.",
-     "Steal the Thrax without being spotted, avoiding the guards.",
-     "Escape the island on the ferry.",
-     "Lose the police.",
-     "Deliver the vehicle to the drop-off point."
-    ],
-    "src": "dccac406f2"
-   },
-   "slug": "robo-del-truffade-thrax-mision-de-randy-dfc67"
-  },
-  {
-   "id": "yt:3lREzyYSOL4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3lREzyYSOL4",
-   "video_id": "3lREzyYSOL4",
-   "author": "Robbin Rams",
-   "published_at": "2026-12-05T04:52:51Z",
-   "title_original": "Searching For The Missing Fairy Lane Secret In GTA 6",
-   "popularity": 8450,
-   "thumbnail": "https://i.ytimg.com/vi/3lREzyYSOL4/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Puzzle secreto en Fairy Lane cerca de Grayson",
-   "resumen": "Un puzzle oculto en Fairy Lane, cerca de Grayson, con pistas repartidas por la zona. La publicación promete mostrar la ubicación exacta y las pistas, pero el texto no las detalla.",
-   "zona": "Fairy Lane, cerca de Grayson, Leonida",
-   "como_conseguirlo": "Ir a Fairy Lane cerca de Grayson y buscar el puzzle y las pistas alrededor (detalle no incluido en el texto).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay un puzzle secreto escondido en Fairy Lane, cerca de Grayson, con pistas repartidas por la zona.\n\nLa publicación promete mostrar la ubicación exacta y las pistas, pero el texto no las detalla.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Quebra-cabeça secreto na Fairy Lane perto de Grayson",
-    "resumen": "Um quebra-cabeça escondido na Fairy Lane, perto de Grayson, com pistas espalhadas pela região. A publicação promete mostrar a localização exata e as pistas, mas o texto não as detalha.",
-    "detalle": "Há um quebra-cabeça secreto escondido na Fairy Lane, perto de Grayson, com pistas espalhadas pela região.\n\nA publicação promete mostrar a localização exata e as pistas, mas o texto não as detalha.",
-    "pasos": [],
-    "src": "0487f5785e"
-   },
-   "en": {
-    "titulo": "Secret Puzzle on Fairy Lane Near Grayson",
-    "resumen": "A hidden puzzle on Fairy Lane, near Grayson, with clues scattered around the area. The post promises to show the exact location and the clues, but the text does not detail them.",
-    "detalle": "There is a secret puzzle hidden on Fairy Lane, near Grayson, with clues scattered around the area.\n\nThe post promises to show the exact location and the clues, but the text does not detail them.",
-    "pasos": [],
-    "src": "0487f5785e"
-   },
-   "slug": "puzzle-secreto-en-fairy-lane-cerca-de-grayson-2a355"
-  },
-  {
-   "id": "yt:w8BU1lr2ztw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=w8BU1lr2ztw",
-   "video_id": "w8BU1lr2ztw",
-   "author": "Rifle Gaming",
-   "published_at": "2026-12-05T04:01:43Z",
-   "title_original": "Here's Why You WANT TO GET ARRESTED HERE in GTA 6",
-   "popularity": 9295,
-   "thumbnail": "https://i.ytimg.com/vi/w8BU1lr2ztw/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Ser arrestado para activar una misión secreta",
-   "resumen": "Short que indica que dejarse arrestar en un lugar concreto activa una misión secreta que da un arma única.",
-   "zona": "",
-   "como_conseguirlo": "Dejarse arrestar en el lugar indicado en el video para activar la misión secreta (el texto no especifica el sitio).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Dejarse arrestar en el lugar indicado en el video para activar la misión secreta."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Ser preso para ativar uma missão secreta",
-    "resumen": "Short que indica que se deixar prender em um local específico ativa uma missão secreta que dá uma arma única.",
-    "detalle": "",
-    "pasos": [
-     "Deixar-se prender no local indicado no vídeo para ativar a missão secreta."
-    ],
-    "src": "400d028ffb"
-   },
-   "en": {
-    "titulo": "Get Arrested to Trigger a Secret Mission",
-    "resumen": "Short indicating that letting yourself get arrested in a specific place triggers a secret mission that gives a unique weapon.",
-    "detalle": "",
-    "pasos": [
-     "Let yourself get arrested at the location shown in the video to trigger the secret mission."
-    ],
-    "src": "400d028ffb"
-   },
-   "slug": "ser-arrestado-para-activar-una-mision-secreta-a9c81"
   }
  ]
 }
