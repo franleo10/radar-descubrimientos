@@ -1,7 +1,260 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-27T23:51:24Z",
+ "updated_at": "2026-12-28T06:25:08Z",
  "entries": [
+  {
+   "id": "yt:-PbnWIxSAJQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-PbnWIxSAJQ",
+   "video_id": "-PbnWIxSAJQ",
+   "author": "Robbin Rams",
+   "published_at": "2026-12-28T03:02:45Z",
+   "title_original": "Secret Map Location Found in GTA 6",
+   "popularity": 2100,
+   "thumbnail": "https://i.ytimg.com/vi/-PbnWIxSAJQ/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Mapa secreto del lago Tallaloko en un pilar",
+   "resumen": "Según el video, hay un pilar con un mapa del lago Tallaloko tallado, relacionado con el misterio de los Cuatro Jinetes. La publicación es de tipo teórico y no muestra con claridad el hallazgo.",
+   "zona": "Lago Tallaloko",
+   "como_conseguirlo": "El video indica la ubicación exacta del pilar, pero el texto no describe los pasos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, hay un pilar con un mapa del lago Tallaloko tallado. La publicación lo presenta como parte del misterio de los Cuatro Jinetes, pero es de tipo teórico y no muestra con claridad el hallazgo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Mapa secreto do lago Tallaloko em um pilar",
+    "resumen": "Segundo o vídeo, há um pilar com um mapa do lago Tallaloko esculpido, relacionado ao mistério dos Quatro Cavaleiros. A publicação é de tipo teórico e não mostra claramente a descoberta.",
+    "detalle": "Segundo o vídeo, há um pilar com um mapa do lago Tallaloko esculpido. A publicação o apresenta como parte do mistério dos Quatro Cavaleiros, mas é de tipo teórico e não mostra claramente a descoberta.",
+    "pasos": [],
+    "src": "07b9688d47"
+   },
+   "en": {
+    "titulo": "Secret Lake Tallaloko Map on a Pillar",
+    "resumen": "According to the video, there is a pillar with a carved map of Lake Tallaloko, tied to the Four Horsemen mystery. The post is theory-based and does not clearly show the discovery.",
+    "detalle": "According to the video, there is a pillar with a carved map of Lake Tallaloko. The post presents it as part of the Four Horsemen mystery, but it is theory-based and does not clearly show the discovery.",
+    "pasos": [],
+    "src": "07b9688d47"
+   },
+   "slug": "mapa-secreto-del-lago-tallaloko-en-un-pilar-06d55"
+  },
+  {
+   "id": "yt:PRklmJAOX1Q",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=PRklmJAOX1Q",
+   "video_id": "PRklmJAOX1Q",
+   "author": "Jpup",
+   "published_at": "2026-12-27T22:15:36Z",
+   "title_original": "GTA 6 SECRET KOLT SMG LEGENDARY WEAPON #gta6 #eastereggs #gta6news #secrets #guide",
+   "popularity": 5819,
+   "thumbnail": "https://i.ytimg.com/vi/PRklmJAOX1Q/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "SMG legendaria Kolt en easter egg de misión secundaria",
+   "resumen": "Short que muestra cómo obtener una SMG legendaria Kolt como parte de un easter egg de misión secundaria en Leonida. La descripción no tiene pasos escritos.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "SMG lendária Kolt em easter egg de missão secundária",
+    "resumen": "Short que mostra como obter uma SMG lendária Kolt como parte de um easter egg de missão secundária em Leonida. A descrição não tem passos escritos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0a8848231c"
+   },
+   "en": {
+    "titulo": "Legendary Kolt SMG from a Side Mission Easter Egg",
+    "resumen": "Short showing how to obtain a legendary Kolt SMG as part of a side mission easter egg in Leonida. The description has no written steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0a8848231c"
+   },
+   "slug": "smg-legendaria-kolt-en-easter-egg-de-mision-secundaria-dd8d0"
+  },
+  {
+   "id": "yt:WhCpQCpj0qo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WhCpQCpj0qo",
+   "video_id": "WhCpQCpj0qo",
+   "author": "CtrlAltPlay",
+   "published_at": "2026-12-27T22:15:27Z",
+   "title_original": "3 Hidden Car Locations in GTA 6! (One Is Bulletproof)",
+   "popularity": 18574,
+   "thumbnail": "https://i.ytimg.com/vi/WhCpQCpj0qo/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Tres autos blindados escondidos",
+   "resumen": "Video que dice revelar la ubicación de tres autos a prueba de balas ocultos en el mapa. La descripción no especifica los lugares ni los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Três carros blindados escondidos",
+    "resumen": "Vídeo que diz revelar a localização de três carros à prova de balas escondidos no mapa. A descrição não especifica os lugares nem os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "2ad105ea98"
+   },
+   "en": {
+    "titulo": "Three Hidden Armored Cars",
+    "resumen": "Video that claims to reveal the location of three bulletproof cars hidden on the map. The description does not specify the places or the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "2ad105ea98"
+   },
+   "slug": "tres-autos-blindados-escondidos-4f71f"
+  },
+  {
+   "id": "yt:sqlaBQcmB9A",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sqlaBQcmB9A",
+   "video_id": "sqlaBQcmB9A",
+   "author": "DPJ",
+   "published_at": "2026-12-27T21:40:00Z",
+   "title_original": "GTA 6 - How To Get The INSANE \"77\" PHOENIX! (1 OF 1 Destruction Derby Build)",
+   "popularity": 10023,
+   "thumbnail": "https://i.ytimg.com/vi/sqlaBQcmB9A/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Phoenix '77 de demolición (1 de 1)",
+   "resumen": "Variante única del Imponte Phoenix '77 con un armado de destruction derby, que el video dice cómo conseguir. El texto no detalla los pasos exactos.",
+   "zona": "",
+   "como_conseguirlo": "El video muestra la ubicación del auto y cómo obtenerlo, pero el texto no especifica los pasos.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Phoenix '77 de demolição (1 de 1)",
+    "resumen": "Variante única do Imponte Phoenix '77 com uma montagem de destruction derby, que o vídeo mostra como conseguir. O texto não detalha os passos exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "eb49f37033"
+   },
+   "en": {
+    "titulo": "Demolition Phoenix '77 (1 of 1)",
+    "resumen": "Unique variant of the Imponte Phoenix '77 with a demolition derby build, which the video says how to get. The text does not detail the exact steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "eb49f37033"
+   },
+   "slug": "phoenix-77-de-demolicion-1-de-1-9989a"
+  },
+  {
+   "id": "yt:FbwPiQ0TfCo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=FbwPiQ0TfCo",
+   "video_id": "FbwPiQ0TfCo",
+   "author": "NyxVice",
+   "published_at": "2026-12-27T21:08:40Z",
+   "title_original": "How to get  3 BEST Sniper Weapons in GTA 6 (And Where to Find Them)",
+   "popularity": 3236,
+   "thumbnail": "https://i.ytimg.com/vi/FbwPiQ0TfCo/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Tres mejores rifles de francotirador",
+   "resumen": "Guía para conseguir tres francotiradores: el Mister Mangrove Laird 350, el Internal Affairs FF-SR y el Gun Nut SMS-01. Cada uno se obtiene de forma distinta, según la publicación.",
+   "zona": "Rusty Anchor; Vinewood; casa de Key Lento",
+   "como_conseguirlo": "Laird 350: completar la misión de Skunk Ape en el Rusty Anchor. FF-SR: encontrarlo en dos ubicaciones de Vinewood. SMS-01: entrar a la casa de Key Lento y buscar el rifle dentro de la caja de armas.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía con tres francotiradores: el Mister Mangrove Laird 350 se obtiene completando la misión de Skunk Ape en el Rusty Anchor. El Internal Affairs FF-SR se encuentra en dos ubicaciones de Vinewood. El Gun Nut SMS-01 está dentro de la caja de armas de la casa de Key Lento.",
+   "pasos": [
+    "Laird 350: completar la misión de Skunk Ape en el Rusty Anchor.",
+    "FF-SR: encontrarlo en dos ubicaciones de Vinewood.",
+    "SMS-01: entrar a la casa de Key Lento y buscar el rifle dentro de la caja de armas."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três melhores rifles de precisão",
+    "resumen": "Guia para conseguir três rifles de precisão: o Mister Mangrove Laird 350, o Internal Affairs FF-SR e o Gun Nut SMS-01. Cada um é obtido de forma diferente, segundo a publicação.",
+    "detalle": "Guia com três rifles de precisão: o Mister Mangrove Laird 350 é obtido completando a missão de Skunk Ape no Rusty Anchor. O Internal Affairs FF-SR é encontrado em dois locais de Vinewood. O Gun Nut SMS-01 está dentro da caixa de armas da casa de Key Lento.",
+    "pasos": [
+     "Laird 350: completar a missão de Skunk Ape no Rusty Anchor.",
+     "FF-SR: encontrá-lo em dois locais de Vinewood.",
+     "SMS-01: entrar na casa de Key Lento e procurar o rifle dentro da caixa de armas."
+    ],
+    "src": "f2e54f8224"
+   },
+   "en": {
+    "titulo": "Top Three Sniper Rifles",
+    "resumen": "Guide to getting three sniper rifles: the Mister Mangrove Laird 350, the Internal Affairs FF-SR, and the Gun Nut SMS-01. Each one is obtained in a different way, depending on the publication.",
+    "detalle": "Guide with three sniper rifles: the Mister Mangrove Laird 350 is obtained by completing the Skunk Ape mission at the Rusty Anchor. The Internal Affairs FF-SR can be found in two locations in Vinewood. The Gun Nut SMS-01 is inside the weapon crate in Key Lento's house.",
+    "pasos": [
+     "Laird 350: complete the Skunk Ape mission at the Rusty Anchor.",
+     "FF-SR: find it in two locations in Vinewood.",
+     "SMS-01: enter Key Lento's house and search for the rifle inside the weapon crate."
+    ],
+    "src": "f2e54f8224"
+   },
+   "slug": "tres-mejores-rifles-de-francotirador-46fa7"
+  },
+  {
+   "id": "yt:C2hoObLx_8U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=C2hoObLx_8U",
+   "video_id": "C2hoObLx_8U",
+   "author": "CHAXOC ",
+   "published_at": "2026-12-27T20:41:37Z",
+   "title_original": "GTA 6 Satan Easter Egg Location – Secret Hellspawn Shotgun! 🔥 #gta6  #shorts",
+   "popularity": 2066,
+   "thumbnail": "https://i.ytimg.com/vi/C2hoObLx_8U/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Easter egg de Satanás y escopeta Hellspawn",
+   "resumen": "Encuentro sobrenatural en una casa de Port Gellhorn que da la escopeta Goodwin Hellspawn Comshot 12 y una mejora permanente de vida. Requiere ir solo como Jason o Lucia a medianoche.",
+   "zona": "Norte de Port Gellhorn, una casa al norte del escondite de Kolt & Associates",
+   "como_conseguirlo": "1. Ir a la casa Circles of Hell al norte de Port Gellhorn. 2. Ingresar solo como Jason o Lucia entre medianoche y la 1 AM. 3. Entrar al garaje abierto e interactuar con los dos NPC. 4. Completar el encuentro sobrenatural. 5. Obtener la escopeta y la mejora de vida.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Encuentro sobrenatural en una casa al norte de Port Gellhorn, ubicada una casa al norte del escondite de Kolt & Associates. Al completarlo se obtiene la escopeta Goodwin Hellspawn Comshot 12 y una mejora permanente de vida.\n\nEl encuentro debe realizarse solo como Jason o Lucia, entre la medianoche y la 1 AM.",
+   "pasos": [
+    "Ir a la casa Circles of Hell al norte de Port Gellhorn.",
+    "Ingresar solo como Jason o Lucia entre medianoche y la 1 AM.",
+    "Entrar al garaje abierto e interactuar con los dos NPC.",
+    "Completar el encuentro sobrenatural.",
+    "Obtener la escopeta y la mejora de vida."
+   ],
+   "region": "Port Gellhorn",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Easter egg de Satanás e espingarda Hellspawn",
+    "resumen": "Encontro sobrenatural em uma casa de Port Gellhorn que dá a espingarda Goodwin Hellspawn Comshot 12 e um aumento permanente de vida. Exige ir sozinho como Jason ou Lucia à meia-noite.",
+    "detalle": "Encontro sobrenatural em uma casa ao norte de Port Gellhorn, a uma casa ao norte do esconderijo da Kolt & Associates. Ao completá-lo, obtém-se a espingarda Goodwin Hellspawn Comshot 12 e um aumento permanente de vida.\n\nO encontro deve ser realizado sozinho como Jason ou Lucia, entre meia-noite e 1 da manhã.",
+    "pasos": [
+     "Ir à casa Circles of Hell ao norte de Port Gellhorn.",
+     "Entrar sozinho como Jason ou Lucia entre meia-noite e 1 da manhã.",
+     "Entrar na garagem aberta e interagir com os dois NPCs.",
+     "Completar o encontro sobrenatural.",
+     "Obter a espingarda e o aumento de vida."
+    ],
+    "src": "1e3dcdb076"
+   },
+   "en": {
+    "titulo": "Satan Easter Egg and Hellspawn Shotgun",
+    "resumen": "Supernatural encounter in a house in Port Gellhorn that grants the Goodwin Hellspawn Comshot 12 shotgun and a permanent health upgrade. Requires going alone as Jason or Lucia at midnight.",
+    "detalle": "Supernatural encounter in a house north of Port Gellhorn, located one house north of the Kolt & Associates hideout. Completing it grants the Goodwin Hellspawn Comshot 12 shotgun and a permanent health upgrade.\n\nThe encounter must be done alone as Jason or Lucia, between midnight and 1 AM.",
+    "pasos": [
+     "Go to the Circles of Hell house north of Port Gellhorn.",
+     "Enter alone as Jason or Lucia between midnight and 1 AM.",
+     "Enter the open garage and interact with the two NPCs.",
+     "Complete the supernatural encounter.",
+     "Obtain the shotgun and the health upgrade."
+    ],
+    "src": "1e3dcdb076"
+   },
+   "slug": "easter-egg-de-satanas-y-escopeta-hellspawn-77425"
+  },
   {
    "id": "yt:GdXAp87XPbE",
    "source": "youtube",
@@ -180,7 +433,7 @@
     "Encontrar los seis garajes ocultos",
     "Buscar a Nancy la espía (bolso de botín y auto destacado)"
    ],
-   "region": "Leonida",
+   "region": "",
    "pt": {
     "titulo": "Locais de saque que quase ninguém conhece em Leonida",
     "resumen": "Vídeo que percorre vários locais escondidos de Leonida com dinheiro, armas raras, cartas colecionáveis e carros em destaque: uma igreja lacrada, um depósito em Port Vice City, um esconderijo de gangue no Palmis Liquor, um acampamento hippie e vários garagens não marcados.",
@@ -260,6 +513,43 @@
    "slug": "contenedor-scoop-subterraneo-01fc2"
   },
   {
+   "id": "yt:5NAkPUXYEhI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5NAkPUXYEhI",
+   "video_id": "5NAkPUXYEhI",
+   "author": "Mr Lawrence",
+   "published_at": "2026-12-27T18:10:21Z",
+   "title_original": "10 More Hidden Clothing Items in GTA 6!",
+   "popularity": 15466,
+   "thumbnail": "https://i.ytimg.com/vi/5NAkPUXYEhI/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Prendas ocultas de ropa en GTA 6",
+   "resumen": "Video que muestra accesorios raros como máscaras, guantes y gafas que se consiguen en lugares poco comunes, algunos ligados a un easter egg de Hyde Island. La descripción no indica los pasos exactos para cada uno.",
+   "zona": "Hyde Island (en uno de los casos)",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Roupas escondidas em GTA 6",
+    "resumen": "Vídeo que mostra acessórios raros como máscaras, luvas e óculos que são conseguidos em locais incomuns, alguns ligados a um easter egg de Hyde Island. A descrição não indica os passos exatos para cada um.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4aa7d32c0f"
+   },
+   "en": {
+    "titulo": "Hidden Clothing Items in GTA 6",
+    "resumen": "Video showing rare accessories such as masks, gloves, and glasses that can be obtained in uncommon locations, some tied to a Hyde Island easter egg. The description does not indicate the exact steps for each one.",
+    "detalle": "",
+    "pasos": [],
+    "src": "4aa7d32c0f"
+   },
+   "slug": "prendas-ocultas-de-ropa-en-gta-6-04ad9"
+  },
+  {
    "id": "yt:L36unO6YnvY",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=L36unO6YnvY",
@@ -288,7 +578,7 @@
     "Revisar el edificio sospechoso",
     "Buscar el secreto en la playa"
    ],
-   "region": "Leonida",
+   "region": "",
    "pt": {
     "titulo": "14 locais não marcados em Leonida",
     "resumen": "Guia em espanhol com 14 localizações ocultas com saques, dinheiro, armas lendárias, veículos exclusivos e colecionáveis, além de um evento secreto com recompensa de 20.000 dólares.",
@@ -322,6 +612,53 @@
     "src": "c20af9b894"
    },
    "slug": "14-lugares-sin-marcar-en-leonida-c8241"
+  },
+  {
+   "id": "yt:nd12uAFW6Gg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nd12uAFW6Gg",
+   "video_id": "nd12uAFW6Gg",
+   "author": "Rockstar Mag'",
+   "published_at": "2026-12-27T16:51:50Z",
+   "title_original": "[GUIDE] GTA 6 - MISSION SECRÈTE POUR OBTENIR LA TRUFFADE THRAX GRATUITEMENT, SANS PROTECTION",
+   "popularity": 4044,
+   "thumbnail": "https://i.ytimg.com/vi/nd12uAFW6Gg/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Misión secreta para obtener la Truffade Thrax",
+   "resumen": "Guía que dice explicar cómo desbloquear una misión secreta que da acceso gratuito a la Truffade Thrax. El texto no incluye los pasos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=k0nvR_u9qgo",
+     "video_id": "k0nvR_u9qgo",
+     "author": "DPJ",
+     "popularity": 2199,
+     "published_at": "2026-12-20T22:00:12Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Missão secreta para obter a Truffade Thrax",
+    "resumen": "Guia que diz explicar como desbloquear uma missão secreta que dá acesso gratuito à Truffade Thrax. O texto não inclui os passos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "bb8ea1ebd3"
+   },
+   "en": {
+    "titulo": "Secret Mission to Get the Truffade Thrax",
+    "resumen": "Guide that says it explains how to unlock a secret mission that grants free access to the Truffade Thrax. The text does not include the steps.",
+    "detalle": "",
+    "pasos": [],
+    "src": "bb8ea1ebd3"
+   },
+   "slug": "mision-secreta-para-obtener-la-truffade-thrax-26e36"
   },
   {
    "id": "yt:l4LjVQRMwpM",
@@ -10157,43 +10494,6 @@
     "src": "f7d4133d32"
    },
    "slug": "robo-sigiloso-al-deposito-de-mercancia-ilegal-de-ptt-1d013"
-  },
-  {
-   "id": "yt:k0nvR_u9qgo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=k0nvR_u9qgo",
-   "video_id": "k0nvR_u9qgo",
-   "author": "DPJ",
-   "published_at": "2026-12-20T22:00:12Z",
-   "title_original": "Don't MISS This SECRET BUGATTI / THRAX in GTA 6! (Hidden QUEST / CAR Guide)",
-   "popularity": 2199,
-   "thumbnail": "https://i.ytimg.com/vi/k0nvR_u9qgo/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Thrax secreto ligado a una misión oculta",
-   "resumen": "Un Truffade Thrax, inspirado en el Bugatti Divo, se obtiene mediante una misión fácil de pasar por alto. El video explica el procedimiento, aunque el texto no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "Iniciar la misión oculta siguiendo la guía del video y completarla para obtener el Truffade Thrax.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un Truffade Thrax, un auto inspirado en el Bugatti Divo, que se obtiene a través de una misión oculta que es fácil de pasar por alto.\n\nEl video explica cómo encontrar la misión, cómo acceder a ella y cómo conseguir el auto. La descripción no detalla los pasos, así que para el procedimiento completo hay que ver el video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Thrax secreto ligado a uma missão oculta",
-    "resumen": "Um Truffade Thrax, inspirado no Bugatti Divo, é obtido por meio de uma missão fácil de passar despercebida. O vídeo explica o procedimento, embora o texto não detalhe os passos.",
-    "detalle": "É um Truffade Thrax, um carro inspirado no Bugatti Divo, que é obtido através de uma missão oculta fácil de passar despercebida.\n\nO vídeo explica como encontrar a missão, como acessá-la e como conseguir o carro. A descrição não detalha os passos, então para o procedimento completo é preciso assistir ao vídeo.",
-    "pasos": [],
-    "src": "ef91e28fa3"
-   },
-   "en": {
-    "titulo": "Secret Thrax tied to a hidden mission",
-    "resumen": "A Truffade Thrax, inspired by the Bugatti Divo, is obtained through an easy-to-miss mission. The video explains the procedure, although the text does not detail the steps.",
-    "detalle": "It is a Truffade Thrax, a car inspired by the Bugatti Divo, obtained through a hidden mission that is easy to miss.\n\nThe video explains how to find the mission, how to access it and how to get the car. The description does not detail the steps, so for the full procedure you need to watch the video.",
-    "pasos": [],
-    "src": "ef91e28fa3"
-   },
-   "slug": "thrax-secreto-ligado-a-una-mision-oculta-672e4"
   },
   {
    "id": "yt:kR6vbUZsYSU",
@@ -26942,376 +27242,6 @@
     "src": "cd1e4ba3ed"
    },
    "slug": "tres-mecanicas-poco-conocidas-da64e"
-  },
-  {
-   "id": "yt:TY7V9UB-T-Q",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=TY7V9UB-T-Q",
-   "video_id": "TY7V9UB-T-Q",
-   "author": "JULEX",
-   "published_at": "2026-12-06T08:30:11Z",
-   "title_original": "GTA 6: Der Heist Guide | Banken ausrauben, beste Waffe & Polizei",
-   "popularity": 10280,
-   "thumbnail": "https://i.ytimg.com/vi/TY7V9UB-T-Q/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Guía de robos: bancos, tiendas, mejores armas y cómo perder a la policía",
-   "resumen": "Guía en alemán sobre robos a bancos, joyerías y tiendas, dónde vender el botín y formas de ganar dinero sin robos. Incluye consejos de armas y de cómo perder la búsqueda policial.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de assaltos: bancos, lojas, melhores armas e como despistar a polícia",
-    "resumen": "Guia em alemão sobre assaltos a bancos, joalherias e lojas, onde vender o butim e formas de ganhar dinheiro sem assaltar. Inclui dicas de armas e de como despistar a busca policial.",
-    "detalle": "",
-    "pasos": [],
-    "src": "3d36cfae7e"
-   },
-   "en": {
-    "titulo": "Robbery guide: banks, stores, best weapons and how to lose the police",
-    "resumen": "German-language guide on robbing banks, jewelry stores and shops, where to sell the loot, and ways to make money without robbing. Includes weapon tips and how to lose the police search.",
-    "detalle": "",
-    "pasos": [],
-    "src": "3d36cfae7e"
-   },
-   "slug": "guia-de-robos-bancos-tiendas-mejores-armas-y-como-perder-a-l-7b3ce"
-  },
-  {
-   "id": "yt:Sk3UbBU03FU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Sk3UbBU03FU",
-   "video_id": "Sk3UbBU03FU",
-   "author": "TheProfessional",
-   "published_at": "2026-12-06T08:19:40Z",
-   "title_original": "How To Rob The Bank Vaults In GTA 6 And Lose Cops Instantly $100,000+ Each Time, Bank Robbery Guide",
-   "popularity": 42429,
-   "thumbnail": "https://i.ytimg.com/vi/Sk3UbBU03FU/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robo a las bóvedas de los bancos y cómo escapar de la policía",
-   "resumen": "Guía para robar las bóvedas de los bancos obteniendo más de 100.000 dólares por vez, con consejos para perder a la policía y vender el botín. Recomienda no robar bancos hasta el final del capítulo 4.",
-   "zona": "",
-   "como_conseguirlo": "Robar las bóvedas de los bancos; dejar el auto en un lugar indicado, repartir el botín con el compañero, perder a los policías y vender el botín junto. El video detalla el orden de los pasos.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "La guía enseña a robar las bóvedas de los bancos, con las que se pueden obtener más de 100.000 dólares por vez. También incluye consejos para perder a la policía y vender el botín.\n\nEl video recomienda no robar bancos hasta el final del capítulo 4.",
-   "pasos": [
-    "Robar las bóvedas de los bancos.",
-    "Dejar el auto en el lugar indicado en el video.",
-    "Repartir la mitad del botín con el compañero.",
-    "Perder a la policía.",
-    "Vender el botín junto con el compañero."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Assalto aos cofres dos bancos e como escapar da polícia",
-    "resumen": "Guia para roubar os cofres dos bancos obtendo mais de 100.000 dólares por vez, com dicas para despistar a polícia e vender o butim. Recomenda não roubar bancos até o final do capítulo 4.",
-    "detalle": "O guia ensina a roubar os cofres dos bancos, com os quais é possível obter mais de 100.000 dólares por vez. Também inclui dicas para despistar a polícia e vender o butim.\n\nO vídeo recomenda não roubar bancos até o final do capítulo 4.",
-    "pasos": [
-     "Roubar os cofres dos bancos.",
-     "Deixar o carro no local indicado no vídeo.",
-     "Dividir metade do butim com o parceiro.",
-     "Despistar a polícia.",
-     "Vender o butim junto com o parceiro."
-    ],
-    "src": "5f38d60f7b"
-   },
-   "en": {
-    "titulo": "Robbing Bank Vaults and How to Escape the Police",
-    "resumen": "Guide to robbing bank vaults for more than $100,000 per run, with tips for losing the police and selling the loot. Recommends not robbing banks until the end of Chapter 4.",
-    "detalle": "The guide shows how to rob bank vaults, which can yield more than $100,000 per run. It also includes tips for losing the police and selling the loot.\n\nThe video recommends not robbing banks until the end of Chapter 4.",
-    "pasos": [
-     "Rob the bank vaults.",
-     "Leave the car in the spot indicated in the video.",
-     "Split half of the loot with your partner.",
-     "Lose the police.",
-     "Sell the loot together with your partner."
-    ],
-    "src": "5f38d60f7b"
-   },
-   "slug": "robo-a-las-bovedas-de-los-bancos-y-como-escapar-de-la-polici-7dd07"
-  },
-  {
-   "id": "yt:TQ1b4aw-HoM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=TQ1b4aw-HoM",
-   "video_id": "TQ1b4aw-HoM",
-   "author": "MrRoflWaffles",
-   "published_at": "2026-12-06T06:50:13Z",
-   "title_original": "37 *ADVANCED* SECRET VEHICLE MECHANICS I Wish I Knew Sooner in GTA 6",
-   "popularity": 329935,
-   "thumbnail": "https://i.ytimg.com/vi/TQ1b4aw-HoM/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "37 mecánicas avanzadas de vehículos",
-   "resumen": "Video con consejos de vehículos: bases militares, huidas, autos anfibios, supercarros, motos y un jet, entre otros.",
-   "zona": "Varias",
-   "como_conseguirlo": "El video desarrolla cada truco en su capítulo; la descripción solo lista los temas.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "37 mecânicas avançadas de veículos",
-    "resumen": "Vídeo com dicas sobre veículos: bases militares, fugas, carros anfíbios, superesportivos, motos e um jato, entre outros.",
-    "detalle": "",
-    "pasos": [],
-    "src": "30ab416540"
-   },
-   "en": {
-    "titulo": "37 Advanced Vehicle Mechanics",
-    "resumen": "Video with vehicle tips: military bases, escapes, amphibious cars, supercars, motorcycles and a jet, among others.",
-    "detalle": "",
-    "pasos": [],
-    "src": "30ab416540"
-   },
-   "slug": "37-mecanicas-avanzadas-de-vehiculos-6641e"
-  },
-  {
-   "id": "yt:SzLyDD_eYTs",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=SzLyDD_eYTs",
-   "video_id": "SzLyDD_eYTs",
-   "author": "ZacCoxTV",
-   "published_at": "2026-12-06T05:19:04Z",
-   "title_original": "GTA 6 LANCE VANCE EASTER EGG (RETURNING CHARACTERS IN GTA 6)",
-   "popularity": 25390,
-   "thumbnail": "https://i.ytimg.com/vi/SzLyDD_eYTs/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cameo de Lance Vance en el Malibu Club",
-   "resumen": "Lance Vance aparece en el Malibu Club de Vice City usando el uniforme de policía de GTA Vice City. El video también menciona que Ricardo Diaz tendría un modelo secreto aún no encontrado.",
-   "zona": "Malibu Club, Vice City",
-   "como_conseguirlo": "Entrar al Malibu Club en Vice City y observar a Lance Vance.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Entrar al Malibu Club en Vice City.",
-    "Observar a Lance Vance, que usa el uniforme de policía de GTA Vice City."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Cameo de Lance Vance no Malibu Club",
-    "resumen": "Lance Vance aparece no Malibu Club de Vice City usando o uniforme de policial de GTA Vice City. O vídeo também menciona que Ricardo Diaz teria um modelo secreto ainda não encontrado.",
-    "detalle": "",
-    "pasos": [
-     "Entrar no Malibu Club em Vice City.",
-     "Observar Lance Vance, que usa o uniforme de policial de GTA Vice City."
-    ],
-    "src": "47162e70e6"
-   },
-   "en": {
-    "titulo": "Lance Vance Cameo at the Malibu Club",
-    "resumen": "Lance Vance appears at the Malibu Club in Vice City wearing the police uniform from GTA Vice City. The video also mentions that Ricardo Diaz would have a secret model that has not yet been found.",
-    "detalle": "",
-    "pasos": [
-     "Enter the Malibu Club in Vice City.",
-     "Look for Lance Vance, who is wearing the police uniform from GTA Vice City."
-    ],
-    "src": "47162e70e6"
-   },
-   "slug": "cameo-de-lance-vance-en-el-malibu-club-86ff0"
-  },
-  {
-   "id": "yt:gO7R1VQnmE0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=gO7R1VQnmE0",
-   "video_id": "gO7R1VQnmE0",
-   "author": "Hollow",
-   "published_at": "2026-12-06T03:45:27Z",
-   "title_original": "I Stole Every Rare Car in GTA 6 for THIS..",
-   "popularity": 73473,
-   "thumbnail": "https://i.ytimg.com/vi/gO7R1VQnmE0/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Colección de autos de Randy",
-   "resumen": "Recorrido por la misión de Randy que consiste en robar los autos de su lista de deseos en Vice City y Leonida, y completar las misiones finales de Supply & Demand con la recompensa al terminar la colección.",
-   "zona": "Vice City y Leonida",
-   "como_conseguirlo": "Robar todos los autos de lujo y superdeportivos de la lista de deseos de Randy y completar las misiones finales \"Supply & Demand\".",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Robar los autos de lujo y superdeportivos de la lista de deseos de Randy.",
-    "Completar las misiones finales \"Supply & Demand\"."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Coleção de carros de Randy",
-    "resumen": "Percurso pela missão de Randy, que consiste em roubar os carros da lista de desejos dele em Vice City e Leonida, e completar as missões finais de Supply & Demand, com a recompensa ao terminar a coleção.",
-    "detalle": "",
-    "pasos": [
-     "Roubar os carros de luxo e superesportivos da lista de desejos de Randy.",
-     "Completar as missões finais \"Supply & Demand\"."
-    ],
-    "src": "21e5203f1f"
-   },
-   "en": {
-    "titulo": "Randy's Car Collection",
-    "resumen": "A walkthrough of Randy's mission, which involves stealing the cars on his wish list in Vice City and Leonida, and completing the final Supply & Demand missions, with the reward unlocked upon finishing the collection.",
-    "detalle": "",
-    "pasos": [
-     "Steal the luxury cars and supercars on Randy's wish list.",
-     "Complete the final \"Supply & Demand\" missions."
-    ],
-    "src": "21e5203f1f"
-   },
-   "slug": "coleccion-de-autos-de-randy-8dc1a",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=7wy_S3tEYO0",
-     "video_id": "7wy_S3tEYO0",
-     "author": "Bosco Play",
-     "popularity": 3971,
-     "published_at": "2026-12-13T12:36:51Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:FxCfXnThgIU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=FxCfXnThgIU",
-   "video_id": "FxCfXnThgIU",
-   "author": "IslaTozToz ",
-   "published_at": "2026-12-06T02:19:43Z",
-   "title_original": "Rarest Car in GTA 6 Hidden in a Container #GTA6 #GTAVI #Shorts #popular #RareCars #ViceCity #GTA #yt",
-   "popularity": 2843,
-   "thumbnail": "https://i.ytimg.com/vi/FxCfXnThgIU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Auto raro escondido en un contenedor",
-   "resumen": "Un auto raro (Invetero Oubliette Coquette) estaría escondido dentro de un contenedor y se restaura en Capri Classic. Hay que completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte y tener un espacio libre en el garaje para registrarlo en Pay 'N' Spray.",
-   "zona": "Capri Classic",
-   "como_conseguirlo": "Completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte; encontrar el auto dentro de un contenedor; restaurarlo en Capri Classic; tener un espacio libre en el garaje y registrarlo en Pay 'N' Spray.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Un auto raro, el Invetero Oubliette Coquette, estaría escondido dentro de un contenedor. Para restaurarlo hay que llevarlo a Capri Classic.\n\nEl hallazgo depende de la misión principal \"Meet the Heders\", que desbloquea la herramienta de corte necesaria para abrir el contenedor. Además, hace falta tener un espacio libre en el garaje para poder registrar el auto en Pay 'N' Spray.",
-   "pasos": [
-    "Completar la misión principal \"Meet the Heders\" para desbloquear la herramienta de corte.",
-    "Encontrar el auto dentro de un contenedor.",
-    "Restaurar el auto en Capri Classic.",
-    "Tener un espacio libre en el garaje.",
-    "Registrar el auto en Pay 'N' Spray."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Carro raro escondido em um contêiner",
-    "resumen": "Um carro raro (Invetero Oubliette Coquette) estaria escondido dentro de um contêiner e é restaurado na Capri Classic. É preciso completar a missão principal \"Meet the Heders\" para desbloquear a ferramenta de corte e ter uma vaga livre na garagem para registrá-lo na Pay 'N' Spray.",
-    "detalle": "Um carro raro, o Invetero Oubliette Coquette, estaria escondido dentro de um contêiner. Para restaurá-lo, é preciso levá-lo até a Capri Classic.\n\nA descoberta depende da missão principal \"Meet the Heders\", que desbloqueia a ferramenta de corte necessária para abrir o contêiner. Além disso, é preciso ter uma vaga livre na garagem para poder registrar o carro na Pay 'N' Spray.",
-    "pasos": [
-     "Completar a missão principal \"Meet the Heders\" para desbloquear a ferramenta de corte.",
-     "Encontrar o carro dentro de um contêiner.",
-     "Restaurar o carro na Capri Classic.",
-     "Ter uma vaga livre na garagem.",
-     "Registrar o carro na Pay 'N' Spray."
-    ],
-    "src": "23068d4944"
-   },
-   "en": {
-    "titulo": "Rare Car Hidden in a Container",
-    "resumen": "A rare car (Invetero Oubliette Coquette) is reportedly hidden inside a container and is restored at Capri Classic. You need to complete the main mission \"Meet the Heders\" to unlock the cutting tool and have a free garage slot to register it at Pay 'N' Spray.",
-    "detalle": "A rare car, the Invetero Oubliette Coquette, is reportedly hidden inside a container. To restore it, you need to take it to Capri Classic.\n\nThe find depends on the main mission \"Meet the Heders\", which unlocks the cutting tool needed to open the container. You also need a free garage slot to register the car at Pay 'N' Spray.",
-    "pasos": [
-     "Complete the main mission \"Meet the Heders\" to unlock the cutting tool.",
-     "Find the car inside a container.",
-     "Restore the car at Capri Classic.",
-     "Have a free slot in the garage.",
-     "Register the car at Pay 'N' Spray."
-    ],
-    "src": "23068d4944"
-   },
-   "slug": "auto-raro-escondido-en-un-contenedor-f3890"
-  },
-  {
-   "id": "yt:bEuASq8tYUg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=bEuASq8tYUg",
-   "video_id": "bEuASq8tYUg",
-   "author": "kforkevo",
-   "published_at": "2026-12-06T02:01:53Z",
-   "title_original": "How to Get the Rarest G-Wagon in GTA 6",
-   "popularity": 8562,
-   "thumbnail": "https://i.ytimg.com/vi/bEuASq8tYUg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cómo conseguir el G-Wagon más raro",
-   "resumen": "El Dubsta personal de Dre'Quan con kit widebody, que se obtiene robándolo durante la misión Mall Rats tras una secuencia específica con Billy.",
-   "zona": "Vice City (Atlantic Court Garage)",
-   "como_conseguirlo": "1) Desbloquear el Thrillbilly Mud Club hablando con Wyman y completar las 2 primeras misiones secundarias de Billy. 2) En el Capítulo 3, Billy propone la misión Mall Rats en Vice City. 3) Antes de empezarla, guardar manualmente y comprar el Atlantic Court Garage. 4) Tras el robo a la joyería, seguir a Billy en la moto de tierra y, después de cruzar el agua, robar el Dubsta negro que va delante. 5) Llevarlo al garaje y terminar la misión. 6) En el juego libre, sacarlo del garaje y registrarlo en un Pay 'n' Spray.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Es el Dubsta personal de Dre'Quan, con kit widebody inspirado en el Brabus G63, defensas personalizadas, luces en el techo e interior estilo Louis Vuitton que, según el video, no se puede conseguir de forma normal. Se obtiene robándolo durante la misión Mall Rats, en Vice City.\n\nSegún el video, hay una sola forma de conseguirlo. Requiere desbloquear el Thrillbilly Mud Club, completar las dos primeras misiones secundarias de Billy y comprar el Atlantic Court Garage antes de empezar Mall Rats. El Dubsta negro aparece durante la misión, justo después de cruzar el agua siguiendo a Billy en la moto de tierra.",
-   "pasos": [
-    "Desbloquear el Thrillbilly Mud Club hablando con Wyman y completar las 2 primeras misiones secundarias de Billy.",
-    "En el Capítulo 3, Billy propone la misión Mall Rats en Vice City.",
-    "Antes de empezarla, guardar manualmente y comprar el Atlantic Court Garage.",
-    "Tras el robo a la joyería, seguir a Billy en la moto de tierra y, después de cruzar el agua, robar el Dubsta negro que va delante.",
-    "Llevarlo al garaje y terminar la misión.",
-    "En el juego libre, sacarlo del garaje y registrarlo en un Pay 'n' Spray."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como conseguir o G-Wagon mais raro",
-    "resumen": "O Dubsta pessoal de Dre'Quan com kit widebody, que se obtém roubando-o durante a missão Mall Rats após uma sequência específica com Billy.",
-    "detalle": "É o Dubsta pessoal de Dre'Quan, com kit widebody inspirado no Brabus G63, para-choques personalizados, luzes no teto e interior estilo Louis Vuitton que, segundo o vídeo, não pode ser conseguido de forma normal. Obtém-se roubando-o durante a missão Mall Rats, em Vice City.\n\nSegundo o vídeo, há apenas uma forma de conseguí-lo. É preciso desbloquear o Thrillbilly Mud Club, completar as duas primeiras missões secundárias de Billy e comprar o Atlantic Court Garage antes de começar Mall Rats. O Dubsta preto aparece durante a missão, logo depois de atravessar a água seguindo Billy na moto de terra.",
-    "pasos": [
-     "Desbloquear o Thrillbilly Mud Club conversando com Wyman e completar as 2 primeiras missões secundárias de Billy.",
-     "No Capítulo 3, Billy propõe a missão Mall Rats em Vice City.",
-     "Antes de começá-la, salvar manualmente e comprar o Atlantic Court Garage.",
-     "Após o roubo à joalheria, seguir Billy na moto de terra e, depois de atravessar a água, roubar o Dubsta preto que vai à frente.",
-     "Levá-lo à garagem e terminar a missão.",
-     "No modo livre, tirá-lo da garagem e registrá-lo em um Pay 'n' Spray."
-    ],
-    "src": "94e66d65a7"
-   },
-   "en": {
-    "titulo": "How to Get the Rarest G-Wagon",
-    "resumen": "Dre'Quan's personal Dubsta with widebody kit, obtained by stealing it during the Mall Rats mission after a specific sequence with Billy.",
-    "detalle": "This is Dre'Quan's personal Dubsta, with a widebody kit inspired by the Brabus G63, custom bumpers, roof lights and a Louis Vuitton-style interior that, according to the video, cannot be obtained normally. It is acquired by stealing it during the Mall Rats mission in Vice City.\n\nAccording to the video, there is only one way to get it. It requires unlocking Thrillbilly Mud Club, completing Billy's first two side missions and buying the Atlantic Court Garage before starting Mall Rats. The black Dubsta appears during the mission, right after crossing the water while following Billy on the dirt bike.",
-    "pasos": [
-     "Unlock Thrillbilly Mud Club by talking to Wyman and complete Billy's first 2 side missions.",
-     "In Chapter 3, Billy proposes the Mall Rats mission in Vice City.",
-     "Before starting it, save manually and buy the Atlantic Court Garage.",
-     "After the jewelry store robbery, follow Billy on the dirt bike and, after crossing the water, steal the black Dubsta driving ahead.",
-     "Take it to the garage and finish the mission.",
-     "In free roam, take it out of the garage and register it at a Pay 'n' Spray."
-    ],
-    "src": "94e66d65a7"
-   },
-   "slug": "como-conseguir-el-g-wagon-mas-raro-76378",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=MiZ0qDJSfQQ",
-     "video_id": "MiZ0qDJSfQQ",
-     "author": "CONE 11",
-     "popularity": 6715,
-     "published_at": "2026-12-06T15:00:26Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=CSIH4tTq58M",
-     "video_id": "CSIH4tTq58M",
-     "author": "Unpacked Gaming",
-     "popularity": 6455,
-     "published_at": "2026-12-13T05:15:41Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=1MkKBXR_H7c",
-     "video_id": "1MkKBXR_H7c",
-     "author": "LunarGaming",
-     "popularity": 6381,
-     "published_at": "2026-12-12T16:21:25Z"
-    }
-   ]
   }
  ]
 }
