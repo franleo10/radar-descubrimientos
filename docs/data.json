@@ -1,7 +1,425 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-28T19:00:36Z",
+ "updated_at": "2026-12-29T02:58:44Z",
  "entries": [
+  {
+   "id": "yt:YTCij9faunk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=YTCij9faunk",
+   "video_id": "YTCij9faunk",
+   "author": "DEX ON GTA",
+   "published_at": "2026-12-28T21:00:32Z",
+   "title_original": "This GTA 6 Clothing Store Hides A SECRET Safe #gta6 #gta #gtavi",
+   "popularity": 2895,
+   "thumbnail": "https://i.ytimg.com/vi/YTCij9faunk/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Sala secreta en la tienda Drip Drops",
+   "resumen": "La tienda de ropa Drip Drops tiene una habitación oculta detrás de una pared, con una caja fuerte llena de dinero. Dentro hay una libreta con el código de una segunda caja fuerte en el edificio amarillo de atrás.",
+   "zona": "Drip Drops, edificio amarillo de atrás",
+   "como_conseguirlo": "Encontrar la pared falsa de la tienda Drip Drops y abrir la caja fuerte interior. Usar el código de la libreta para la caja fuerte del edificio amarillo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La tienda de ropa Drip Drops tiene una habitación oculta detrás de una pared falsa. Adentro hay una caja fuerte llena de dinero, y en su interior una libreta con el código de una segunda caja fuerte en el edificio amarillo de atrás.\n\nAl salir también hay un peinado secreto para Lucia.",
+   "pasos": [
+    "Encontrar la pared falsa de la tienda Drip Drops.",
+    "Abrir la caja fuerte que está dentro de la habitación oculta.",
+    "Usar el código de la libreta para abrir la caja fuerte del edificio amarillo de atrás."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Sala secreta na loja Drip Drops",
+    "resumen": "A loja de roupas Drip Drops tem um cômodo oculto atrás de uma parede, com um cofre cheio de dinheiro. Dentro há um caderninho com o código de um segundo cofre no prédio amarelo dos fundos.",
+    "detalle": "A loja de roupas Drip Drops tem um cômodo oculto atrás de uma parede falsa. Lá dentro há um cofre cheio de dinheiro e, em seu interior, um caderninho com o código de um segundo cofre no prédio amarelo dos fundos.\n\nAo sair, também há um penteado secreto para a Lucia.",
+    "pasos": [
+     "Encontrar a parede falsa da loja Drip Drops.",
+     "Abrir o cofre que fica dentro do cômodo oculto.",
+     "Usar o código do caderninho para abrir o cofre do prédio amarelo dos fundos."
+    ],
+    "src": "b437efa0a2"
+   },
+   "en": {
+    "titulo": "Secret Room in the Drip Drops Store",
+    "resumen": "The Drip Drops clothing store has a hidden room behind a wall, with a safe full of money. Inside is a notebook with the code to a second safe in the yellow building out back.",
+    "detalle": "The Drip Drops clothing store has a hidden room behind a fake wall. Inside there is a safe full of money, and inside that safe is a notebook with the code to a second safe in the yellow building out back.\n\nOn the way out, there is also a secret hairstyle for Lucia.",
+    "pasos": [
+     "Find the fake wall in the Drip Drops store.",
+     "Open the safe inside the hidden room.",
+     "Use the code from the notebook to open the safe in the yellow building out back."
+    ],
+    "src": "b437efa0a2"
+   },
+   "slug": "sala-secreta-en-la-tienda-drip-drops-8ab85"
+  },
+  {
+   "id": "yt:6Wxycabl5yY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6Wxycabl5yY",
+   "video_id": "6Wxycabl5yY",
+   "author": "Gamenomics",
+   "published_at": "2026-12-28T20:09:57Z",
+   "title_original": "If You Get THIS Text in GTA 6, DO NOT Walk Outside! 💥📱",
+   "popularity": 7140,
+   "thumbnail": "https://i.ytimg.com/vi/6Wxycabl5yY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Emboscada de autos de Little Cuba",
+   "resumen": "Al comprar en Ammu-Nation puede llegar un mensaje sobre un auto asegurado. Al salir, el auto explota y llega otro mensaje que lo llama un recuerdo de Little Cuba.",
+   "zona": "Ammu-Nation",
+   "como_conseguirlo": "Comprar en Ammu-Nation. Si llega el mensaje sobre el seguro del auto, no salir caminando en ese momento.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Si al comprar en Ammu-Nation llega el mensaje sobre un auto asegurado, no conviene salir caminando en ese momento. Según el video, al salir el auto explota y llega otro mensaje que lo llama un recuerdo de Little Cuba.\n\nSe trata de una emboscada aleatoria de autos de Little Cuba.",
+   "pasos": [
+    "Comprar en Ammu-Nation.",
+    "Si llega el mensaje 'You got a nice car. Hope you got insurance on it', no salir caminando en ese momento."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Emboscada de carros em Little Cuba",
+    "resumen": "Ao comprar na Ammu-Nation pode chegar uma mensagem sobre um carro segurado. Ao sair, o carro explode e chega outra mensagem que o chama de uma lembrança de Little Cuba.",
+    "detalle": "Se ao comprar na Ammu-Nation chegar a mensagem sobre um carro segurado, não é bom sair andando naquele momento. Segundo o vídeo, ao sair o carro explode e chega outra mensagem que o chama de uma lembrança de Little Cuba.\n\nTrata-se de uma emboscada aleatória de carros de Little Cuba.",
+    "pasos": [
+     "Comprar na Ammu-Nation.",
+     "Se chegar a mensagem 'You got a nice car. Hope you got insurance on it', não sair andando naquele momento."
+    ],
+    "src": "a051666e7b"
+   },
+   "en": {
+    "titulo": "Little Cuba Car Ambush",
+    "resumen": "When buying at Ammu-Nation, a message about an insured car can appear. On leaving, the car explodes and another message follows, calling it a Little Cuba memory.",
+    "detalle": "If the message about an insured car appears when buying at Ammu-Nation, it's best not to walk out at that moment. According to the video, on leaving the car explodes and another message follows, calling it a Little Cuba memory.\n\nThis is a random Little Cuba car ambush.",
+    "pasos": [
+     "Buy something at Ammu-Nation.",
+     "If the message 'You got a nice car. Hope you got insurance on it' appears, don't walk out at that moment."
+    ],
+    "src": "a051666e7b"
+   },
+   "slug": "emboscada-de-autos-de-little-cuba-911fe"
+  },
+  {
+   "id": "yt:32MbqlIUYJY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=32MbqlIUYJY",
+   "video_id": "32MbqlIUYJY",
+   "author": "Noxx",
+   "published_at": "2026-12-28T19:05:27Z",
+   "title_original": "GTA 6: ¡NUEVOS Lugares SIN MARCAR que NADIE VISITA! (Mucho Dinero y Botín)",
+   "popularity": 15377,
+   "thumbnail": "https://i.ytimg.com/vi/32MbqlIUYJY/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Lugares sin marcar con botín en GTA 6",
+   "resumen": "El video recorre varios lugares sin marcar en el mapa con dinero, armas y recompensas. Entre ellos hay un granero, bloques de apartamentos, una casa en Capri y un yate abandonado.",
+   "zona": "Vice City, Monte Kalaga, Capri, Grass Rivers, Ocean Beach, Draper Island",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video recorre lugares sin marcar en el mapa que tienen dinero, botines, armas y recompensas. Entre ellos aparecen la terminal del puerto en Vice City, el granero rojo en Monte Kalaga, dos bloques de apartamentos, una casa con garaje en Capri, una torre inaccesible en Grass Rivers, un almacén bloqueado en Ocean Beach, un yate abandonado en el océano y un contenedor en Draper Island.\n\nEl video también menciona un secreto detrás de la peluquería y un secreto del flamenco, aunque la descripción no detalla cómo llegar a ellos.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Locais não marcados com saque em GTA 6",
+    "resumen": "O vídeo percorre vários locais não marcados no mapa com dinheiro, armas e recompensas. Entre eles há um celeiro, blocos de apartamentos, uma casa em Capri e um iate abandonado.",
+    "detalle": "O vídeo percorre locais não marcados no mapa que têm dinheiro, saques, armas e recompensas. Entre eles aparecem o terminal do porto em Vice City, o celeiro vermelho em Monte Kalaga, dois blocos de apartamentos, uma casa com garagem em Capri, uma torre inacessível em Grass Rivers, um armazém bloqueado em Ocean Beach, um iate abandonado no oceano e um contêiner em Draper Island.\n\nO vídeo também menciona um segredo atrás da barbearia e um segredo do flamenco, embora a descrição não detalhe como chegar até eles.",
+    "pasos": [],
+    "src": "42cb0fbd58"
+   },
+   "en": {
+    "titulo": "Unmarked Loot Spots in GTA 6",
+    "resumen": "The video goes through several unmarked spots on the map with money, weapons and rewards. They include a barn, apartment blocks, a house in Capri and an abandoned yacht.",
+    "detalle": "The video goes through unmarked spots on the map that hold money, loot, weapons and rewards. These include the port terminal in Vice City, the red barn in Monte Kalaga, two apartment blocks, a house with a garage in Capri, an inaccessible tower in Grass Rivers, a blocked warehouse in Ocean Beach, an abandoned yacht in the ocean and a container on Draper Island.\n\nThe video also mentions a secret behind the barbershop and a flamingo secret, although the description does not detail how to reach them.",
+    "pasos": [],
+    "src": "42cb0fbd58"
+   },
+   "slug": "lugares-sin-marcar-con-botin-en-gta-6-4d22d"
+  },
+  {
+   "id": "yt:6suO1tsJ8Ok",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6suO1tsJ8Ok",
+   "video_id": "6suO1tsJ8Ok",
+   "author": "ViceWanted",
+   "published_at": "2026-12-28T18:50:24Z",
+   "title_original": "3 Secret GTA 6 Loot Spots ($70,000 Cash + Free Rifle!) #gta6",
+   "popularity": 3977,
+   "thumbnail": "https://i.ytimg.com/vi/6suO1tsJ8Ok/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Tres escondites de botín en GTA 6",
+   "resumen": "El video muestra tres lugares con botín, entre ellos una caja fuerte en el Lago Leonida y una cabaña en Tallaloko con unos 70.000 dólares. También menciona un rifle gratis en Downtown y un cuchillo escondido.",
+   "zona": "Downtown, Lago Leonida, Watson Bay, Tallaloko",
+   "como_conseguirlo": "Según el video, la laptop de Watson Bay lleva al escondite de Tallaloko. No detalla los pasos para el resto de los lugares.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay tres escondites de botín: un rifle gratis en Downtown, una caja fuerte en el Lago Leonida y un cuchillo escondido. El video también menciona una cabaña en Tallaloko con unos 70.000 dólares, a la que lleva la laptop de Watson Bay.\n\nLos datos no dan los pasos para los lugares que no son la cabaña de Tallaloko.",
+   "pasos": [
+    "Encontrar la laptop en Watson Bay.",
+    "Seguir lo que indica la laptop hasta el escondite de la cabaña de Tallaloko, con unos 70.000 dólares."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três esconderijos de saque em GTA 6",
+    "resumen": "O vídeo mostra três locais com saque, entre eles um cofre no Lago Leonida e uma cabana em Tallaloko com cerca de 70.000 dólares. Também menciona um rifle grátis em Downtown e uma faca escondida.",
+    "detalle": "Há três esconderijos de saque: um rifle grátis em Downtown, um cofre no Lago Leonida e uma faca escondida. O vídeo também menciona uma cabana em Tallaloko com cerca de 70.000 dólares, à qual leva o laptop de Watson Bay.\n\nOs dados não trazem os passos para os locais que não são a cabana de Tallaloko.",
+    "pasos": [
+     "Encontrar o laptop em Watson Bay.",
+     "Seguir o que indica o laptop até o esconderijo da cabana de Tallaloko, com cerca de 70.000 dólares."
+    ],
+    "src": "05325de7b4"
+   },
+   "en": {
+    "titulo": "Three Loot Hiding Spots in GTA 6",
+    "resumen": "The video shows three loot spots, including a safe at Lake Leonida and a cabin in Tallaloko with about $70,000. It also mentions a free rifle in Downtown and a hidden knife.",
+    "detalle": "There are three loot hiding spots: a free rifle in Downtown, a safe at Lake Leonida and a hidden knife. The video also mentions a cabin in Tallaloko with about $70,000, which the laptop in Watson Bay leads to.\n\nThe data does not give steps for the spots other than the Tallaloko cabin.",
+    "pasos": [
+     "Find the laptop in Watson Bay.",
+     "Follow what the laptop indicates to the hiding spot in the Tallaloko cabin, with about $70,000."
+    ],
+    "src": "05325de7b4"
+   },
+   "slug": "tres-escondites-de-botin-en-gta-6-f7425"
+  },
+  {
+   "id": "yt:RyEf-Bfwa6U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=RyEf-Bfwa6U",
+   "video_id": "RyEf-Bfwa6U",
+   "author": "Lost Save Point",
+   "published_at": "2026-12-28T17:30:13Z",
+   "title_original": "GTA 6's Secret Robot Stash Is Easy to Miss",
+   "popularity": 7138,
+   "thumbnail": "https://i.ytimg.com/vi/RyEf-Bfwa6U/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Escondite del robot Domestobot",
+   "resumen": "Un escondite secreto dentro de un Domestobot da dinero y un reloj Crowex Submerge. Según la publicación, el robot tiene un compartimento oculto que se activa desde un cuarto de almacenamiento.",
+   "zona": "",
+   "como_conseguirlo": "Entrar por la puerta trasera del lugar marcado en el mapa y revisar el cuarto de almacenamiento para activar el compartimento del robot.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Dentro de un Domestobot hay un escondite secreto que da dinero y un reloj Crowex Submerge. Según la descripción, la mayoría de los jugadores pasa de largo.\n\nEl escondite se activa desde un cuarto de almacenamiento al que se llega por la puerta trasera del lugar marcado en el mapa.",
+   "pasos": [
+    "Ir al lugar marcado en el mapa y entrar por la puerta trasera.",
+    "Revisar el cuarto de almacenamiento para activar el compartimento oculto del robot.",
+    "Tomar los Marked Bills ($1,800), $1,200 extra y el reloj Crowex Submerge."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Esconderijo do robô Domestobot",
+    "resumen": "Um esconderijo secreto dentro de um Domestobot dá dinheiro e um relógio Crowex Submerge. Segundo a publicação, o robô tem um compartimento oculto que é ativado a partir de um depósito.",
+    "detalle": "Dentro de um Domestobot há um esconderijo secreto que dá dinheiro e um relógio Crowex Submerge. Segundo a descrição, a maioria dos jogadores passa direto.\n\nO esconderijo é ativado a partir de um depósito ao qual se chega pela porta traseira do local marcado no mapa.",
+    "pasos": [
+     "Ir ao local marcado no mapa e entrar pela porta traseira.",
+     "Revistar o depósito para ativar o compartimento oculto do robô.",
+     "Pegar as Marked Bills ($1,800), $1,200 extras e o relógio Crowex Submerge."
+    ],
+    "src": "bee736b2a6"
+   },
+   "en": {
+    "titulo": "Domestobot Hiding Spot",
+    "resumen": "A secret hiding spot inside a Domestobot gives money and a Crowex Submerge watch. According to the post, the robot has a hidden compartment that is triggered from a storage room.",
+    "detalle": "Inside a Domestobot there is a secret hiding spot that gives money and a Crowex Submerge watch. According to the description, most players walk right past it.\n\nThe hiding spot is triggered from a storage room, reached through the back door of the location marked on the map.",
+    "pasos": [
+     "Go to the location marked on the map and enter through the back door.",
+     "Check the storage room to activate the robot's hidden compartment.",
+     "Take the Marked Bills ($1,800), an extra $1,200 and the Crowex Submerge watch."
+    ],
+    "src": "bee736b2a6"
+   },
+   "slug": "escondite-del-robot-domestobot-f2a18"
+  },
+  {
+   "id": "yt:5GKE6NVfuT0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5GKE6NVfuT0",
+   "video_id": "5GKE6NVfuT0",
+   "author": "CammyG",
+   "published_at": "2026-12-28T17:00:07Z",
+   "title_original": "How to Get ALL 50 Stick Ups to Work in GTA 6",
+   "popularity": 3558,
+   "thumbnail": "https://i.ytimg.com/vi/5GKE6NVfuT0/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Cómo completar los 50 Stick Ups",
+   "resumen": "Guía para que los 50 Stick Ups cuenten como completos para el 100% de GTA 6. El autor dice haber probado qué funciona y qué no.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Para que los 50 Stick Ups cuenten como completos para el 100% de GTA 6, deben estar \"Full Completed\". El autor dice haber pasado un día entero probando qué funciona y qué no, para que se pueda hacer más rápido y de forma consistente.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como completar os 50 Stick Ups",
+    "resumen": "Guia para que os 50 Stick Ups contem como completos para os 100% de GTA 6. O autor diz ter testado o que funciona e o que não funciona.",
+    "detalle": "Para que os 50 Stick Ups contem como completos para os 100% de GTA 6, eles devem estar \"Full Completed\". O autor diz ter passado um dia inteiro testando o que funciona e o que não funciona, para que isso possa ser feito mais rápido e de forma consistente.",
+    "pasos": [],
+    "src": "80829720af"
+   },
+   "en": {
+    "titulo": "How to Complete the 50 Stick Ups",
+    "resumen": "Guide to making the 50 Stick Ups count as complete for GTA 6's 100%. The author says they tested what works and what doesn't.",
+    "detalle": "For the 50 Stick Ups to count as complete toward GTA 6's 100%, they must be \"Full Completed\". The author says they spent an entire day testing what works and what doesn't, so it can be done faster and more consistently.",
+    "pasos": [],
+    "src": "80829720af"
+   },
+   "slug": "como-completar-los-50-stick-ups-e51ad"
+  },
+  {
+   "id": "yt:28GQR83Lj_U",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=28GQR83Lj_U",
+   "video_id": "28GQR83Lj_U",
+   "author": "JTM",
+   "published_at": "2026-12-28T15:29:45Z",
+   "title_original": "Por que você NÃO deve comprar garagem no GTA 6",
+   "popularity": 2630,
+   "thumbnail": "https://i.ytimg.com/vi/28GQR83Lj_U/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Garajes gratis en GTA 6",
+   "resumen": "El video lista diez garajes que se consiguen gratis, con sus códigos y recompensas. Dice que son 14 plazas y que dos se pueden perder si no se hacen a tiempo.",
+   "zona": "Port Gellhorn, Diablo Roofing, Del Rio Boulevard, Southside Storage, Domestic Timbers, Thompson Court, McClane Garage",
+   "como_conseguirlo": "Port Gellhorn: completar la misión Daily Driver de Moses en el capítulo 2. Del Rio Boulevard: usar el código 92665 con la contraseña del notebook Muffins-Queen-15 antes del fin del capítulo 3. Southside Storage: código 1010 tras Dealer's Choice.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Hay diez garajes que se consiguen gratis, con sus códigos y recompensas, que suman 14 plazas. Dos de ellos se pueden perder si no se hacen a tiempo: el de Del Rio Boulevard, antes del fin del capítulo 3, y el de Southside Storage, porque el post con el código desaparece del feed.\n\nLos garajes están repartidos en distintas zonas, como Port Gellhorn, Diablo Roofing, Del Rio Boulevard (La Perle), Southside Storage (Salton), Domestic Timbers, Thompson Court, NE 15th Street, Pegassi Residences y McClane Garage (East Hamlet).",
+   "pasos": [
+    "En Port Gellhorn, completar la misión Daily Driver de Moses en el capítulo 2.",
+    "En Diablo Roofing, escanear las 112 piezas de arte del AHOL (la 112ª solo en el capítulo 2).",
+    "En Del Rio Boulevard, usar la contraseña del notebook Muffins-Queen-15 y el código 92665 antes del fin del capítulo 3.",
+    "En Southside Storage, usar el código 1010 tras completar Dealer's Choice.",
+    "En Thompson Court, completar Company Cars en el capítulo 4.",
+    "En NE 15th Street, avanzar con la virada del capítulo 4 al 5.",
+    "En Pegassi Residences, completar Operation Savage Glory en el capítulo 5.",
+    "En McClane Garage, reclamarlo después de la última misión."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Garagens grátis em GTA 6",
+    "resumen": "O vídeo lista dez garagens que podem ser conseguidas de graça, com seus códigos e recompensas. Diz que são 14 vagas e que duas podem ser perdidas se não forem feitas a tempo.",
+    "detalle": "Há dez garagens que podem ser conseguidas de graça, com seus códigos e recompensas, que somam 14 vagas. Duas delas podem ser perdidas se não forem feitas a tempo: a de Del Rio Boulevard, antes do fim do capítulo 3, e a de Southside Storage, porque a postagem com o código desaparece do feed.\n\nAs garagens estão espalhadas por diferentes zonas, como Port Gellhorn, Diablo Roofing, Del Rio Boulevard (La Perle), Southside Storage (Salton), Domestic Timbers, Thompson Court, NE 15th Street, Pegassi Residences e McClane Garage (East Hamlet).",
+    "pasos": [
+     "Em Port Gellhorn, completar a missão Daily Driver de Moses no capítulo 2.",
+     "Em Diablo Roofing, escanear as 112 peças de arte do AHOL (a 112ª só no capítulo 2).",
+     "Em Del Rio Boulevard, usar a senha do notebook Muffins-Queen-15 e o código 92665 antes do fim do capítulo 3.",
+     "Em Southside Storage, usar o código 1010 após completar Dealer's Choice.",
+     "Em Thompson Court, completar Company Cars no capítulo 4.",
+     "Em NE 15th Street, avançar com a virada do capítulo 4 para o 5.",
+     "Em Pegassi Residences, completar Operation Savage Glory no capítulo 5.",
+     "Em McClane Garage, recuperá-la depois da última missão."
+    ],
+    "src": "dd252cd714"
+   },
+   "en": {
+    "titulo": "Free Garages in GTA 6",
+    "resumen": "The video lists ten garages that can be obtained for free, along with their codes and rewards. It says there are 14 spaces in total and that two can be missed if not done in time.",
+    "detalle": "There are ten garages that can be obtained for free, along with their codes and rewards, adding up to 14 spaces. Two of them can be missed if not done in time: the one on Del Rio Boulevard, before the end of chapter 3, and the one at Southside Storage, because the post with the code disappears from the feed.\n\nThe garages are spread across different areas, such as Port Gellhorn, Diablo Roofing, Del Rio Boulevard (La Perle), Southside Storage (Salton), Domestic Timbers, Thompson Court, NE 15th Street, Pegassi Residences and McClane Garage (East Hamlet).",
+    "pasos": [
+     "In Port Gellhorn, complete Moses' Daily Driver mission in chapter 2.",
+     "In Diablo Roofing, scan the 112 AHOL art pieces (the 112th only in chapter 2).",
+     "In Del Rio Boulevard, use the password from the Muffins-Queen-15 notebook and the code 92665 before the end of chapter 3.",
+     "In Southside Storage, use the code 1010 after completing Dealer's Choice.",
+     "In Thompson Court, complete Company Cars in chapter 4.",
+     "In NE 15th Street, progress from the chapter 4 turn to chapter 5.",
+     "In Pegassi Residences, complete Operation Savage Glory in chapter 5.",
+     "In McClane Garage, claim it after the final mission."
+    ],
+    "src": "dd252cd714"
+   },
+   "slug": "garajes-gratis-en-gta-6-5bf7a"
+  },
+  {
+   "id": "yt:9i6IcveBY58",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=9i6IcveBY58",
+   "video_id": "9i6IcveBY58",
+   "author": "Vice Secrets",
+   "published_at": "2026-12-28T15:10:02Z",
+   "title_original": "This Dead Dinosaur Park Has a Secret Switch in GTA 6",
+   "popularity": 6606,
+   "thumbnail": "https://i.ytimg.com/vi/9i6IcveBY58/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Palanca secreta en Dino Golf",
+   "resumen": "En el parque abandonado Dino Golf, una palanca en un cobertizo activa las luces de los dinosaurios de noche. También hay una gorra y un bate exclusivos.",
+   "zona": "Dino Golf, Frogswater, State Road 32 (Kelly County)",
+   "como_conseguirlo": "Detrás de las jaulas de bateo hay un cobertizo blanco con una palanca. Tirarla de noche para encender los dinosaurios. Obtener la Dino Golf Cap del triceratops y el Buntosaurus Bat en las jaulas de bateo.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En el parque abandonado Dino Golf, detrás de las jaulas de bateo hay un cobertizo blanco con una palanca. Si la tirás de noche, se encienden las luces de los dinosaurios.\n\nAllí también se consiguen la gorra Dino Golf Cap del triceratops y el Buntosaurus Bat en las jaulas de bateo.",
+   "pasos": [
+    "Ir al parque Dino Golf, en Frogswater, sobre State Road 32 (Kelly County).",
+    "Ubicar el cobertizo blanco detrás de las jaulas de bateo.",
+    "De noche, tirar la palanca para encender los dinosaurios.",
+    "Obtener la Dino Golf Cap del triceratops y el Buntosaurus Bat en las jaulas de bateo."
+   ],
+   "region": "",
+   "macro": "Port Gellhorn",
+   "pt": {
+    "titulo": "Alavanca secreta no Dino Golf",
+    "resumen": "No parque abandonado Dino Golf, uma alavanca em um galpão acende as luzes dos dinossauros à noite. Também há um boné e um taco exclusivos.",
+    "detalle": "No parque abandonado Dino Golf, atrás das gaiolas de rebatidas, há um galpão branco com uma alavanca. Se você a puxar à noite, acendem-se as luzes dos dinossauros.\n\nAli também se conseguem o boné Dino Golf Cap do triceratops e o Buntosaurus Bat nas gaiolas de rebatidas.",
+    "pasos": [
+     "Ir ao parque Dino Golf, em Frogswater, na State Road 32 (Kelly County).",
+     "Localizar o galpão branco atrás das gaiolas de rebatidas.",
+     "À noite, puxar a alavanca para acender os dinossauros.",
+     "Obter o Dino Golf Cap do triceratops e o Buntosaurus Bat nas gaiolas de rebatidas."
+    ],
+    "src": "36b31705c4"
+   },
+   "en": {
+    "titulo": "Dino Golf Secret Lever",
+    "resumen": "At the abandoned Dino Golf park, a lever in a shed turns on the dinosaur lights at night. There is also an exclusive cap and bat.",
+    "detalle": "At the abandoned Dino Golf park, behind the batting cages, there is a white shed with a lever. If you pull it at night, the dinosaur lights turn on.\n\nYou can also get the Dino Golf Cap from the triceratops and the Buntosaurus Bat from the batting cages there.",
+    "pasos": [
+     "Go to the Dino Golf park in Frogswater, on State Road 32 (Kelly County).",
+     "Locate the white shed behind the batting cages.",
+     "At night, pull the lever to turn on the dinosaurs.",
+     "Get the Dino Golf Cap from the triceratops and the Buntosaurus Bat from the batting cages."
+    ],
+    "src": "36b31705c4"
+   },
+   "slug": "palanca-secreta-en-dino-golf-e0ca4"
+  },
+  {
+   "id": "yt:i_Oc2mXA2UY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=i_Oc2mXA2UY",
+   "video_id": "i_Oc2mXA2UY",
+   "author": "Yami Bruno",
+   "published_at": "2026-12-28T14:45:31Z",
+   "title_original": "COMO PEGAR O CORVETE MAIS LINDO DO GTA 6",
+   "popularity": 9645,
+   "thumbnail": "https://i.ytimg.com/vi/i_Oc2mXA2UY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Corvette clásico escondido en un contenedor",
+   "resumen": "Muestra un Corvette clásico escondido dentro de un contenedor en el mapa del juego, un auto raro para encontrar explorando.",
+   "zona": "",
+   "como_conseguirlo": "Explorar el mapa hasta encontrar el contenedor donde está escondido el Corvette clásico; el video no detalla la ubicación exacta.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Corvette clássico escondido em um contêiner",
+    "resumen": "Mostra um Corvette clássico escondido dentro de um contêiner no mapa do jogo, um carro raro para encontrar explorando.",
+    "detalle": "",
+    "pasos": [],
+    "src": "9b85938051"
+   },
+   "en": {
+    "titulo": "Classic Corvette Hidden in a Container",
+    "resumen": "Shows a classic Corvette hidden inside a container on the game map, a rare car to find while exploring.",
+    "detalle": "",
+    "pasos": [],
+    "src": "9b85938051"
+   },
+   "slug": "corvette-clasico-escondido-en-un-contenedor-4715c"
+  },
   {
    "id": "yt:sB2MALVnkX0",
    "source": "youtube",
@@ -96,6 +514,43 @@
     "src": "50976f0f48"
    },
    "slug": "zorrusso-blindado-convertido-en-batimovil-38187"
+  },
+  {
+   "id": "yt:Kqa8wPc3Pto",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Kqa8wPc3Pto",
+   "video_id": "Kqa8wPc3Pto",
+   "author": "iTz Fuze",
+   "published_at": "2026-12-28T14:00:04Z",
+   "title_original": "GTA 6 SECRET LOCATIONS 👀",
+   "popularity": 2974,
+   "thumbnail": "https://i.ytimg.com/vi/Kqa8wPc3Pto/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Cartas coleccionables y depósito con arsenal",
+   "resumen": "El video señala una ubicación con cartas coleccionables en el Fleeca Bank de Peacock Bay. También muestra un depósito escondido con un arsenal de casi todas las armas del juego.",
+   "zona": "Fleeca Bank, Peacock Bay",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En el Fleeca Bank de Peacock Bay hay una ubicación con cartas coleccionables. También hay un depósito escondido con un arsenal de casi todas las armas del juego.\n\nEl video además muestra cómo desbloquear el Street Blazer por 4.650 dólares.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cartas colecionáveis e depósito com arsenal",
+    "resumen": "O vídeo indica um local com cartas colecionáveis no Fleeca Bank de Peacock Bay. Também mostra um depósito escondido com um arsenal de quase todas as armas do jogo.",
+    "detalle": "No Fleeca Bank de Peacock Bay há um local com cartas colecionáveis. Também existe um depósito escondido com um arsenal de quase todas as armas do jogo.\n\nO vídeo ainda mostra como desbloquear o Street Blazer por 4.650 dólares.",
+    "pasos": [],
+    "src": "6e3eca05b6"
+   },
+   "en": {
+    "titulo": "Collectible Cards and Arsenal Stash",
+    "resumen": "The video points out a location with collectible cards at the Fleeca Bank in Peacock Bay. It also shows a hidden stash with an arsenal of almost every weapon in the game.",
+    "detalle": "At the Fleeca Bank in Peacock Bay there is a location with collectible cards. There is also a hidden stash with an arsenal of almost every weapon in the game.\n\nThe video also shows how to unlock the Street Blazer for $4,650.",
+    "pasos": [],
+    "src": "6e3eca05b6"
+   },
+   "slug": "cartas-coleccionables-y-deposito-con-arsenal-5d82a"
   },
   {
    "id": "yt:ch1qxy6wGI0",
@@ -201,6 +656,110 @@
     "src": "968f2e4226"
    },
    "slug": "auto-de-jurassic-park-en-leonida-645e0"
+  },
+  {
+   "id": "yt:i8frg3YkoGE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=i8frg3YkoGE",
+   "video_id": "i8frg3YkoGE",
+   "author": "dp | стримы + секреты",
+   "published_at": "2026-12-28T11:00:39Z",
+   "title_original": "Бугатти за один выстрел в GTA 6 #гта6 #gta6",
+   "popularity": 31342,
+   "thumbnail": "https://i.ytimg.com/vi/i8frg3YkoGE/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Bugatti desbloqueado con un disparo",
+   "resumen": "Un disparo a una rendija junto a un poste abre un garaje y da acceso a un Bugatti. El video muestra el punto en el mapa.",
+   "zona": "",
+   "como_conseguirlo": "Pararse junto a la puerta derecha, disparar a la rendija detrás del poste y el garaje se abre.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Pararse junto a la puerta derecha.",
+    "Disparar a la rendija detrás del poste.",
+    "El garaje se abre y da acceso al Bugatti."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Bugatti desbloqueado com um tiro",
+    "resumen": "Um tiro em uma fresta ao lado de um poste abre uma garagem e dá acesso a um Bugatti. O vídeo mostra o ponto no mapa.",
+    "detalle": "",
+    "pasos": [
+     "Fique parado ao lado da porta da direita.",
+     "Atire na fresta atrás do poste.",
+     "A garagem se abre e dá acesso ao Bugatti."
+    ],
+    "src": "fdaeda3e5c"
+   },
+   "en": {
+    "titulo": "Bugatti Unlocked With One Shot",
+    "resumen": "A shot at a crack beside a pole opens a garage and gives access to a Bugatti. The video shows the spot on the map.",
+    "detalle": "",
+    "pasos": [
+     "Stand next to the right-hand door.",
+     "Shoot the crack behind the pole.",
+     "The garage opens and gives access to the Bugatti."
+    ],
+    "src": "fdaeda3e5c"
+   },
+   "slug": "bugatti-desbloqueado-con-un-disparo-8b750"
+  },
+  {
+   "id": "yt:G6Uwt2yZR1c",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=G6Uwt2yZR1c",
+   "video_id": "G6Uwt2yZR1c",
+   "author": "Loredonia",
+   "published_at": "2026-12-28T11:00:37Z",
+   "title_original": "4 Secret Bunkers Hidden Under GTA 6 and How to Open Them",
+   "popularity": 4191,
+   "thumbnail": "https://i.ytimg.com/vi/G6Uwt2yZR1c/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Cuatro búnkers secretos con códigos",
+   "resumen": "El video muestra cuatro búnkers ocultos con puertas y cajas fuertes que se abren con códigos. Incluye el búnker del presidente en Sharktooth Island y un búnker de tanques al oeste de Big Pine.",
+   "zona": "Sharktooth Island, al oeste de Big Pine, frente al Griffin Shooting Range, al sur de Hamlet",
+   "como_conseguirlo": "Búnker del presidente: puerta 010317 y caja fuerte 2975 en Sharktooth Island. Búnker de tanques: código 085355 al oeste de Big Pine. Tráiler frente al Griffin Shooting Range y laboratorio al sur de Hamlet: la publicación no da el código del laboratorio.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "El video muestra cuatro búnkers ocultos con puertas y cajas fuertes que se abren con códigos. Los lugares están repartidos por el mapa: Sharktooth Island, al oeste de Big Pine, frente al Griffin Shooting Range y al sur de Hamlet.\n\nEl búnker del presidente en Sharktooth Island tiene la puerta 010317 y la caja fuerte 2975. El búnker de tanques al oeste de Big Pine tiene el código 085355. La publicación no da el código del laboratorio al sur de Hamlet.",
+   "pasos": [
+    "Ir a Sharktooth Island y abrir la puerta del búnker del presidente con el código 010317.",
+    "Abrir la caja fuerte del búnker del presidente con el código 2975.",
+    "Ir al oeste de Big Pine y abrir el búnker de tanques con el código 085355.",
+    "Buscar la escotilla del tráiler frente al Griffin Shooting Range.",
+    "Ir al laboratorio al sur de Hamlet (el código no está en la publicación)."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Quatro bunkers secretos com códigos",
+    "resumen": "O vídeo mostra quatro bunkers ocultos com portas e cofres que se abrem com códigos. Inclui o bunker do presidente em Sharktooth Island e um bunker de tanques a oeste de Big Pine.",
+    "detalle": "O vídeo mostra quatro bunkers ocultos com portas e cofres que se abrem com códigos. Os locais estão espalhados pelo mapa: Sharktooth Island, a oeste de Big Pine, em frente ao Griffin Shooting Range e ao sul de Hamlet.\n\nO bunker do presidente em Sharktooth Island tem a porta 010317 e o cofre 2975. O bunker de tanques a oeste de Big Pine tem o código 085355. A publicação não informa o código do laboratório ao sul de Hamlet.",
+    "pasos": [
+     "Ir a Sharktooth Island e abrir a porta do bunker do presidente com o código 010317.",
+     "Abrir o cofre do bunker do presidente com o código 2975.",
+     "Ir a oeste de Big Pine e abrir o bunker de tanques com o código 085355.",
+     "Procurar a escotilha do trailer em frente ao Griffin Shooting Range.",
+     "Ir ao laboratório ao sul de Hamlet (o código não está na publicação)."
+    ],
+    "src": "19d1ffa0b3"
+   },
+   "en": {
+    "titulo": "Four Secret Bunkers With Codes",
+    "resumen": "The video shows four hidden bunkers with doors and safes that open with codes. It includes the president's bunker on Sharktooth Island and a tank bunker west of Big Pine.",
+    "detalle": "The video shows four hidden bunkers with doors and safes that open with codes. The locations are spread across the map: Sharktooth Island, west of Big Pine, in front of the Griffin Shooting Range and south of Hamlet.\n\nThe president's bunker on Sharktooth Island has the door code 010317 and the safe code 2975. The tank bunker west of Big Pine has the code 085355. The post does not give the code for the laboratory south of Hamlet.",
+    "pasos": [
+     "Go to Sharktooth Island and open the president's bunker door with the code 010317.",
+     "Open the president's bunker safe with the code 2975.",
+     "Go west of Big Pine and open the tank bunker with the code 085355.",
+     "Find the trailer hatch in front of the Griffin Shooting Range.",
+     "Go to the laboratory south of Hamlet (the code is not in the post)."
+    ],
+    "src": "19d1ffa0b3"
+   },
+   "slug": "cuatro-bunkers-secretos-con-codigos-e0682"
   },
   {
    "id": "yt:hOTIlNa_Bgc",
@@ -2519,7 +3078,7 @@
    "enriched": true,
    "detalle": "",
    "pasos": [],
-   "region": "Frogswater",
+   "region": "",
    "pt": {
     "titulo": "Complexo oculto em Frogswater com saque",
     "resumen": "Complexo escondido em Frogswater com um cofre de cerca de 5.000 dólares, cogumelos no valor de mais de 7.000, um Dominator vermelho estacionado e um contêiner secreto com uma carta colecionável.",
@@ -2534,7 +3093,8 @@
     "pasos": [],
     "src": "debc531519"
    },
-   "slug": "complejo-oculto-en-frogswater-con-botin-2433f"
+   "slug": "complejo-oculto-en-frogswater-con-botin-2433f",
+   "macro": "Port Gellhorn"
   },
   {
    "id": "yt:1lGNO6t9qaY",
@@ -26820,472 +27380,6 @@
     "src": "1226c27562"
    },
    "slug": "mascaras-secretas-y-ocultas-9a541"
-  },
-  {
-   "id": "yt:biWBWSYNZEg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=biWBWSYNZEg",
-   "video_id": "biWBWSYNZEg",
-   "author": "Champs Network",
-   "published_at": "2026-12-06T19:28:51Z",
-   "title_original": "GTA 6 – The Military LET ME IN With a SECRET TANK! Then I DESTROYED EVERYTHING!",
-   "popularity": 2448,
-   "thumbnail": "https://i.ytimg.com/vi/biWBWSYNZEg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Tanque secreto en una base militar",
-   "resumen": "Video que muestra un tanque cold war secreto con el que el jugador entra a una base militar restringida sin ser atacado.",
-   "zona": "Base militar",
-   "como_conseguirlo": "El video muestra la secuencia, pero el texto no explica cómo conseguir el tanque.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En el video se ve un tanque secreto de estilo Guerra Fría con el que el jugador entra a una base militar restringida. En lugar de atacarlo, los militares lo dejan pasar.\n\nLos datos no explican cómo conseguir el tanque ni dónde está exactamente la base.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Tanque secreto em uma base militar",
-    "resumen": "Vídeo que mostra um tanque secreto da Guerra Fria com o qual o jogador entra em uma base militar restrita sem ser atacado.",
-    "detalle": "No vídeo, aparece um tanque secreto de estilo Guerra Fria com o qual o jogador entra em uma base militar restrita. Em vez de atacá-lo, os militares deixam que ele passe.\n\nOs dados não explicam como conseguir o tanque nem onde fica exatamente a base.",
-    "pasos": [],
-    "src": "e6ff6a5831"
-   },
-   "en": {
-    "titulo": "Secret Tank at a Military Base",
-    "resumen": "Video showing a secret Cold War-style tank that the player uses to enter a restricted military base without being attacked.",
-    "detalle": "The video shows a secret Cold War-style tank that the player uses to enter a restricted military base. Instead of attacking it, the military lets it through.\n\nThe details do not explain how to get the tank or exactly where the base is.",
-    "pasos": [],
-    "src": "e6ff6a5831"
-   },
-   "slug": "tanque-secreto-en-una-base-militar-77133"
-  },
-  {
-   "id": "yt:La5DetPK0uU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=La5DetPK0uU",
-   "video_id": "La5DetPK0uU",
-   "author": "HELLOO",
-   "published_at": "2026-12-06T19:16:55Z",
-   "title_original": "How to Get a FREE Ducati Panigale in GTA 6",
-   "popularity": 15677,
-   "thumbnail": "https://i.ytimg.com/vi/La5DetPK0uU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Moto tipo Ducati Panigale gratis en un contenedor",
-   "resumen": "Muestra una moto de estilo Ducati Panigale que se encuentra dentro de un contenedor y se puede obtener gratis.",
-   "zona": "",
-   "como_conseguirlo": "Ver el Short: ubicar el contenedor indicado y tomar la moto sin costo.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Moto estilo Ducati Panigale grátis em um contêiner",
-    "resumen": "Mostra uma moto de estilo Ducati Panigale que fica dentro de um contêiner e pode ser obtida de graça.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b837f57bfb"
-   },
-   "en": {
-    "titulo": "Free Ducati Panigale-Style Bike in a Container",
-    "resumen": "Shows a Ducati Panigale-style motorcycle found inside a container that can be obtained for free.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b837f57bfb"
-   },
-   "slug": "moto-tipo-ducati-panigale-gratis-en-un-contenedor-251d0"
-  },
-  {
-   "id": "yt:DHRbeCoMJbI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=DHRbeCoMJbI",
-   "video_id": "DHRbeCoMJbI",
-   "author": "Reinforced Gaming",
-   "published_at": "2026-12-06T19:02:40Z",
-   "title_original": "Secret Mario and Luigi Easter Egg in GTA 6",
-   "popularity": 6352,
-   "thumbnail": "https://i.ytimg.com/vi/DHRbeCoMJbI/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de Mario y Luigi",
-   "resumen": "Muestra un easter egg con Mario y Luigi en GTA 6. El texto no explica dónde ni cómo verlo.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg do Mario e do Luigi",
-    "resumen": "Mostra um easter egg com Mario e Luigi no GTA 6. O texto não explica onde nem como vê-lo.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5fe4f723e4"
-   },
-   "en": {
-    "titulo": "Mario and Luigi Easter Egg",
-    "resumen": "Shows an easter egg with Mario and Luigi in GTA 6. The text does not explain where or how to see it.",
-    "detalle": "",
-    "pasos": [],
-    "src": "5fe4f723e4"
-   },
-   "slug": "easter-egg-de-mario-y-luigi-21360",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=6SKX16suu9M",
-     "video_id": "6SKX16suu9M",
-     "author": "Shattered0_0",
-     "popularity": 3408,
-     "published_at": "2026-12-19T20:22:02Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:Oer2qp1Nv5o",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Oer2qp1Nv5o",
-   "video_id": "Oer2qp1Nv5o",
-   "author": "Raf",
-   "published_at": "2026-12-06T19:00:08Z",
-   "title_original": "This Cell Tower in GTA 6 Knows Your Name 📡😳! #gta #gta6 #secret #eastereggs #vicecity #viral",
-   "popularity": 5678,
-   "thumbnail": "https://i.ytimg.com/vi/Oer2qp1Nv5o/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Torre de celular que conoce tu nombre",
-   "resumen": "Al entrar a una torre de celular en Manifest Canyon, un desconocido llama a Jason por su nombre y le cuenta su vida. Es un easter egg del juego.",
-   "zona": "Manifest Canyon",
-   "como_conseguirlo": "Entrar a la torre de celular en Manifest Canyon.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [
-    "Entrar a la torre de celular en Manifest Canyon."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Torre de celular que sabe o seu nome",
-    "resumen": "Ao entrar em uma torre de celular em Manifest Canyon, um desconhecido chama Jason pelo nome e conta a vida dele. É um easter egg do jogo.",
-    "detalle": "",
-    "pasos": [
-     "Entrar na torre de celular em Manifest Canyon."
-    ],
-    "src": "e441859cba"
-   },
-   "en": {
-    "titulo": "Cell tower that knows your name",
-    "resumen": "When you enter a cell tower in Manifest Canyon, a stranger calls Jason by name and tells him about his life. It's an easter egg in the game.",
-    "detalle": "",
-    "pasos": [
-     "Enter the cell tower in Manifest Canyon."
-    ],
-    "src": "e441859cba"
-   },
-   "slug": "torre-de-celular-que-conoce-tu-nombre-4424b"
-  },
-  {
-   "id": "yt:LYYxBnXd9hM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=LYYxBnXd9hM",
-   "video_id": "LYYxBnXd9hM",
-   "author": "dimfected",
-   "published_at": "2026-12-06T18:45:32Z",
-   "title_original": "This Hidden GTA 6 Control Keeps Your Vehicle Running! #gta6 #gaming",
-   "popularity": 12314,
-   "thumbnail": "https://i.ytimg.com/vi/LYYxBnXd9hM/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Salir del auto sin apagar el motor",
-   "resumen": "En PS5, presionando Triángulo dos veces se puede bajar del vehículo sin apagar el motor. El mismo control funciona en botes, permitiendo caminar por la cubierta mientras la embarcación sigue avanzando.",
-   "zona": "",
-   "como_conseguirlo": "En PS5, presionar Triángulo dos veces al estar en un vehículo o bote para bajar sin apagar el motor.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Es un control de vehículos que permite bajar del auto sin apagar el motor. Según el video en PS5, hay que presionar Triángulo dos veces.\n\nEl mismo control funciona en botes: el personaje puede caminar por la cubierta mientras la embarcación sigue avanzando.",
-   "pasos": [
-    "En PS5, presionar Triángulo dos veces estando en un vehículo o bote para bajar sin apagar el motor."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Sair do carro sem desligar o motor",
-    "resumen": "No PS5, pressionando Triângulo duas vezes é possível descer do veículo sem desligar o motor. O mesmo comando funciona em barcos, permitindo andar pelo convés enquanto a embarcação continua avançando.",
-    "detalle": "É um comando de veículos que permite descer do carro sem desligar o motor. Segundo o vídeo no PS5, é preciso pressionar Triângulo duas vezes.\n\nO mesmo comando funciona em barcos: o personagem pode andar pelo convés enquanto a embarcação continua avançando.",
-    "pasos": [
-     "No PS5, pressionar Triângulo duas vezes estando em um veículo ou barco para descer sem desligar o motor."
-    ],
-    "src": "a7ba89a1f7"
-   },
-   "en": {
-    "titulo": "Exit a Vehicle Without Turning Off the Engine",
-    "resumen": "On PS5, pressing Triangle twice lets you get out of a vehicle without turning off the engine. The same control works on boats, allowing you to walk across the deck while the boat keeps moving.",
-    "detalle": "It is a vehicle control that lets you get out of a car without turning off the engine. According to the video on PS5, you need to press Triangle twice.\n\nThe same control works on boats: the character can walk across the deck while the boat keeps moving.",
-    "pasos": [
-     "On PS5, press Triangle twice while in a vehicle or boat to get out without turning off the engine."
-    ],
-    "src": "a7ba89a1f7"
-   },
-   "slug": "salir-del-auto-sin-apagar-el-motor-c402a"
-  },
-  {
-   "id": "yt:CysVO8-VImE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=CysVO8-VImE",
-   "video_id": "CysVO8-VImE",
-   "author": "BDZ",
-   "published_at": "2026-12-06T18:25:18Z",
-   "title_original": "25 CRAZY Things in GTA 6 You Didn't Know You Could Do! #2",
-   "popularity": 1523393,
-   "thumbnail": "https://i.ytimg.com/vi/CysVO8-VImE/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "25 cosas raras que se pueden hacer en GTA 6 (parte 2)",
-   "resumen": "Recopilación de actividades poco conocidas como misiones secretas, vehículos ocultos, encuentros raros, un tanque Rhino en el capítulo uno y formas de ganar dinero como ser repartidor en Sahara o cobrar por dejar el centro comercial. La descripción lista los temas con marcas de tiempo pero no explica los pasos.",
-   "zona": "",
-   "como_conseguirlo": "Ver los timestamps del video: por ejemplo \"Get a Rhino Tank in Chapter One\", \"Become a Sahara Delivery Driver\" o \"Get Paid to Leave the Mall\".",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Segunda parte de una recopilación de cosas poco conocidas que se pueden hacer en GTA 6, con misiones secretas, vehículos ocultos, encuentros raros y formas de ganar dinero.\n\nEntre los temas del video figuran conseguir un tanque Rhino en el capítulo uno, trabajar como repartidor en Sahara o cobrar por dejar el centro comercial. La descripción solo lista los temas con marcas de tiempo y no explica los pasos.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "25 coisas raras que dá para fazer em GTA 6 (parte 2)",
-    "resumen": "Compilação de atividades pouco conhecidas, como missões secretas, veículos escondidos, encontros raros, um tanque Rhino no capítulo um e formas de ganhar dinheiro, como trabalhar de entregador em Sahara ou ganhar dinheiro por deixar o shopping. A descrição lista os temas com marcações de tempo, mas não explica os passos.",
-    "detalle": "Segunda parte de uma compilação de coisas pouco conhecidas que dá para fazer em GTA 6, com missões secretas, veículos escondidos, encontros raros e formas de ganhar dinheiro.\n\nEntre os temas do vídeo estão conseguir um tanque Rhino no capítulo um, trabalhar como entregador em Sahara ou ganhar dinheiro por deixar o shopping. A descrição só lista os temas com marcações de tempo e não explica os passos.",
-    "pasos": [],
-    "src": "1f08d85969"
-   },
-   "en": {
-    "titulo": "25 Weird Things You Can Do in GTA 6 (Part 2)",
-    "resumen": "A roundup of lesser-known activities such as secret missions, hidden vehicles, strange encounters, a Rhino tank in Chapter One, and ways to make money like delivering in Sahara or getting paid for leaving the mall. The description lists the topics with timestamps but does not explain the steps.",
-    "detalle": "Second part of a roundup of little-known things you can do in GTA 6, including secret missions, hidden vehicles, strange encounters, and ways to make money.\n\nTopics covered in the video include getting a Rhino tank in Chapter One, working as a delivery driver in Sahara, and getting paid for leaving the mall. The description only lists the topics with timestamps and does not explain the steps.",
-    "pasos": [],
-    "src": "1f08d85969"
-   },
-   "slug": "25-cosas-raras-que-se-pueden-hacer-en-gta-6-parte-2-0cfa7"
-  },
-  {
-   "id": "yt:uO9vppOgMhg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=uO9vppOgMhg",
-   "video_id": "uO9vppOgMhg",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-12-06T18:00:20Z",
-   "title_original": "Don't Waste Your Money in GTA 6 – Invest in These 5 Instead",
-   "popularity": 114675,
-   "thumbnail": "https://i.ytimg.com/vi/uO9vppOgMhg/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Las 5 inversiones más rentables del juego",
-   "resumen": "Recomienda invertir en autos iniciales, un negocio de cultivo con camión y propiedades como un garaje, que generan ingresos con el tiempo. El texto remite a videos separados para cada una.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video recomienda cinco inversiones para ganar dinero más rápido en el juego: los cinco autos iniciales, el Pink Growler con su garaje, la Stealth Grow Factory con su camión y tres ubicaciones legendarias de francotirador.\n\nLa descripción no detalla la ubicación ni los pasos de cada una, y remite a videos separados para cada inversión.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "As 5 inversões mais lucrativas do jogo",
-    "resumen": "Recomenda investir em carros iniciais, um negócio de cultivo com caminhão e propriedades como uma garagem, que geram renda com o tempo. O texto remete a vídeos separados para cada uma.",
-    "detalle": "O vídeo recomenda cinco investimentos para ganhar dinheiro mais rápido no jogo: os cinco carros iniciais, o Pink Growler com sua garagem, a Stealth Grow Factory com seu caminhão e três localizações lendárias de atirador de elite.\n\nA descrição não detalha a localização nem os passos de cada uma, e remete a vídeos separados para cada investimento.",
-    "pasos": [],
-    "src": "6ea28b907d"
-   },
-   "en": {
-    "titulo": "The 5 Most Profitable Investments in the Game",
-    "resumen": "Recommends investing in starter cars, a grow business with a truck, and properties like a garage, which generate income over time. The video points to separate videos for each one.",
-    "detalle": "The video recommends five investments for earning money faster in the game: the five starter cars, the Pink Growler with its garage, the Stealth Grow Factory with its truck, and three legendary sniper locations.\n\nThe description does not detail the location or steps for each one, and refers to separate videos for each investment.",
-    "pasos": [],
-    "src": "6ea28b907d"
-   },
-   "slug": "las-5-inversiones-mas-rentables-del-juego-e2625"
-  },
-  {
-   "id": "yt:cvmPZ32prUg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=cvmPZ32prUg",
-   "video_id": "cvmPZ32prUg",
-   "author": "ViceCityRanks",
-   "published_at": "2026-12-06T17:57:20Z",
-   "title_original": "3 Secret Free Cars Hidden in GTA 6 🏎️  #gta6 #shorts",
-   "popularity": 3656,
-   "thumbnail": "https://i.ytimg.com/vi/cvmPZ32prUg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "3 autos gratis escondidos",
-   "resumen": "Short que muestra tres autos gratis escondidos en Vice City y Leonida, con ubicaciones exactas en el mapa.",
-   "zona": "Vice City y Leonida",
-   "como_conseguirlo": "Seguir el video, que marca la ubicación exacta de cada auto en el mapa.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "3 carros grátis escondidos",
-    "resumen": "Short que mostra três carros grátis escondidos em Vice City e Leonida, com localizações exatas no mapa.",
-    "detalle": "",
-    "pasos": [],
-    "src": "7b7718eea3"
-   },
-   "en": {
-    "titulo": "3 hidden free cars",
-    "resumen": "Short showing three free hidden cars in Vice City and Leonida, with exact locations on the map.",
-    "detalle": "",
-    "pasos": [],
-    "src": "7b7718eea3"
-   },
-   "slug": "3-autos-gratis-escondidos-d0d0a"
-  },
-  {
-   "id": "yt:c8vMKRp7BUk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=c8vMKRp7BUk",
-   "video_id": "c8vMKRp7BUk",
-   "author": "Game Record",
-   "published_at": "2026-12-06T17:56:33Z",
-   "title_original": "Find This Hidden Cave Beneath the Map in GTA 6!",
-   "popularity": 145586,
-   "thumbnail": "https://i.ytimg.com/vi/c8vMKRp7BUk/hqdefault.jpg",
-   "categoria": "ubicacion_secreta",
-   "titulo": "Cueva oculta bajo el mapa",
-   "resumen": "Muestra cómo llegar a una cueva subterránea en el mapa con un sistema extenso de túneles y botín escondido. La descripción no detalla la ruta.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Caverna escondida sob o mapa",
-    "resumen": "Mostra como chegar a uma caverna subterrânea no mapa com um sistema extenso de túneis e butim escondido. A descrição não detalha a rota.",
-    "detalle": "",
-    "pasos": [],
-    "src": "cd16cc6c16"
-   },
-   "en": {
-    "titulo": "Hidden Cave Under the Map",
-    "resumen": "Shows how to reach an underground cave on the map with an extensive tunnel system and hidden loot. The description does not detail the route.",
-    "detalle": "",
-    "pasos": [],
-    "src": "cd16cc6c16"
-   },
-   "slug": "cueva-oculta-bajo-el-mapa-f1fbd"
-  },
-  {
-   "id": "yt:Bn_vsIPzVbg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Bn_vsIPzVbg",
-   "video_id": "Bn_vsIPzVbg",
-   "author": "TheGTALobby",
-   "published_at": "2026-12-06T17:34:42Z",
-   "title_original": "How To Get The 4 Most Powerful Vehicles In GTA 6 #gta6 #gta #gaming",
-   "popularity": 17776,
-   "thumbnail": "https://i.ytimg.com/vi/Bn_vsIPzVbg/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cuatro camiones blindados que se pueden robar",
-   "resumen": "Indica cuatro vehículos blindados de robo gratuito: un monster truck, un Humvee militar, un Tundra con snorkel y un Kamacho blindado que arranca cajeros automáticos. Los detalles están en el video.",
-   "zona": "",
-   "como_conseguirlo": "Robarlos siguiendo las ubicaciones y pasos del video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Quatro caminhões blindados que podem ser roubados",
-    "resumen": "Indica quatro veículos blindados de roubo gratuito: um monster truck, um Humvee militar, um Tundra com snorkel e um Kamacho blindado que arromba caixas eletrônicos. Os detalhes estão no vídeo.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6c7df18bb1"
-   },
-   "en": {
-    "titulo": "Four Armored Trucks You Can Steal",
-    "resumen": "Lists four armored vehicles that can be stolen for free: a monster truck, a military Humvee, a Tundra with a snorkel, and an armored Kamacho that cracks ATMs. The details are in the video.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6c7df18bb1"
-   },
-   "slug": "cuatro-camiones-blindados-que-se-pueden-robar-24ec9"
-  },
-  {
-   "id": "yt:rmm9a6O4vuE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=rmm9a6O4vuE",
-   "video_id": "rmm9a6O4vuE",
-   "author": "Nodzy",
-   "published_at": "2026-12-06T17:13:24Z",
-   "title_original": "GTA 6: SECRET SAFE LOCATION! Free Money in Chapter 1 💰",
-   "popularity": 2201,
-   "thumbnail": "https://i.ytimg.com/vi/rmm9a6O4vuE/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Caja fuerte secreta con dinero en el Capítulo 1",
-   "resumen": "Anuncia una ubicación secreta con una caja fuerte que contiene dinero durante el Capítulo 1. El texto no indica dónde queda.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hay una ubicación secreta en GTA 6 donde se puede encontrar una caja fuerte con dinero durante el Capítulo 1. Según el video original, el dinero está dentro de la caja fuerte en ese capítulo.\n\nLos datos disponibles no indican dónde queda exactamente la ubicación, así que no hay más detalles para dar más allá de esto.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Cofre secreto com dinheiro no Capítulo 1",
-    "resumen": "Anuncia um local secreto com um cofre que contém dinheiro durante o Capítulo 1. O texto não indica onde fica.",
-    "detalle": "Há um local secreto em GTA 6 onde é possível encontrar um cofre com dinheiro durante o Capítulo 1. Segundo o vídeo original, o dinheiro está dentro do cofre nesse capítulo.\n\nOs dados disponíveis não indicam onde fica exatamente o local, então não há mais detalhes para dar além disso.",
-    "pasos": [],
-    "src": "3c605d865f"
-   },
-   "en": {
-    "titulo": "Secret safe with money in Chapter 1",
-    "resumen": "Announces a secret location with a safe containing money during Chapter 1. The text does not say where it is.",
-    "detalle": "There is a secret location in GTA 6 where a safe with money can be found during Chapter 1. According to the original video, the money is inside the safe in that chapter.\n\nThe available data does not indicate exactly where the location is, so there are no further details to give beyond this.",
-    "pasos": [],
-    "src": "3c605d865f"
-   },
-   "slug": "caja-fuerte-secreta-con-dinero-en-el-capitulo-1-dd731"
-  },
-  {
-   "id": "yt:iac8rS1vMco",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=iac8rS1vMco",
-   "video_id": "iac8rS1vMco",
-   "author": "DPJ",
-   "published_at": "2026-12-06T16:25:52Z",
-   "title_original": "GTA 6 - How To Get 10 BEST SECRET BIKES! All Locations Guide (Superbikes, Off-Road & Choppers)",
-   "popularity": 4401,
-   "thumbnail": "https://i.ytimg.com/vi/iac8rS1vMco/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "10 motos secretas",
-   "resumen": "Guía de 10 motos poco comunes, como superbikes, choppers y modelos personalizados, con sus ubicaciones explicadas en el video.",
-   "zona": "",
-   "como_conseguirlo": "Seguir el video, que muestra la ubicación de cada moto (Dinka Double-T, LCC Monarch Avarus, Maibatsu Tropical Machez, Nagasaki Hung Carbon RS, Nagasaki SFB 1000, Principe Alvino V1, Principe Burnished Alvino, Ubermacht FCR 1000, Western Searing Zombie Bobber y Principe Emilio's Lectro).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una guía de 10 motos poco comunes, que incluye superbikes, choppers y modelos personalizados.\n\nLas motos son: Dinka Double-T, LCC Monarch Avarus, Maibatsu Tropical Machez, Nagasaki Hung Carbon RS, Nagasaki SFB 1000, Principe Alvino V1, Principe Burnished Alvino, Ubermacht FCR 1000, Western Searing Zombie Bobber y Principe Emilio's Lectro. El video muestra la ubicación de cada una.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "10 motos secretas",
-    "resumen": "Guia de 10 motos incomuns, como superbikes, choppers e modelos customizados, com suas localizações explicadas no vídeo.",
-    "detalle": "É um guia de 10 motos incomuns, que inclui superbikes, choppers e modelos customizados.\n\nAs motos são: Dinka Double-T, LCC Monarch Avarus, Maibatsu Tropical Machez, Nagasaki Hung Carbon RS, Nagasaki SFB 1000, Principe Alvino V1, Principe Burnished Alvino, Ubermacht FCR 1000, Western Searing Zombie Bobber e Principe Emilio's Lectro. O vídeo mostra a localização de cada uma.",
-    "pasos": [],
-    "src": "a1ded63451"
-   },
-   "en": {
-    "titulo": "10 secret motorcycles",
-    "resumen": "Guide to 10 uncommon motorcycles, such as superbikes, choppers and custom models, with their locations explained in the video.",
-    "detalle": "This is a guide to 10 uncommon motorcycles, including superbikes, choppers and custom models.\n\nThe motorcycles are: Dinka Double-T, LCC Monarch Avarus, Maibatsu Tropical Machez, Nagasaki Hung Carbon RS, Nagasaki SFB 1000, Principe Alvino V1, Principe Burnished Alvino, Ubermacht FCR 1000, Western Searing Zombie Bobber and Principe Emilio's Lectro. The video shows the location of each one.",
-    "pasos": [],
-    "src": "a1ded63451"
-   },
-   "slug": "10-motos-secretas-119cc"
   }
  ]
 }
