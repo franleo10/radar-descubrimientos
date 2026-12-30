@@ -1,7 +1,176 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-29T21:12:32Z",
+ "updated_at": "2026-12-30T02:42:09Z",
  "entries": [
+  {
+   "id": "yt:8Uxr5iL7aWQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=8Uxr5iL7aWQ",
+   "video_id": "8Uxr5iL7aWQ",
+   "author": "Millzaa",
+   "published_at": "2026-12-29T22:54:53Z",
+   "title_original": "The BEST Loot Spots GTA 6 NEVER Tells You About",
+   "popularity": 15140,
+   "thumbnail": "https://i.ytimg.com/vi/8Uxr5iL7aWQ/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Puntos de botín poco conocidos en Leonida",
+   "resumen": "Video que recorre varios escondites con dinero y coleccionables en Leonida, como un escondite de policías corruptos, una granja y un barco hundido. El texto no detalla los pasos para llegar a cada uno.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Pontos de saque pouco conhecidos em Leonida",
+    "resumen": "Vídeo que percorre vários esconderijos com dinheiro e colecionáveis em Leonida, como um esconderijo de policiais corruptos, uma fazenda e um barco afundado. O texto não detalha os passos para chegar a cada um.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e65a09a14f"
+   },
+   "en": {
+    "titulo": "Lesser-known loot spots in Leonida",
+    "resumen": "Video that goes through several hideouts with money and collectibles in Leonida, such as a hideout of corrupt police officers, a farm and a sunken boat. The text does not detail the steps to reach each one.",
+    "detalle": "",
+    "pasos": [],
+    "src": "e65a09a14f"
+   },
+   "slug": "puntos-de-botin-poco-conocidos-en-leonida-95368"
+  },
+  {
+   "id": "yt:6Bipz5i4dHI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=6Bipz5i4dHI",
+   "video_id": "6Bipz5i4dHI",
+   "author": "Jpup",
+   "published_at": "2026-12-29T22:00:39Z",
+   "title_original": "GTA 6 SECRET SHARK KNIFE LEGENDARY WEAPON",
+   "popularity": 2034,
+   "thumbnail": "https://i.ytimg.com/vi/6Bipz5i4dHI/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Cuchillo tiburón y armas legendarias en el norte",
+   "resumen": "Guía que indica buscar en la costa de Hyde Island, en el extremo norte del mapa, para encontrar un cuchillo tiburón y dos meteoritos ocultos. El texto es poco concreto sobre los pasos exactos.",
+   "zona": "Hyde Island, norte de Leonida",
+   "como_conseguirlo": "Explorar la costa de Hyde Island en el extremo norte del mapa y buscar en ese sector.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Explorar la costa de Hyde Island, en el extremo norte del mapa, y buscar en ese sector."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Faca tubarão e armas lendárias no norte",
+    "resumen": "Guia que indica procurar na costa de Hyde Island, no extremo norte do mapa, para encontrar uma faca tubarão e dois meteoritos escondidos. O texto é pouco específico sobre os passos exatos.",
+    "detalle": "",
+    "pasos": [
+     "Explorar a costa de Hyde Island, no extremo norte do mapa, e procurar nesse setor."
+    ],
+    "src": "9cefad4dab"
+   },
+   "en": {
+    "titulo": "Shark knife and legendary weapons in the north",
+    "resumen": "Guide that says to search the coast of Hyde Island, at the far north of the map, to find a shark knife and two hidden meteorites. The text is vague about the exact steps.",
+    "detalle": "",
+    "pasos": [
+     "Explore the coast of Hyde Island, at the far north of the map, and search that area."
+    ],
+    "src": "9cefad4dab"
+   },
+   "slug": "cuchillo-tiburon-y-armas-legendarias-en-el-norte-9a1b1"
+  },
+  {
+   "id": "yt:R9JOIPgVIQY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=R9JOIPgVIQY",
+   "video_id": "R9JOIPgVIQY",
+   "author": "Harry17P",
+   "published_at": "2026-12-29T19:24:07Z",
+   "title_original": "How to Get the BEST Off-Road Bike & Biker Gear in GTA 6!",
+   "popularity": 2604,
+   "thumbnail": "https://i.ytimg.com/vi/R9JOIPgVIQY/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cómo conseguir la mejor moto todoterreno y equipo de motociclista",
+   "resumen": "Ubicación de una moto todoterreno y de un equipo completo de motociclista para explorar montañas, bosques y senderos de Leonida.",
+   "zona": "Leonida (montañas y bosques)",
+   "como_conseguirlo": "El texto indica dónde encontrar la moto y el equipo, pero no detalla los pasos concretos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Como conseguir a melhor moto off-road e equipamento de motociclista",
+    "resumen": "Localização de uma moto off-road e de um equipamento completo de motociclista para explorar montanhas, florestas e trilhas de Leonida.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f942f36d3c"
+   },
+   "en": {
+    "titulo": "How to get the best dirt bike and biker gear",
+    "resumen": "Location of a dirt bike and a full biker outfit for exploring the mountains, forests and trails of Leonida.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f942f36d3c"
+   },
+   "slug": "como-conseguir-la-mejor-moto-todoterreno-y-equipo-de-motocic-a2dd9"
+  },
+  {
+   "id": "yt:5HwMU5G_Ks4",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5HwMU5G_Ks4",
+   "video_id": "5HwMU5G_Ks4",
+   "author": "HELLOO",
+   "published_at": "2026-12-29T17:35:17Z",
+   "title_original": "How to Get 3 SECRET Lucia Hairstyles in GTA 6!",
+   "popularity": 2460,
+   "thumbnail": "https://i.ytimg.com/vi/5HwMU5G_Ks4/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Tres peinados secretos para Lucia",
+   "resumen": "Guía para desbloquear tres peinados de Lucia escaneando revistas ocultas con una app externa. Las revistas están en una casa de Hamlet, en el techo del Annabelle Hotel de Ocean Beach y en la terraza del Albany Hotel de Washington Beach.",
+   "zona": "Hamlet, Ocean Beach, Washington Beach",
+   "como_conseguirlo": "Escanear las revistas ocultas con la app WAiNK en Hamlet, en el techo del Annabelle Hotel & Suites y en la terraza del Albany Hotel; luego visitar una peluquería para obtener el nuevo peinado.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Para desbloquear tres peinados de Lucia hay que escanear revistas ocultas con la app externa WAiNK. Los peinados son Ear Web Buzz Cut, Spiky Bun & Framing y Pixie Cut.\n\nUna vez escaneada una revista, hay que visitar una peluquería para obtener el nuevo peinado.",
+   "pasos": [
+    "Escanear la revista oculta en una casa de Hamlet con la app WAiNK.",
+    "Escanear la revista en el techo del Annabelle Hotel & Suites, en Ocean Beach.",
+    "Escanear la revista en la terraza del Albany Hotel, en Washington Beach.",
+    "Visitar una peluquería para obtener el nuevo peinado."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Três penteados secretos para Lucia",
+    "resumen": "Guia para desbloquear três penteados da Lucia escaneando revistas escondidas com um app externo. As revistas estão em uma casa em Hamlet, no telhado do Annabelle Hotel em Ocean Beach e no terraço do Albany Hotel em Washington Beach.",
+    "detalle": "Para desbloquear três penteados da Lucia é preciso escanear revistas escondidas com o app externo WAiNK. Os penteados são Ear Web Buzz Cut, Spiky Bun & Framing e Pixie Cut.\n\nDepois de escanear uma revista, é preciso visitar um salão de beleza para obter o novo penteado.",
+    "pasos": [
+     "Escanear a revista escondida em uma casa em Hamlet com o app WAiNK.",
+     "Escanear a revista no telhado do Annabelle Hotel & Suites, em Ocean Beach.",
+     "Escanear a revista no terraço do Albany Hotel, em Washington Beach.",
+     "Visitar um salão de beleza para obter o novo penteado."
+    ],
+    "src": "8c3252effc"
+   },
+   "en": {
+    "titulo": "Three secret hairstyles for Lucia",
+    "resumen": "Guide to unlocking three Lucia hairstyles by scanning hidden magazines with an external app. The magazines are in a house in Hamlet, on the roof of the Annabelle Hotel in Ocean Beach and on the terrace of the Albany Hotel in Washington Beach.",
+    "detalle": "To unlock three Lucia hairstyles, you need to scan hidden magazines with the external app WAiNK. The hairstyles are Ear Web Buzz Cut, Spiky Bun & Framing and Pixie Cut.\n\nOnce a magazine is scanned, visit a barbershop to get the new hairstyle.",
+    "pasos": [
+     "Scan the hidden magazine in a house in Hamlet with the WAiNK app.",
+     "Scan the magazine on the roof of the Annabelle Hotel & Suites, in Ocean Beach.",
+     "Scan the magazine on the terrace of the Albany Hotel, in Washington Beach.",
+     "Visit a barbershop to get the new hairstyle."
+    ],
+    "src": "8c3252effc"
+   },
+   "slug": "tres-peinados-secretos-para-lucia-95395"
+  },
   {
    "id": "yt:B5xj4mmIvWo",
    "source": "youtube",
@@ -49,6 +218,52 @@
    "slug": "tenues-y-accesorios-secretos-para-jason-y-lucia-97529"
   },
   {
+   "id": "yt:zD1sqjmx2ak",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zD1sqjmx2ak",
+   "video_id": "zD1sqjmx2ak",
+   "author": "SNIR",
+   "published_at": "2026-12-29T16:32:12Z",
+   "title_original": "Comment avoir la Voiture BLINDÉE Secrète de GTA 6 ! (Chino Beast)",
+   "popularity": 24681,
+   "thumbnail": "https://i.ytimg.com/vi/zD1sqjmx2ak/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Auto blindado secreto en el chalet Evergreen",
+   "resumen": "Un auto blindado gratis escondido en el chalet Evergreen, en una zona muy vigilada del lago Tallaloko. Se puede quedar con el auto o venderlo.",
+   "zona": "Chalet Evergreen, lago Tallaloko",
+   "como_conseguirlo": "Ir al chalet Evergreen en la zona vigilada del lago Tallaloko y usar el código de la puerta secreta 7304 para acceder al auto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hay un auto blindado gratis escondido en el chalet Evergreen, dentro de una zona muy vigilada del lago Tallaloko. El video indica que podés quedarte con el auto o venderlo.\n\nPara acceder al auto hay que usar el código de la puerta secreta 7304.",
+   "pasos": [
+    "Ir al chalet Evergreen, en la zona vigilada del lago Tallaloko.",
+    "Usar el código de la puerta secreta 7304 para acceder al auto."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carro blindado secreto na casa Evergreen",
+    "resumen": "Um carro blindado grátis escondido na casa Evergreen, em uma área muito vigiada do lago Tallaloko. Dá para ficar com o carro ou vendê-lo.",
+    "detalle": "Há um carro blindado grátis escondido na casa Evergreen, dentro de uma área muito vigiada do lago Tallaloko. O vídeo indica que você pode ficar com o carro ou vendê-lo.\n\nPara acessar o carro, é preciso usar o código da porta secreta 7304.",
+    "pasos": [
+     "Ir até a casa Evergreen, na área vigiada do lago Tallaloko.",
+     "Usar o código da porta secreta 7304 para acessar o carro."
+    ],
+    "src": "0a6363524f"
+   },
+   "en": {
+    "titulo": "Secret armored car at the Evergreen chalet",
+    "resumen": "A free armored car hidden at the Evergreen chalet, in a heavily guarded area of Lake Tallaloko. You can keep the car or sell it.",
+    "detalle": "There is a free armored car hidden at the Evergreen chalet, inside a heavily guarded area of Lake Tallaloko. The video says you can keep the car or sell it.\n\nTo access the car, use the secret door code 7304.",
+    "pasos": [
+     "Go to the Evergreen chalet, in the guarded area of Lake Tallaloko.",
+     "Use the secret door code 7304 to access the car."
+    ],
+    "src": "0a6363524f"
+   },
+   "slug": "auto-blindado-secreto-en-el-chalet-evergreen-7de33"
+  },
+  {
    "id": "yt:iZMhrr8oXWI",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=iZMhrr8oXWI",
@@ -84,6 +299,116 @@
     "src": "3422916067"
    },
    "slug": "escondite-de-pandilla-sin-marcar-en-leonida-338c6"
+  },
+  {
+   "id": "yt:WS8lRpnrRtQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WS8lRpnrRtQ",
+   "video_id": "WS8lRpnrRtQ",
+   "author": "VI City Hub",
+   "published_at": "2026-12-29T16:00:28Z",
+   "title_original": "4 Secret Legendary Locations in GTA 6",
+   "popularity": 2370,
+   "thumbnail": "https://i.ytimg.com/vi/WS8lRpnrRtQ/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Cuatro ubicaciones legendarias secretas",
+   "resumen": "Short que menciona un baño exterior con código, una caja fuerte en Emerald Springs, un Itali RSX en un garaje de Vespucci Island y un búnker al este de Tola Bay con un fusil Cold War 556. Incluye códigos de acceso indicados en la publicación.",
+   "zona": "Emerald Springs, Vespucci Island, Tola Bay",
+   "como_conseguirlo": "Baño exterior en Emerald Springs con código 23554 para la caja fuerte; Pixel Elegy en el contenedor de Scoop al sur de Capri; Itali RSX en un garaje de Vespucci Island; búnker al este de Tola Bay con código de teclado 085355 para el Cold War 556.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Baño exterior en Emerald Springs: usar el código 23554 para abrir la caja fuerte.",
+    "Pixel Elegy: buscarlo en el contenedor de Scoop, al sur de Capri.",
+    "Itali RSX: buscarlo en un garaje de Vespucci Island.",
+    "Búnker al este de Tola Bay: usar el código de teclado 085355 para acceder al fusil Cold War 556."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Quatro localizações lendárias secretas",
+    "resumen": "Short que menciona um banheiro externo com código, um cofre em Emerald Springs, um Itali RSX em uma garagem de Vespucci Island e um bunker a leste de Tola Bay com um fuzil Cold War 556. Inclui códigos de acesso indicados na publicação.",
+    "detalle": "",
+    "pasos": [
+     "Banheiro externo em Emerald Springs: usar o código 23554 para abrir o cofre.",
+     "Pixel Elegy: procurá-lo no contêiner da Scoop, ao sul de Capri.",
+     "Itali RSX: procurá-lo em uma garagem de Vespucci Island.",
+     "Bunker a leste de Tola Bay: usar o código do teclado 085355 para acessar o fuzil Cold War 556."
+    ],
+    "src": "93d76598ba"
+   },
+   "en": {
+    "titulo": "Four secret legendary locations",
+    "resumen": "Short that mentions an outdoor bathroom with a code, a safe in Emerald Springs, an Itali RSX in a Vespucci Island garage and a bunker east of Tola Bay with a Cold War 556 rifle. Includes access codes listed in the post.",
+    "detalle": "",
+    "pasos": [
+     "Outdoor bathroom in Emerald Springs: use the code 23554 to open the safe.",
+     "Pixel Elegy: look for it in the Scoop container, south of Capri.",
+     "Itali RSX: look for it in a garage on Vespucci Island.",
+     "Bunker east of Tola Bay: use the keypad code 085355 to access the Cold War 556 rifle."
+    ],
+    "src": "93d76598ba"
+   },
+   "slug": "cuatro-ubicaciones-legendarias-secretas-7df36"
+  },
+  {
+   "id": "yt:WijqRQwCm7M",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=WijqRQwCm7M",
+   "video_id": "WijqRQwCm7M",
+   "author": "Onix Play • GTA 6",
+   "published_at": "2026-12-29T14:31:05Z",
+   "title_original": "12 coisas SECRETAS do GTA 6 que quase ninguém descobriu",
+   "popularity": 5750,
+   "thumbnail": "https://i.ytimg.com/vi/WijqRQwCm7M/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Doce secretos de GTA 6 con ubicaciones",
+   "resumen": "Video en portugués con doce secretos y su ubicación, como un tiro al blanco en Balsero, un farol con una pelea y un minigolf en Frogswater. Lista ubicaciones y pasos para varios.",
+   "zona": "Balsero, Dawson, Emerald Springs, Hamlet, Little Hardin, Port Gellhorn, Frogswater",
+   "como_conseguirlo": "Tiro Griffin en Balsero: ganar oro en las tres dificultades de la misma prueba. Dawson: subir al generador amarillo, pasar al techo y bajar por la trampilla. Andrew en Emerald Springs, junto al depósito de Gruppe6. Pelea en Hamlet detrás de la casa verde y blanca, en el trailer. Farol de Little Hardin: en barco después de medianoche. Minigolf de Frogswater: encender el interruptor detrás de las jaulas de rebatida de noche.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Video en portugués que reúne doce secretos de GTA 6 con su ubicación. Entre ellos hay un tiro al blanco en Balsero, una pelea sobre un farol en Little Hardin, un minigolf en Frogswater y una roda-gigante en Port Gellhorn.\n\nLos secretos están repartidos por varias zonas del mapa, así que cada uno tiene sus propios pasos.",
+   "pasos": [
+    "Tiro Griffin en Balsero: ganar oro en las tres dificultades de la misma prueba.",
+    "Dawson: subir al generador amarillo, pasar al techo y bajar por la trampilla.",
+    "Emerald Springs: encontrar a Andrew en la beira de la carretera, frente al depósito de Gruppe6.",
+    "Hamlet: pelea en el trailer detrás de la casa verde y blanca. Guardar antes, porque es una sola vez.",
+    "Little Hardin: llegar en barco al farol después de medianoche.",
+    "Frogswater: encender el interruptor detrás de las jaulas de rebatida, de noche, para activar el minigolf."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Doze segredos de GTA 6 com localizações",
+    "resumen": "Vídeo em português com doze segredos e suas localizações, como um estande de tiro ao alvo em Balsero, um poste com uma briga e um minigolfe em Frogswater. Lista localizações e passos para vários.",
+    "detalle": "Vídeo em português que reúne doze segredos de GTA 6 com suas localizações. Entre eles estão um estande de tiro ao alvo em Balsero, uma briga em cima de um poste em Little Hardin, um minigolfe em Frogswater e uma roda-gigante em Port Gellhorn.\n\nOs segredos estão espalhados por várias áreas do mapa, então cada um tem seus próprios passos.",
+    "pasos": [
+     "Tiro Griffin em Balsero: ganhar ouro nas três dificuldades da mesma prova.",
+     "Dawson: subir no gerador amarelo, passar para o telhado e descer pelo alçapão.",
+     "Emerald Springs: encontrar Andrew na beira da estrada, em frente ao depósito da Gruppe6.",
+     "Hamlet: briga no trailer atrás da casa verde e branca. Salvar antes, porque é uma vez só.",
+     "Little Hardin: chegar de barco ao poste depois da meia-noite.",
+     "Frogswater: ligar o interruptor atrás das jaulas de rebatida, à noite, para ativar o minigolfe."
+    ],
+    "src": "06064d0fc2"
+   },
+   "en": {
+    "titulo": "Twelve GTA 6 secrets with locations",
+    "resumen": "Portuguese-language video with twelve secrets and their locations, such as a shooting range in Balsero, a streetlight with a fight and a minigolf course in Frogswater. Lists locations and steps for several of them.",
+    "detalle": "Portuguese-language video that gathers twelve GTA 6 secrets with their locations. Among them are a shooting range in Balsero, a fight on a streetlight in Little Hardin, a minigolf course in Frogswater and a Ferris wheel in Port Gellhorn.\n\nThe secrets are spread across several areas of the map, so each one has its own steps.",
+    "pasos": [
+     "Griffin Shooting Range in Balsero: win gold in all three difficulties of the same challenge.",
+     "Dawson: climb onto the yellow generator, cross to the roof and drop down through the hatch.",
+     "Emerald Springs: find Andrew on the roadside, in front of the Gruppe6 depot.",
+     "Hamlet: fight in the trailer behind the green and white house. Save beforehand, because it can only be done once.",
+     "Little Hardin: reach the streetlight by boat after midnight.",
+     "Frogswater: turn on the switch behind the batting cages, at night, to activate the minigolf course."
+    ],
+    "src": "06064d0fc2"
+   },
+   "slug": "doce-secretos-de-gta-6-con-ubicaciones-32193"
   },
   {
    "id": "yt:97HvYwm7vf8",
@@ -5896,6 +6221,14 @@
      "author": "Vice Flamingo | DE",
      "popularity": 25801,
      "published_at": "2026-12-26T11:00:23Z"
+    },
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=qL8FaO4KuwA",
+     "video_id": "qL8FaO4KuwA",
+     "author": "Beans World",
+     "popularity": 12978,
+     "published_at": "2026-12-29T21:00:39Z"
     }
    ]
   },
@@ -27028,305 +27361,6 @@
    },
    "slug": "fusil-silenciado-legendario-gratis-en-el-sunrise-motel-efe0d",
    "macro": "Vice City"
-  },
-  {
-   "id": "yt:VrMtzdPspjQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=VrMtzdPspjQ",
-   "video_id": "VrMtzdPspjQ",
-   "author": "BioPlays",
-   "published_at": "2026-12-08T00:46:04Z",
-   "title_original": "*SECRET* John Wick Container In GTA 6 (Location & Rewards) #gta6 #gta6tips",
-   "popularity": 31673,
-   "thumbnail": "https://i.ytimg.com/vi/VrMtzdPspjQ/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Contenedor secreto de John Wick en una isla",
-   "resumen": "Según el video, hay un contenedor secreto en una isla que entrega armas de buena calidad sin costo. La publicación no detalla las armas exactas.",
-   "zona": "Isla",
-   "como_conseguirlo": "Seguir la ubicación indicada en el video (no detallada en el texto).",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Contêiner secreto de John Wick em uma ilha",
-    "resumen": "Segundo o vídeo, há um contêiner secreto em uma ilha que entrega armas de boa qualidade sem custo. A publicação não detalha as armas exatas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "9c7f068749"
-   },
-   "en": {
-    "titulo": "John Wick's secret container on an island",
-    "resumen": "According to the video, there is a secret container on an island that hands out good-quality weapons for free. The post does not detail the exact weapons.",
-    "detalle": "",
-    "pasos": [],
-    "src": "9c7f068749"
-   },
-   "slug": "contenedor-secreto-de-john-wick-en-una-isla-ac60d"
-  },
-  {
-   "id": "yt:71L0aB97fUY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=71L0aB97fUY",
-   "video_id": "71L0aB97fUY",
-   "author": "TheProfessional",
-   "published_at": "2026-12-08T00:22:58Z",
-   "title_original": "GTA 6 What Happens If Jason Tries To Cheat On Lucia? Gym Girl Random Encounter",
-   "popularity": 29823,
-   "thumbnail": "https://i.ytimg.com/vi/71L0aB97fUY/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Encuentro aleatorio con la chica del gimnasio",
-   "resumen": "El video explica cómo activar un encuentro aleatorio con una chica del gimnasio durante la historia de Jason y muestra qué pasa si la llamás o la contactás de nuevo. El texto de la descripción no detalla los pasos exactos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Encontro aleatório com a garota da academia",
-    "resumen": "O vídeo explica como ativar um encontro aleatório com uma garota da academia durante a história de Jason e mostra o que acontece se você ligar ou entrar em contato com ela de novo. O texto da descrição não detalha os passos exatos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "3ad321ee63"
-   },
-   "en": {
-    "titulo": "Random encounter with the gym girl",
-    "resumen": "The video explains how to trigger a random encounter with a girl from the gym during Jason's story and shows what happens if you call or contact her again. The description does not detail the exact steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "3ad321ee63"
-   },
-   "slug": "encuentro-aleatorio-con-la-chica-del-gimnasio-899ef"
-  },
-  {
-   "id": "yt:vUQvRlhHp24",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=vUQvRlhHp24",
-   "video_id": "vUQvRlhHp24",
-   "author": "DebtFee",
-   "published_at": "2026-12-08T00:00:04Z",
-   "title_original": "How to Get the ONLY Bulletproof Car in GTA 6!",
-   "popularity": 6078,
-   "thumbnail": "https://i.ytimg.com/vi/vUQvRlhHp24/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Auto blindado en Ambrosia",
-   "resumen": "Un escondite en Ambrosia tiene un Bravado Gauntlet Hellfire, que según el video es el único auto a prueba de balas conocido. También hay una escopeta dorada y dinero extra.",
-   "zona": "Ambrosia",
-   "como_conseguirlo": "Ir a la ubicación secreta en Ambrosia indicada en el video para desbloquear el Bravado Gauntlet Hellfire y la escopeta dorada.",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=Ss0yHOHvkKo",
-     "video_id": "Ss0yHOHvkKo",
-     "author": "Hunters CLan",
-     "popularity": 2233,
-     "published_at": "2026-12-07T20:00:07Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Hay un escondite en Ambrosia donde se consigue un Bravado Gauntlet Hellfire, que según el video es el único auto blindado conocido del juego. En el mismo lugar se puede recoger una escopeta dorada y algo de dinero extra.\n\nEl auto se puede vender o quedarse con él.",
-   "pasos": [
-    "Ir a la ubicación secreta en Ambrosia indicada en el video",
-    "Desbloquear el Bravado Gauntlet Hellfire y recoger la escopeta dorada y el dinero extra"
-   ],
-   "region": "Ambrosia",
-   "macro": "Ambrosia",
-   "pt": {
-    "titulo": "Carro blindado em Ambrosia",
-    "resumen": "Um esconderijo em Ambrosia tem um Bravado Gauntlet Hellfire, que segundo o vídeo é o único carro à prova de balas conhecido. Também há uma escopeta dourada e dinheiro extra.",
-    "detalle": "Há um esconderijo em Ambrosia onde se consegue um Bravado Gauntlet Hellfire, que segundo o vídeo é o único carro blindado conhecido do jogo. No mesmo lugar é possível pegar uma escopeta dourada e algum dinheiro extra.\n\nO carro pode ser vendido ou mantido.",
-    "pasos": [
-     "Ir ao local secreto em Ambrosia indicado no vídeo",
-     "Desbloquear o Bravado Gauntlet Hellfire e pegar a escopeta dourada e o dinheiro extra"
-    ],
-    "src": "f00fb24310"
-   },
-   "en": {
-    "titulo": "Armored car in Ambrosia",
-    "resumen": "A hideout in Ambrosia has a Bravado Gauntlet Hellfire, which according to the video is the only known bulletproof car. There is also a gold shotgun and extra money.",
-    "detalle": "There is a hideout in Ambrosia where you can get a Bravado Gauntlet Hellfire, which according to the video is the only known armored car in the game. In the same place you can pick up a gold shotgun and some extra money.\n\nThe car can be sold or kept.",
-    "pasos": [
-     "Go to the secret location in Ambrosia shown in the video.",
-     "Unlock the Bravado Gauntlet Hellfire and pick up the gold shotgun and extra money."
-    ],
-    "src": "f00fb24310"
-   },
-   "slug": "auto-blindado-en-ambrosia-c947f"
-  },
-  {
-   "id": "yt:DKQ8lnHGsjc",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=DKQ8lnHGsjc",
-   "video_id": "DKQ8lnHGsjc",
-   "author": "Deman",
-   "published_at": "2026-12-07T23:43:08Z",
-   "title_original": "How to Get Bulletproof Cars Locations in GTA 6",
-   "popularity": 4917,
-   "thumbnail": "https://i.ytimg.com/vi/DKQ8lnHGsjc/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Ubicación de dos autos blindados",
-   "resumen": "El video indica dónde encontrar dos autos blindados en GTA 6. El texto es breve y no detalla el recorrido.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=6mivPhpFvtY",
-     "video_id": "6mivPhpFvtY",
-     "author": "Misleading",
-     "popularity": 2551,
-     "published_at": "2026-12-07T12:00:13Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Localização de dois carros blindados",
-    "resumen": "O vídeo indica onde encontrar dois carros blindados em GTA 6. O texto é breve e não detalha o percurso.",
-    "detalle": "",
-    "pasos": [],
-    "src": "266b81da65"
-   },
-   "en": {
-    "titulo": "Location of Two Armored Cars",
-    "resumen": "The video shows where to find two armored cars in GTA 6. The text is brief and does not detail the route.",
-    "detalle": "",
-    "pasos": [],
-    "src": "266b81da65"
-   },
-   "slug": "ubicacion-de-dos-autos-blindados-6beda"
-  },
-  {
-   "id": "yt:v1nW6eN1fug",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=v1nW6eN1fug",
-   "video_id": "v1nW6eN1fug",
-   "author": "THE Patman Studios",
-   "published_at": "2026-12-07T22:55:45Z",
-   "title_original": "2 Hidden BULLETPROOF Cars You Can Steal in GTA 6!",
-   "popularity": 3988,
-   "thumbnail": "https://i.ytimg.com/vi/v1nW6eN1fug/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Dos autos blindados ocultos",
-   "resumen": "El video dice que hay dos autos blindados escondidos que se pueden robar, uno tipo muscle car estilo Hellcat, y que no tienen rastreador. Muestra dónde encontrarlos y un error a evitar una vez adentro.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Dois carros blindados ocultos",
-    "resumen": "O vídeo diz que há dois carros blindados escondidos que podem ser roubados, um tipo muscle car estilo Hellcat, e que não têm rastreador. Mostra onde encontrá-los e um erro a evitar depois de entrar.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6cb8266be3"
-   },
-   "en": {
-    "titulo": "Two Hidden Armored Cars",
-    "resumen": "The video says there are two hidden armored cars that can be stolen, one a Hellcat-style muscle car, and that they have no tracker. It shows where to find them and a mistake to avoid once inside.",
-    "detalle": "",
-    "pasos": [],
-    "src": "6cb8266be3"
-   },
-   "slug": "dos-autos-blindados-ocultos-a904c"
-  },
-  {
-   "id": "yt:6QqUv4JbdCI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=6QqUv4JbdCI",
-   "video_id": "6QqUv4JbdCI",
-   "author": "DPJ",
-   "published_at": "2026-12-07T22:46:06Z",
-   "title_original": "GTA 6 - How To Get 4 SECRET BULLETPROOF CARS! (NEW DISCOVERIES)",
-   "popularity": 23072,
-   "thumbnail": "https://i.ytimg.com/vi/6QqUv4JbdCI/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Cuatro autos blindados secretos",
-   "resumen": "Guía de cuatro autos secretos con protección contra balas, algunos con blindaje total y otros parcial. Incluye un superauto con blindaje parcial oculto.",
-   "zona": "",
-   "como_conseguirlo": "La descripción no detalla los pasos; el video muestra ubicaciones y cómo obtenerlos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía de cuatro autos secretos con protección contra balas, algunos con blindaje total y otros con blindaje parcial. Incluye un superauto con protección parcial oculta.\n\nSegún la descripción, el video muestra la ubicación del Emancipator Stallion, prueba el Black Moth Kamacho y el Beast Chino, y repasa el Buckingham Windsor y el Bravado Devil's Rope Gauntlet. El texto no detalla los pasos de cada ubicación.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Quatro carros blindados secretos",
-    "resumen": "Guia de quatro carros secretos com proteção contra balas, alguns com blindagem total e outros parcial. Inclui um superesportivo com blindagem parcial escondida.",
-    "detalle": "Guia de quatro carros secretos com proteção contra balas, alguns com blindagem total e outros com blindagem parcial. Inclui um superesportivo com proteção parcial escondida.\n\nSegundo a descrição, o vídeo mostra a localização do Emancipator Stallion, testa o Black Moth Kamacho e o Beast Chino, e revisa o Buckingham Windsor e o Bravado Devil's Rope Gauntlet. O texto não detalha os passos de cada localização.",
-    "pasos": [],
-    "src": "d24432ebe1"
-   },
-   "en": {
-    "titulo": "Four secret bulletproof cars",
-    "resumen": "Guide to four secret cars with bullet protection, some with full armor and others with partial armor. It includes a supercar with hidden partial armor.",
-    "detalle": "Guide to four secret cars with bullet protection, some with full armor and others with partial armor. It includes a supercar with hidden partial protection.\n\nAccording to the description, the video shows the location of the Emancipator Stallion, tests the Black Moth Kamacho and the Beast Chino, and reviews the Buckingham Windsor and the Bravado Devil's Rope Gauntlet. The text does not detail the steps for each location.",
-    "pasos": [],
-    "src": "d24432ebe1"
-   },
-   "slug": "cuatro-autos-blindados-secretos-b8095"
-  },
-  {
-   "id": "yt:UeANUogEmuE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=UeANUogEmuE",
-   "video_id": "UeANUogEmuE",
-   "author": "DagaM",
-   "published_at": "2026-12-07T22:14:17Z",
-   "title_original": "AVOIR L'UNIQUE SUPERCAR PARE BALLES ULTRA RAPIDE DE GTA 6 !",
-   "popularity": 12814,
-   "thumbnail": "https://i.ytimg.com/vi/UeANUogEmuE/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Supercar blindada y ultra rápida",
-   "resumen": "Guía que señala cómo conseguir el Zorrusso Tusnami, presentado como la única supercar blindada y muy rápida. El texto no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Supercarro blindado e ultra rápido",
-    "resumen": "Guia que mostra como conseguir o Zorrusso Tusnami, apresentado como o único supercarro blindado e muito rápido. O texto não detalha os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "abf9db8933"
-   },
-   "en": {
-    "titulo": "Armored and Ultra-Fast Supercar",
-    "resumen": "Guide showing how to get the Zorrusso Tusnami, presented as the only armored supercar that is also very fast. The text does not detail the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "abf9db8933"
-   },
-   "slug": "supercar-blindada-y-ultra-rapida-07a36",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=KPo0kyYp3kY",
-     "video_id": "KPo0kyYp3kY",
-     "author": "LaazrGaming",
-     "popularity": 3862,
-     "published_at": "2026-12-13T22:34:42Z"
-    }
-   ]
   }
  ]
 }
