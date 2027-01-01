@@ -1,7 +1,103 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2026-12-31T23:35:53Z",
+ "updated_at": "2027-01-01T06:51:08Z",
  "entries": [
+  {
+   "id": "yt:BohHggCIKCY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=BohHggCIKCY",
+   "video_id": "BohHggCIKCY",
+   "author": "ViceCrave",
+   "published_at": "2027-01-01T00:22:33Z",
+   "title_original": "You Can Get FIREWORKS in GTA 6 for New Year’s 🥳🎆",
+   "popularity": 5877,
+   "thumbnail": "https://i.ytimg.com/vi/BohHggCIKCY/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Fuegos artificiales y Molotovs gratis",
+   "resumen": "Un camión de fuegos artificiales Ill-Eagle aparece frente a una tienda en Key Lento, y hay Molotovs gratis en la parte alta de una escalera de cartel publicitario.",
+   "zona": "Key Lento; segunda ubicación del mapa (cartel publicitario)",
+   "como_conseguirlo": "Conducir hasta la tienda en Key Lento donde está el camión Ill-Eagle (viajar rápido puede impedir que aparezca). Para los Molotovs, subir a la escalera del cartel publicitario en la segunda ubicación del mapa.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "En Key Lento aparece un camión de fuegos artificiales Ill-Eagle frente a una tienda. Según el video, viajar rápido puede impedir que aparezca, así que conviene llegar manejando.\n\nLos Molotovs gratis están en la parte alta de la escalera de un cartel publicitario, en la segunda ubicación del mapa.",
+   "pasos": [
+    "Conducir hasta la tienda en Key Lento donde está el camión Ill-Eagle.",
+    "Para los Molotovs, subir a la escalera del cartel publicitario en la segunda ubicación del mapa.",
+    "Tomar los Molotovs gratis de la parte alta de la escalera."
+   ],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Fogos de artifício e Molotovs grátis",
+    "resumen": "Um caminhão de fogos de artifício Ill-Eagle aparece em frente a uma loja em Key Lento, e há Molotovs grátis no topo de uma escada de outdoor.",
+    "detalle": "Em Key Lento aparece um caminhão de fogos de artifício Ill-Eagle em frente a uma loja. Segundo o vídeo, viajar rápido pode impedir que ele apareça, então o ideal é chegar dirigindo.\n\nOs Molotovs grátis estão no topo da escada de um outdoor, no segundo local do mapa.",
+    "pasos": [
+     "Dirigir até a loja em Key Lento onde está o caminhão Ill-Eagle.",
+     "Para os Molotovs, subir na escada do outdoor no segundo local do mapa.",
+     "Pegar os Molotovs grátis do topo da escada."
+    ],
+    "src": "ff84d4adf8"
+   },
+   "en": {
+    "titulo": "Free Fireworks and Molotovs",
+    "resumen": "An Ill-Eagle fireworks truck appears in front of a shop in Key Lento, and there are free Molotovs at the top of a billboard ladder.",
+    "detalle": "In Key Lento, an Ill-Eagle fireworks truck appears in front of a shop. According to the video, fast traveling can prevent it from spawning, so it's best to drive there.\n\nThe free Molotovs are at the top of a billboard ladder, at the second location on the map.",
+    "pasos": [
+     "Drive to the shop in Key Lento where the Ill-Eagle truck is.",
+     "For the Molotovs, climb the billboard ladder at the second location on the map.",
+     "Grab the free Molotovs from the top of the ladder."
+    ],
+    "src": "ff84d4adf8"
+   },
+   "slug": "fuegos-artificiales-y-molotovs-gratis-b7563"
+  },
+  {
+   "id": "yt:nLC-wUhdEE0",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=nLC-wUhdEE0",
+   "video_id": "nLC-wUhdEE0",
+   "author": "TmarTn2",
+   "published_at": "2026-12-31T23:21:53Z",
+   "title_original": "GTA 6 - Wyman's Secret Project Car Collection (5 New Cars & Garages!)",
+   "popularity": 64138,
+   "thumbnail": "https://i.ytimg.com/vi/nLC-wUhdEE0/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Colección secreta de autos de Wyman",
+   "resumen": "Recorrido por la storyline de Wyman que desbloquea varios autos de proyecto y cocheras, incluido un auto bonus Schyster Deviant.",
+   "zona": "",
+   "como_conseguirlo": "Seguir la misión de Wyman desde el inicio (Dominator Buggy) y completar la línea de autos de proyecto; el video marca los tiempos de cada auto.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un recorrido por la historia de Wyman que desbloquea varios autos de proyecto y cocheras, incluido un auto bonus, el Schyster Deviant.\n\nLos autos del video son un Sirius Transgressor '67, un Vapid Riata '70, un Mamba GTA '64 y un Reynolds Kit Car. La misión empieza con el Dominator Buggy.",
+   "pasos": [
+    "Seguir la misión de Wyman desde el inicio, con el Dominator Buggy.",
+    "Completar la línea de autos de proyecto de la storyline."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Coleção secreta de carros do Wyman",
+    "resumen": "Percurso pela história do Wyman que desbloqueia vários carros de projeto e garagens, incluindo um carro bônus Schyster Deviant.",
+    "detalle": "É um percurso pela história do Wyman que desbloqueia vários carros de projeto e garagens, incluindo um carro bônus, o Schyster Deviant.\n\nOs carros do vídeo são um Sirius Transgressor '67, um Vapid Riata '70, um Mamba GTA '64 e um Reynolds Kit Car. A missão começa com o Dominator Buggy.",
+    "pasos": [
+     "Seguir a missão do Wyman desde o início, com o Dominator Buggy.",
+     "Completar a linha de carros de projeto da história."
+    ],
+    "src": "822daf4020"
+   },
+   "en": {
+    "titulo": "Wyman's Secret Car Collection",
+    "resumen": "Walkthrough of Wyman's storyline that unlocks several project cars and garages, including a bonus Schyster Deviant.",
+    "detalle": "This is a walkthrough of Wyman's story that unlocks several project cars and garages, including a bonus car, the Schyster Deviant.\n\nThe cars shown in the video are a Sirius Transgressor '67, a Vapid Riata '70, a Mamba GTA '64 and a Reynolds Kit Car. The mission starts with the Dominator Buggy.",
+    "pasos": [
+     "Follow Wyman's mission from the start, with the Dominator Buggy.",
+     "Complete the storyline's project car line."
+    ],
+    "src": "822daf4020"
+   },
+   "slug": "coleccion-secreta-de-autos-de-wyman-873e0"
+  },
   {
    "id": "yt:1lsXwCMtBhU",
    "source": "youtube",
@@ -47,6 +143,56 @@
     "src": "1e4064d98f"
    },
    "slug": "encuentro-secreto-tras-la-torre-y-el-laboratorio-07126"
+  },
+  {
+   "id": "yt:Fobkr6ej3YE",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Fobkr6ej3YE",
+   "video_id": "Fobkr6ej3YE",
+   "author": "Vice City Vault",
+   "published_at": "2026-12-31T18:30:15Z",
+   "title_original": "GTA 6 Secret: Dexter's kill room is hidden in Key Lento 🔪 #Shorts",
+   "popularity": 2076,
+   "thumbnail": "https://i.ytimg.com/vi/Fobkr6ej3YE/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Sala de asesinatos de Dexter",
+   "resumen": "Una casa de playa tiene un garaje con plástico en las paredes y un cuchillo sobre la mesa de trabajo, en referencia a la sala de Dexter.",
+   "zona": "Surfside Drive, South Key Lento",
+   "como_conseguirlo": "Ir a la casa de playa en Surfside Drive (South Key Lento), entrar por el garaje y buscar el plástico en las paredes y el cuchillo en el banco de trabajo.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es una referencia a la sala de asesinatos de Dexter: una casa de playa con plástico en las paredes del garaje y un cuchillo sobre la mesa de trabajo.\n\nLa casa está en Surfside Drive, en South Key Lento.",
+   "pasos": [
+    "Ir a la casa de playa en Surfside Drive (South Key Lento).",
+    "Entrar por el garaje.",
+    "Buscar el plástico en las paredes y el cuchillo en el banco de trabajo."
+   ],
+   "region": "Key Lento",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Sala de assassinatos do Dexter",
+    "resumen": "Uma casa de praia tem uma garagem com plástico nas paredes e uma faca sobre a bancada de trabalho, em referência à sala do Dexter.",
+    "detalle": "É uma referência à sala de assassinatos do Dexter: uma casa de praia com plástico nas paredes da garagem e uma faca sobre a bancada de trabalho.\n\nA casa fica na Surfside Drive, em South Key Lento.",
+    "pasos": [
+     "Ir até a casa de praia na Surfside Drive (South Key Lento).",
+     "Entrar pela garagem.",
+     "Procurar o plástico nas paredes e a faca na bancada de trabalho."
+    ],
+    "src": "707b4a8ae4"
+   },
+   "en": {
+    "titulo": "Dexter's Kill Room",
+    "resumen": "A beach house has a garage with plastic on the walls and a knife on the workbench, a reference to Dexter's kill room.",
+    "detalle": "This is a reference to Dexter's kill room: a beach house with plastic on the garage walls and a knife on the workbench.\n\nThe house is on Surfside Drive, in South Key Lento.",
+    "pasos": [
+     "Go to the beach house on Surfside Drive (South Key Lento).",
+     "Enter through the garage.",
+     "Look for the plastic on the walls and the knife on the workbench."
+    ],
+    "src": "707b4a8ae4"
+   },
+   "slug": "sala-de-asesinatos-de-dexter-116ff"
   },
   {
    "id": "yt:9OQYozckYZQ",
@@ -100,6 +246,62 @@
     "src": "176caaef59"
    },
    "slug": "como-obtener-el-pago-mas-alto-de-yasmani-5e532"
+  },
+  {
+   "id": "yt:781WTaRT23g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=781WTaRT23g",
+   "video_id": "781WTaRT23g",
+   "author": "Shattered",
+   "published_at": "2026-12-31T16:01:26Z",
+   "title_original": "GTA 6: How To Get The SECRET Camera (Keep It Forever)",
+   "popularity": 3712,
+   "thumbnail": "https://i.ytimg.com/vi/781WTaRT23g/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Cámara secreta que se conserva para siempre",
+   "resumen": "Una cámara digital secreta que va en la rueda de armas y se queda con el personaje durante todo el juego.",
+   "zona": "Marina de Mariana County",
+   "como_conseguirlo": "Ir a la pequeña marina de Mariana County, caminar por la costa y buscar turistas fotografiando fauna. Cuando uno esté cerca del borde, empujarlo al agua, dejarlo inconsciente o levantarlo para que suelte la cámara, y presionar L1 para tomarla.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es una cámara digital secreta que se guarda en la rueda de armas y se queda con el personaje durante todo el juego.\n\nSe consigue en la pequeña marina de Mariana County. Hay que caminar por la costa y buscar turistas que estén fotografiando fauna. Cuando uno está cerca del borde, se lo empuja al agua, se lo deja inconsciente o se lo levanta para que suelte la cámara. Después se presiona L1 para tomarla.",
+   "pasos": [
+    "Ir a la pequeña marina de Mariana County.",
+    "Caminar por la costa y buscar turistas fotografiando fauna.",
+    "Cuando uno esté cerca del borde, empujarlo al agua.",
+    "Dejarlo inconsciente o levantarlo para que suelte la cámara.",
+    "Presionar L1 para tomarla."
+   ],
+   "region": "Mariana County",
+   "macro": "Grassrivers",
+   "pt": {
+    "titulo": "Câmera secreta que fica para sempre",
+    "resumen": "Uma câmera digital secreta que fica na roda de armas e permanece com o personagem durante todo o jogo.",
+    "detalle": "É uma câmera digital secreta que fica guardada na roda de armas e permanece com o personagem durante todo o jogo.\n\nEla é obtida na pequena marina de Mariana County. É preciso andar pela costa e procurar turistas que estejam fotografando a fauna. Quando um deles estiver perto da borda, empurre-o na água, deixe-o inconsciente ou levante-o para que solte a câmera. Depois, pressione L1 para pegá-la.",
+    "pasos": [
+     "Ir até a pequena marina de Mariana County.",
+     "Andar pela costa e procurar turistas fotografando a fauna.",
+     "Quando um deles estiver perto da borda, empurrá-lo na água.",
+     "Deixá-lo inconsciente ou levantá-lo para que solte a câmera.",
+     "Pressionar L1 para pegá-la."
+    ],
+    "src": "5e143bff87"
+   },
+   "en": {
+    "titulo": "Secret Camera That Stays Forever",
+    "resumen": "A secret digital camera that goes in the weapon wheel and stays with the character for the whole game.",
+    "detalle": "This is a secret digital camera that is stored in the weapon wheel and stays with the character for the whole game.\n\nIt is obtained at the small marina in Mariana County. Walk along the coast and look for tourists photographing wildlife. When one is near the edge, push him into the water, knock him unconscious or pick him up so he drops the camera. Then press L1 to take it.",
+    "pasos": [
+     "Go to the small marina in Mariana County.",
+     "Walk along the coast and look for tourists photographing wildlife.",
+     "When one is near the edge, push him into the water.",
+     "Knock him unconscious or pick him up so he drops the camera.",
+     "Press L1 to take it."
+    ],
+    "src": "5e143bff87"
+   },
+   "slug": "camara-secreta-que-se-conserva-para-siempre-21a9b"
   },
   {
    "id": "yt:8UZo-hJYG0E",
@@ -303,6 +505,98 @@
     "src": "c20b49424e"
    },
    "slug": "como-conseguir-el-desafio-pro-marksman-5e97e"
+  },
+  {
+   "id": "yt:RnxagsjZors",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=RnxagsjZors",
+   "video_id": "RnxagsjZors",
+   "author": "VI City Hub",
+   "published_at": "2026-12-31T13:00:33Z",
+   "title_original": "How to Get the SECRET Quad in GTA 6 (+ an Almost Bulletproof Car)",
+   "popularity": 4167,
+   "thumbnail": "https://i.ytimg.com/vi/RnxagsjZors/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Dos vehículos secretos: quad y auto blindado",
+   "resumen": "Dos vehículos difíciles de encontrar: un quad Nagasaki Street Blazer en North Moreau y un Emancipator Stallion cerca de Ambrosia, con un código de teclado para el garaje.",
+   "zona": "North Moreau; oeste de Ambrosia",
+   "como_conseguirlo": "Quad: ir de noche, solo, a la cabaña junto al río en North Moreau, sentarse en una silla junto a la fogata unos 20 segundos hasta obtener tres buffs, y volver al garaje que ya estará abierto. Auto: en la casa al oeste de Ambrosia, eliminar a las dos personas frente a la casa y usar el teclado de la puerta lateral del garaje con el código 120113.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Son dos vehículos difíciles de encontrar. El primero es un quad Nagasaki Street Blazer, en una cabaña junto al río en North Moreau. El garaje está cerrado, pero se abre después de sentarse junto a la fogata unos 20 segundos y obtener tres buffs. Según el video, el quad está sin localizador y sin cerradura.\n\nEl segundo es un Emancipator Stallion, en una casa al oeste de Ambrosia. Hay que eliminar a las dos personas frente a la casa y usar el teclado de la puerta lateral del garaje con el código 120113. Según el video, el auto tiene cerradura y alarma, y no tiene localizador.",
+   "pasos": [
+    "Quad: ir de noche y solo a la cabaña junto al río en North Moreau.",
+    "Sentarse en una silla junto a la fogata unos 20 segundos hasta obtener tres buffs.",
+    "Volver al garaje, que ya estará abierto, y tomar el quad.",
+    "Auto: ir a la casa al oeste de Ambrosia y eliminar a las dos personas frente a ella.",
+    "Usar el teclado de la puerta lateral del garaje con el código 120113."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Dois veículos secretos: quadriciclo e carro blindado",
+    "resumen": "Dois veículos difíceis de encontrar: um quadriciclo Nagasaki Street Blazer em North Moreau e um Emancipator Stallion perto de Ambrosia, com um código de teclado para a garagem.",
+    "detalle": "São dois veículos difíceis de encontrar. O primeiro é um quadriciclo Nagasaki Street Blazer, em uma cabana à beira do rio em North Moreau. A garagem está fechada, mas abre depois de sentar perto da fogueira por cerca de 20 segundos e obter três buffs. Segundo o vídeo, o quadriciclo está sem rastreador e sem trava.\n\nO segundo é um Emancipator Stallion, em uma casa a oeste de Ambrosia. É preciso eliminar as duas pessoas em frente à casa e usar o teclado da porta lateral da garagem com o código 120113. Segundo o vídeo, o carro tem trava e alarme, e não tem rastreador.",
+    "pasos": [
+     "Quadriciclo: ir de noite e somente à cabana à beira do rio em North Moreau.",
+     "Sentar em uma cadeira perto da fogueira por cerca de 20 segundos, até obter três buffs.",
+     "Voltar à garagem, que já estará aberta, e pegar o quadriciclo.",
+     "Carro: ir à casa a oeste de Ambrosia e eliminar as duas pessoas em frente a ela.",
+     "Usar o teclado da porta lateral da garagem com o código 120113."
+    ],
+    "src": "8bc1750e9d"
+   },
+   "en": {
+    "titulo": "Two Secret Vehicles: ATV and Armored Car",
+    "resumen": "Two hard-to-find vehicles: a Nagasaki Street Blazer ATV in North Moreau and an Emancipator Stallion near Ambrosia, with a keypad code for the garage.",
+    "detalle": "These are two hard-to-find vehicles. The first is a Nagasaki Street Blazer ATV, in a riverside cabin in North Moreau. The garage is locked, but it opens after sitting by the campfire for about 20 seconds and gaining three buffs. According to the video, the ATV has no tracker and no lock.\n\nThe second is an Emancipator Stallion, in a house west of Ambrosia. You need to eliminate the two people in front of the house and use the keypad on the garage side door with the code 120113. According to the video, the car has a lock and an alarm, and no tracker.",
+    "pasos": [
+     "ATV: go at night and only to the riverside cabin in North Moreau.",
+     "Sit in a chair by the campfire for about 20 seconds until you gain three buffs.",
+     "Return to the garage, which will already be open, and take the ATV.",
+     "Car: go to the house west of Ambrosia and eliminate the two people in front of it.",
+     "Use the keypad on the garage side door with the code 120113."
+    ],
+    "src": "8bc1750e9d"
+   },
+   "slug": "dos-vehiculos-secretos-quad-y-auto-blindado-8f37e"
+  },
+  {
+   "id": "yt:7eaZt5ejxN8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=7eaZt5ejxN8",
+   "video_id": "7eaZt5ejxN8",
+   "author": "DIEZ",
+   "published_at": "2026-12-31T11:46:51Z",
+   "title_original": "How to Find the SECRET McLaren in GTA 6!",
+   "popularity": 3492,
+   "thumbnail": "https://i.ytimg.com/vi/7eaZt5ejxN8/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "McLaren secreto en Waxman Island",
+   "resumen": "El video indica que un McLaren secreto está escondido dentro de un contenedor en Waxman Island.",
+   "zona": "Waxman Island",
+   "como_conseguirlo": "Buscar el contenedor en Waxman Island donde se encuentra el McLaren; el video muestra cómo encontrarlo.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el video, un McLaren secreto está escondido dentro de un contenedor en Waxman Island. Los datos no dan más detalles sobre la ubicación exacta ni el procedimiento para encontrarlo.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "McLaren secreto em Waxman Island",
+    "resumen": "O vídeo indica que um McLaren secreto está escondido dentro de um contêiner em Waxman Island.",
+    "detalle": "Segundo o vídeo, um McLaren secreto está escondido dentro de um contêiner em Waxman Island. Os dados não dão mais detalhes sobre a localização exata nem sobre o procedimento para encontrá-lo.",
+    "pasos": [],
+    "src": "959aa13c33"
+   },
+   "en": {
+    "titulo": "Secret McLaren on Waxman Island",
+    "resumen": "The video says a secret McLaren is hidden inside a container on Waxman Island.",
+    "detalle": "According to the video, a secret McLaren is hidden inside a container on Waxman Island. The data does not give more details about the exact location or the procedure to find it.",
+    "pasos": [],
+    "src": "959aa13c33"
+   },
+   "slug": "mclaren-secreto-en-waxman-island-72c25"
   },
   {
    "id": "yt:UUEtKgbVD-Q",
@@ -27184,270 +27478,6 @@
     "src": "c2eb33b3e9"
    },
    "slug": "easter-egg-de-mario-en-la-papelera-de-lawton-c813a"
-  },
-  {
-   "id": "yt:Zuq_l1sspXM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Zuq_l1sspXM",
-   "video_id": "Zuq_l1sspXM",
-   "author": "SNIR",
-   "published_at": "2026-12-10T17:57:14Z",
-   "title_original": "GTA 6 : 25 Choses que Tu ne Savais PAS Possibles (Jouer au Foot, Monster Truck Perso...)",
-   "popularity": 66700,
-   "thumbnail": "https://i.ytimg.com/vi/Zuq_l1sspXM/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Mecánicas secretas y trucos de GTA 6",
-   "resumen": "El video en francés muestra varias mecánicas ocultas: registrar un monster truck u otro vehículo grande como personal, conseguir un jet privado gratis con misiones, concentración ilimitada, arrancar un cajero sin alarma y vaciar lagos. También menciona un glitch de la misión de Moses para registrar vehículos.",
-   "zona": "",
-   "como_conseguirlo": "Cada mecánica tiene su marca de tiempo en el video. Por ejemplo, el jet privado sale de las misiones de Andy y Celerica.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video en francés muestra varias mecánicas ocultas de GTA 6, como registrar un monster truck, un camión o un bulldozer como vehículo personal, conseguir un jet privado gratis con misiones, mantener la concentración ilimitada, arrancar un cajero sin activar la alarma y vaciar lagos.\n\nTambién menciona un glitch de la misión de Moses para registrar cualquier vehículo y otras interacciones como jugar al fútbol americano con Lucia.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Mecânicas secretas e truques de GTA 6",
-    "resumen": "O vídeo em francês mostra várias mecânicas ocultas: registrar um monster truck ou outro veículo grande como pessoal, conseguir um jato particular grátis com missões, concentração ilimitada, arrombar um caixa eletrônico sem alarme e esvaziar lagos. Também menciona um glitch da missão de Moses para registrar veículos.",
-    "detalle": "O vídeo em francês mostra várias mecânicas ocultas de GTA 6, como registrar um monster truck, um caminhão ou um bulldozer como veículo pessoal, conseguir um jato particular grátis com missões, manter a concentração ilimitada, arrombar um caixa eletrônico sem acionar o alarme e esvaziar lagos.\n\nTambém menciona um glitch da missão de Moses para registrar qualquer veículo e outras interações, como jogar futebol americano com Lucia.",
-    "pasos": [],
-    "src": "b1b74de6ee"
-   },
-   "en": {
-    "titulo": "Secret Mechanics and Tricks in GTA 6",
-    "resumen": "The French-language video shows several hidden mechanics: registering a monster truck or other large vehicle as a personal car, getting a free private jet through missions, unlimited focus, robbing an ATM without triggering the alarm, and draining lakes. It also mentions a Moses mission glitch for registering vehicles.",
-    "detalle": "The French-language video shows several hidden GTA 6 mechanics, such as registering a monster truck, a truck or a bulldozer as a personal vehicle, getting a free private jet through missions, keeping unlimited focus, robbing an ATM without triggering the alarm, and draining lakes.\n\nIt also mentions a Moses mission glitch for registering any vehicle and other interactions, such as playing American football with Lucia.",
-    "pasos": [],
-    "src": "b1b74de6ee"
-   },
-   "slug": "mecanicas-secretas-y-trucos-de-gta-6-f70b1"
-  },
-  {
-   "id": "yt:o54iPFl8IAw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=o54iPFl8IAw",
-   "video_id": "o54iPFl8IAw",
-   "author": "Easter GamersTv",
-   "published_at": "2026-12-10T17:41:38Z",
-   "title_original": "GTA 6'DAKİ TÜM GÖNDERMELER! FİLMLER, DİZİLER, OYUNLAR VE GİZLİ EASTER EGG'LER",
-   "popularity": 21390,
-   "thumbnail": "https://i.ytimg.com/vi/o54iPFl8IAw/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Referencias ocultas a películas y series",
-   "resumen": "Video en turco que repasa referencias a películas, series, canciones y juegos escondidas en GTA 6, como el motel de Scarface y el garaje de Dexter. Trata de explicar en qué parte del juego aparece cada una.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video en turco repasa referencias a películas, series, canciones y juegos escondidas en GTA 6, como el motel de Scarface y el garaje de Dexter. Según su índice, cada referencia se explica junto con la parte del juego donde aparece.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Referências ocultas a filmes e séries",
-    "resumen": "Vídeo em turco que repassa referências a filmes, séries, músicas e jogos escondidas em GTA 6, como o motel de Scarface e a garagem de Dexter. Tenta explicar em que parte do jogo cada uma aparece.",
-    "detalle": "O vídeo em turco repassa referências a filmes, séries, músicas e jogos escondidas em GTA 6, como o motel de Scarface e a garagem de Dexter. Segundo o índice, cada referência é explicada junto com a parte do jogo onde aparece.",
-    "pasos": [],
-    "src": "f1a840e785"
-   },
-   "en": {
-    "titulo": "Hidden Movie and TV References",
-    "resumen": "Turkish-language video that reviews references to movies, series, songs and games hidden in GTA 6, such as the Scarface motel and Dexter's garage. It tries to explain where in the game each one appears.",
-    "detalle": "The Turkish-language video reviews references to movies, series, songs and games hidden in GTA 6, such as the Scarface motel and Dexter's garage. According to its index, each reference is explained along with the part of the game where it appears.",
-    "pasos": [],
-    "src": "f1a840e785"
-   },
-   "slug": "referencias-ocultas-a-peliculas-y-series-2bbca"
-  },
-  {
-   "id": "yt:eUS4kcde8ig",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=eUS4kcde8ig",
-   "video_id": "eUS4kcde8ig",
-   "author": "Shattered0_0",
-   "published_at": "2026-12-10T17:07:15Z",
-   "title_original": "GTA 6 This Lawyer Lives In a Dumpster And Removes Your Wanted Leavel 😳 #gta6 #gtavi  #gta6secrets",
-   "popularity": 28814,
-   "thumbnail": "https://i.ytimg.com/vi/eUS4kcde8ig/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Abogado escondido en un contenedor de Vice City",
-   "resumen": "Según el video, hay un abogado dentro de un contenedor en Vice City que puede borrar la búsqueda policial, incluso con 6 estrellas. La publicación no explica los pasos para conseguirlo.",
-   "zona": "Vice City, contenedor de basura",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=WJ511SNxo3s",
-     "video_id": "WJ511SNxo3s",
-     "author": "Robbin Rams",
-     "popularity": 6642,
-     "published_at": "2026-12-02T07:17:35Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Según el video, hay un abogado escondido en un contenedor de basura en Vice City que puede borrar la búsqueda policial, incluso con 6 estrellas. La descripción lo compara con Lester, pero no explica cómo conseguirlo.",
-   "pasos": [],
-   "region": "Vice City",
-   "macro": "Vice City",
-   "pt": {
-    "titulo": "Advogado escondido em um contêiner de Vice City",
-    "resumen": "Segundo o vídeo, há um advogado dentro de um contêiner em Vice City que pode apagar a busca policial, mesmo com 6 estrelas. A publicação não explica os passos para conseguir isso.",
-    "detalle": "Segundo o vídeo, há um advogado escondido em um contêiner de lixo em Vice City que pode apagar a busca policial, mesmo com 6 estrelas. A descrição o compara com Lester, mas não explica como conseguir.",
-    "pasos": [],
-    "src": "cc51621956"
-   },
-   "en": {
-    "titulo": "Lawyer Hidden in a Vice City Dumpster",
-    "resumen": "According to the video, there is a lawyer inside a dumpster in Vice City who can clear the police wanted level, even at 6 stars. The post does not explain the steps to get him.",
-    "detalle": "According to the video, there is a lawyer hidden in a trash container in Vice City who can clear the police wanted level, even at 6 stars. The description compares him to Lester, but does not explain how to get him.",
-    "pasos": [],
-    "src": "cc51621956"
-   },
-   "slug": "abogado-escondido-en-un-contenedor-de-vice-city-1f4fa"
-  },
-  {
-   "id": "yt:mVp8PnUlFSw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=mVp8PnUlFSw",
-   "video_id": "mVp8PnUlFSw",
-   "author": "Gameplayrj",
-   "published_at": "2026-12-10T17:00:21Z",
-   "title_original": "GTA 6 - O ovo CHOCOU e o que estava DENTRO?",
-   "popularity": 26158,
-   "thumbnail": "https://i.ytimg.com/vi/mVp8PnUlFSw/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Huevo que nace un dodo",
-   "resumen": "Davy Jones roba un huevo misterioso durante una misión de ambientalistas y, al nacer, aparece un dodo que luego provoca una persecución. El video muestra el recorrido de la misión.",
-   "zona": "Instalación de extracción de petróleo y parque con rutas de la Sprunk",
-   "como_conseguirlo": "Completar la misión de los ambientalistas, seguir las señales de la Sprunk por el parque hasta encontrar el huevo y esperar a que nazca.",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Durante la misión de los ambientalistas, que empieza en una instalación de extracción de petróleo, Davy Jones roba un huevo misterioso. Al nacer, aparece un dodo que crece rápido, tira la banana y luego la misión termina en una persecución.",
-   "pasos": [
-    "Completar la misión de los ambientalistas, que empieza en una instalación de extracción de petróleo.",
-    "Seguir las señales de la Sprunk por el parque hasta encontrar el huevo.",
-    "Esperar a que el huevo nazca."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Ovo que choca um dodô",
-    "resumen": "Davy Jones rouba um ovo misterioso durante uma missão dos ambientalistas e, ao chocar, surge um dodô que depois provoca uma perseguição. O vídeo mostra o percurso da missão.",
-    "detalle": "Durante a missão dos ambientalistas, que começa em uma instalação de extração de petróleo, Davy Jones rouba um ovo misterioso. Ao nascer, aparece um dodô que cresce rápido, derruba a banana e, em seguida, a missão termina em uma perseguição.",
-    "pasos": [
-     "Completar a missão dos ambientalistas, que começa em uma instalação de extração de petróleo.",
-     "Seguir os sinais da Sprunk pelo parque até encontrar o ovo.",
-     "Esperar o ovo chocar."
-    ],
-    "src": "f09cc7f9d9"
-   },
-   "en": {
-    "titulo": "Egg That Hatches a Dodo",
-    "resumen": "Davy Jones steals a mysterious egg during an environmentalist mission and, when it hatches, a dodo appears and later sparks a chase. The video shows the mission's route.",
-    "detalle": "During the environmentalist mission, which starts at an oil extraction facility, Davy Jones steals a mysterious egg. When it hatches, a dodo appears that grows quickly, throws the banana, and then the mission ends in a chase.",
-    "pasos": [
-     "Complete the environmentalist mission, which starts at an oil extraction facility.",
-     "Follow the Sprunk signals through the park until you find the egg.",
-     "Wait for the egg to hatch."
-    ],
-    "src": "f09cc7f9d9"
-   },
-   "slug": "huevo-que-nace-un-dodo-9c750"
-  },
-  {
-   "id": "yt:PRlQ9xAjiHU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=PRlQ9xAjiHU",
-   "video_id": "PRlQ9xAjiHU",
-   "author": "Hazard",
-   "published_at": "2026-12-10T16:45:01Z",
-   "title_original": "GTA 6 - Top 10 Best Sports Cars and Where to Find Them",
-   "popularity": 7092,
-   "thumbnail": "https://i.ytimg.com/vi/PRlQ9xAjiHU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Top 10 autos deportivos y dónde encontrarlos",
-   "resumen": "Ranking de los 10 mejores autos deportivos, incluyendo deportivos japoneses y clásicos Pfister, con indicación de dónde conseguirlos. La descripción no detalla las ubicaciones.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Ranking de los 10 mejores autos deportivos de GTA 6, con deportivos japoneses callejeros y clásicos Pfister.\n\nPese al título, la descripción no detalla dónde conseguir cada auto.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Top 10 carros esportivos e onde encontrá-los",
-    "resumen": "Ranking dos 10 melhores carros esportivos, incluindo esportivos japoneses e clássicos Pfister, com indicação de onde consegui-los. A descrição não detalha as localizações.",
-    "detalle": "Ranking dos 10 melhores carros esportivos de GTA 6, com esportivos japoneses de rua e clássicos Pfister.\n\nApesar do título, a descrição não detalha onde conseguir cada carro.",
-    "pasos": [],
-    "src": "b69db16c1e"
-   },
-   "en": {
-    "titulo": "Top 10 Sports Cars and Where to Find Them",
-    "resumen": "A ranking of the 10 best sports cars, including Japanese sports cars and Pfister classics, with info on where to get them. The description doesn't detail the locations.",
-    "detalle": "A ranking of the 10 best sports cars in GTA 6, featuring street-style Japanese sports cars and Pfister classics.\n\nDespite the title, the description doesn't detail where to get each car.",
-    "pasos": [],
-    "src": "b69db16c1e"
-   },
-   "slug": "top-10-autos-deportivos-y-donde-encontrarlos-aab95"
-  },
-  {
-   "id": "yt:pBIcQNsHBDI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=pBIcQNsHBDI",
-   "video_id": "pBIcQNsHBDI",
-   "author": "Raylo",
-   "published_at": "2026-12-10T16:33:24Z",
-   "title_original": "HIDDEN Video Game Easter Eggs in GTA 6",
-   "popularity": 4489,
-   "thumbnail": "https://i.ytimg.com/vi/pBIcQNsHBDI/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Portal a Vice City",
-   "resumen": "Según la publicación, al accionar los doce interruptores de energía de Leonida sin viajes rápidos se abre un portal a la versión de 2002 de Vice City. El texto también menciona otros easter eggs, pero sin detalles.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Activar los 12 interruptores de energía repartidos por Leonida sin usar viaje rápido.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según la publicación, al activar los 12 interruptores de energía repartidos por Leonida sin usar viaje rápido se abre un portal a la versión de 2002 de Vice City.\n\nEl texto también menciona otros easter eggs, como sombreros de Mario y Luigi para Lucia y Jason, una parodia de Dark Souls y referencias a The Last of Us y Silent Hill, pero sin detalles.",
-   "pasos": [
-    "Activar los 12 interruptores de energía repartidos por Leonida.",
-    "No usar viaje rápido durante el proceso."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Portal para Vice City",
-    "resumen": "Segundo a publicação, ao acionar os doze interruptores de energia de Leonida sem viagens rápidas, abre-se um portal para a versão de 2002 de Vice City. O texto também menciona outros easter eggs, mas sem detalhes.",
-    "detalle": "Segundo a publicação, ao ativar os 12 interruptores de energia espalhados por Leonida sem usar viagem rápida, abre-se um portal para a versão de 2002 de Vice City.\n\nO texto também menciona outros easter eggs, como chapéus de Mario e Luigi para Lucia e Jason, uma paródia de Dark Souls e referências a The Last of Us e Silent Hill, mas sem detalhes.",
-    "pasos": [
-     "Ativar os 12 interruptores de energia espalhados por Leonida.",
-     "Não usar viagem rápida durante o processo."
-    ],
-    "src": "9a0c1c89e2"
-   },
-   "en": {
-    "titulo": "Portal to Vice City",
-    "resumen": "According to the post, flipping the twelve power switches across Leonida without using fast travel opens a portal to the 2002 version of Vice City. The text also mentions other easter eggs, but without details.",
-    "detalle": "According to the post, activating the 12 power switches spread across Leonida without using fast travel opens a portal to the 2002 version of Vice City.\n\nThe text also mentions other easter eggs, such as Mario and Luigi hats for Lucia and Jason, a Dark Souls parody, and references to The Last of Us and Silent Hill, but without details.",
-    "pasos": [
-     "Activate the 12 power switches spread across Leonida.",
-     "Don't use fast travel during the process."
-    ],
-    "src": "9a0c1c89e2"
-   },
-   "slug": "portal-a-vice-city-e3c14",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=_6ne2t7B1kI",
-     "video_id": "_6ne2t7B1kI",
-     "author": "Hazard",
-     "popularity": 3466,
-     "published_at": "2026-12-17T04:00:14Z"
-    }
-   ]
   }
  ]
 }
