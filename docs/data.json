@@ -1,7 +1,63 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2027-01-01T06:51:08Z",
+ "updated_at": "2027-01-01T16:41:20Z",
  "entries": [
+  {
+   "id": "yt:QxrQ7kU-ppY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=QxrQ7kU-ppY",
+   "video_id": "QxrQ7kU-ppY",
+   "author": "Vandal",
+   "published_at": "2027-01-01T09:00:12Z",
+   "title_original": "Así puedes desbloquear el BAÑADOR SECRETO en GTA 6 🩳🔫 #gta6 #secretosgta6 #curiosidades",
+   "popularity": 86879,
+   "thumbnail": "https://i.ytimg.com/vi/QxrQ7kU-ppY/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "Bañador secreto de Jason",
+   "resumen": "Explica que un NPC llamado Jackson aparece en la galería de tiro con Jason tras completar desafíos básicos e intermedios. Si se ayuda a los inversores disparando en la entrepierna, se desbloquea en la tienda Ropa de Baño De'Luge un bañador a prueba de balas.",
+   "zona": "Galería de tiro; tienda Ropa de Baño De'Luge",
+   "como_conseguirlo": "Jugar con Jason, completar los desafíos de nivel principiante e intermedio en la galería de tiro, aceptar ayudar a Jackson, asaltar a los inversores disparándole en la entrepierna y luego comprar el bañador en Ropa de Baño De'Luge.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Un NPC llamado Jackson aparece en la galería de tiro cuando jugás con Jason y completás los desafíos de nivel principiante e intermedio. Si aceptás ayudarlo, asaltan a unos inversores: tenés que dispararle en la entrepierna.\n\nCuando se van, podés ir a la tienda Ropa de Baño De'Luge y comprarle a Jason el bañador a prueba de balas, que según la descripción es la única forma de desbloquearlo.",
+   "pasos": [
+    "Jugar con Jason.",
+    "Completar los desafíos de nivel principiante e intermedio en la galería de tiro.",
+    "Aceptar ayudar a Jackson.",
+    "Asaltar a los inversores disparándole en la entrepierna.",
+    "Comprar el bañador en la tienda Ropa de Baño De'Luge."
+   ],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Sunga secreta do Jason",
+    "resumen": "Explica que um NPC chamado Jackson aparece no estande de tiro com o Jason após completar desafios básicos e intermediários. Se você ajudar os investidores atirando na virilha, desbloqueia na loja Ropa de Baño De'Luge uma sunga à prova de balas.",
+    "detalle": "Um NPC chamado Jackson aparece no estande de tiro quando você joga com o Jason e completa os desafios de nível iniciante e intermediário. Se você aceitar ajudá-lo, eles assaltam alguns investidores: você tem que atirar na virilha dele.\n\nQuando eles forem embora, você pode ir à loja Ropa de Baño De'Luge e comprar para o Jason a sunga à prova de balas, que, segundo a descrição, é a única forma de desbloqueá-la.",
+    "pasos": [
+     "Jogar com o Jason.",
+     "Completar os desafios de nível iniciante e intermediário no estande de tiro.",
+     "Aceitar ajudar o Jackson.",
+     "Assaltar os investidores atirando na virilha dele.",
+     "Comprar a sunga na loja Ropa de Baño De'Luge."
+    ],
+    "src": "21044118d9"
+   },
+   "en": {
+    "titulo": "Jason's Secret Swimsuit",
+    "resumen": "Explains that an NPC named Jackson appears at the shooting range with Jason after completing the beginner and intermediate challenges. If you help the investors by shooting them in the crotch, a bulletproof swimsuit unlocks at the De'Luge Swimwear store.",
+    "detalle": "An NPC named Jackson appears at the shooting range when you play as Jason and complete the beginner and intermediate challenges. If you agree to help him, they rob some investors: you have to shoot him in the crotch.\n\nOnce they leave, you can go to the De'Luge Swimwear store and buy Jason the bulletproof swimsuit, which according to the description is the only way to unlock it.",
+    "pasos": [
+     "Play as Jason.",
+     "Complete the beginner and intermediate challenges at the shooting range.",
+     "Agree to help Jackson.",
+     "Rob the investors by shooting him in the crotch.",
+     "Buy the swimsuit at the De'Luge Swimwear store."
+    ],
+    "src": "21044118d9"
+   },
+   "slug": "banador-secreto-de-jason-84ee7"
+  },
   {
    "id": "yt:BohHggCIKCY",
    "source": "youtube",
@@ -99,6 +155,228 @@
    "slug": "coleccion-secreta-de-autos-de-wyman-873e0"
   },
   {
+   "id": "yt:Vumip9cFDzk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Vumip9cFDzk",
+   "video_id": "Vumip9cFDzk",
+   "author": "JoltzGTA",
+   "published_at": "2026-12-31T23:00:25Z",
+   "title_original": "25 HIDDEN Outfits in GTA 6 You Can Find and KEEP!",
+   "popularity": 192260,
+   "thumbnail": "https://i.ytimg.com/vi/Vumip9cFDzk/hqdefault.jpg",
+   "categoria": "otro",
+   "titulo": "25 atuendos ocultos que se pueden conservar",
+   "resumen": "Lista de 25 atuendos ocultos, como máscaras, trajes y sombreros, que se pueden encontrar y quedarse. Incluye créditos de material de gameplay de terceros.",
+   "zona": "",
+   "como_conseguirlo": "Cada atuendo tiene su marca de tiempo en el video; el texto no detalla los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Recopilación de 25 atuendos ocultos que se pueden encontrar y conservar, como máscaras, trajes y sombreros. Cada uno tiene su marca de tiempo en el video.\n\nLa publicación no indica ubicaciones ni pasos para cada uno.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "25 trajes ocultos que você pode manter",
+    "resumen": "Lista de 25 trajes ocultos, como máscaras, roupas e chapéus, que podem ser encontrados e mantidos. Inclui créditos de gameplay de terceiros.",
+    "detalle": "Compilação de 25 trajes ocultos que podem ser encontrados e mantidos, como máscaras, roupas e chapéus. Cada um tem sua marcação de tempo no vídeo.\n\nA publicação não indica localizações nem passos para cada um.",
+    "pasos": [],
+    "src": "abc819d3da"
+   },
+   "en": {
+    "titulo": "25 Hidden Outfits You Can Keep",
+    "resumen": "A list of 25 hidden outfits, such as masks, suits and hats, that you can find and keep. Includes credits for third-party gameplay footage.",
+    "detalle": "A compilation of 25 hidden outfits you can find and keep, such as masks, suits and hats. Each one has its timestamp in the video.\n\nThe post does not list locations or steps for each one.",
+    "pasos": [],
+    "src": "abc819d3da"
+   },
+   "slug": "25-atuendos-ocultos-que-se-pueden-conservar-c5a08"
+  },
+  {
+   "id": "yt:_ineuPxccXg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_ineuPxccXg",
+   "video_id": "_ineuPxccXg",
+   "author": "Mizly",
+   "published_at": "2026-12-31T22:31:56Z",
+   "title_original": "Easiest $10,000 Loot Spot in GTA 6 💰",
+   "popularity": 6027,
+   "thumbnail": "https://i.ytimg.com/vi/_ineuPxccXg/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Botín de unos 10.000 dólares en Hamlet",
+   "resumen": "Un garaje semiabierto detrás de la prisión de Hamlet tiene una caja fuerte con casi 10.000 dólares, producto por unos 3.300 dólares y otros objetos. También hay una moto rara sin rastreador y una librea secreta.",
+   "zona": "Hamlet, detrás de la prisión",
+   "como_conseguirlo": "Entrar al garaje semiabierto detrás de la prisión de Hamlet y abrir la caja fuerte; hay otros dos puntos cercanos con más botín.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Un garaje semiabierto detrás de la prisión de Hamlet tiene una caja fuerte con casi 10.000 dólares. También hay unos 3.300 dólares en producto, una segunda caja fuerte con dinero en una billetera, una carta coleccionable rara, una moto rara sin rastreador (7.000 dólares para registrarla) y una librea secreta.\n\nHay otros dos puntos de botín muy cerca del garaje.",
+   "pasos": [
+    "Entrar al garaje semiabierto detrás de la prisión de Hamlet.",
+    "Abrir la caja fuerte para conseguir casi 10.000 dólares.",
+    "Buscar los otros dos puntos cercanos con más botín."
+   ],
+   "region": "Hamlet",
+   "macro": "Hamlet",
+   "pt": {
+    "titulo": "Saque de cerca de 10.000 dólares em Hamlet",
+    "resumen": "Uma garagem semiaberta atrás da prisão de Hamlet tem um cofre com quase 10.000 dólares, produto de cerca de 3.300 dólares e outros itens. Também há uma moto rara sem rastreador e uma libré secreta.",
+    "detalle": "Uma garagem semiaberta atrás da prisão de Hamlet tem um cofre com quase 10.000 dólares. Também há cerca de 3.300 dólares em produtos, um segundo cofre com dinheiro em uma carteira, uma carta colecionável rara, uma moto rara sem rastreador (7.000 dólares para registrá-la) e uma libré secreta.\n\nHá outros dois pontos de saque bem perto da garagem.",
+    "pasos": [
+     "Entrar na garagem semiaberta atrás da prisão de Hamlet.",
+     "Abrir o cofre para conseguir quase 10.000 dólares.",
+     "Procurar os outros dois pontos próximos com mais saque."
+    ],
+    "src": "4c428598c6"
+   },
+   "en": {
+    "titulo": "Around $10,000 Loot in Hamlet",
+    "resumen": "A semi-open garage behind the Hamlet prison has a safe with almost $10,000, product worth about $3,300 and other items. There is also a rare bike with no tracker and a secret livery.",
+    "detalle": "A semi-open garage behind the Hamlet prison has a safe with almost $10,000. There is also about $3,300 in product, a second safe with money in a wallet, a rare collectible letter, a rare bike with no tracker ($7,000 to register it) and a secret livery.\n\nThere are two other loot spots very close to the garage.",
+    "pasos": [
+     "Enter the semi-open garage behind the Hamlet prison.",
+     "Open the safe to get almost $10,000.",
+     "Look for the two other nearby spots with more loot."
+    ],
+    "src": "4c428598c6"
+   },
+   "slug": "botin-de-unos-10-000-dolares-en-hamlet-677ac"
+  },
+  {
+   "id": "yt:KlJL9cmBCDo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=KlJL9cmBCDo",
+   "video_id": "KlJL9cmBCDo",
+   "author": "Kratos Profit",
+   "published_at": "2026-12-31T22:27:27Z",
+   "title_original": "El ALMACÉN SECRETO del Lago Leonida en GTA 6 💰🤫",
+   "popularity": 4150,
+   "thumbnail": "https://i.ytimg.com/vi/KlJL9cmBCDo/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Almacén secreto del Lago Leonida",
+   "resumen": "Describe cómo entrar al almacén de hidroaviones de Jimmy Figg en el Lago Leonida y llevarse el botín. Incluye la carta Louise de plata en los baños públicos.",
+   "zona": "Lago Leonida; base de hidroaviones de Jimmy Figg",
+   "como_conseguirlo": "Ir a la base de hidroaviones de Jimmy Figg en la orilla este; entrar por atrás, subir por las escaleras al techo y dejarse caer adentro; revisar la mesa del cuarto del personal; abrir la caja fuerte del remolque; en los baños públicos de la carretera, en el de hombres, revisar sobre el inodoro del gnomo para hallar la carta Louise de plata.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Hallazgo del Lago Leonida: el almacén de hidroaviones de Jimmy Figg, con botín para llevarse. Según el video, el acceso se hace entrando por la parte de atrás de la base de hidroaviones.\n\nDentro del almacén hay que revisar la mesa del cuarto del personal y abrir la caja fuerte del remolque. Además, en los baños públicos de la carretera, en el de hombres, se puede hallar la carta Louise de plata sobre el inodoro del gnomo.",
+   "pasos": [
+    "Ir a la base de hidroaviones de Jimmy Figg, en la orilla este del Lago Leonida.",
+    "Entrar por la parte de atrás de la base.",
+    "Subir por las escaleras hasta el techo y dejarse caer adentro.",
+    "Revisar la mesa del cuarto del personal.",
+    "Abrir la caja fuerte del remolque.",
+    "Seguir por la carretera hasta los baños públicos y entrar al de hombres.",
+    "Revisar sobre el inodoro del gnomo para hallar la carta Louise de plata."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Depósito secreto do Lago Leonida",
+    "resumen": "Descreve como entrar no depósito de hidroaviões de Jimmy Figg no Lago Leonida e levar o saque. Inclui a carta Louise de prata nos banheiros públicos.",
+    "detalle": "Achado do Lago Leonida: o depósito de hidroaviões de Jimmy Figg, com saque para levar. Segundo o vídeo, o acesso é feito entrando pela parte de trás da base de hidroaviões.\n\nDentro do depósito, é preciso revisar a mesa do quarto da equipe e abrir o cofre do trailer. Além disso, nos banheiros públicos da estrada, no masculino, dá para encontrar a carta Louise de prata sobre o vaso do gnomo.",
+    "pasos": [
+     "Ir à base de hidroaviões de Jimmy Figg, na margem leste do Lago Leonida.",
+     "Entrar pela parte de trás da base.",
+     "Subir pela escada até o teto e se jogar lá dentro.",
+     "Revistar a mesa do quarto da equipe.",
+     "Abrir o cofre do trailer.",
+     "Seguir pela estrada até os banheiros públicos e entrar no masculino.",
+     "Revistar em cima do vaso do gnomo para encontrar a carta Louise de prata."
+    ],
+    "src": "069ab3bd4a"
+   },
+   "en": {
+    "titulo": "Secret Warehouse at Leonida Lake",
+    "resumen": "Describes how to enter Jimmy Figg's seaplane warehouse at Leonida Lake and take the loot. Includes the silver Louise card in the public restrooms.",
+    "detalle": "Leonida Lake find: Jimmy Figg's seaplane warehouse, with loot to take. According to the video, access is gained by entering through the back of the seaplane base.\n\nInside the warehouse, check the table in the staff room and open the trailer safe. Also, in the public restrooms on the road, in the men's room, you can find the silver Louise card on the gnome's toilet.",
+    "pasos": [
+     "Go to Jimmy Figg's seaplane base on the east shore of Leonida Lake.",
+     "Enter through the back of the base.",
+     "Climb the stairs to the roof and drop inside.",
+     "Check the table in the staff room.",
+     "Open the trailer safe.",
+     "Follow the road to the public restrooms and enter the men's room.",
+     "Check on top of the gnome's toilet to find the silver Louise card."
+    ],
+    "src": "069ab3bd4a"
+   },
+   "slug": "almacen-secreto-del-lago-leonida-b4562"
+  },
+  {
+   "id": "yt:8c1bj47tl-c",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=8c1bj47tl-c",
+   "video_id": "8c1bj47tl-c",
+   "author": "Jpup",
+   "published_at": "2026-12-31T22:00:13Z",
+   "title_original": "GTA 6 SECRET RITUAL KNIFE LEGENDARY WEAPON #gta6 #eastereggs #gta6news #secrets #guide",
+   "popularity": 4307,
+   "thumbnail": "https://i.ytimg.com/vi/8c1bj47tl-c/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Cuchillo ritual legendario",
+   "resumen": "Muestra cómo conseguir el cuchillo ritual legendario, un huevo de pascua de misión secundaria en Leonida. El texto no detalla los pasos.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Seguir el tutorial del video; la publicación no describe los pasos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Muestra cómo conseguir el cuchillo ritual legendario, un huevo de pascua de misión secundaria en Leonida.\n\nLa publicación no describe los pasos; están en el video.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Faca ritual lendária",
+    "resumen": "Mostra como conseguir a faca ritual lendária, um easter egg de missão secundária em Leonida. O texto não detalha os passos.",
+    "detalle": "Mostra como conseguir a faca ritual lendária, um easter egg de missão secundária em Leonida.\n\nA publicação não descreve os passos; eles estão no vídeo.",
+    "pasos": [],
+    "src": "922ab6caa6"
+   },
+   "en": {
+    "titulo": "Legendary Ritual Knife",
+    "resumen": "Shows how to get the legendary ritual knife, a side mission Easter egg in Leonida. The text does not detail the steps.",
+    "detalle": "Shows how to get the legendary ritual knife, a side mission Easter egg in Leonida.\n\nThe post does not describe the steps; they are in the video.",
+    "pasos": [],
+    "src": "922ab6caa6"
+   },
+   "slug": "cuchillo-ritual-legendario-f4993"
+  },
+  {
+   "id": "yt:-dtcplQZngc",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=-dtcplQZngc",
+   "video_id": "-dtcplQZngc",
+   "author": "Next Level Games",
+   "published_at": "2026-12-31T20:22:22Z",
+   "title_original": "This SECRET Sniper Spot Makes GANG Hideouts EASY in GTA 6! #gta6 #shorts",
+   "popularity": 33742,
+   "thumbnail": "https://i.ytimg.com/vi/-dtcplQZngc/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Punto secreto de francotirador para bandas",
+   "resumen": "El video muestra un spot secreto de francotirador que facilita los escondites de bandas en GTA 6. El texto de la publicación es casi nulo, así que el hallazgo se entiende solo por el título.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Según el título, se trata de un punto secreto de francotirador que facilita los escondites de bandas. La publicación no tiene más información.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Ponto secreto de atirador de elite para gangues",
+    "resumen": "O vídeo mostra um spot secreto de atirador de elite que facilita os esconderijos de gangues no GTA 6. O texto da publicação é quase nulo, então a descoberta se entende só pelo título.",
+    "detalle": "Segundo o título, trata-se de um ponto secreto de atirador de elite que facilita os esconderijos de gangues. A publicação não tem mais informações.",
+    "pasos": [],
+    "src": "ce75f3df4a"
+   },
+   "en": {
+    "titulo": "Secret Sniper Spot for Gangs",
+    "resumen": "The video shows a secret sniper spot that makes gang hideouts easier in GTA 6. The post text is almost empty, so the finding is understood only from the title.",
+    "detalle": "According to the title, this is a secret sniper spot that makes gang hideouts easier. The post has no further information.",
+    "pasos": [],
+    "src": "ce75f3df4a"
+   },
+   "slug": "punto-secreto-de-francotirador-para-bandas-357cb"
+  },
+  {
    "id": "yt:1lsXwCMtBhU",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=1lsXwCMtBhU",
@@ -143,6 +421,49 @@
     "src": "1e4064d98f"
    },
    "slug": "encuentro-secreto-tras-la-torre-y-el-laboratorio-07126"
+  },
+  {
+   "id": "yt:5otLf2AWxZ8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=5otLf2AWxZ8",
+   "video_id": "5otLf2AWxZ8",
+   "author": "Game Record",
+   "published_at": "2026-12-31T18:44:35Z",
+   "title_original": "Here's How to Find a Secret Sunken Ship in GTA 6",
+   "popularity": 8327,
+   "thumbnail": "https://i.ytimg.com/vi/5otLf2AWxZ8/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Barco hundido en la misión secundaria de Kenton",
+   "resumen": "Completar la misión secundaria de Kenton lleva a un barco hundido con un sombrero de capitán raro, botín valioso y una bazuca.",
+   "zona": "",
+   "como_conseguirlo": "Completar la misión secundaria de Kenton para encontrar el barco hundido.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Completar la misión secundaria de Kenton lleva a un barco hundido con un sombrero de capitán raro, botín valioso y una bazuca.",
+   "pasos": [
+    "Completar la misión secundaria de Kenton."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Barco afundado na missão secundária de Kenton",
+    "resumen": "Completar a missão secundária de Kenton leva a um barco afundado com um chapéu de capitão raro, saque valioso e uma bazuca.",
+    "detalle": "Completar a missão secundária de Kenton leva a um barco afundado com um chapéu de capitão raro, saque valioso e uma bazuca.",
+    "pasos": [
+     "Completar a missão secundária de Kenton."
+    ],
+    "src": "47338facf3"
+   },
+   "en": {
+    "titulo": "Sunken Boat in Kenton's Side Mission",
+    "resumen": "Completing Kenton's side mission leads to a sunken boat with a rare captain's hat, valuable loot and a bazooka.",
+    "detalle": "Completing Kenton's side mission leads to a sunken boat with a rare captain's hat, valuable loot and a bazooka.",
+    "pasos": [
+     "Complete Kenton's side mission."
+    ],
+    "src": "47338facf3"
+   },
+   "slug": "barco-hundido-en-la-mision-secundaria-de-kenton-b3e21"
   },
   {
    "id": "yt:Fobkr6ej3YE",
@@ -192,7 +513,69 @@
     ],
     "src": "707b4a8ae4"
    },
-   "slug": "sala-de-asesinatos-de-dexter-116ff"
+   "slug": "sala-de-asesinatos-de-dexter-116ff",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=TLzrnQr8Acs",
+     "video_id": "TLzrnQr8Acs",
+     "author": "CHAXOC ",
+     "popularity": 2021,
+     "published_at": "2027-01-01T07:09:53Z"
+    }
+   ]
+  },
+  {
+   "id": "yt:V_f44TnOKZA",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=V_f44TnOKZA",
+   "video_id": "V_f44TnOKZA",
+   "author": "Inside VI",
+   "published_at": "2026-12-31T17:33:44Z",
+   "title_original": "GTA 6 Gangs Are Hiding These 4 Rare Cars!",
+   "popularity": 6145,
+   "thumbnail": "https://i.ytimg.com/vi/V_f44TnOKZA/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cuatro autos únicos en escondites de bandas",
+   "resumen": "Cuatro autos exclusivos se guardan en escondites de bandas y se pueden sacar: una Ford Raptor con diseño de barras y estrellas, un Chevy Malibu rosa, un Lamborghini Urus amarillo y un McLaren Senna morado dentro de un contenedor azul en la isla Waxman.",
+   "zona": "June Warehouse (Port Gellhorn), JanJak's Garage, La Perle Trap House, isla Waxman",
+   "como_conseguirlo": "Ir a cada escondite de banda indicado y sacar el vehículo; el McLaren Senna está dentro de un contenedor azul en la isla Waxman.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Cuatro autos exclusivos se guardan en escondites de bandas y se pueden sacar. Hay una Ford Raptor con diseño de barras y estrellas en June Warehouse, en Port Gellhorn; un Chevy Malibu rosa dentro de JanJak's Garage; y un Lamborghini Urus amarillo en La Perle Trap House.\n\nEl mejor es un McLaren Senna morado dentro de un contenedor azul en la isla Waxman.",
+   "pasos": [
+    "Ir al June Warehouse, en Port Gellhorn, y sacar la Ford Raptor.",
+    "Ir a JanJak's Garage y sacar el Chevy Malibu rosa.",
+    "Ir al La Perle Trap House y sacar el Lamborghini Urus amarillo.",
+    "Ir a la isla Waxman y sacar el McLaren Senna morado del contenedor azul."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Quatro carros únicos em esconderijos de gangues",
+    "resumen": "Quatro carros exclusivos ficam guardados em esconderijos de gangues e podem ser retirados: uma Ford Raptor com design de listras e estrelas, um Chevy Malibu rosa, um Lamborghini Urus amarelo e um McLaren Senna roxo dentro de um contêiner azul na ilha Waxman.",
+    "detalle": "Quatro carros exclusivos ficam guardados em esconderijos de gangues e podem ser retirados. Há uma Ford Raptor com design de listras e estrelas no June Warehouse, em Port Gellhorn; um Chevy Malibu rosa dentro da JanJak's Garage; e um Lamborghini Urus amarelo no La Perle Trap House.\n\nO melhor é um McLaren Senna roxo dentro de um contêiner azul na ilha Waxman.",
+    "pasos": [
+     "Ir ao June Warehouse, em Port Gellhorn, e retirar a Ford Raptor.",
+     "Ir à JanJak's Garage e retirar o Chevy Malibu rosa.",
+     "Ir ao La Perle Trap House e retirar o Lamborghini Urus amarelo.",
+     "Ir à ilha Waxman e retirar o McLaren Senna roxo do contêiner azul."
+    ],
+    "src": "e712421da3"
+   },
+   "en": {
+    "titulo": "Four Unique Cars in Gang Hideouts",
+    "resumen": "Four exclusive cars are stored in gang hideouts and can be taken out: a Ford Raptor with a bars and stars design, a pink Chevy Malibu, a yellow Lamborghini Urus and a purple McLaren Senna inside a blue container on Waxman Island.",
+    "detalle": "Four exclusive cars are stored in gang hideouts and can be taken out. There is a Ford Raptor with a bars and stars design at June Warehouse, in Port Gellhorn; a pink Chevy Malibu inside JanJak's Garage; and a yellow Lamborghini Urus at La Perle Trap House.\n\nThe best one is a purple McLaren Senna inside a blue container on Waxman Island.",
+    "pasos": [
+     "Go to June Warehouse in Port Gellhorn and take out the Ford Raptor.",
+     "Go to JanJak's Garage and take out the pink Chevy Malibu.",
+     "Go to La Perle Trap House and take out the yellow Lamborghini Urus.",
+     "Go to Waxman Island and take out the purple McLaren Senna from the blue container."
+    ],
+    "src": "e712421da3"
+   },
+   "slug": "cuatro-autos-unicos-en-escondites-de-bandas-a8003"
   },
   {
    "id": "yt:9OQYozckYZQ",
@@ -246,6 +629,54 @@
     "src": "176caaef59"
    },
    "slug": "como-obtener-el-pago-mas-alto-de-yasmani-5e532"
+  },
+  {
+   "id": "yt:kM_sbP0rfnQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kM_sbP0rfnQ",
+   "video_id": "kM_sbP0rfnQ",
+   "author": "BS Media",
+   "published_at": "2026-12-31T17:00:15Z",
+   "title_original": "17 SECRET Events in GTA 6 Most Players Haven't Discovered!",
+   "popularity": 62270,
+   "thumbnail": "https://i.ytimg.com/vi/kM_sbP0rfnQ/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "17 eventos secretos en Vice City y alrededores",
+   "resumen": "Recopilación de eventos ocultos como la fiesta en la azotea, la mujer con el sofá, el barco fantasma a la 1:30 y un cangrejo gigante en una cabaña del pantano. Algunos ocurren durante la historia.",
+   "zona": "Vice City",
+   "como_conseguirlo": "Los pasos detallados de cada evento están en el video con marcas de tiempo, no en el texto de la publicación.",
+   "spoiler": true,
+   "confianza": "media",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=09ENUJQ9aZo",
+     "video_id": "09ENUJQ9aZo",
+     "author": "GAMINGwithTZ",
+     "popularity": 11763,
+     "published_at": "2026-12-24T12:59:04Z"
+    }
+   ],
+   "enriched": true,
+   "detalle": "Recopilación de 17 eventos secretos, como la fiesta en la azotea, la mujer con el sofá, el barco fantasma a la 1:30 de la madrugada y un cangrejo gigante en una cabaña del pantano. Algunos ocurren durante la historia.\n\nLos pasos detallados de cada evento están en el video, no en el texto de la publicación.",
+   "pasos": [],
+   "region": "Vice City",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "17 eventos secretos em Vice City e arredores",
+    "resumen": "Compilação de eventos ocultos como a festa no terraço, a mulher com o sofá, o barco fantasma à 1h30 e um caranguejo gigante em uma cabana no pântano. Alguns acontecem durante a história.",
+    "detalle": "Compilação de 17 eventos secretos, como a festa no terraço, a mulher com o sofá, o barco fantasma à 1h30 da madrugada e um caranguejo gigante em uma cabana no pântano. Alguns acontecem durante a história.\n\nOs passos detalhados de cada evento estão no vídeo, não no texto da publicação.",
+    "pasos": [],
+    "src": "2fc59cb54a"
+   },
+   "en": {
+    "titulo": "17 Secret Events in Vice City and Surroundings",
+    "resumen": "A compilation of hidden events such as the rooftop party, the woman with the couch, the ghost ship at 1:30 and a giant crab in a swamp cabin. Some happen during the story.",
+    "detalle": "A compilation of 17 secret events, such as the rooftop party, the woman with the couch, the ghost ship at 1:30 in the morning and a giant crab in a swamp cabin. Some happen during the story.\n\nThe detailed steps for each event are in the video, not in the text of the post.",
+    "pasos": [],
+    "src": "2fc59cb54a"
+   },
+   "slug": "17-eventos-secretos-en-vice-city-y-alrededores-a9f64"
   },
   {
    "id": "yt:781WTaRT23g",
@@ -559,7 +990,17 @@
     ],
     "src": "8bc1750e9d"
    },
-   "slug": "dos-vehiculos-secretos-quad-y-auto-blindado-8f37e"
+   "slug": "dos-vehiculos-secretos-quad-y-auto-blindado-8f37e",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=pqkggRDiNJI",
+     "video_id": "pqkggRDiNJI",
+     "author": "DIEZ",
+     "popularity": 3116,
+     "published_at": "2026-12-31T19:48:51Z"
+    }
+   ]
   },
   {
    "id": "yt:7eaZt5ejxN8",
@@ -1002,7 +1443,17 @@
     ],
     "src": "655b840a3a"
    },
-   "slug": "25-vehiculos-ocultos-que-se-pueden-robar-y-conservar-6b678"
+   "slug": "25-vehiculos-ocultos-que-se-pueden-robar-y-conservar-6b678",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=BcuPjFlTH-o",
+     "video_id": "BcuPjFlTH-o",
+     "author": "ABTW",
+     "popularity": 15808,
+     "published_at": "2026-12-31T21:44:44Z"
+    }
+   ]
   },
   {
    "id": "yt:5v55Z8glwk8",
@@ -10818,43 +11269,6 @@
     "src": "43a055670b"
    },
    "slug": "arbol-banyan-de-jason-y-lucia-98d19"
-  },
-  {
-   "id": "yt:09ENUJQ9aZo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=09ENUJQ9aZo",
-   "video_id": "09ENUJQ9aZo",
-   "author": "GAMINGwithTZ",
-   "published_at": "2026-12-24T12:59:04Z",
-   "title_original": "GTA 6 - 240 SECRETS & Easter Eggs (Mountain Tradegy, Ocean Monster, New UFO & More)",
-   "popularity": 11763,
-   "thumbnail": "https://i.ytimg.com/vi/09ENUJQ9aZo/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "240 secretos y easter eggs del juego",
-   "resumen": "Video largo con capítulos que enumeran secretos como una casa con nave espacial en el techo, un orca, un hombre planeador, un auto escondido y el Skunk Ape. Muchos capítulos solo se nombran sin detalle de cómo llegar.",
-   "zona": "Lake Bonner, Evergreen",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "240 segredos e easter eggs do jogo",
-    "resumen": "Vídeo longo com capítulos que enumeram segredos como uma casa com nave espacial no telhado, uma orca, um homem planador, um carro escondido e o Skunk Ape. Muitos capítulos são apenas citados, sem detalhes de como chegar.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b7d8f8ba26"
-   },
-   "en": {
-    "titulo": "240 Game Secrets and Easter Eggs",
-    "resumen": "Long video with chapters listing secrets such as a house with a spaceship on the roof, an orca, a glider man, a hidden car and the Skunk Ape. Many chapters are only named without details on how to get there.",
-    "detalle": "",
-    "pasos": [],
-    "src": "b7d8f8ba26"
-   },
-   "slug": "240-secretos-y-easter-eggs-del-juego-f669f"
   },
   {
    "id": "yt:3peNWs9OC0A",
@@ -27078,406 +27492,6 @@
     "src": "60102e8d2a"
    },
    "slug": "25-vehiculos-secretos-sin-marcar-e3756"
-  },
-  {
-   "id": "yt:w6mmfhVrlLk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=w6mmfhVrlLk",
-   "video_id": "w6mmfhVrlLk",
-   "author": "MayhemRocker",
-   "published_at": "2026-12-11T04:10:19Z",
-   "title_original": "4 Mansions You NEED To Rob in GTA 6 #gta6",
-   "popularity": 11643,
-   "thumbnail": "https://i.ytimg.com/vi/w6mmfhVrlLk/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "4 mansiones para robar",
-   "resumen": "Guía que recomienda cuatro mansiones con objetos de valor como autos, relojes y cartas coleccionables para robar y ganar dinero. El texto no detalla las ubicaciones.",
-   "zona": "Mansiones del mapa",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "4 mansões para roubar",
-    "resumen": "Guia que recomenda quatro mansões com itens de valor, como carros, relógios e cartas colecionáveis, para roubar e ganhar dinheiro. O texto não detalha as localizações.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f8e9a7f0fa"
-   },
-   "en": {
-    "titulo": "4 Mansions to Rob",
-    "resumen": "Guide recommending four mansions with valuables such as cars, watches and collectible cards to rob for money. The text does not detail the locations.",
-    "detalle": "",
-    "pasos": [],
-    "src": "f8e9a7f0fa"
-   },
-   "slug": "4-mansiones-para-robar-ed6c2"
-  },
-  {
-   "id": "yt:cfu2561_qrg",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=cfu2561_qrg",
-   "video_id": "cfu2561_qrg",
-   "author": "GTA GAMER 7",
-   "published_at": "2026-12-11T02:33:47Z",
-   "title_original": "GTA 6 Hidden Location: Don't Go Here at Night! 🗺️😨 #GTA6Gameplay #HiddenSecrets",
-   "popularity": 32954,
-   "thumbnail": "https://i.ytimg.com/vi/cfu2561_qrg/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Ubicación oculta en Washington Island",
-   "resumen": "Huevo de pascua en Washington Island con apariciones extrañas y un Lamborghini dorado raro. La publicación promete un mapa pero no lo describe en el texto.",
-   "zona": "Washington Island",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Hallazgo oculto en Washington Island, descrito como un huevo de pascua con apariciones extrañas, teléfonos fantasma con fallas y un Lamborghini dorado raro. La publicación promete un mapa, pero el texto no lo describe.",
-   "pasos": [],
-   "region": "Washington Island",
-   "macro": "Vice Beach",
-   "pt": {
-    "titulo": "Localização oculta em Washington Island",
-    "resumen": "Easter egg em Washington Island com aparições estranhas e um Lamborghini dourado raro. A publicação promete um mapa, mas não o descreve no texto.",
-    "detalle": "Achado oculto em Washington Island, descrito como um easter egg com aparições estranhas, telefones fantasma com falhas e um Lamborghini dourado raro. A publicação promete um mapa, mas o texto não o descreve.",
-    "pasos": [],
-    "src": "edb7e42a46"
-   },
-   "en": {
-    "titulo": "Hidden Location on Washington Island",
-    "resumen": "Easter egg on Washington Island with strange sightings and a rare golden Lamborghini. The post promises a map but does not describe it in the text.",
-    "detalle": "Hidden find on Washington Island, described as an easter egg with strange sightings, glitchy ghost phones and a rare golden Lamborghini. The post promises a map, but the text does not describe it.",
-    "pasos": [],
-    "src": "edb7e42a46"
-   },
-   "slug": "ubicacion-oculta-en-washington-island-dd587"
-  },
-  {
-   "id": "yt:-QBNphOlvhk",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=-QBNphOlvhk",
-   "video_id": "-QBNphOlvhk",
-   "author": "Cdjx",
-   "published_at": "2026-12-11T00:27:56Z",
-   "title_original": "La misión secreta de Capri en GTA VI: cómo salvar a la prisionera y quedarte la escopeta",
-   "popularity": 4125,
-   "thumbnail": "https://i.ytimg.com/vi/-QBNphOlvhk/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Misión secreta By Invitation Only en Capri",
-   "resumen": "Misión oculta de Capri, activada en el capítulo 3, para rescatar a una prisionera y quedarse con la escopeta CPD Moreland 850. Describe el inicio en Beacon Circle, cómo evitar el arresto y el rescate con el tiempo justo.",
-   "zona": "Capri, Beacon Circle",
-   "como_conseguirlo": "Activar desde el capítulo 3 y empezar en Beacon Circle frente a Bean Machine. Ir con ropa barata o en traje de baño, no pelear, golpear la puerta de la jaula con cuadrado o X hasta que ceda al sacar la estatua dorada, salir por la puerta blanca y correr al campo de los faros antes del disparo. Tomar la escopeta de la camioneta junto al bolso antes de irse.",
-   "spoiler": true,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=5m4k2XeQ3AI",
-     "video_id": "5m4k2XeQ3AI",
-     "author": "Maxemilio Gaming",
-     "popularity": 3364,
-     "published_at": "2026-12-06T22:59:44Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Es una misión oculta de Capri llamada By Invitation Only, que se activa desde el capítulo 3 y no aparece en el mapa. Si la policía te arresta en Capri, no vas a la cárcel sino a una jaula.\n\nEl punto de inicio es Beacon Circle, frente a Bean Machine y Hair by Claire. Con ropa barata o en traje de baño, la primera vez te anotan en su lista; la segunda, te arrestan. No conviene pelear, porque activa el Busted.\n\nEl rescate consiste en golpear la puerta de la jaula hasta que ceda y llegar al campo de los faros antes del disparo. Al salir, la escopeta CPD Moreland 850 está en la camioneta junto a tu bolso; si te vas sin ella, no vuelve.",
-   "pasos": [
-    "Activar la misión desde el capítulo 3.",
-    "Empezar en Beacon Circle, frente a Bean Machine.",
-    "Ir con ropa barata o en traje de baño y no pelear.",
-    "Cuando sacan a la estatua dorada, golpear la puerta de la jaula con cuadrado o X hasta que ceda.",
-    "Salir por la puerta blanca y correr al campo de los faros antes del disparo.",
-    "Tomar la escopeta CPD Moreland 850 de la camioneta junto al bolso antes de irte."
-   ],
-   "region": "Capri",
-   "macro": "Capri",
-   "pt": {
-    "titulo": "Missão secreta By Invitation Only em Capri",
-    "resumen": "Missão oculta de Capri, ativada no capítulo 3, para resgatar uma prisioneira e ficar com a espingarda CPD Moreland 850. Descreve o início em Beacon Circle, como evitar a prisão e o resgate no tempo certo.",
-    "detalle": "É uma missão oculta de Capri chamada By Invitation Only, que é ativada a partir do capítulo 3 e não aparece no mapa. Se a polícia te prender em Capri, você não vai para a cadeia, e sim para uma gaiola.\n\nO ponto de início é Beacon Circle, em frente à Bean Machine e à Hair by Claire. Com roupa barata ou de traje de banho, na primeira vez eles te colocam na lista; na segunda, te prendem. Não vale a pena brigar, porque isso ativa o Busted.\n\nO resgate consiste em bater na porta da gaiola até ela ceder e chegar ao campo dos faróis antes do tiro. Ao sair, a espingarda CPD Moreland 850 está na caminhonete, junto da sua bolsa; se você for embora sem ela, ela não volta.",
-    "pasos": [
-     "Ativar a missão a partir do capítulo 3.",
-     "Começar em Beacon Circle, em frente à Bean Machine.",
-     "Ir com roupa barata ou de traje de banho e não brigar.",
-     "Quando tirarem a estátua dourada, bater na porta da gaiola com quadrado ou X até ela ceder.",
-     "Sair pela porta branca e correr até o campo dos faróis antes do tiro.",
-     "Pegar a espingarda CPD Moreland 850 na caminhonete, junto da bolsa, antes de ir embora."
-    ],
-    "src": "df5c082f54"
-   },
-   "en": {
-    "titulo": "By Invitation Only Secret Mission in Capri",
-    "resumen": "Hidden Capri mission, triggered in Chapter 3, to rescue a prisoner and take the CPD Moreland 850 shotgun. It covers the start at Beacon Circle, how to avoid arrest, and the rescue with perfect timing.",
-    "detalle": "This is a hidden Capri mission called By Invitation Only, which is triggered from Chapter 3 and does not appear on the map. If the police arrest you in Capri, you don't go to jail but into a cage.\n\nThe starting point is Beacon Circle, in front of Bean Machine and Hair by Claire. Wearing cheap clothes or a swimsuit, the first time they put you on their list; the second time, they arrest you. It's best not to fight, because that triggers Busted.\n\nThe rescue consists of hitting the cage door until it gives way and reaching the field of lights before the shot. When you leave, the CPD Moreland 850 shotgun is in the van next to your bag; if you leave without it, it won't come back.",
-    "pasos": [
-     "Trigger the mission from Chapter 3.",
-     "Start at Beacon Circle, in front of Bean Machine.",
-     "Go in cheap clothes or a swimsuit and don't fight.",
-     "When they bring out the golden statue, hit the cage door with square or X until it gives way.",
-     "Exit through the white door and run to the field of lights before the shot.",
-     "Take the CPD Moreland 850 shotgun from the van next to the bag before you leave."
-    ],
-    "src": "df5c082f54"
-   },
-   "slug": "mision-secreta-by-invitation-only-en-capri-db897"
-  },
-  {
-   "id": "yt:gaEgWTznRp4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=gaEgWTznRp4",
-   "video_id": "gaEgWTznRp4",
-   "author": "dimfected",
-   "published_at": "2026-12-10T23:00:23Z",
-   "title_original": "GTA 6 Has 2 Hidden Combat Shortcuts You Should Know About! #gta6 #gaming",
-   "popularity": 39358,
-   "thumbnail": "https://i.ytimg.com/vi/gaEgWTznRp4/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Dos atajos de combate poco conocidos",
-   "resumen": "Con L2 apuntando, Triángulo cambia de arma rápido y R1 lanza el último explosivo equipado sin abrir la rueda de armas. El video lo muestra en PS5.",
-   "zona": "",
-   "como_conseguirlo": "Mantener L2 para apuntar, presionar Triángulo para cambiar de arma, o mantener R1 para lanzar el último explosivo equipado (granada o cóctel molotov).",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Son dos atajos de combate poco conocidos, mostrados en PS5. Permiten cambiar de arma y lanzar explosivos sin abrir la rueda de armas, lo que hace el combate más fluido.",
-   "pasos": [
-    "Mantener L2 para apuntar.",
-    "Presionar Triángulo para cambiar de arma rápido mientras apuntás.",
-    "Mantener R1 para lanzar el último explosivo equipado (granada o cóctel molotov)."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Dois atalhos de combate pouco conhecidos",
-    "resumen": "Com L2 mirando, Triângulo troca de arma rapidamente e R1 arremessa o último explosivo equipado sem abrir a roda de armas. O vídeo mostra isso no PS5.",
-    "detalle": "São dois atalhos de combate pouco conhecidos, mostrados no PS5. Eles permitem trocar de arma e arremessar explosivos sem abrir a roda de armas, o que deixa o combate mais fluido.",
-    "pasos": [
-     "Segurar L2 para mirar.",
-     "Pressionar Triângulo para trocar de arma rapidamente enquanto mira.",
-     "Segurar R1 para arremessar o último explosivo equipado (granada ou coquetel molotov)."
-    ],
-    "src": "373b205ba6"
-   },
-   "en": {
-    "titulo": "Two Little-Known Combat Shortcuts",
-    "resumen": "While aiming with L2, Triangle quickly switches weapons and R1 throws the last equipped explosive without opening the weapon wheel. The video shows it on PS5.",
-    "detalle": "These are two little-known combat shortcuts, shown on PS5. They allow you to switch weapons and throw explosives without opening the weapon wheel, making combat smoother.",
-    "pasos": [
-     "Hold L2 to aim.",
-     "Press Triangle to quickly switch weapons while aiming.",
-     "Hold R1 to throw the last equipped explosive (grenade or Molotov cocktail)."
-    ],
-    "src": "373b205ba6"
-   },
-   "slug": "dos-atajos-de-combate-poco-conocidos-86aa1"
-  },
-  {
-   "id": "yt:va6UREd1WWA",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=va6UREd1WWA",
-   "video_id": "va6UREd1WWA",
-   "author": "GTA Series Videos",
-   "published_at": "2026-12-10T21:34:33Z",
-   "title_original": "GTA 6 Easter Egg - The Shadow Creature in the Lighthouse [Tenebrae Lux \"Break the Fourth Wall\"]",
-   "popularity": 7800,
-   "thumbnail": "https://i.ytimg.com/vi/va6UREd1WWA/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Criatura de sombra en el faro de Leonida Bay",
-   "resumen": "En Tenebrae Lux, el juego de consola dentro de GTA 6, el faro de Leonida Bay esconde una escena secreta que desbloquea el desafío \"Break the Fourth Wall\". Solo se activa de noche con lluvia.",
-   "zona": "Faro de Leonida Bay, Leonida",
-   "como_conseguirlo": "Terminar Tenebrae Lux y ver los créditos hasta el final. Entre las 0:00 y las 4:00, con lluvia, subir la escalera del faro hasta arriba para desbloquear el desafío. Después bajar y alejarse de la torre para ver la criatura encerrada.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "En Tenebrae Lux, el juego de consola dentro de GTA 6, el faro de Leonida Bay esconde una escena secreta de criatura de sombra. Según la descripción, la escena solo se activa de noche y con lluvia, y al completarla se desbloquea el desafío \"Break the Fourth Wall\".\n\nLa criatura queda encerrada dentro de la torre y se ve al alejarse después de bajar.",
-   "pasos": [
-    "Terminar Tenebrae Lux y ver los créditos hasta el final (cuenta cualquiera de los dos finales).",
-    "Entre las 0:00 y las 4:00, ir al faro de Leonida Bay con lluvia (no funciona con clima soleado).",
-    "Subir la escalera del faro hasta arriba para desbloquear el desafío \"Break the Fourth Wall\".",
-    "Bajar y alejarse de la torre para ver la criatura de sombra encerrada."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Criatura de sombra no farol de Leonida Bay",
-    "resumen": "Em Tenebrae Lux, o jogo de console dentro do GTA 6, o farol de Leonida Bay esconde uma cena secreta que desbloqueia o desafio \"Break the Fourth Wall\". Só é ativada à noite com chuva.",
-    "detalle": "Em Tenebrae Lux, o jogo de console dentro do GTA 6, o farol de Leonida Bay esconde uma cena secreta de criatura de sombra. Segundo a descrição, a cena só é ativada à noite e com chuva, e ao completá-la desbloqueia o desafio \"Break the Fourth Wall\".\n\nA criatura fica presa dentro da torre e aparece ao se afastar depois de descer.",
-    "pasos": [
-     "Terminar Tenebrae Lux e assistir aos créditos até o fim (conta qualquer um dos dois finais).",
-     "Entre 0:00 e 4:00, ir ao farol de Leonida Bay com chuva (não funciona com clima ensolarado).",
-     "Subir a escada do farol até o topo para desbloquear o desafio \"Break the Fourth Wall\".",
-     "Descer e se afastar da torre para ver a criatura de sombra presa."
-    ],
-    "src": "a59b9b9eb1"
-   },
-   "en": {
-    "titulo": "Shadow Creature in the Leonida Bay Lighthouse",
-    "resumen": "In Tenebrae Lux, the console game within GTA 6, the Leonida Bay lighthouse hides a secret scene that unlocks the \"Break the Fourth Wall\" challenge. It only triggers at night in the rain.",
-    "detalle": "In Tenebrae Lux, the console game within GTA 6, the Leonida Bay lighthouse hides a secret shadow creature scene. According to the description, the scene only triggers at night and in the rain, and completing it unlocks the \"Break the Fourth Wall\" challenge.\n\nThe creature is trapped inside the tower and can be seen when you walk away after coming back down.",
-    "pasos": [
-     "Finish Tenebrae Lux and watch the credits all the way through (either of the two endings counts).",
-     "Between 0:00 and 4:00, go to the Leonida Bay lighthouse in the rain (it doesn't work in sunny weather).",
-     "Climb the lighthouse stairs all the way to the top to unlock the \"Break the Fourth Wall\" challenge.",
-     "Come back down and walk away from the tower to see the shadow creature trapped inside."
-    ],
-    "src": "a59b9b9eb1"
-   },
-   "slug": "criatura-de-sombra-en-el-faro-de-leonida-bay-66dff"
-  },
-  {
-   "id": "yt:K-FS_laCuAo",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=K-FS_laCuAo",
-   "video_id": "K-FS_laCuAo",
-   "author": "Camodo Gaming",
-   "published_at": "2026-12-10T20:30:13Z",
-   "title_original": "I Found & Restored an Abandoned Corvette in GTA 6!",
-   "popularity": 116890,
-   "thumbnail": "https://i.ytimg.com/vi/K-FS_laCuAo/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Corvette abandonado encontrado y restaurado",
-   "resumen": "Un Corvette clásico oculto dentro de un contenedor de almacenamiento que se puede rescatar y llevar al taller de personalización para restaurarlo. El video muestra el proceso.",
-   "zona": "",
-   "como_conseguirlo": "Buscar autos abandonados escondidos, encontrar el Corvette dentro de un contenedor de almacenamiento, llevarlo al taller de personalización y restaurarlo.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=uhIiOxWyxfk",
-     "video_id": "uhIiOxWyxfk",
-     "author": "HELLOO",
-     "popularity": 13479,
-     "published_at": "2026-12-06T19:25:07Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Un Corvette clásico oculto dentro de un contenedor de almacenamiento se puede rescatar y llevar al taller de personalización para restaurarlo. El video muestra el proceso completo, desde que se encuentra el auto hasta que queda convertido en un auto deportivo.",
-   "pasos": [
-    "Buscar autos abandonados escondidos en el mapa.",
-    "Encontrar el Corvette dentro de un contenedor de almacenamiento.",
-    "Llevarlo al taller de personalización.",
-    "Restaurarlo en el taller."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Corvette abandonado encontrado e restaurado",
-    "resumen": "Um Corvette clássico escondido dentro de um contêiner de armazenamento pode ser resgatado e levado à oficina de personalização para ser restaurado. O vídeo mostra o processo.",
-    "detalle": "Um Corvette clássico escondido dentro de um contêiner de armazenamento pode ser resgatado e levado à oficina de personalização para ser restaurado. O vídeo mostra o processo completo, desde encontrar o carro até ele ser transformado em um carro esportivo.",
-    "pasos": [
-     "Procurar carros abandonados escondidos no mapa.",
-     "Encontrar o Corvette dentro de um contêiner de armazenamento.",
-     "Levá-lo para a oficina de personalização.",
-     "Restaurá-lo na oficina."
-    ],
-    "src": "e3ffd756ad"
-   },
-   "en": {
-    "titulo": "Abandoned Corvette Found and Restored",
-    "resumen": "A hidden classic Corvette inside a storage container can be rescued and taken to the customization shop to be restored. The video shows the process.",
-    "detalle": "A classic Corvette hidden inside a storage container can be rescued and taken to the customization shop to be restored. The full video shows the process, from finding the car to turning it into a sports car.",
-    "pasos": [
-     "Look for abandoned cars hidden around the map.",
-     "Find the Corvette inside a storage container.",
-     "Take it to the customization shop.",
-     "Restore it at the shop."
-    ],
-    "src": "e3ffd756ad"
-   },
-   "slug": "corvette-abandonado-encontrado-y-restaurado-351a1"
-  },
-  {
-   "id": "yt:qkhDQQXr8JE",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=qkhDQQXr8JE",
-   "video_id": "qkhDQQXr8JE",
-   "author": "MrBossFTW",
-   "published_at": "2026-12-10T20:20:51Z",
-   "title_original": "Here's Why You SHOULD Actually Save The Ghost Girl In GTA 6! (SECRET Outcome)",
-   "popularity": 17260,
-   "thumbnail": "https://i.ytimg.com/vi/qkhDQQXr8JE/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Cómo salvar a la chica fantasma",
-   "resumen": "Una chica fantasma puede acosar el vehículo hasta incendiarlo, pero según el video hay una forma secreta de salvarla que evita ese final.",
-   "zona": "",
-   "como_conseguirlo": "Encontrar a la chica fantasma y provocar el encuentro; el video explica el método para salvarla, pero el texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Una chica fantasma puede acosar el vehículo hasta incendiarlo. Según el video, existe una forma secreta de salvarla que evita ese final.\n\nEl texto no detalla cómo encontrarla ni cómo provocar el encuentro. Para los pasos habría que ver el video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Como salvar a garota fantasma",
-    "resumen": "Uma garota fantasma pode perseguir o veículo até incendiá-lo, mas, segundo o vídeo, existe um jeito secreto de salvá-la que evita esse final.",
-    "detalle": "Uma garota fantasma pode perseguir o veículo até incendiá-lo. Segundo o vídeo, existe um jeito secreto de salvá-la que evita esse final.\n\nO texto não detalha como encontrá-la nem como provocar o encontro. Para os passos, seria preciso assistir ao vídeo.",
-    "pasos": [],
-    "src": "d83ef172df"
-   },
-   "en": {
-    "titulo": "How to Save the Ghost Girl",
-    "resumen": "A ghost girl can harass the vehicle until it catches fire, but according to the video there is a secret way to save her that avoids that ending.",
-    "detalle": "A ghost girl can harass the vehicle until it catches fire. According to the video, there is a secret way to save her that avoids that ending.\n\nThe text does not detail how to find her or how to trigger the encounter. You would need to watch the video for the steps.",
-    "pasos": [],
-    "src": "d83ef172df"
-   },
-   "slug": "como-salvar-a-la-chica-fantasma-d5f33",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=sDDrKFScy_w",
-     "video_id": "sDDrKFScy_w",
-     "author": "비류천무",
-     "popularity": 16984,
-     "published_at": "2026-12-18T11:07:00Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:O1KfAhT8ZU0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=O1KfAhT8ZU0",
-   "video_id": "O1KfAhT8ZU0",
-   "author": "SXVXN",
-   "published_at": "2026-12-10T18:08:50Z",
-   "title_original": "Don't Miss This Hidden Secret in GTA 6!",
-   "popularity": 4763,
-   "thumbnail": "https://i.ytimg.com/vi/O1KfAhT8ZU0/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Easter egg de Mario en la papelera de Lawton",
-   "resumen": "En la papelera Lawton Core, en Lummox County, interactuar con una mesa específica activa un viaje psicodélico con un elemento oculto. El video no detalla qué mesa ni qué aparece.",
-   "zona": "Lawton Core Paper Mill, Lummox County",
-   "como_conseguirlo": "Viajar a la papelera Lawton Core en Lummox County e interactuar con la mesa específica indicada en el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "En la papelera Lawton Core Paper Mill, en Lummox County, interactuar con una mesa específica activa un viaje psicodélico que revela un elemento oculto.\n\nEl video no indica qué mesa es ni qué aparece.",
-   "pasos": [
-    "Viajar a la papelera Lawton Core Paper Mill en Lummox County.",
-    "Interactuar con la mesa específica que indica el video."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Easter egg do Mario na fábrica de papel da Lawton",
-    "resumen": "Na fábrica de papel Lawton Core, em Lummox County, interagir com uma mesa específica ativa uma viagem psicodélica com um elemento escondido. O vídeo não detalha qual mesa nem o que aparece.",
-    "detalle": "Na fábrica de papel Lawton Core Paper Mill, em Lummox County, interagir com uma mesa específica ativa uma viagem psicodélica que revela um elemento escondido.\n\nO vídeo não indica qual mesa é nem o que aparece.",
-    "pasos": [
-     "Viajar até a fábrica de papel Lawton Core Paper Mill em Lummox County.",
-     "Interagir com a mesa específica indicada no vídeo."
-    ],
-    "src": "c2eb33b3e9"
-   },
-   "en": {
-    "titulo": "Mario Easter Egg in the Lawton Paper Mill",
-    "resumen": "At the Lawton Core paper mill in Lummox County, interacting with a specific table triggers a psychedelic trip with a hidden element. The video doesn't say which table or what appears.",
-    "detalle": "At the Lawton Core Paper Mill in Lummox County, interacting with a specific table triggers a psychedelic trip that reveals a hidden element.\n\nThe video doesn't indicate which table it is or what appears.",
-    "pasos": [
-     "Travel to the Lawton Core Paper Mill in Lummox County.",
-     "Interact with the specific table indicated in the video."
-    ],
-    "src": "c2eb33b3e9"
-   },
-   "slug": "easter-egg-de-mario-en-la-papelera-de-lawton-c813a"
   }
  ]
 }
