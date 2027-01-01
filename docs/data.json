@@ -1,7 +1,370 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2027-01-01T16:41:20Z",
+ "updated_at": "2027-01-01T23:35:47Z",
  "entries": [
+  {
+   "id": "yt:aE1RGcq70dI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=aE1RGcq70dI",
+   "video_id": "aE1RGcq70dI",
+   "author": "CtrlAltPlay",
+   "published_at": "2027-01-01T19:00:01Z",
+   "title_original": "Secret Bulletproof Cars Locations in GTA 6!",
+   "popularity": 4545,
+   "thumbnail": "https://i.ytimg.com/vi/aE1RGcq70dI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos blindados secretos",
+   "resumen": "Una guía que dice mostrar ubicaciones de vehículos blindados ocultos, incluido un SUV blindado. La descripción no detalla los puntos de aparición.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Carros blindados secretos",
+    "resumen": "Um guia que diz mostrar localizações de veículos blindados ocultos, incluindo um SUV blindado. A descrição não detalha os pontos de aparecimento.",
+    "detalle": "",
+    "pasos": [],
+    "src": "94975c3a95"
+   },
+   "en": {
+    "titulo": "Secret Armored Cars",
+    "resumen": "A guide that says it shows locations of hidden armored vehicles, including an armored SUV. The description does not detail the spawn points.",
+    "detalle": "",
+    "pasos": [],
+    "src": "94975c3a95"
+   },
+   "slug": "autos-blindados-secretos-3cd98"
+  },
+  {
+   "id": "yt:0QEsCAO8g-g",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=0QEsCAO8g-g",
+   "video_id": "0QEsCAO8g-g",
+   "author": "GTA 6 Zone",
+   "published_at": "2027-01-01T18:00:30Z",
+   "title_original": "La ISLA SECRETA de GTA 6 que NO SALE en el mapa 🏝️",
+   "popularity": 4487,
+   "thumbnail": "https://i.ytimg.com/vi/0QEsCAO8g-g/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Isla de basura secreta cerca de Bobcat Key",
+   "resumen": "Se menciona una isla de basura que no aparece en el mapa, a la que se llega desde Bobcat Key. La descripción no explica cómo llegar ni qué pasa al limpiarla.",
+   "zona": "Bobcat Key",
+   "como_conseguirlo": "Llegar desde Bobcat Key (sin pasos detallados en la publicación).",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "macro": "Leonida Keys",
+   "pt": {
+    "titulo": "Ilha de lixo secreta perto de Bobcat Key",
+    "resumen": "Menciona uma ilha de lixo que não aparece no mapa, à qual se chega a partir de Bobcat Key. A descrição não explica como chegar nem o que acontece ao limpá-la.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f287f8d2a9"
+   },
+   "en": {
+    "titulo": "Secret Trash Island Near Bobcat Key",
+    "resumen": "Mentions a trash island that does not appear on the map, reached from Bobcat Key. The description does not explain how to get there or what happens when it is cleaned up.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f287f8d2a9"
+   },
+   "slug": "isla-de-basura-secreta-cerca-de-bobcat-key-311cb"
+  },
+  {
+   "id": "yt:yCXso68onQU",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=yCXso68onQU",
+   "video_id": "yCXso68onQU",
+   "author": "Millzaa",
+   "published_at": "2027-01-01T17:30:16Z",
+   "title_original": "The BEST GTA 6 Loot Spots You Didn't Know EXISTED",
+   "popularity": 23885,
+   "thumbnail": "https://i.ytimg.com/vi/yCXso68onQU/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Lugares secretos de botín en Leonida",
+   "resumen": "Guía con varios escondites de botín en Leonida: cajas fuertes en moteles, una habitación secreta de acosador, un bote hundido, un bunker subterráneo, vagones abandonados y una cueva oculta de flamencos. Incluye dinero en efectivo, cartas coleccionables, relojes de lujo y armas legendarias.",
+   "zona": "Leonida (Aqua Stadium, moteles, tren de carga, granja de la señora de los gatos, cueva de flamencos)",
+   "como_conseguirlo": "Seguir la lista de ubicaciones de la guía: Aqua Stadium, habitaciones secretas de motel con cajas fuertes, habitación secreta de stalker, bote hundido, contenedores de scoop y área de carga trasera de la tienda, tren de carga y bunker subterráneo, vagones de tren abandonados, granja de la señora de los gatos y cueva oculta de flamencos con un tráiler sin marcar.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Guía con varios escondites de botín en Leonida, con dinero en efectivo, cartas coleccionables, relojes de lujo y armas legendarias. Los lugares incluyen cajas fuertes en moteles, una habitación secreta de acosador, un bote hundido, un bunker subterráneo, vagones abandonados, la granja de la señora de los gatos y una cueva de flamencos con un tráiler sin marcar.",
+   "pasos": [
+    "Revisar Aqua Stadium.",
+    "Buscar las habitaciones secretas de motel con varias cajas fuertes.",
+    "Entrar a la habitación secreta de stalker.",
+    "Revisar el bote hundido lleno de botín.",
+    "Revisar los contenedores de scoop y el área de carga trasera de la tienda.",
+    "Ir al tren de carga y al bunker subterráneo, y revisar los vagones de tren abandonados.",
+    "Visitar la granja de la señora de los gatos.",
+    "Buscar la cueva oculta de flamencos y el tráiler sin marcar."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Locais secretos de butim em Leonida",
+    "resumen": "Guia com vários esconderijos de butim em Leonida: cofres em motéis, um quarto secreto de stalker, um barco afundado, um bunker subterrâneo, vagões abandonados e uma caverna escondida de flamingos. Inclui dinheiro em espécie, cartas colecionáveis, relógios de luxo e armas lendárias.",
+    "detalle": "Guia com vários esconderijos de butim em Leonida, com dinheiro em espécie, cartas colecionáveis, relógios de luxo e armas lendárias. Os locais incluem cofres em motéis, um quarto secreto de stalker, um barco afundado, um bunker subterrâneo, vagões abandonados, a fazenda da senhora dos gatos e uma caverna de flamingos com um trailer sem marcação.",
+    "pasos": [
+     "Revisar o Aqua Stadium.",
+     "Procurar os quartos secretos de motel com vários cofres.",
+     "Entrar no quarto secreto de stalker.",
+     "Revisar o barco afundado cheio de butim.",
+     "Revisar os contêineres de scoop e a área de carga traseira da loja.",
+     "Ir até o trem de carga e o bunker subterrâneo, e revisar os vagões de trem abandonados.",
+     "Visitar a fazenda da senhora dos gatos.",
+     "Procurar a caverna escondida de flamingos e o trailer sem marcação."
+    ],
+    "src": "cb635b1567"
+   },
+   "en": {
+    "titulo": "Secret Loot Spots in Leonida",
+    "resumen": "A guide to several loot hideouts in Leonida: motel safes, a stalker's secret room, a sunken boat, an underground bunker, abandoned train cars, and a hidden flamingo cave. It covers cash, collectible letters, luxury watches, and legendary weapons.",
+    "detalle": "A guide to several loot hideouts in Leonida, with cash, collectible letters, luxury watches, and legendary weapons. The locations include motel safes, a stalker's secret room, a sunken boat, an underground bunker, abandoned train cars, the cat lady's farm, and a flamingo cave with an unmarked trailer.",
+    "pasos": [
+     "Check Aqua Stadium.",
+     "Look for the secret motel rooms with several safes.",
+     "Enter the stalker's secret room.",
+     "Check the sunken boat full of loot.",
+     "Check the scoop containers and the back loading area of the shop.",
+     "Go to the freight train and the underground bunker, and check the abandoned train cars.",
+     "Visit the cat lady's farm.",
+     "Look for the hidden flamingo cave and the unmarked trailer."
+    ],
+    "src": "cb635b1567"
+   },
+   "slug": "lugares-secretos-de-botin-en-leonida-315a5"
+  },
+  {
+   "id": "yt:qHx__8jMBnM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=qHx__8jMBnM",
+   "video_id": "qHx__8jMBnM",
+   "author": "Hazard",
+   "published_at": "2027-01-01T17:03:29Z",
+   "title_original": "10 SECRET Items You’re NOT Supposed to Have in GTA 6",
+   "popularity": 20914,
+   "thumbnail": "https://i.ytimg.com/vi/qHx__8jMBnM/hqdefault.jpg",
+   "categoria": "coleccionable",
+   "titulo": "Objetos secretos y accesorios ocultos",
+   "resumen": "Lista de objetos raros como guantes tácticos, máscaras respiratorias, quirúrgicas, un collar explosivo, una cámara de fotógrafo, merchandising de Pewees y una máscara de Senator, algunos obtenibles mediante encuentros o glitches. El texto es largo y promocional, sin pasos concretos en la descripción.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Objetos secretos e acessórios ocultos",
+    "resumen": "Lista de itens raros como luvas táticas, máscaras respiratórias, cirúrgicas, um colar explosivo, uma câmera de fotógrafo, merchandising dos Pewees e uma máscara do Senator, alguns obtidos por encontros ou glitches. O texto é longo e promocional, sem passos concretos na descrição.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f144809b49"
+   },
+   "en": {
+    "titulo": "Secret Items and Hidden Accessories",
+    "resumen": "A list of rare items such as tactical gloves, respirator masks, surgical masks, an explosive collar, a photographer's camera, Pewees merchandise, and a Senator mask, some obtainable through encounters or glitches. The text is long and promotional, with no concrete steps in the description.",
+    "detalle": "",
+    "pasos": [],
+    "src": "f144809b49"
+   },
+   "slug": "objetos-secretos-y-accesorios-ocultos-51739"
+  },
+  {
+   "id": "yt:Xg22HUJRBPw",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=Xg22HUJRBPw",
+   "video_id": "Xg22HUJRBPw",
+   "author": "DPJ",
+   "published_at": "2027-01-01T14:04:17Z",
+   "title_original": "GTA 6 - How To Get 10 STORAGE SLOTS In ANY CAR! (NEW Glitch)",
+   "popularity": 5519,
+   "thumbnail": "https://i.ytimg.com/vi/Xg22HUJRBPw/hqdefault.jpg",
+   "categoria": "mecanica_truco",
+   "titulo": "Truco para 10 espacios de almacenamiento en cualquier auto",
+   "resumen": "Un glitch que supuestamente amplía el almacenamiento de cualquier auto a 10 espacios usando dos furgonetas y cambiando entre Jason y Lucia. La descripción advierte que podría dejar de funcionar con actualizaciones.",
+   "zona": "",
+   "como_conseguirlo": "Conseguir 2 furgonetas con 10 espacios, robar el auto deseado, estacionarlo en el departamento, alejar a Jason y Lucia a 1 milla entre sí y de el departamento, y cambiar rápido entre ambos.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Es un glitch que, según el video, permite tener 10 espacios de almacenamiento en cualquier auto usando dos furgonetas y cambiando entre Jason y Lucia. Sirve sobre todo para quienes juntan botín o bolsas de alijo sin tener que usar vehículos grandes.\n\nEl autor aclara que funcionaba al momento de grabar, pero las futuras actualizaciones de Rockstar podrían afectarlo.",
+   "pasos": [
+    "Conseguir 2 furgonetas con 10 espacios de almacenamiento.",
+    "Robar el auto al que querés agregarle espacios.",
+    "Estacionar ese auto en la plaza de estacionamiento de tu departamento.",
+    "Alejar a Jason y Lucia a 1 milla entre sí y a 1 milla del departamento.",
+    "Cambiar rápido entre Jason y Lucia."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Truque para 10 espaços de armazenamento em qualquer carro",
+    "resumen": "Um glitch que supostamente amplia o armazenamento de qualquer carro para 10 espaços usando duas vans e alternando entre Jason e Lucia. A descrição avisa que pode deixar de funcionar com atualizações.",
+    "detalle": "É um glitch que, segundo o vídeo, permite ter 10 espaços de armazenamento em qualquer carro usando duas vans e alternando entre Jason e Lucia. Serve principalmente para quem junta butim ou sacolas de contrabando sem precisar de veículos grandes.\n\nO autor esclarece que funcionava no momento da gravação, mas futuras atualizações da Rockstar podem afetá-lo.",
+    "pasos": [
+     "Conseguir 2 vans com 10 espaços de armazenamento.",
+     "Roubar o carro ao qual você quer adicionar espaços.",
+     "Estacionar esse carro na vaga do seu apartamento.",
+     "Afastar Jason e Lucia a 1 milha um do outro e a 1 milha do apartamento.",
+     "Alternar rapidamente entre Jason e Lucia."
+    ],
+    "src": "3ca02e16f2"
+   },
+   "en": {
+    "titulo": "Trick for 10 Storage Slots on Any Car",
+    "resumen": "A glitch that supposedly expands any car's storage to 10 slots using two vans and switching between Jason and Lucia. The description warns it could stop working with updates.",
+    "detalle": "This glitch, according to the video, allows 10 storage slots on any car using two vans and switching between Jason and Lucia. It is mainly useful for those collecting loot or stash bags without having to use large vehicles.\n\nThe creator clarifies that it worked at the time of recording, but future Rockstar updates could affect it.",
+    "pasos": [
+     "Get 2 vans with 10 storage slots.",
+     "Steal the car you want to add slots to.",
+     "Park that car in the parking spot of your apartment.",
+     "Move Jason and Lucia 1 mile away from each other and 1 mile away from the apartment.",
+     "Switch quickly between Jason and Lucia."
+    ],
+    "src": "3ca02e16f2"
+   },
+   "slug": "truco-para-10-espacios-de-almacenamiento-en-cualquier-auto-91c0e"
+  },
+  {
+   "id": "yt:dHl-GbxD1UM",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=dHl-GbxD1UM",
+   "video_id": "dHl-GbxD1UM",
+   "author": "leonidaspotted",
+   "published_at": "2027-01-01T14:00:13Z",
+   "title_original": "How To Get Easy Money In GTA 6 (Fleeca Bank Secret) #gta6 #gaming #money",
+   "popularity": 3258,
+   "thumbnail": "https://i.ytimg.com/vi/dHl-GbxD1UM/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Caja fuerte del Fleeca Bank en Peacock Bay",
+   "resumen": "Se describe cómo obtener el código de la caja fuerte del Fleeca Bank en Peacock Bay: entrar por atrás con una pistola de ganzúa, evitar guardias y revisar la computadora de seguridad. El autor dice que una caja le dio 13.680 dólares.",
+   "zona": "Peacock Bay",
+   "como_conseguirlo": "Ir a la parte trasera, abrir la puerta de personal con una pistola de ganzúa, evitar guardias y revisar la computadora de la sala de seguridad para obtener el código.",
+   "spoiler": false,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "Es una caja fuerte del Fleeca Bank de Peacock Bay. Según el video, el código se consigue entrando por la parte trasera, abriendo la puerta de personal con una pistola de ganzúa y revisando la computadora de la sala de seguridad, evitando a los guardias.\n\nEl autor cuenta que su caja le dio 13.680 dólares. Aclara que el código puede ser distinto en cada partida, así que conviene leer la nota que aparece en pantalla.",
+   "pasos": [
+    "Ir a la parte trasera del Fleeca Bank de Peacock Bay.",
+    "Abrir la puerta de personal con una pistola de ganzúa.",
+    "Evitar a los guardias.",
+    "Revisar la computadora de la sala de seguridad para obtener el código de la caja fuerte."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Cofre do Fleeca Bank em Peacock Bay",
+    "resumen": "Explica como obter o código do cofre do Fleeca Bank em Peacock Bay: entrar pela parte de trás com uma pistola de gazua, evitar guardas e revisar o computador de segurança. O autor diz que um cofre lhe rendeu 13.680 dólares.",
+    "detalle": "É um cofre do Fleeca Bank de Peacock Bay. Segundo o vídeo, o código é obtido entrando pela parte de trás, abrindo a porta de funcionários com uma pistola de gazua e revisando o computador da sala de segurança, evitando os guardas.\n\nO autor conta que seu cofre rendeu 13.680 dólares. Ele esclarece que o código pode ser diferente em cada partida, então vale ler o bilhete que aparece na tela.",
+    "pasos": [
+     "Ir até a parte de trás do Fleeca Bank de Peacock Bay.",
+     "Abrir a porta de funcionários com uma pistola de gazua.",
+     "Evitar os guardas.",
+     "Revisar o computador da sala de segurança para obter o código do cofre."
+    ],
+    "src": "fe03bd28da"
+   },
+   "en": {
+    "titulo": "Fleeca Bank Safe in Peacock Bay",
+    "resumen": "Explains how to get the code for the Fleeca Bank safe in Peacock Bay: enter from the back with a lockpick pistol, avoid guards, and check the security computer. The creator says one safe gave them $13,680.",
+    "detalle": "This is a Fleeca Bank safe in Peacock Bay. According to the video, the code is obtained by entering from the back, opening the staff door with a lockpick pistol, and checking the computer in the security room while avoiding the guards.\n\nThe creator says their safe gave them $13,680. They note the code may differ in each playthrough, so it's worth reading the note that appears on screen.",
+    "pasos": [
+     "Go to the back of the Fleeca Bank in Peacock Bay.",
+     "Open the staff door with a lockpick pistol.",
+     "Avoid the guards.",
+     "Check the computer in the security room to get the safe code."
+    ],
+    "src": "fe03bd28da"
+   },
+   "slug": "caja-fuerte-del-fleeca-bank-en-peacock-bay-73364"
+  },
+  {
+   "id": "yt:3uOKJDc2OHo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=3uOKJDc2OHo",
+   "video_id": "3uOKJDc2OHo",
+   "author": "ViceCityRanks",
+   "published_at": "2027-01-01T12:24:04Z",
+   "title_original": "Finding secret cars hidden inside shipping containers in GTA 6! 😱🚗 #gta6  #shorts",
+   "popularity": 9153,
+   "thumbnail": "https://i.ytimg.com/vi/3uOKJDc2OHo/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Autos secretos dentro de contenedores",
+   "resumen": "Se muestra la búsqueda de autos ocultos dentro de contenedores de carga en Leonida. El texto es muy breve y vago.",
+   "zona": "Leonida",
+   "como_conseguirlo": "Buscar en los contenedores de carga.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [
+    "Buscar en los contenedores de carga."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Carros secretos dentro de contêineres",
+    "resumen": "Mostra a busca por carros ocultos dentro de contêineres de carga em Leonida. O texto é bem breve e vago.",
+    "detalle": "",
+    "pasos": [
+     "Procurar nos contêineres de carga."
+    ],
+    "src": "6833bc5fc4"
+   },
+   "en": {
+    "titulo": "Secret Cars Inside Containers",
+    "resumen": "Shows the search for hidden cars inside cargo containers in Leonida. The text is very brief and vague.",
+    "detalle": "",
+    "pasos": [
+     "Search the cargo containers."
+    ],
+    "src": "6833bc5fc4"
+   },
+   "slug": "autos-secretos-dentro-de-contenedores-c0f55"
+  },
+  {
+   "id": "yt:_dS5NEcUnXo",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=_dS5NEcUnXo",
+   "video_id": "_dS5NEcUnXo",
+   "author": "RaajUnlimited",
+   "published_at": "2027-01-01T10:52:07Z",
+   "title_original": "GTA 6 – I Found The FREE BMW M2 F87! (Übermacht Burning Cypher) Secret Location #shorts #gta6cars",
+   "popularity": 3263,
+   "thumbnail": "https://i.ytimg.com/vi/_dS5NEcUnXo/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "BMW M2 F87 gratis en ubicación secreta",
+   "resumen": "Se muestra la ubicación de un BMW M2 F87, identificado como Übermacht Burning Cypher, que se puede conseguir gratis. La descripción no indica cómo llegar.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Se muestra la ubicación de un BMW M2 F87, identificado como Übermacht Burning Cypher, que se puede conseguir gratis en GTA 6.\n\nLa descripción del video no indica cómo llegar al lugar ni en qué zona exacta del mapa está el auto, por lo que no hay más datos prácticos que los del resumen.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "BMW M2 F87 grátis em local secreto",
+    "resumen": "Mostra a localização de um BMW M2 F87, identificado como Übermacht Burning Cypher, que pode ser obtido de graça. A descrição não indica como chegar.",
+    "detalle": "Mostra a localização de um BMW M2 F87, identificado como Übermacht Burning Cypher, que pode ser obtido de graça no GTA 6.\n\nA descrição do vídeo não indica como chegar ao local nem em qual área exata do mapa o carro está, então não há mais dados práticos além dos do resumo.",
+    "pasos": [],
+    "src": "a205a1a429"
+   },
+   "en": {
+    "titulo": "Free BMW M2 F87 at Secret Location",
+    "resumen": "Shows the location of a BMW M2 F87, identified as the Übermacht Burning Cypher, which can be obtained for free. The description does not indicate how to get there.",
+    "detalle": "Shows the location of a BMW M2 F87, identified as the Übermacht Burning Cypher, which can be obtained for free in GTA 6.\n\nThe video description does not indicate how to reach the location or the exact area of the map where the car is, so there is no further practical information beyond the summary.",
+    "pasos": [],
+    "src": "a205a1a429"
+   },
+   "slug": "bmw-m2-f87-gratis-en-ubicacion-secreta-34bff"
+  },
   {
    "id": "yt:QxrQ7kU-ppY",
    "source": "youtube",
@@ -57,6 +420,59 @@
     "src": "21044118d9"
    },
    "slug": "banador-secreto-de-jason-84ee7"
+  },
+  {
+   "id": "yt:V0GryHGuCgg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=V0GryHGuCgg",
+   "video_id": "V0GryHGuCgg",
+   "author": "ViceCity Jay",
+   "published_at": "2027-01-01T00:30:03Z",
+   "title_original": "You've Been Delivering to Yasmani WRONG! 😳 | GTA 6",
+   "popularity": 82030,
+   "thumbnail": "https://i.ytimg.com/vi/V0GryHGuCgg/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Entrada trasera oculta en la tienda de Yasmani",
+   "resumen": "Hay una entrada trasera al local de Yasmani que hace más inmersivas las entregas de botín. Detrás se pueden encontrar bombas pegajosas completamente cargadas, la camioneta personal de Yasmani y una carta coleccionable con botín en el techo del teatro cercano.",
+   "zona": "Tienda de humo de Yasmani, Little Cuba",
+   "como_conseguirlo": "Entrar por la parte trasera de la tienda de humo de Yasmani al hacer entregas de botín, y revisar la parte de atrás, la camioneta y el teatro cercano.",
+   "spoiler": true,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "La tienda de humo de Yasmani, en Little Cuba, tiene una entrada trasera oculta que hace más inmersivas las entregas de botín. Detrás hay bombas pegajosas completamente cargadas y la camioneta personal de Yasmani.\n\nEn el teatro cercano hay una carta coleccionable con botín en el techo.",
+   "pasos": [
+    "Entrar por la parte trasera de la tienda de humo de Yasmani al hacer entregas de botín.",
+    "Revisar la parte de atrás para tomar las bombas pegajosas.",
+    "Revisar la camioneta personal de Yasmani.",
+    "Explorar el teatro cercano para encontrar la carta coleccionable y el botín del techo."
+   ],
+   "region": "Little Cuba",
+   "macro": "Vice City",
+   "pt": {
+    "titulo": "Entrada traseira oculta na loja do Yasmani",
+    "resumen": "Há uma entrada traseira no estabelecimento do Yasmani que deixa as entregas de butim mais imersivas. Atrás, dá para encontrar bombas grudentas totalmente carregadas, a van pessoal do Yasmani e uma carta colecionável com butim no telhado do teatro próximo.",
+    "detalle": "A loja de fumaça do Yasmani, em Little Cuba, tem uma entrada traseira oculta que deixa as entregas de butim mais imersivas. Atrás, há bombas grudentas totalmente carregadas e a van pessoal do Yasmani.\n\nNo teatro próximo há uma carta colecionável com butim no telhado.",
+    "pasos": [
+     "Entrar pela parte de trás da loja de fumaça do Yasmani ao fazer entregas de butim.",
+     "Revisar a parte de trás para pegar as bombas grudentas.",
+     "Revisar a van pessoal do Yasmani.",
+     "Explorar o teatro próximo para encontrar a carta colecionável e o butim do telhado."
+    ],
+    "src": "fbaf366df1"
+   },
+   "en": {
+    "titulo": "Hidden Back Entrance at Yasmani's Shop",
+    "resumen": "There is a back entrance to Yasmani's place that makes delivering loot more immersive. Behind it you can find fully loaded sticky bombs, Yasmani's personal van, and a collectible letter with loot on the roof of the nearby theater.",
+    "detalle": "Yasmani's smoke shop in Little Cuba has a hidden back entrance that makes delivering loot more immersive. Behind it there are fully loaded sticky bombs and Yasmani's personal van.\n\nIn the nearby theater there is a collectible letter with loot on the roof.",
+    "pasos": [
+     "Enter through the back of Yasmani's smoke shop when making loot deliveries.",
+     "Check the back area to grab the sticky bombs.",
+     "Check Yasmani's personal van.",
+     "Explore the nearby theater to find the collectible letter and the loot on the roof."
+    ],
+    "src": "fbaf366df1"
+   },
+   "slug": "entrada-trasera-oculta-en-la-tienda-de-yasmani-de077"
   },
   {
    "id": "yt:BohHggCIKCY",
@@ -27125,373 +27541,6 @@
     "src": "c0145db0ba"
    },
    "slug": "10-mascaras-y-accesorios-ocultos-ab2e5"
-  },
-  {
-   "id": "yt:5QzVMc2RdwI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5QzVMc2RdwI",
-   "video_id": "5QzVMc2RdwI",
-   "author": "Mizly",
-   "published_at": "2026-12-11T17:21:43Z",
-   "title_original": "Easiest $40K Loot Spot in GTA 6 💰",
-   "popularity": 8289,
-   "thumbnail": "https://i.ytimg.com/vi/5QzVMc2RdwI/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Robo al escondite de Carter Mining Boathouse",
-   "resumen": "Robar el escondite de una pandilla en Carter Mining Boathouse, en Bonanza, para conseguir producto, una caja fuerte con dinero y bolsas de drogas, unos 40 mil dólares según el título.",
-   "zona": "Carter Mining Boathouse, Bonanza",
-   "como_conseguirlo": "Ir al escondite de la pandilla en Carter Mining Boathouse y robarlo. El texto no detalla más pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Robar el escondite de una pandilla en Carter Mining Boathouse, en Bonanza. Según el título, es una forma fácil de conseguir unos 40 mil dólares. Dentro hay producto, una caja fuerte llena de dinero y bolsas de drogas.",
-   "pasos": [
-    "Ir al escondite de la pandilla en Carter Mining Boathouse, en Bonanza, y robarlo"
-   ],
-   "region": "Bonanza",
-   "macro": "Mount Kalaga",
-   "pt": {
-    "titulo": "Roubo ao esconderijo do Carter Mining Boathouse",
-    "resumen": "Roubar o esconderijo de uma gangue no Carter Mining Boathouse, em Bonanza, para conseguir produto, um cofre com dinheiro e sacos de drogas, cerca de 40 mil dólares segundo o título.",
-    "detalle": "Roubar o esconderijo de uma gangue no Carter Mining Boathouse, em Bonanza. Segundo o título, é uma forma fácil de conseguir cerca de 40 mil dólares. Lá dentro há produto, um cofre cheio de dinheiro e sacos de drogas.",
-    "pasos": [
-     "Ir ao esconderijo da gangue no Carter Mining Boathouse, em Bonanza, e roubá-lo"
-    ],
-    "src": "b3d0f3d30d"
-   },
-   "en": {
-    "titulo": "Robbing the Carter Mining Boathouse hideout",
-    "resumen": "Robbing a gang hideout at Carter Mining Boathouse, in Bonanza, to get product, a safe full of money and bags of drugs, around $40,000 according to the title.",
-    "detalle": "Rob a gang hideout at Carter Mining Boathouse, in Bonanza. According to the title, it is an easy way to get about $40,000. Inside there is product, a safe full of money and bags of drugs.",
-    "pasos": [
-     "Go to the gang hideout at Carter Mining Boathouse, in Bonanza, and rob it"
-    ],
-    "src": "b3d0f3d30d"
-   },
-   "slug": "robo-al-escondite-de-carter-mining-boathouse-8b7d8"
-  },
-  {
-   "id": "yt:ZZefE5ZUG1M",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ZZefE5ZUG1M",
-   "video_id": "ZZefE5ZUG1M",
-   "author": "Fresh Gaming",
-   "published_at": "2026-12-11T17:00:26Z",
-   "title_original": "EVERY Single Bulletproof Car in GTA 6 You NEED to Own! (Secret Bulletproof Vehicles)",
-   "popularity": 13097,
-   "thumbnail": "https://i.ytimg.com/vi/ZZefE5ZUG1M/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Autos blindados disponibles",
-   "resumen": "Repaso de los autos blindados del juego en Leonida y Vice City, con precios y cuáles valen la pena. Incluye algunos secretos como el Classique Stallion, pero el texto no explica cómo desbloquearlos.",
-   "zona": "Leonida y Vice City",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Repaso de los autos blindados del juego en Leonida y Vice City, con indicación de cuáles valen la pena. Se mencionan el Zorrusso (el mejor en general y el más rápido), el Buckingham Windsor (la opción más barata al principio del juego), el Classique Stallion (un secreto de desbloqueo oculto) y el Bravado Hellfire (el más barato y fácil de robar).\n\nLa descripción no explica cómo desbloquear ni comprar estos vehículos, ni da sus precios.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Carros blindados disponíveis",
-    "resumen": "Revisão dos carros blindados do jogo em Leonida e Vice City, com preços e indicação de quais valem a pena. Inclui alguns segredos como o Classique Stallion, mas o texto não explica como desbloqueá-los.",
-    "detalle": "Revisão dos carros blindados do jogo em Leonida e Vice City, com indicação de quais valem a pena. São citados o Zorrusso (o melhor no geral e o mais rápido), o Buckingham Windsor (a opção mais barata no início do jogo), o Classique Stallion (um segredo de desbloqueio oculto) e o Bravado Hellfire (o mais barato e fácil de roubar).\n\nA descrição não explica como desbloquear ou comprar esses veículos, nem informa seus preços.",
-    "pasos": [],
-    "src": "7d76c001b8"
-   },
-   "en": {
-    "titulo": "Available armored cars",
-    "resumen": "A review of the game's armored cars in Leonida and Vice City, with prices and which ones are worth it. It includes some secrets such as the Classique Stallion, but the text does not explain how to unlock them.",
-    "detalle": "A review of the game's armored cars in Leonida and Vice City, indicating which ones are worth it. It mentions the Zorrusso (the best overall and the fastest), the Buckingham Windsor (the cheapest option early in the game), the Classique Stallion (a hidden unlock secret) and the Bravado Hellfire (the cheapest and easiest to steal).\n\nThe description does not explain how to unlock or buy these vehicles, nor does it give their prices.",
-    "pasos": [],
-    "src": "7d76c001b8"
-   },
-   "slug": "autos-blindados-disponibles-6c799"
-  },
-  {
-   "id": "yt:0G4vtmeKfxM",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0G4vtmeKfxM",
-   "video_id": "0G4vtmeKfxM",
-   "author": "LunarGaming",
-   "published_at": "2026-12-11T16:05:07Z",
-   "title_original": "GTA 6 - 15 Hidden Drug Stash Locations Early (Free Weed, Cocaine & Acid)",
-   "popularity": 3097,
-   "thumbnail": "https://i.ytimg.com/vi/0G4vtmeKfxM/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "15 alijos de drogas ocultos",
-   "resumen": "Lista de 15 escondites de drogas (marihuana, cocaína, ácido y hongos) con timestamps por ubicación, algunos en zonas poco visibles como el agua o un contenedor.",
-   "zona": "Varias ubicaciones, incluyendo Burg Facility 5 y un contenedor de Scoop",
-   "como_conseguirlo": "Seguir los timestamps del video para ubicar cada alijo. El texto no detalla los pasos exactos de cada uno.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es una lista de 15 escondites de drogas: marihuana, cocaína, ácido y hongos. Algunos están en zonas poco visibles, como bajo el agua o dentro de un contenedor de Scoop.\n\nLos datos no detallan los pasos exactos de cada alijo; solo indican los timestamps del video donde aparece cada ubicación.",
-   "pasos": [
-    "Seguir los timestamps del video para ubicar cada alijo."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "15 esconderijos de drogas ocultos",
-    "resumen": "Lista de 15 esconderijos de drogas (maconha, cocaína, ácido e cogumelos) com marcações de tempo por local, alguns em áreas pouco visíveis como a água ou um contêiner.",
-    "detalle": "É uma lista de 15 esconderijos de drogas: maconha, cocaína, ácido e cogumelos. Alguns ficam em áreas pouco visíveis, como debaixo d'água ou dentro de um contêiner da Scoop.\n\nOs dados não detalham os passos exatos de cada esconderijo; apenas indicam as marcações de tempo do vídeo em que cada local aparece.",
-    "pasos": [
-     "Seguir as marcações de tempo do vídeo para localizar cada esconderijo."
-    ],
-    "src": "630cdcf9f4"
-   },
-   "en": {
-    "titulo": "15 Hidden Drug Stashes",
-    "resumen": "A list of 15 drug stashes (marijuana, cocaine, acid, and mushrooms) with timestamps for each location, some in less visible spots like underwater or inside a dumpster.",
-    "detalle": "This is a list of 15 drug stashes: marijuana, cocaine, acid, and mushrooms. Some are in less visible spots, such as underwater or inside a Scoop dumpster.\n\nThe data does not detail the exact steps for each stash; it only gives the video timestamps where each location appears.",
-    "pasos": [
-     "Follow the video timestamps to locate each stash."
-    ],
-    "src": "630cdcf9f4"
-   },
-   "slug": "15-alijos-de-drogas-ocultos-3b634"
-  },
-  {
-   "id": "yt:qMP73q0rCOU",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=qMP73q0rCOU",
-   "video_id": "qMP73q0rCOU",
-   "author": "GioDrives",
-   "published_at": "2026-12-11T16:00:36Z",
-   "title_original": "3 SECRET MOVIE REFERENCE CAR LOCATIONS ✅ #gta6 #gtavi #gta6clips",
-   "popularity": 4627,
-   "thumbnail": "https://i.ytimg.com/vi/qMP73q0rCOU/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "3 ubicaciones secretas de autos de películas",
-   "resumen": "Video sobre tres ubicaciones secretas para conseguir autos de referencias a películas. El texto no indica dónde están.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "El video muestra tres ubicaciones secretas para conseguir autos de referencias a películas en GTA 6. Los datos disponibles no indican dónde están ni cómo llegar a ellas.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "3 localizações secretas de carros de filmes",
-    "resumen": "Vídeo sobre três localizações secretas para conseguir carros com referências a filmes. O texto não indica onde estão.",
-    "detalle": "O vídeo mostra três localizações secretas para conseguir carros com referências a filmes em GTA 6. Os dados disponíveis não indicam onde estão nem como chegar até elas.",
-    "pasos": [],
-    "src": "cf9841d388"
-   },
-   "en": {
-    "titulo": "3 Secret Movie Car Locations",
-    "resumen": "Video about three secret locations to get cars referencing movies. The text does not say where they are.",
-    "detalle": "The video shows three secret locations to get cars referencing movies in GTA 6. The available data does not indicate where they are or how to get to them.",
-    "pasos": [],
-    "src": "cf9841d388"
-   },
-   "slug": "3-ubicaciones-secretas-de-autos-de-peliculas-94dec"
-  },
-  {
-   "id": "yt:3T-GZsqMHZI",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3T-GZsqMHZI",
-   "video_id": "3T-GZsqMHZI",
-   "author": "CYBEREYE",
-   "published_at": "2026-12-11T15:55:08Z",
-   "title_original": "ABANDONED HOUSE SAFE LOCATION IN GTA 6",
-   "popularity": 37683,
-   "thumbnail": "https://i.ytimg.com/vi/3T-GZsqMHZI/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Caja fuerte en una casa abandonada",
-   "resumen": "Se encontró una caja fuerte dentro de una casa abandonada. La descripción no indica el lugar exacto ni el contenido.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Cofre em uma casa abandonada",
-    "resumen": "Foi encontrado um cofre dentro de uma casa abandonada. A descrição não indica o local exato nem o conteúdo.",
-    "detalle": "",
-    "pasos": [],
-    "src": "78209e54f6"
-   },
-   "en": {
-    "titulo": "Safe in an Abandoned House",
-    "resumen": "A safe was found inside an abandoned house. The description does not indicate the exact location or the contents.",
-    "detalle": "",
-    "pasos": [],
-    "src": "78209e54f6"
-   },
-   "slug": "caja-fuerte-en-una-casa-abandonada-ce760"
-  },
-  {
-   "id": "yt:FVlhDUrdqcw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=FVlhDUrdqcw",
-   "video_id": "FVlhDUrdqcw",
-   "author": "Termite Gamer",
-   "published_at": "2026-12-11T11:20:28Z",
-   "title_original": "Hidden $800K Treasure Inside GTA 6! 🤯🪎",
-   "popularity": 42567,
-   "thumbnail": "https://i.ytimg.com/vi/FVlhDUrdqcw/hqdefault.jpg",
-   "categoria": "dinero",
-   "titulo": "Búnker oculto con 800 mil dólares",
-   "resumen": "Video que muestra un búnker subterráneo secreto con un botín de 800 mil dólares. La publicación no indica cómo llegar.",
-   "zona": "Búnker subterráneo (sin ubicación precisa)",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Bunker oculto com 800 mil dólares",
-    "resumen": "Vídeo que mostra um bunker subterrâneo secreto com um butim de 800 mil dólares. A publicação não indica como chegar.",
-    "detalle": "",
-    "pasos": [],
-    "src": "def85d58cc"
-   },
-   "en": {
-    "titulo": "Hidden Bunker with $800K",
-    "resumen": "Video showing a secret underground bunker with $800,000 in loot. The post does not say how to get there.",
-    "detalle": "",
-    "pasos": [],
-    "src": "def85d58cc"
-   },
-   "slug": "bunker-oculto-con-800-mil-dolares-60a1b"
-  },
-  {
-   "id": "yt:F_legKsabME",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=F_legKsabME",
-   "video_id": "F_legKsabME",
-   "author": "Walking in Games",
-   "published_at": "2026-12-11T11:00:09Z",
-   "title_original": "Get Free Weapons & a Collectible Here – GTA 6 #shorts #gta",
-   "popularity": 7965,
-   "thumbnail": "https://i.ytimg.com/vi/F_legKsabME/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Armas gratis y un coleccionable en un punto secreto",
-   "resumen": "Según el video, hay un punto secreto con armas gratis y una carta coleccionable escondida. La descripción no indica la ubicación exacta.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Según el video, hay un punto secreto en GTA 6 con armas gratis y una carta coleccionable escondida. Los datos disponibles no indican la ubicación exacta ni cómo llegar.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Armas grátis e um colecionável em um ponto secreto",
-    "resumen": "Segundo o vídeo, há um ponto secreto com armas grátis e uma carta colecionável escondida. A descrição não indica a localização exata.",
-    "detalle": "Segundo o vídeo, há um ponto secreto em GTA 6 com armas grátis e uma carta colecionável escondida. Os dados disponíveis não indicam a localização exata nem como chegar lá.",
-    "pasos": [],
-    "src": "ab4afed857"
-   },
-   "en": {
-    "titulo": "Free Weapons and a Collectible at a Secret Spot",
-    "resumen": "According to the video, there is a secret spot with free weapons and a hidden collectible card. The description does not give the exact location.",
-    "detalle": "According to the video, there is a secret spot in GTA 6 with free weapons and a hidden collectible card. The available data does not indicate the exact location or how to get there.",
-    "pasos": [],
-    "src": "ab4afed857"
-   },
-   "slug": "armas-gratis-y-un-coleccionable-en-un-punto-secreto-e8d02"
-  },
-  {
-   "id": "yt:0wwDHMAaxiw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=0wwDHMAaxiw",
-   "video_id": "0wwDHMAaxiw",
-   "author": "Anubis_RD",
-   "published_at": "2026-12-11T09:30:05Z",
-   "title_original": "How To Pull The Perfect CARTEL BANK HEIST In GTA 6 #gta6 #viralshrotvideo #shortsvideo",
-   "popularity": 3324,
-   "thumbnail": "https://i.ytimg.com/vi/0wwDHMAaxiw/hqdefault.jpg",
-   "categoria": "arma",
-   "titulo": "Atraco perfecto al banco del cártel",
-   "resumen": "Guía del atraco al banco del cártel con pasos para conseguir las pistolas exclusivas Gills Kalling .50 y Monty's 1922 Gold-Plated, además de dinero y un final mejor. Es una guía extensa con capítulos.",
-   "zona": "",
-   "como_conseguirlo": "Completar las misiones de preparación, recolectar las cajas de explosivos, desbloquear la pistola .50 con la combinación del caja fuerte, encontrar la pistola dorada de Monty, responder los tres interrogatorios y preparar las tres torres de celular.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "El video es una guía del atraco perfecto al banco del cártel en GTA 6, con el objetivo de escapar con unos 10,5 millones de dólares, salvar a todos los personajes y conseguir armas que se pueden perder.\n\nLa guía cubre las misiones de preparación, la ubicación de armas exclusivas como la Gills Kalling .50 y la Monty's 1922 Gold-Plated, y la configuración de explosivos y torres de celular.",
-   "pasos": [
-    "Completar las misiones de preparación.",
-    "Recolectar todas las cajas de explosivos.",
-    "Desbloquear la pistola .50 con la combinación del caja fuerte.",
-    "Encontrar la pistola dorada de Monty.",
-    "Responder los tres interrogatorios.",
-    "Preparar las tres torres de celular."
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Assalto perfeito ao banco do cartel",
-    "resumen": "Guia do assalto ao banco do cartel com passos para conseguir as pistolas exclusivas Gills Kalling .50 e Monty's 1922 Gold-Plated, além de dinheiro e um final melhor. É um guia extenso com capítulos.",
-    "detalle": "O vídeo é um guia do assalto perfeito ao banco do cartel em GTA 6, com o objetivo de fugir com cerca de 10,5 milhões de dólares, salvar todos os personagens e conseguir armas que podem ser perdidas.\n\nO guia cobre as missões de preparação, a localização de armas exclusivas como a Gills Kalling .50 e a Monty's 1922 Gold-Plated, e a configuração de explosivos e torres de celular.",
-    "pasos": [
-     "Completar as missões de preparação.",
-     "Coletar todas as caixas de explosivos.",
-     "Desbloquear a pistola .50 com a combinação do cofre.",
-     "Encontrar a pistola dourada do Monty.",
-     "Responder aos três interrogatórios.",
-     "Preparar as três torres de celular."
-    ],
-    "src": "3203ace91e"
-   },
-   "en": {
-    "titulo": "Perfect Cartel Bank Heist",
-    "resumen": "Guide to the cartel bank heist with steps to get the exclusive Gills Kalling .50 and Monty's 1922 Gold-Plated pistols, plus money and a better ending. It is a long guide with chapters.",
-    "detalle": "The video is a guide to the perfect cartel bank heist in GTA 6, with the goal of escaping with about $10.5 million, saving all the characters and getting weapons that can be lost.\n\nThe guide covers the preparation missions, the location of exclusive weapons such as the Gills Kalling .50 and the Monty's 1922 Gold-Plated, and the setup of explosives and cell towers.",
-    "pasos": [
-     "Complete the preparation missions.",
-     "Collect all the explosive crates.",
-     "Unlock the .50 pistol with the safe combination.",
-     "Find Monty's golden pistol.",
-     "Answer the three interrogations.",
-     "Prepare the three cell towers."
-    ],
-    "src": "3203ace91e"
-   },
-   "slug": "atraco-perfecto-al-banco-del-cartel-814c6"
-  },
-  {
-   "id": "yt:ztdbe1mmJEY",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ztdbe1mmJEY",
-   "video_id": "ztdbe1mmJEY",
-   "author": "LunarGaming",
-   "published_at": "2026-12-11T06:00:24Z",
-   "title_original": "GTA 6 - 25 Secret Unmarked Vehicle Locations (Free Cars, Bikes & More)",
-   "popularity": 4021,
-   "thumbnail": "https://i.ytimg.com/vi/ztdbe1mmJEY/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "25 vehículos secretos sin marcar",
-   "resumen": "Guía de 25 vehículos ocultos que se pueden obtener gratis, como autos, motos, aviones y botes raros. Lista nombres y marcas, pero el texto no explica las ubicaciones completas.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "25 veículos secretos sem marcação",
-    "resumen": "Guia de 25 veículos ocultos que podem ser obtidos de graça, como carros, motos, aviões e barcos raros. Lista nomes e marcas, mas o texto não explica as localizações completas.",
-    "detalle": "",
-    "pasos": [],
-    "src": "60102e8d2a"
-   },
-   "en": {
-    "titulo": "25 Unmarked Secret Vehicles",
-    "resumen": "Guide to 25 hidden vehicles that can be obtained for free, including cars, motorcycles, planes and unusual boats. It lists names and makes, but the text does not explain the full locations.",
-    "detalle": "",
-    "pasos": [],
-    "src": "60102e8d2a"
-   },
-   "slug": "25-vehiculos-secretos-sin-marcar-e3756"
   }
  ]
 }
