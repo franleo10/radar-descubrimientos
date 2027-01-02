@@ -1,7 +1,176 @@
 {
  "site_name": "WastedMap",
- "updated_at": "2027-01-01T23:35:47Z",
+ "updated_at": "2027-01-02T06:07:30Z",
  "entries": [
+  {
+   "id": "yt:ZwXoFvLUwNg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=ZwXoFvLUwNg",
+   "video_id": "ZwXoFvLUwNg",
+   "author": "ViceCrave",
+   "published_at": "2027-01-01T23:51:46Z",
+   "title_original": "Park Here & Get 10 RARE Cars in GTA 6 🤯🔥",
+   "popularity": 9582,
+   "thumbnail": "https://i.ytimg.com/vi/ZwXoFvLUwNg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Estacionamiento para conseguir autos raros",
+   "resumen": "Describe un método en el estacionamiento subterráneo de Pegassi Residences que transforma autos al llamarlos por Scooter Bros. Hay que guardar partida antes de probarlo de nuevo.",
+   "zona": "Pegassi Residences, estacionamiento subterráneo",
+   "como_conseguirlo": "En el capítulo 5, registrar el auto deseado y llenar los espacios del garaje. Ir a la entrada del estacionamiento subterráneo de Pegassi Residences y estacionar en el lugar exacto. Entrar por las puertas, abrir el mapa y ver qué autos hay en el garaje de Pegassi Residences. Llamar a uno de esos autos con Scooter Bros. Al recibir la notificación de entrega, salir y revisar el auto estacionado. Si se ve igual, guardar manualmente, cargar y repetir.",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Método para transformar autos en el estacionamiento subterráneo de Pegassi Residences. Según el video, al llamar a un auto que está en el garaje del edificio por Scooter Bros, el vehículo estacionado en el lugar indicado cambia su aspecto. El video muestra 10 transformaciones, entre ellas la del Greta con luces azules por debajo.\n\nAntes de volver a probarlo hay que guardar partida, porque el método se repite cargando la partida y haciendo el procedimiento de nuevo.",
+   "pasos": [
+    "En el capítulo 5, registrar el auto deseado y llenar los espacios del garaje.",
+    "Ir a la entrada del estacionamiento subterráneo de Pegassi Residences y estacionar en el lugar exacto.",
+    "Entrar por las puertas, abrir el mapa y ver qué autos hay en el garaje de Pegassi Residences.",
+    "Llamar a uno de esos autos con Scooter Bros.",
+    "Al recibir la notificación de entrega, salir y revisar el auto estacionado.",
+    "Si se ve igual, guardar manualmente, cargar y repetir."
+   ],
+   "region": "",
+   "pt": {
+    "titulo": "Estacionamento para conseguir carros raros",
+    "resumen": "Descreve um método no estacionamento subterrâneo do Pegassi Residences que transforma carros ao chamá-los pela Scooter Bros. É preciso salvar o jogo antes de testar de novo.",
+    "detalle": "Método para transformar carros no estacionamento subterrâneo do Pegassi Residences. Segundo o vídeo, ao chamar um carro que está na garagem do prédio pela Scooter Bros, o veículo estacionado no local indicado muda de aparência. O vídeo mostra 10 transformações, entre elas a do Greta com luzes azuis por baixo.\n\nAntes de tentar de novo é preciso salvar o jogo, porque o método se repete carregando o jogo salvo e fazendo o procedimento outra vez.",
+    "pasos": [
+     "No capítulo 5, registrar o carro desejado e preencher os espaços da garagem.",
+     "Ir até a entrada do estacionamento subterrâneo do Pegassi Residences e estacionar no local exato.",
+     "Entrar pelas portas, abrir o mapa e ver quais carros há na garagem do Pegassi Residences.",
+     "Chamar um desses carros pela Scooter Bros.",
+     "Ao receber a notificação de entrega, sair e verificar o carro estacionado.",
+     "Se continuar igual, salvar manualmente, carregar e repetir."
+    ],
+    "src": "5f97841309"
+   },
+   "en": {
+    "titulo": "Parking Garage for Rare Cars",
+    "resumen": "Describes a method in the Pegassi Residences underground parking garage that transforms cars when called through Scooter Bros. You need to save before trying it again.",
+    "detalle": "Method for transforming cars in the Pegassi Residences underground parking garage. According to the video, when you call a car that is in the building's garage through Scooter Bros, the vehicle parked in the indicated spot changes its look. The video shows 10 transformations, including the Greta with blue underglow.\n\nBefore trying it again you need to save, because the method repeats by loading the save and doing the procedure again.",
+    "pasos": [
+     "In chapter 5, register the desired car and fill the garage spaces.",
+     "Go to the entrance of the Pegassi Residences underground parking garage and park in the exact spot.",
+     "Enter through the doors, open the map, and check which cars are in the Pegassi Residences garage.",
+     "Call one of those cars with Scooter Bros.",
+     "When you receive the delivery notification, leave and check the parked car.",
+     "If it looks the same, save manually, load, and repeat."
+    ],
+    "src": "5f97841309"
+   },
+   "slug": "estacionamiento-para-conseguir-autos-raros-5d514"
+  },
+  {
+   "id": "yt:zm-u2SntoAY",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=zm-u2SntoAY",
+   "video_id": "zm-u2SntoAY",
+   "author": "CtrlAltPlay",
+   "published_at": "2027-01-01T22:15:33Z",
+   "title_original": "New Hidden Peyote Location in GTA 6!",
+   "popularity": 15664,
+   "thumbnail": "https://i.ytimg.com/vi/zm-u2SntoAY/hqdefault.jpg",
+   "categoria": "easter_egg",
+   "titulo": "Nueva ubicación del peyote",
+   "resumen": "Video que muestra un peyote escondido en el mapa y su efecto al interactuar con él. La descripción no indica el lugar exacto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Nova localização do peiote",
+    "resumen": "Vídeo que mostra um peiote escondido no mapa e seu efeito ao interagir com ele. A descrição não indica o local exato.",
+    "detalle": "",
+    "pasos": [],
+    "src": "213e4f7c96"
+   },
+   "en": {
+    "titulo": "New Peyote Location",
+    "resumen": "Video showing a peyote hidden on the map and its effect when interacted with. The description doesn't indicate the exact location.",
+    "detalle": "",
+    "pasos": [],
+    "src": "213e4f7c96"
+   },
+   "slug": "nueva-ubicacion-del-peyote-faabf"
+  },
+  {
+   "id": "yt:kckk6RvBFh8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=kckk6RvBFh8",
+   "video_id": "kckk6RvBFh8",
+   "author": "MrDalekJD",
+   "published_at": "2027-01-01T21:21:47Z",
+   "title_original": "The 20 BEST SECRET Legendary Weapons In GTA 6 You NEED To Get!",
+   "popularity": 7668,
+   "thumbnail": "https://i.ytimg.com/vi/kckk6RvBFh8/hqdefault.jpg",
+   "categoria": "arma",
+   "titulo": "Armas legendarias secretas",
+   "resumen": "Ranking de 20 armas legendarias secretas, con ubicación y cómo entrar a cada una según el video. La descripción no detalla los lugares concretos.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Armas lendárias secretas",
+    "resumen": "Ranking de 20 armas lendárias secretas, com localização e como entrar em cada uma segundo o vídeo. A descrição não detalha os locais exatos.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0005ca14bf"
+   },
+   "en": {
+    "titulo": "Secret Legendary Weapons",
+    "resumen": "Ranking of 20 secret legendary weapons, with location and how to access each one according to the video. The description doesn't detail the specific places.",
+    "detalle": "",
+    "pasos": [],
+    "src": "0005ca14bf"
+   },
+   "slug": "armas-legendarias-secretas-fa9ad"
+  },
+  {
+   "id": "yt:IQrBl4IKMjQ",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=IQrBl4IKMjQ",
+   "video_id": "IQrBl4IKMjQ",
+   "author": "Vexies",
+   "published_at": "2027-01-01T21:03:07Z",
+   "title_original": "The ONLY 5 Cars You Actually NEED in GTA 6!",
+   "popularity": 61422,
+   "thumbnail": "https://i.ytimg.com/vi/IQrBl4IKMjQ/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cinco autos más útiles del juego",
+   "resumen": "Ranking de cinco autos recomendados para casi todo, con ubicaciones y builds según el video. Incluye también un método para teletransportar cualquier auto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video hace un ranking de cinco autos que sirven para casi todo, desde escapar de la policía hasta robos de bancos ruidosos. Incluye también un autoblindado, una van, una supercar y una camioneta entre las recomendaciones.\n\nAdemás, explica cómo teletransportar cualquier auto de forma instantánea, según los capítulos de la descripción.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco carros mais úteis do jogo",
+    "resumen": "Ranking de cinco carros recomendados para quase tudo, com localizações e builds de acordo com o vídeo. Também inclui um método para teletransportar qualquer carro.",
+    "detalle": "O vídeo faz um ranking de cinco carros que servem para quase tudo, desde fugir da polícia até assaltos a bancos barulhentos. Também inclui um carro blindado, uma van, um supercarro e uma picape entre as recomendações.\n\nAlém disso, explica como teletransportar qualquer carro de forma instantânea, conforme os capítulos da descrição.",
+    "pasos": [],
+    "src": "e91f17c711"
+   },
+   "en": {
+    "titulo": "Five Most Useful Cars in the Game",
+    "resumen": "Ranking of five cars recommended for almost everything, with locations and builds according to the video. It also includes a method to teleport any car.",
+    "detalle": "The video ranks five cars that are useful for almost anything, from escaping the police to loud bank heists. Among the recommendations are an armored car, a van, a supercar, and a pickup truck.\n\nIt also explains how to instantly teleport any car, according to the chapters in the description.",
+    "pasos": [],
+    "src": "e91f17c711"
+   },
+   "slug": "cinco-autos-mas-utiles-del-juego-7b471"
+  },
   {
    "id": "yt:aE1RGcq70dI",
    "source": "youtube",
@@ -40,6 +209,80 @@
    "slug": "autos-blindados-secretos-3cd98"
   },
   {
+   "id": "yt:UBIIcbGVdxk",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=UBIIcbGVdxk",
+   "video_id": "UBIIcbGVdxk",
+   "author": "TheSoulless",
+   "published_at": "2027-01-01T18:59:15Z",
+   "title_original": "YOU PROBABLY MISSED THIS SECRET MILITARY BASE ENTRANCE IN GTA VI",
+   "popularity": 38294,
+   "thumbnail": "https://i.ytimg.com/vi/UBIIcbGVdxk/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Entrada secreta a base militar",
+   "resumen": "Muestra una entrada secreta a una base militar, útil para robar un caza. La descripción no dice dónde está.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Entrada secreta para base militar",
+    "resumen": "Mostra uma entrada secreta para uma base militar, útil para roubar um caça. A descrição não diz onde fica.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8a03b1d350"
+   },
+   "en": {
+    "titulo": "Secret Military Base Entrance",
+    "resumen": "Shows a secret entrance to a military base, useful for stealing a fighter jet. The description doesn't say where it is.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8a03b1d350"
+   },
+   "slug": "entrada-secreta-a-base-militar-6707e"
+  },
+  {
+   "id": "yt:b20X4P5_F2s",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=b20X4P5_F2s",
+   "video_id": "b20X4P5_F2s",
+   "author": "Gaming with Griff Griffin",
+   "published_at": "2027-01-01T18:33:20Z",
+   "title_original": "ALL Hidden Gang Locations in GTA 6",
+   "popularity": 14360,
+   "thumbnail": "https://i.ytimg.com/vi/b20X4P5_F2s/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Todas las guaridas de bandas escondidas",
+   "resumen": "Guía en video que recorre nueve guaridas de bandas ocultas en Leonida. La descripción solo lista capítulos (base 1 a base 9) sin detallar la ubicación exacta de cada una.",
+   "zona": "Leonida",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Todos os esconderijos de gangues escondidos",
+    "resumen": "Guia em vídeo que percorre nove esconderijos de gangues ocultos em Leonida. A descrição só lista capítulos (base 1 a base 9) sem detalhar a localização exata de cada um.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5ca32c329e"
+   },
+   "en": {
+    "titulo": "All Hidden Gang Hideouts",
+    "resumen": "Video guide covering nine hidden gang hideouts in Leonida. The description only lists chapters (base 1 to base 9) without detailing the exact location of each one.",
+    "detalle": "",
+    "pasos": [],
+    "src": "5ca32c329e"
+   },
+   "slug": "todas-las-guaridas-de-bandas-escondidas-95418"
+  },
+  {
    "id": "yt:0QEsCAO8g-g",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=0QEsCAO8g-g",
@@ -60,7 +303,6 @@
    "detalle": "",
    "pasos": [],
    "region": "",
-   "macro": "Leonida Keys",
    "pt": {
     "titulo": "Ilha de lixo secreta perto de Bobcat Key",
     "resumen": "Menciona uma ilha de lixo que não aparece no mapa, à qual se chega a partir de Bobcat Key. A descrição não explica como chegar nem o que acontece ao limpá-la.",
@@ -76,6 +318,43 @@
     "src": "f287f8d2a9"
    },
    "slug": "isla-de-basura-secreta-cerca-de-bobcat-key-311cb"
+  },
+  {
+   "id": "yt:o9-U6sAtD9E",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=o9-U6sAtD9E",
+   "video_id": "o9-U6sAtD9E",
+   "author": "TJRH",
+   "published_at": "2027-01-01T18:00:25Z",
+   "title_original": "5 RARE Clothing Items You Can Get From Missions in GTA 6!",
+   "popularity": 11586,
+   "thumbnail": "https://i.ytimg.com/vi/o9-U6sAtD9E/hqdefault.jpg",
+   "categoria": "mision",
+   "titulo": "Prendas raras de misiones",
+   "resumen": "Guía de cinco misiones que dan prendas raras, como el gorro de Clive, zapatillas DWNPLY, un gorro de policía y máscaras de misión. Algunas se pueden perder en la primera partida.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video muestra cinco misiones que dan prendas raras, como el gorro de balde de Clive, las zapatillas DWNPLY, el gorro de policía de Afternoon Delight, la máscara negra y máscaras de misión.\n\nAlgunas de estas prendas se pueden perder fácilmente en la primera partida.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Roupas raras de missões",
+    "resumen": "Guia de cinco missões que dão roupas raras, como o gorro de balde do Clive, tênis DWNPLY, um boné de policial e máscaras de missão. Algumas podem ser perdidas na primeira partida.",
+    "detalle": "O vídeo mostra cinco missões que dão roupas raras, como o gorro de balde do Clive, os tênis DWNPLY, o boné de policial de Afternoon Delight, a máscara preta e máscaras de missão.\n\nAlgumas dessas roupas podem ser perdidas facilmente na primeira partida.",
+    "pasos": [],
+    "src": "0095dbb47f"
+   },
+   "en": {
+    "titulo": "Rare Outfits from Missions",
+    "resumen": "Guide to five missions that reward rare outfits, such as Clive's bucket hat, DWNPLY sneakers, an Afternoon Delight police cap, and mission masks. Some can be missed on the first playthrough.",
+    "detalle": "The video shows five missions that give rare outfits, such as Clive's bucket hat, the DWNPLY sneakers, the Afternoon Delight police cap, the black mask, and mission masks.\n\nSome of these outfits can easily be missed on the first playthrough.",
+    "pasos": [],
+    "src": "0095dbb47f"
+   },
+   "slug": "prendas-raras-de-misiones-9db88"
   },
   {
    "id": "yt:yCXso68onQU",
@@ -179,6 +458,117 @@
    "slug": "objetos-secretos-y-accesorios-ocultos-51739"
   },
   {
+   "id": "yt:r6U1ecIYiVI",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=r6U1ecIYiVI",
+   "video_id": "r6U1ecIYiVI",
+   "author": "Anubis_RD",
+   "published_at": "2027-01-01T17:00:03Z",
+   "title_original": "GTA 6: 5 SECRET BULLETPROOF CARS You NEED to Collect NOW  #gta6 #viralshrotvideo #shortsvideo",
+   "popularity": 32119,
+   "thumbnail": "https://i.ytimg.com/vi/r6U1ecIYiVI/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Cinco autos blindados ocultos",
+   "resumen": "Guía de cinco vehículos blindados ocultos, con registro y personalizaciones a evitar para no perder la blindaje. Uno de ellos no reaparece si se vende.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "El video reúne cinco vehículos blindados ocultos, indicando dónde encontrar cada uno, cómo conseguirlo y dónde registrarlo.\n\nTambién advierte qué personalizaciones evitar para no perder la protección a prueba de balas. Uno de los vehículos no reaparece más tarde, así que no conviene venderlo sin saber lo que se pierde.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Cinco carros blindados escondidos",
+    "resumen": "Guia de cinco veículos blindados escondidos, com registro e personalizações a evitar para não perder o blindagem. Um deles não reaparece se for vendido.",
+    "detalle": "O vídeo reúne cinco veículos blindados escondidos, indicando onde encontrar cada um, como consegui-lo e onde registrá-lo.\n\nTambém alerta sobre quais personalizações evitar para não perder a proteção à prova de balas. Um dos veículos não reaparece mais tarde, então não convém vendê-lo sem saber o que se perde.",
+    "pasos": [],
+    "src": "b4de913d84"
+   },
+   "en": {
+    "titulo": "Five Hidden Armored Cars",
+    "resumen": "Guide to five hidden armored vehicles, with registration and customizations to avoid so you don't lose the armor. One of them doesn't reappear if sold.",
+    "detalle": "The video gathers five hidden armored vehicles, indicating where to find each one, how to get it, and where to register it.\n\nIt also warns which customizations to avoid so you don't lose the bulletproof protection. One of the vehicles doesn't reappear later, so it's best not to sell it without knowing what you'd lose.",
+    "pasos": [],
+    "src": "b4de913d84"
+   },
+   "slug": "cinco-autos-blindados-ocultos-db1c1"
+  },
+  {
+   "id": "yt:sbQCW3g7VLg",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=sbQCW3g7VLg",
+   "video_id": "sbQCW3g7VLg",
+   "author": "Hakiii",
+   "published_at": "2027-01-01T16:33:12Z",
+   "title_original": "Unlock The TRACKER FREE THRAX in GTA 6! (UPDATED METHOD)",
+   "popularity": 2706,
+   "thumbnail": "https://i.ytimg.com/vi/sbQCW3g7VLg/hqdefault.jpg",
+   "categoria": "vehiculo",
+   "titulo": "Truffade Thrax sin rastreador",
+   "resumen": "Método para obtener el Truffade Thrax sin rastreador ni seguridad activa, y registrarlo para conservarlo. El video muestra las personalizaciones del auto.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "Método actualizado para conseguir el Truffade Thrax sin rastreador ni seguridad activa, que el video presenta como la versión de GTA 6 del Bugatti. Según el video, esta variante aparece sin rastreador, por lo que se puede obtener antes sin pagar precio de concesionaria.\n\nEl video explica cómo registrar el auto para conservarlo de forma permanente y muestra las opciones de personalización, los mods visuales y las mejoras de rendimiento.",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Truffade Thrax sem rastreador",
+    "resumen": "Método para obter o Truffade Thrax sem rastreador nem segurança ativa e registrá-lo para mantê-lo. O vídeo mostra as personalizações do carro.",
+    "detalle": "Método atualizado para conseguir o Truffade Thrax sem rastreador nem segurança ativa, que o vídeo apresenta como a versão do Bugatti no GTA 6. De acordo com o vídeo, essa variante aparece sem rastreador, por isso pode ser obtida antes, sem pagar o preço da concessionária.\n\nO vídeo explica como registrar o carro para mantê-lo de forma permanente e mostra as opções de personalização, os mods visuais e as melhorias de desempenho.",
+    "pasos": [],
+    "src": "a9479564f3"
+   },
+   "en": {
+    "titulo": "Truffade Thrax without tracker",
+    "resumen": "Method to get the Truffade Thrax without a tracker or active security, and register it so you can keep it. The video shows the car's customization options.",
+    "detalle": "Updated method to get the Truffade Thrax without a tracker or active security, which the video presents as GTA 6's version of the Bugatti. According to the video, this variant appears without a tracker, so it can be obtained earlier without paying dealership prices.\n\nThe video explains how to register the car so you keep it permanently and shows the customization options, visual mods, and performance upgrades.",
+    "pasos": [],
+    "src": "a9479564f3"
+   },
+   "slug": "truffade-thrax-sin-rastreador-ca72a"
+  },
+  {
+   "id": "yt:lsvGV1a_vgs",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=lsvGV1a_vgs",
+   "video_id": "lsvGV1a_vgs",
+   "author": "yhwezzle",
+   "published_at": "2027-01-01T16:12:28Z",
+   "title_original": "NEW SECRET TOLIET LOOT SPOT WITH $10,000 + ULTRA RARE COLLECTABLE CARD! #ytshorts #gta6 #gtavi",
+   "popularity": 13192,
+   "thumbnail": "https://i.ytimg.com/vi/lsvGV1a_vgs/hqdefault.jpg",
+   "categoria": "dinero",
+   "titulo": "Botín secreto en un inodoro con 10.000 dólares",
+   "resumen": "Short que muestra un inodoro que esconde 10.000 dólares y una carta coleccionable rara. La descripción no explica cómo llegar.",
+   "zona": "",
+   "como_conseguirlo": "",
+   "spoiler": false,
+   "confianza": "media",
+   "enriched": true,
+   "detalle": "",
+   "pasos": [],
+   "region": "",
+   "pt": {
+    "titulo": "Saque secreto em um vaso sanitário com 10.000 dólares",
+    "resumen": "Short que mostra um vaso sanitário que esconde 10.000 dólares e uma carta colecionável rara. A descrição não explica como chegar lá.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8ecb8be472"
+   },
+   "en": {
+    "titulo": "Secret Toilet Stash with $10,000",
+    "resumen": "Short showing a toilet that hides $10,000 and a rare collectible card. The description doesn't explain how to get there.",
+    "detalle": "",
+    "pasos": [],
+    "src": "8ecb8be472"
+   },
+   "slug": "botin-secreto-en-un-inodoro-con-10-000-dolares-5ab39"
+  },
+  {
    "id": "yt:Xg22HUJRBPw",
    "source": "youtube",
    "url": "https://www.youtube.com/watch?v=Xg22HUJRBPw",
@@ -232,6 +622,56 @@
     "src": "3ca02e16f2"
    },
    "slug": "truco-para-10-espacios-de-almacenamiento-en-cualquier-auto-91c0e"
+  },
+  {
+   "id": "yt:E4wQ1_HILj8",
+   "source": "youtube",
+   "url": "https://www.youtube.com/watch?v=E4wQ1_HILj8",
+   "video_id": "E4wQ1_HILj8",
+   "author": "Hidden Leonida | GTA 6 Secrets",
+   "published_at": "2027-01-01T14:00:26Z",
+   "title_original": "GTA 6 President's Bunker Code 🔐 Sharktooth Island Location #gta6 #shorts",
+   "popularity": 2252,
+   "thumbnail": "https://i.ytimg.com/vi/E4wQ1_HILj8/hqdefault.jpg",
+   "categoria": "ubicacion_secreta",
+   "titulo": "Búnker del presidente en Isla Sharktooth",
+   "resumen": "Bunker secreto del presidente Russo con código de puerta, palanca de energía y caja fuerte que contiene una pistola de 1922 y una pista para el búnker 2.",
+   "zona": "Isla Sharktooth, al norte de Waning Sands, condado de Leonard",
+   "como_conseguirlo": "1. Ingresar el código de puerta 010317. 2. Bajar las escaleras y tirar la palanca para encender la energía. 3. Abrir la caja fuerte con el código 2975 para obtener la pistola de Russo.",
+   "spoiler": true,
+   "confianza": "alta",
+   "enriched": true,
+   "detalle": "En la Isla Sharktooth, al norte de Waning Sands, en el condado de Leonard, hay un búnker secreto del presidente Russo. Para entrar hay que usar el código de puerta 010317, que según el video es el cumpleaños del presidente.\n\nAdentro, bajando las escaleras, hay una palanca que enciende la energía. Después, la caja fuerte se abre con el código 2975 y contiene la pistola de 1922 de Russo y una foto con el código para el búnker 2.",
+   "pasos": [
+    "Ingresar el código de puerta 010317.",
+    "Bajar las escaleras y tirar la palanca para encender la energía.",
+    "Abrir la caja fuerte con el código 2975 para obtener la pistola de Russo."
+   ],
+   "region": "Isla Sharktooth",
+   "macro": "Ambrosia",
+   "pt": {
+    "titulo": "Bunker do presidente na Ilha Sharktooth",
+    "resumen": "Bunker secreto do presidente Russo com código da porta, alavanca de energia e cofre que contém uma pistola de 1922 e uma pista para o bunker 2.",
+    "detalle": "Na Ilha Sharktooth, ao norte de Waning Sands, no condado de Leonard, há um bunker secreto do presidente Russo. Para entrar é preciso usar o código da porta 010317, que segundo o vídeo é o aniversário do presidente.\n\nLá dentro, descendo as escadas, há uma alavanca que liga a energia. Depois, o cofre se abre com o código 2975 e contém a pistola de 1922 de Russo e uma foto com o código para o bunker 2.",
+    "pasos": [
+     "Digitar o código da porta 010317.",
+     "Descer as escadas e puxar a alavanca para ligar a energia.",
+     "Abrir o cofre com o código 2975 para pegar a pistola de Russo."
+    ],
+    "src": "cf30c93c2d"
+   },
+   "en": {
+    "titulo": "President's Bunker on Sharktooth Island",
+    "resumen": "Russo's secret bunker with a door code, a power lever, and a safe containing a 1922 pistol and a clue to bunker 2.",
+    "detalle": "On Sharktooth Island, north of Waning Sands, in Leonard County, there is a secret bunker belonging to President Russo. To get in, you need to use the door code 010317, which according to the video is the president's birthday.\n\nInside, going down the stairs, there is a lever that turns on the power. Then, the safe opens with the code 2975 and contains Russo's 1922 pistol and a photo with the code for bunker 2.",
+    "pasos": [
+     "Enter the door code 010317.",
+     "Go down the stairs and pull the lever to turn on the power.",
+     "Open the safe with the code 2975 to get Russo's pistol."
+    ],
+    "src": "cf30c93c2d"
+   },
+   "slug": "bunker-del-presidente-en-isla-sharktooth-91995"
   },
   {
    "id": "yt:dHl-GbxD1UM",
@@ -14676,7 +15116,17 @@
     "pasos": [],
     "src": "6ed74fe882"
    },
-   "slug": "cueva-secreta-bajo-emerald-springs-5bbfa"
+   "slug": "cueva-secreta-bajo-emerald-springs-5bbfa",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=4CMY3CAlWpQ",
+     "video_id": "4CMY3CAlWpQ",
+     "author": "GTA 6 BRASIL",
+     "popularity": 2205,
+     "published_at": "2027-01-02T00:00:20Z"
+    }
+   ]
   },
   {
    "id": "yt:kTWxrKFZIjA",
@@ -16944,7 +17394,17 @@
     ],
     "src": "bd59b7eeaa"
    },
-   "slug": "guantes-negros-raros-para-jason-y-lucia-7612c"
+   "slug": "guantes-negros-raros-para-jason-y-lucia-7612c",
+   "fuentes_extra": [
+    {
+     "source": "youtube",
+     "url": "https://www.youtube.com/watch?v=MgUqFu422dQ",
+     "video_id": "MgUqFu422dQ",
+     "author": "capo!",
+     "popularity": 2066,
+     "published_at": "2027-01-01T22:21:47Z"
+    }
+   ]
   },
   {
    "id": "yt:RQT4IeTH3wg",
@@ -27018,529 +27478,6 @@
     "src": "56953705cf"
    },
    "slug": "50-easter-eggs-y-secretos-de-gta-6-f89bb"
-  },
-  {
-   "id": "yt:9MSP8l0S0wQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=9MSP8l0S0wQ",
-   "video_id": "9MSP8l0S0wQ",
-   "author": "IGN",
-   "published_at": "2026-12-11T20:30:20Z",
-   "title_original": "GTA 6: All 45 Magazine Locations – Unlock Hidden Hairstyles, Makeup, and Tattoos",
-   "popularity": 50116,
-   "thumbnail": "https://i.ytimg.com/vi/9MSP8l0S0wQ/hqdefault.jpg",
-   "categoria": "coleccionable",
-   "titulo": "Las 45 revistas de estilos ocultos",
-   "resumen": "Guía de las 45 revistas repartidas por Leonida que desbloquean peinados, maquillaje y tatuajes para Jason y Lucia. También explica cómo desbloquear el tatuaje secreto del ciervo zombi.",
-   "zona": "Leonida",
-   "como_conseguirlo": "Encontrar las 45 revistas de estilos repartidas por el mapa; el video recorre cada una en orden y explica cómo desbloquear el tatuaje del ciervo zombi.",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Las 45 revistas de estilos están repartidas por Leonida y desbloquean peinados, maquillaje, vello facial y tatuajes para Jason y Lucia. Según la descripción, encontrarlas suma progreso en la colección Discovered Styles.\n\nEl video recorre las 45 revistas en orden: 15 de Lucia, 13 de Jason y 17 tatuajes de revista. También explica los pasos para desbloquear el tatuaje secreto del ciervo zombi.",
-   "pasos": [
-    "Buscar las 45 revistas de estilos repartidas por Leonida, siguiendo el orden del video",
-    "Desbloquear el tatuaje secreto del ciervo zombi siguiendo los pasos explicados en el video (#45)"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "As 45 revistas de estilos ocultos",
-    "resumen": "Guia das 45 revistas espalhadas por Leonida que desbloqueiam penteados, maquiagem e tatuagens para Jason e Lucia. Também explica como desbloquear a tatuagem secreta do cervo zumbi.",
-    "detalle": "As 45 revistas de estilos estão espalhadas por Leonida e desbloqueiam penteados, maquiagem, pelos faciais e tatuagens para Jason e Lucia. Segundo a descrição, encontrá-las soma progresso na coleção Discovered Styles.\n\nO vídeo percorre as 45 revistas em ordem: 15 de Lucia, 13 de Jason e 17 tatuagens de revista. Também explica os passos para desbloquear a tatuagem secreta do cervo zumbi.",
-    "pasos": [
-     "Procurar as 45 revistas de estilos espalhadas por Leonida, seguindo a ordem do vídeo",
-     "Desbloquear a tatuagem secreta do cervo zumbi seguindo os passos explicados no vídeo (#45)"
-    ],
-    "src": "b1449c8460"
-   },
-   "en": {
-    "titulo": "The 45 hidden style magazines",
-    "resumen": "A guide to the 45 magazines scattered across Leonida that unlock hairstyles, makeup and tattoos for Jason and Lucia. It also explains how to unlock the secret zombie deer tattoo.",
-    "detalle": "The 45 style magazines are scattered across Leonida and unlock hairstyles, makeup, facial hair and tattoos for Jason and Lucia. According to the description, finding them adds progress to the Discovered Styles collection.\n\nThe video goes through all 45 magazines in order: 15 for Lucia, 13 for Jason and 17 magazine tattoos. It also explains the steps to unlock the secret zombie deer tattoo.",
-    "pasos": [
-     "Find the 45 style magazines scattered across Leonida, following the order in the video",
-     "Unlock the secret zombie deer tattoo by following the steps explained in the video (#45)"
-    ],
-    "src": "b1449c8460"
-   },
-   "slug": "las-45-revistas-de-estilos-ocultos-63855"
-  },
-  {
-   "id": "yt:Kuf38GjuAx0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Kuf38GjuAx0",
-   "video_id": "Kuf38GjuAx0",
-   "author": "Camodo Gaming",
-   "published_at": "2026-12-11T20:30:12Z",
-   "title_original": "I Found a SECRET Mad Max Style Car in GTA 6!",
-   "popularity": 80707,
-   "thumbnail": "https://i.ytimg.com/vi/Kuf38GjuAx0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Auto secreto estilo Mad Max",
-   "resumen": "Video que muestra un muscle car secreto estilo Mad Max, con motor sobrealimentado y neumáticos todoterreno, hallado en caminos rurales de Leonida.",
-   "zona": "Leonida, caminos rurales",
-   "como_conseguirlo": "Buscar autos abandonados en caminos apartados de Leonida; el video muestra el hallazgo pero no da coordenadas exactas.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Es un muscle car secreto estilo Mad Max, con motor sobrealimentado y neumáticos todoterreno, que aparece en caminos rurales de Leonida. Se encuentra buscando autos abandonados en caminos apartados.\n\nEl video muestra el hallazgo pero no da coordenadas exactas.",
-   "pasos": [
-    "Buscar autos abandonados en caminos rurales apartados de Leonida"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Carro secreto estilo Mad Max",
-    "resumen": "Vídeo que mostra um muscle car secreto estilo Mad Max, com motor turbinado e pneus para terreno difícil, encontrado em estradas rurais de Leonida.",
-    "detalle": "É um muscle car secreto estilo Mad Max, com motor turbinado e pneus para terreno difícil, que aparece em estradas rurais de Leonida. Ele se encontra procurando carros abandonados em estradas afastadas.\n\nO vídeo mostra a descoberta, mas não dá coordenadas exatas.",
-    "pasos": [
-     "Procurar carros abandonados em estradas rurais afastadas de Leonida"
-    ],
-    "src": "89f4fe1d1e"
-   },
-   "en": {
-    "titulo": "Mad Max-style secret car",
-    "resumen": "Video showing a secret Mad Max-style muscle car, with a supercharged engine and off-road tires, found on rural roads in Leonida.",
-    "detalle": "It is a secret Mad Max-style muscle car, with a supercharged engine and off-road tires, that appears on rural roads in Leonida. It is found by searching for abandoned cars on remote roads.\n\nThe video shows the find but does not give exact coordinates.",
-    "pasos": [
-     "Search for abandoned cars on remote rural roads in Leonida"
-    ],
-    "src": "89f4fe1d1e"
-   },
-   "slug": "auto-secreto-estilo-mad-max-6c185"
-  },
-  {
-   "id": "yt:3KdsXRMdgY4",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=3KdsXRMdgY4",
-   "video_id": "3KdsXRMdgY4",
-   "author": "StarLevor",
-   "published_at": "2026-12-11T20:23:08Z",
-   "title_original": "The COOLEST Secret Mission in GTA 6 😬😳",
-   "popularity": 6902,
-   "thumbnail": "https://i.ytimg.com/vi/3KdsXRMdgY4/hqdefault.jpg",
-   "categoria": "mision",
-   "titulo": "Misión secreta del búnker de Freddie",
-   "resumen": "Completar la misión secundaria oculta del búnker de Freddie desbloquea huracanes y clima extremo en Leonida.",
-   "zona": "Búnker secreto de Freddie",
-   "como_conseguirlo": "Iniciar la misión de Freddie en el búnker, hacer la misión secundaria 'Retest Freddie's Defenses' y esperar a que Freddie vuelva a contactar; el tiempo de espera está en el video.",
-   "spoiler": true,
-   "confianza": "media",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=CTPHg-W02Cc",
-     "video_id": "CTPHg-W02Cc",
-     "author": "LunarGaming",
-     "popularity": 6441,
-     "published_at": "2026-12-03T16:00:10Z"
-    },
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=QbZeHKotu_k",
-     "video_id": "QbZeHKotu_k",
-     "author": "OutplayMode",
-     "popularity": 4275,
-     "published_at": "2026-12-08T00:34:07Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Misión secundaria oculta en el búnker secreto de Freddie. Al completarla se desbloquean huracanes y clima extremo en Leonida.\n\nLa descripción indica que el video muestra la ubicación exacta del búnker, cómo iniciar la misión y cuánto hay que esperar antes de que Freddie vuelva a contactar.",
-   "pasos": [
-    "Iniciar la misión de Freddie en el búnker secreto",
-    "Hacer la misión secundaria 'Retest Freddie's Defenses'",
-    "Esperar a que Freddie vuelva a contactarte (el tiempo de espera está en el video)"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Missão secreta do bunker do Freddie",
-    "resumen": "Completar a missão secundária oculta do bunker do Freddie desbloqueia furacões e clima extremo em Leonida.",
-    "detalle": "Missão secundária oculta no bunker secreto do Freddie. Ao completá-la, são desbloqueados furacões e clima extremo em Leonida.\n\nA descrição indica que o vídeo mostra a localização exata do bunker, como iniciar a missão e quanto tempo é preciso esperar antes que o Freddie entre em contato de novo.",
-    "pasos": [
-     "Iniciar a missão do Freddie no bunker secreto",
-     "Fazer a missão secundária 'Retest Freddie's Defenses'",
-     "Esperar o Freddie entrar em contato de novo (o tempo de espera está no vídeo)"
-    ],
-    "src": "fcf90edcc7"
-   },
-   "en": {
-    "titulo": "Freddie's Bunker Secret Mission",
-    "resumen": "Completing the hidden side mission at Freddie's bunker unlocks hurricanes and extreme weather in Leonida.",
-    "detalle": "Hidden side mission in Freddie's secret bunker. Completing it unlocks hurricanes and extreme weather in Leonida.\n\nThe description indicates that the video shows the bunker's exact location, how to start the mission, and how long you have to wait before Freddie contacts you again.",
-    "pasos": [
-     "Start Freddie's mission in the secret bunker",
-     "Complete the side mission 'Retest Freddie's Defenses'",
-     "Wait for Freddie to contact you again (the wait time is in the video)"
-    ],
-    "src": "fcf90edcc7"
-   },
-   "slug": "mision-secreta-del-bunker-de-freddie-9a56e"
-  },
-  {
-   "id": "yt:5W5-p_wrQU8",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=5W5-p_wrQU8",
-   "video_id": "5W5-p_wrQU8",
-   "author": "Top Mods BR",
-   "published_at": "2026-12-11T20:00:35Z",
-   "title_original": "A MOTO MAIS RARA do GTA 6 está AQUI! #gta6 #gta #shorts",
-   "popularity": 8277,
-   "thumbnail": "https://i.ytimg.com/vi/5W5-p_wrQU8/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Moto Harley-Davidson rara",
-   "resumen": "Una Harley-Davidson estilo bobber muy rara que se encuentra junto a una pequeña cabaña, con buena velocidad y manejo.",
-   "zona": "Junto a una pequeña cabaña",
-   "como_conseguirlo": "Hay que terminar el capítulo 4 para poder clonar la llave y registrar la moto a tu nombre; la ubicación exacta está en el video.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Una Harley-Davidson estilo bobber muy rara, que según el video solo se encuentra en un lugar del mapa, escondida junto a una pequeña cabaña. Tiene buena velocidad y una de las mejores dirigibilidades del juego.\n\nTiene un rastreador avanzado, por eso hay que terminar el capítulo 4 para poder clonar la llave y registrarla a tu nombre. La ubicación exacta está en el video.",
-   "pasos": [
-    "Terminar el capítulo 4 de la historia",
-    "Clonar la llave de la moto y registrarla a tu nombre"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Moto Harley-Davidson rara",
-    "resumen": "Uma Harley-Davidson estilo bobber muito rara, encontrada ao lado de uma pequena cabana, com boa velocidade e manejo.",
-    "detalle": "Uma Harley-Davidson estilo bobber muito rara, que segundo o vídeo só é encontrada em um lugar do mapa, escondida ao lado de uma pequena cabana. Tem boa velocidade e uma das melhores dirigibilidades do jogo.\n\nEla tem um rastreador avançado, por isso é preciso terminar o capítulo 4 para poder clonar a chave e registrá-la em seu nome. A localização exata está no vídeo.",
-    "pasos": [
-     "Terminar o capítulo 4 da história",
-     "Clonar a chave da moto e registrá-la em seu nome"
-    ],
-    "src": "a9786613f7"
-   },
-   "en": {
-    "titulo": "Rare Harley-Davidson motorcycle",
-    "resumen": "A very rare bobber-style Harley-Davidson found next to a small cabin, with good speed and handling.",
-    "detalle": "A very rare bobber-style Harley-Davidson that, according to the video, can only be found in one place on the map, hidden next to a small cabin. It has good speed and one of the best handling in the game.\n\nIt has an advanced tracker, so you need to finish chapter 4 to clone the key and register it in your name. The exact location is in the video.",
-    "pasos": [
-     "Finish chapter 4 of the story",
-     "Clone the motorcycle's key and register it in your name"
-    ],
-    "src": "a9786613f7"
-   },
-   "slug": "moto-harley-davidson-rara-84d68"
-  },
-  {
-   "id": "yt:PTGk-pfI6Ok",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=PTGk-pfI6Ok",
-   "video_id": "PTGk-pfI6Ok",
-   "author": "Uncs Online",
-   "published_at": "2026-12-11T20:00:05Z",
-   "title_original": "How To Get SECRET Tactical Outfits for Jason & Lucia in GTA 6! 🔥 #gta6 #gta #gtaguides #gtatips",
-   "popularity": 10394,
-   "thumbnail": "https://i.ytimg.com/vi/PTGk-pfI6Ok/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Atuendos tácticos secretos para Jason y Lucia",
-   "resumen": "Guía para conseguir ropa de estilo militar y armar atuendos tácticos negros para Jason y Lucia. El texto no detalla los pasos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Roupas táticas secretas para Jason e Lucia",
-    "resumen": "Guia para conseguir roupas de estilo militar e montar looks táticos pretos para Jason e Lucia. O texto não detalha os passos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "bd08bab116"
-   },
-   "en": {
-    "titulo": "Secret Tactical Outfits for Jason and Lucia",
-    "resumen": "A guide to getting military-style clothing and putting together black tactical outfits for Jason and Lucia. The text does not detail the steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "bd08bab116"
-   },
-   "slug": "atuendos-tacticos-secretos-para-jason-y-lucia-bb3b9",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=oFDXq5Uo-qk",
-     "video_id": "oFDXq5Uo-qk",
-     "author": "SirTPrime",
-     "popularity": 2125,
-     "published_at": "2026-12-13T16:09:32Z"
-    }
-   ]
-  },
-  {
-   "id": "yt:LOai-SBOeW0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=LOai-SBOeW0",
-   "video_id": "LOai-SBOeW0",
-   "author": "Vicenox",
-   "published_at": "2026-12-11T19:49:30Z",
-   "title_original": "GTA 6 All 16 SCOOP Container Locations (Free Cars)",
-   "popularity": 27963,
-   "thumbnail": "https://i.ytimg.com/vi/LOai-SBOeW0/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Los 16 contenedores SCOOP con autos gratis",
-   "resumen": "Guía de los 16 contenedores amarillos SCOOP que tienen autos y motos gratis, indicando dónde está cada uno y qué lo bloquea. Se necesita la herramienta de corte, que se desbloquea en el capítulo 3.",
-   "zona": "Capri, Isla Draper, North Mariana County, Port Vice City, Vice Beach, La Perle, Hamlet, Millport Docks, Kelly County, Port Gellhorn, Vice City, Lummox County",
-   "como_conseguirlo": "Desbloquear la herramienta de corte en el capítulo 3, ir a cada contenedor amarillo SCOOP, cortar lo que lo bloquea y sacar el vehículo.",
-   "spoiler": false,
-   "confianza": "alta",
-   "fuentes_extra": [
-    {
-     "source": "youtube",
-     "url": "https://www.youtube.com/watch?v=tQeZxGPDLAc",
-     "video_id": "tQeZxGPDLAc",
-     "author": "Anubis_RD",
-     "popularity": 3830,
-     "published_at": "2026-12-03T18:30:33Z"
-    }
-   ],
-   "enriched": true,
-   "detalle": "Hay 16 contenedores amarillos SCOOP que guardan autos y motos gratis. Cada uno está bloqueado de alguna forma, y para sacar el vehículo hace falta la herramienta de corte, que se desbloquea en el capítulo 3.\n\nLos contenedores están repartidos en varias zonas del mapa, como Capri, Draper Island, North Mariana County, Vice City y Lummox County, así que no tienen una única región.",
-   "pasos": [
-    "Desbloquear la herramienta de corte en el capítulo 3",
-    "Ir a cada contenedor amarillo SCOOP",
-    "Cortar lo que bloquea el contenedor",
-    "Sacar el vehículo del contenedor"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Os 16 contêineres SCOOP com carros grátis",
-    "resumen": "Guia dos 16 contêineres amarelos SCOOP que têm carros e motos grátis, indicando onde fica cada um e o que o bloqueia. É preciso a ferramenta de corte, que é desbloqueada no capítulo 3.",
-    "detalle": "Há 16 contêineres amarelos SCOOP que guardam carros e motos grátis. Cada um está bloqueado de alguma forma, e para retirar o veículo é preciso a ferramenta de corte, desbloqueada no capítulo 3.\n\nOs contêineres estão espalhados por várias zonas do mapa, como Capri, Draper Island, North Mariana County, Vice City e Lummox County, então não ficam em uma única região.",
-    "pasos": [
-     "Desbloquear a ferramenta de corte no capítulo 3",
-     "Ir a cada contêiner amarelo SCOOP",
-     "Cortar o que bloqueia o contêiner",
-     "Retirar o veículo do contêiner"
-    ],
-    "src": "21a34662a9"
-   },
-   "en": {
-    "titulo": "The 16 SCOOP containers with free cars",
-    "resumen": "A guide to the 16 yellow SCOOP containers that hold free cars and bikes, showing where each one is and what blocks it. You need the cutting tool, which is unlocked in chapter 3.",
-    "detalle": "There are 16 yellow SCOOP containers that hold free cars and bikes. Each one is blocked in some way, and to get the vehicle out you need the cutting tool, which is unlocked in chapter 3.\n\nThe containers are spread across several areas of the map, such as Capri, Draper Island, North Mariana County, Vice City and Lummox County, so they are not limited to a single region.",
-    "pasos": [
-     "Unlock the cutting tool in chapter 3",
-     "Go to each yellow SCOOP container",
-     "Cut through whatever blocks the container",
-     "Take the vehicle out of the container"
-    ],
-    "src": "21a34662a9"
-   },
-   "slug": "los-16-contenedores-scoop-con-autos-gratis-40c9f"
-  },
-  {
-   "id": "yt:WcGjWr64gr0",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=WcGjWr64gr0",
-   "video_id": "WcGjWr64gr0",
-   "author": "Fallout Plays",
-   "published_at": "2026-12-11T19:34:51Z",
-   "title_original": "GTA 6 Tips and Tricks That Actually Change How You Play",
-   "popularity": 30479,
-   "thumbnail": "https://i.ytimg.com/vi/WcGjWr64gr0/hqdefault.jpg",
-   "categoria": "mecanica_truco",
-   "titulo": "Trucos poco conocidos del juego",
-   "resumen": "Recopilación de trucos: robar autos raros sin levantar búsqueda policial, robar cajeros automáticos sin llamar a la policía, takedowns sincronizados con compañeros, silbido para limpiar habitaciones y cambiar de ropa para despistar.",
-   "zona": "",
-   "como_conseguirlo": "Seguir los timestamps del video para cada truco. El texto no detalla los pasos.",
-   "spoiler": false,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "Guía con 30 trucos y consejos del juego. Entre ellos: robar autos raros sin levantar búsqueda policial, robar cajeros automáticos sin llamar a la policía, takedowns sincronizados con compañeros, silbido para despejar habitaciones y cambiar de ropa para escapar.\n\nTambién se mencionan trucos como conseguir medallas de oro en el campo de tiro, desbloquear el Growler de Vanessa antes de salir del capítulo 3, y encontrar revistas Wanket con atuendos ocultos. El texto no detalla los pasos de cada truco; para eso hay que seguir los timestamps del video.",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Truques pouco conhecidos do jogo",
-    "resumen": "Compilação de truques: roubar carros raros sem gerar busca policial, roubar caixas eletrônicos sem chamar a polícia, takedowns sincronizados com parceiros, assobio para limpar quartos e trocar de roupa para despistar.",
-    "detalle": "Guia com 30 truques e dicas do jogo. Entre eles: roubar carros raros sem gerar busca policial, roubar caixas eletrônicos sem chamar a polícia, takedowns sincronizados com parceiros, assobio para limpar quartos e trocar de roupa para escapar.\n\nTambém são mencionados truques como conseguir medalhas de ouro no estande de tiro, desbloquear o Growler da Vanessa antes de sair do capítulo 3 e encontrar revistas Wanket com roupas ocultas. O texto não detalha os passos de cada truque; para isso é preciso acompanhar os timestamps do vídeo.",
-    "pasos": [],
-    "src": "c083bc67f6"
-   },
-   "en": {
-    "titulo": "Little-known game tricks",
-    "resumen": "A roundup of tricks: stealing rare cars without raising a police search, robbing ATMs without calling the police, synchronized takedowns with partners, a whistle to clear rooms, and changing clothes to lose pursuers.",
-    "detalle": "A guide with 30 tricks and tips for the game. Among them: stealing rare cars without raising a police search, robbing ATMs without calling the police, synchronized takedowns with partners, a whistle to clear rooms, and changing clothes to escape.\n\nTricks such as earning gold medals at the shooting range, unlocking Vanessa's Growler before leaving chapter 3, and finding Wanket magazines with hidden outfits are also mentioned. The text does not detail the steps for each trick; for that, follow the video timestamps.",
-    "pasos": [],
-    "src": "c083bc67f6"
-   },
-   "slug": "trucos-poco-conocidos-del-juego-8fc98"
-  },
-  {
-   "id": "yt:LjAm__FWPug",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=LjAm__FWPug",
-   "video_id": "LjAm__FWPug",
-   "author": "PlayStationGrenade",
-   "published_at": "2026-12-11T18:05:02Z",
-   "title_original": "20 CRAZY Easter Eggs in GTA 6 - Episode 2",
-   "popularity": 17062,
-   "thumbnail": "https://i.ytimg.com/vi/LjAm__FWPug/hqdefault.jpg",
-   "categoria": "easter_egg",
-   "titulo": "Huevos de pascua del episodio 2",
-   "resumen": "Recopilación de huevos de pascua y secretos del mapa, como la casa de Red Dead 2, la carretera que canta y un OVNI. Solo lista los nombres sin explicar cómo activarlos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "Easter eggs do episódio 2",
-    "resumen": "Compilação de easter eggs e segredos do mapa, como a casa de Red Dead 2, a estrada que canta e um OVNI. Apenas lista os nomes, sem explicar como ativá-los.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d916d0159f"
-   },
-   "en": {
-    "titulo": "Episode 2 Easter Eggs",
-    "resumen": "Compilation of easter eggs and map secrets, such as the Red Dead 2 house, the singing road and a UFO. It only lists the names without explaining how to trigger them.",
-    "detalle": "",
-    "pasos": [],
-    "src": "d916d0159f"
-   },
-   "slug": "huevos-de-pascua-del-episodio-2-b4182"
-  },
-  {
-   "id": "yt:bPZuh3AVTGw",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=bPZuh3AVTGw",
-   "video_id": "bPZuh3AVTGw",
-   "author": "SubscribeForTacos",
-   "published_at": "2026-12-11T18:00:30Z",
-   "title_original": "GTA 6 – Randy's Car Guide: ALL Car Locations & Missions (Chapter 3 & 4)",
-   "popularity": 22143,
-   "thumbnail": "https://i.ytimg.com/vi/bPZuh3AVTGw/hqdefault.jpg",
-   "categoria": "vehiculo",
-   "titulo": "Guía de autos de Randy",
-   "resumen": "Guía de todos los autos que pide Randy, en los capítulos 3 y 4, con sus misiones. Completar la búsqueda desbloquea el Key Cloner y la posibilidad de vender y registrar autos con rastreador avanzado.",
-   "zona": "",
-   "como_conseguirlo": "Seguir las misiones de Randy en los capítulos 3 y 4 y ubicar cada auto según el video. Se menciona un Emerus gratis en Waxman Island.",
-   "spoiler": true,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Randy pide una serie de autos que se buscan en los capítulos 3 y 4, cada uno con su misión. Al completar la búsqueda se desbloquean el Key Cloner y la posibilidad de vender y registrar autos con rastreador avanzado.\n\nEl último auto del capítulo 3 también da un Emerus, y hay dos autos que solo se consiguen en el capítulo 4. El video menciona un Emerus gratis en Waxman Island.",
-   "pasos": [
-    "Seguir las misiones de Randy desde el capítulo 3",
-    "Buscar el último auto del capítulo 3, que también da un Emerus",
-    "Completar la búsqueda en el capítulo 4 para conseguir los dos autos restantes"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Guia de carros do Randy",
-    "resumen": "Guia de todos os carros que o Randy pede, nos capítulos 3 e 4, com suas missões. Completar a busca desbloqueia o Key Cloner e a possibilidade de vender e registrar carros com rastreador avançado.",
-    "detalle": "Randy pede uma série de carros que são procurados nos capítulos 3 e 4, cada um com sua missão. Ao completar a busca, são desbloqueados o Key Cloner e a possibilidade de vender e registrar carros com rastreador avançado.\n\nO último carro do capítulo 3 também dá um Emerus, e há dois carros que só são conseguidos no capítulo 4. O vídeo menciona um Emerus grátis em Waxman Island.",
-    "pasos": [
-     "Seguir as missões do Randy a partir do capítulo 3",
-     "Procurar o último carro do capítulo 3, que também dá um Emerus",
-     "Completar a busca no capítulo 4 para conseguir os dois carros restantes"
-    ],
-    "src": "485cbc4cd8"
-   },
-   "en": {
-    "titulo": "Randy's car guide",
-    "resumen": "A guide to all the cars Randy asks for in chapters 3 and 4, along with their missions. Completing the search unlocks the Key Cloner and the ability to sell and register cars with an advanced tracker.",
-    "detalle": "Randy asks for a series of cars that are searched for in chapters 3 and 4, each with its own mission. Completing the search unlocks the Key Cloner and the ability to sell and register cars with an advanced tracker.\n\nThe last car in chapter 3 also gives an Emerus, and two cars can only be obtained in chapter 4. The video mentions a free Emerus on Waxman Island.",
-    "pasos": [
-     "Follow Randy's missions starting in chapter 3",
-     "Find the last car in chapter 3, which also gives an Emerus",
-     "Complete the search in chapter 4 to get the two remaining cars"
-    ],
-    "src": "485cbc4cd8"
-   },
-   "slug": "guia-de-autos-de-randy-e788e"
-  },
-  {
-   "id": "yt:Awnep3AOLtQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=Awnep3AOLtQ",
-   "video_id": "Awnep3AOLtQ",
-   "author": "CROWNED",
-   "published_at": "2026-12-11T17:32:10Z",
-   "title_original": "GTA 6 - How To Unlock All 21 Garages",
-   "popularity": 14777,
-   "thumbnail": "https://i.ytimg.com/vi/Awnep3AOLtQ/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "Cómo desbloquear los 21 garajes",
-   "resumen": "Guía para desbloquear los 21 garajes del juego, comprándolos en la app Vice City Real Estate con precios reducidos por el descuento de Buckme gold.",
-   "zona": "Port Gellhorn, Mitchel, Persistence Road, 7th Avenue, Wyatt Motors, Vela Rota Drive, Bonita Court, Atlantic Court, entre otros",
-   "como_conseguirlo": "Completar la misión 'Daily Driver' en el capítulo 2 y comprar cada garaje en la app Vice City Real Estate (por ejemplo, Mitchel por 4000 dólares y Atlantic Court por 40000, con 20% de descuento Buckme gold).",
-   "spoiler": false,
-   "confianza": "alta",
-   "enriched": true,
-   "detalle": "Hay 21 garajes que se desbloquean de distintas maneras. Ocho se compran en la app Vice City Real Estate, con un 20% de descuento con Buckme gold, y todos requieren completar antes la misión 'Daily Driver' del capítulo 2.\n\nOtros se consiguen con condiciones especiales: Paradise requiere la edición Ultima y la misión 'Thrillbillies', Diablo Roofing se obtiene escaneando los 112 murales de Ahol Street, Southside Storage depende de una publicación de 1010 en Snapmatic, Shore Court requiere el pack Vintage Vice City y Caledonia Boulevard es exclusivo de GTA+.",
-   "pasos": [
-    "Completar la misión 'Daily Driver' en el capítulo 2",
-    "Comprar cada garaje en la app Vice City Real Estate, por ejemplo Mitchel por 4000 dólares (con descuento Buckme gold) o Atlantic Court por 40000",
-    "Para Paradise, tener la edición Ultima y completar 'Thrillbillies' en el capítulo 2",
-    "Para Diablo Roofing, escanear los 112 murales de Ahol Street"
-   ],
-   "region": "",
-   "pt": {
-    "titulo": "Como desbloquear as 21 garagens",
-    "resumen": "Guia para desbloquear as 21 garagens do jogo, comprando-as no app Vice City Real Estate com preços reduzidos pelo desconto Buckme gold.",
-    "detalle": "Há 21 garagens que são desbloqueadas de diferentes formas. Oito são compradas no app Vice City Real Estate, com 20% de desconto com Buckme gold, e todas exigem completar antes a missão 'Daily Driver' do capítulo 2.\n\nAs outras são conseguidas com condições especiais: Paradise exige a edição Ultima e a missão 'Thrillbillies', Diablo Roofing é obtida escaneando os 112 murais da Ahol Street, Southside Storage depende de uma publicação de 1010 no Snapmatic, Shore Court exige o pacote Vintage Vice City e Caledonia Boulevard é exclusiva do GTA+.",
-    "pasos": [
-     "Completar a missão 'Daily Driver' no capítulo 2",
-     "Comprar cada garagem no app Vice City Real Estate, por exemplo Mitchel por 4000 dólares (com desconto Buckme gold) ou Atlantic Court por 40000",
-     "Para Paradise, ter a edição Ultima e completar 'Thrillbillies' no capítulo 2",
-     "Para Diablo Roofing, escanear os 112 murais da Ahol Street"
-    ],
-    "src": "3e66cbd8bf"
-   },
-   "en": {
-    "titulo": "How to unlock all 21 garages",
-    "resumen": "A guide to unlocking the game's 21 garages by buying them in the Vice City Real Estate app, with reduced prices from the Buckme gold discount.",
-    "detalle": "There are 21 garages that unlock in different ways. Eight are bought in the Vice City Real Estate app, with a 20% discount with Buckme gold, and all of them require completing the 'Daily Driver' mission in chapter 2 first.\n\nOthers come with special conditions: Paradise requires the Ultima edition and the 'Thrillbillies' mission, Diablo Roofing is obtained by scanning the 112 murals on Ahol Street, Southside Storage depends on a 1010 post on Snapmatic, Shore Court requires the Vintage Vice City pack, and Caledonia Boulevard is exclusive to GTA+.",
-    "pasos": [
-     "Complete the 'Daily Driver' mission in chapter 2",
-     "Buy each garage in the Vice City Real Estate app, for example Mitchel for $4000 (with Buckme gold discount) or Atlantic Court for $40000",
-     "For Paradise, have the Ultima edition and complete 'Thrillbillies' in chapter 2",
-     "For Diablo Roofing, scan the 112 murals on Ahol Street"
-    ],
-    "src": "3e66cbd8bf"
-   },
-   "slug": "como-desbloquear-los-21-garajes-7f969"
-  },
-  {
-   "id": "yt:ADVRqcFTwdQ",
-   "source": "youtube",
-   "url": "https://www.youtube.com/watch?v=ADVRqcFTwdQ",
-   "video_id": "ADVRqcFTwdQ",
-   "author": "TJRH",
-   "published_at": "2026-12-11T17:27:50Z",
-   "title_original": "10 Hidden Masks & Accessories in GTA 6!",
-   "popularity": 14467,
-   "thumbnail": "https://i.ytimg.com/vi/ADVRqcFTwdQ/hqdefault.jpg",
-   "categoria": "otro",
-   "titulo": "10 máscaras y accesorios ocultos",
-   "resumen": "Video que muestra 10 máscaras y accesorios de ropa ocultos para Jason y Lucia, obtenidos por encuentros secretos y huevos de pascua. El texto no detalla los pasos concretos.",
-   "zona": "",
-   "como_conseguirlo": "",
-   "spoiler": true,
-   "confianza": "media",
-   "enriched": true,
-   "detalle": "",
-   "pasos": [],
-   "region": "",
-   "pt": {
-    "titulo": "10 máscaras e acessórios ocultos",
-    "resumen": "Vídeo que mostra 10 máscaras e acessórios de roupa ocultos para Jason e Lucia, obtidos por encontros secretos e easter eggs. O texto não detalha os passos concretos.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c0145db0ba"
-   },
-   "en": {
-    "titulo": "10 Hidden Masks and Accessories",
-    "resumen": "Video showing 10 hidden masks and clothing accessories for Jason and Lucia, obtained through secret encounters and easter eggs. The text does not detail the specific steps.",
-    "detalle": "",
-    "pasos": [],
-    "src": "c0145db0ba"
-   },
-   "slug": "10-mascaras-y-accesorios-ocultos-ab2e5"
   }
  ]
 }
